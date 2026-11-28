@@ -32,8 +32,8 @@ layout: default
 				<div class="item">
 					<a class="pid hidden">{{ item.pid }}</a>
 					<a class="index hidden">{{ item.index }}</a>
-					<p><span class="format"><strong>{{ item.format }}</strong></span><br>
-					<span>{{ item.catalogue }}</span></p>
+					<strong class="format">{{ item.format }}</strong>
+					<div>{% include metadata-value.html value=item.catalogue %}</div>
 				</div>
 			</div>
 			<div class="panel">
@@ -51,7 +51,7 @@ layout: default
 					</tr>
 					<tr>
 						<th>Publisher</th>
-						<td class="publisher">{{ item.publisher }}</td>
+						<td class="publisher">{% include metadata-value.html value=item.publisher %}</td>
 					</tr>
 					{% if item.udk %}
 					<tr>
@@ -62,7 +62,7 @@ layout: default
 					{% if item.description %}
 					<tr>
 						<th>Description</th>
-						<td><span class="description">{{ item.description }}</span></td>						
+						<td class="description">{% include metadata-value.html value=item.description %}</td>
 					</tr>
 					{% endif %}
 				  </table>
@@ -86,7 +86,10 @@ layout: default
 	var i;
 
 	for (i = 0; i < acc.length; i++) {
-	  acc[i].addEventListener("click", function() {
+	  acc[i].addEventListener("click", function(event) {
+		if (event.target.closest("a[href]")) {
+		  return;
+		}
 		this.classList.toggle("active");
 		var panel = this.nextElementSibling;
 		if (panel.style.maxHeight) {
