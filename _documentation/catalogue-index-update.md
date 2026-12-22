@@ -32,7 +32,7 @@ The bibliographic credit ends the main column, below the inventories. Previous a
 
 During `bundle exec jekyll build` and `bundle exec jekyll serve`, [the item generator](../_plugins/item_pages.rb) reads `_data/index.yaml` and creates HTML and JSON-LD in memory for every record. Jekyll writes `index.html` and `record.json` to `_site/items/<pid>/`. Edit the YAML to add, change or remove records. Each record needs a unique `pid` and a numeric `index` for bibliography order. Restart a running Jekyll server after changing Ruby plugins.
 
-The [Pages workflow](../.github/workflows/pages.yml) runs the full Jekyll build on pushes to `master` and publishes `_site`. Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source** to enable it. GitHub’s built-in branch build uses safe mode, which skips local generators. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+The [Pages workflow](../.github/workflows/pages.yml) builds the site with Jekyll 4.4.1 on pushes to `main`, checks the generated records and exports, and publishes `_site`. Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source** to enable it. GitHub’s built-in branch build uses safe mode, which skips local generators. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## JSON-LD records and access without JavaScript
 

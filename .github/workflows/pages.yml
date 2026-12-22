@@ -2,7 +2,7 @@ name: Publish the catalogue
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -26,11 +26,13 @@ jobs:
           bundler-cache: true
       - uses: actions/configure-pages@v5
         id: pages
-      - name: Build with the inventory generator
+      - name: Build the catalogue with Jekyll
         env:
           JEKYLL_ENV: production
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
         run: bundle exec jekyll build --baseurl "$BASE_PATH"
+      - name: Verify the item pages, data exports and IIIF collection
+        run: bundle exec ruby scripts/check_item_json.rb
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
