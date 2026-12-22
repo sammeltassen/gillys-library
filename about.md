@@ -102,7 +102,7 @@ Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen
 
 Use the [persistent identifier (`pid`)](#record-identifiers) to match digital editions to catalogue records. Each catalogue record has a unique `pid`. Several digital editions can share it. The CSV files contain one row per entry, with nested fields such as catalogue references and lists of links encoded as JSON.
 
-Browse the [source data on GitHub]({{ site.repository_url }}/tree/master/_data), including the YAML files for [catalogue records]({{ site.repository_url }}/blob/master/_data/index.yaml) and [digital editions]({{ site.repository_url }}/blob/master/_data/digital.yaml).
+Browse the [source data on GitHub]({{ site.repository_url }}/tree/main/_data), including the YAML files for [catalogue records]({{ site.repository_url }}/blob/main/_data/index.yaml) and [digital editions]({{ site.repository_url }}/blob/main/_data/digital.yaml).
 
 The [International Image Interoperability Framework (IIIF)](https://iiif.io/) is a set of open standards that let you view and compare digitized books from different libraries in a single viewer.
 
@@ -206,7 +206,7 @@ Download the annotations as IIIF JSON or open the scanned catalogues in a viewer
 :   Links a digital edition to its catalogue record. One entry can cover a single volume or a set.
 
 `provider` · `contributor`
-:   The institution hosting the digital edition and, where credited, the institution supplying it. Both use keys from the [content provider table]({{ site.repository_url }}/blob/master/_data/content_providers.yaml).
+:   The institution hosting the digital edition and, where credited, the institution supplying it. Both use keys from the [content provider table]({{ site.repository_url }}/blob/main/_data/content_providers.yaml).
 
 `title` · `date` · `imprint` · `volume`
 :   Title, publication date and imprint of the digitized edition. The repository’s `volume` label can identify a volume, part or copy.
