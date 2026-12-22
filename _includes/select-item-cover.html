@@ -1,6 +1,7 @@
 {%- comment -%}Prefer the title or opening page across all editions. Use a plate only if no opening preview exists.{%- endcomment -%}
 {%- assign preview_page = nil -%}
 {%- assign preview_manifest = nil -%}
+{%- assign preview_source = nil -%}
 {%- assign preview_credit = nil -%}
 {%- assign cover_choices = 'start_page,plate' | split: ',' -%}
 {%- for choice in cover_choices -%}
@@ -11,6 +12,7 @@
         {%- if candidate.thumbnail -%}
           {%- assign preview_page = candidate -%}
           {%- assign preview_manifest = link.url -%}
+          {%- assign preview_source = edition.url -%}
           {%- assign preview_credit = site.data.content_providers[edition.provider].name -%}
           {%- break -%}
         {%- endif -%}

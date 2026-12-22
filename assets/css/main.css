@@ -114,6 +114,14 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   background: transparent;
 }
 #manifest-viewer::backdrop { background: rgb(0 0 0 / 80%); }
+#viewer-source {
+  position: absolute;
+  top: 0;
+  left: max(.75rem, var(--viewer-gutter));
+  color: #fff;
+  line-height: 44px;
+  text-decoration: underline;
+}
 #manifest-viewer iframe {
   display: block;
   width: 100%;

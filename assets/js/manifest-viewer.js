@@ -3,6 +3,8 @@ const viewerLinks = 'a.manifest[data-viewer]';
 
 // Keep the HTML fallback without JS and allow opening the viewer in a new tab.
 for (const link of document.querySelectorAll(viewerLinks)) {
+  // Keep the repository page or saved clipping accessible if a IIIF server fails.
+  link.dataset.source ||= link.href;
   link.href = link.dataset.viewer;
   if (viewerDialog?.showModal) link.setAttribute('aria-haspopup', 'dialog');
   const action = link.querySelector('.viewer-action');
@@ -16,6 +18,9 @@ if (viewerDialog?.showModal) {
         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 
     event.preventDefault();
+    const source = viewerDialog.querySelector('#viewer-source');
+    source.href = link.dataset.source;
+    source.textContent = source.origin === location.origin ? 'View saved image' : 'Open at source';
     const frame = document.createElement('iframe');
     frame.title = 'Universal Viewer';
     frame.allowFullscreen = true;
