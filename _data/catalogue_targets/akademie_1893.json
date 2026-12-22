@@ -1,0 +1,4293 @@
+{
+  "folio-43": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        225,
+        888,
+        1188,
+        55
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/225,888,1188,55/520,/0/default.jpg"
+    }
+  ],
+  "octavo-104-105": [
+    {
+      "page": 443,
+      "canvas_index": 478,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/479/canvas/",
+      "xywh": [
+        246,
+        443,
+        1248,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000479.tif/246,443,1248,188/520,/0/default.jpg"
+    }
+  ],
+  "folio-10": [
+    {
+      "page": 150,
+      "canvas_index": 185,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/186/canvas/",
+      "xywh": [
+        299,
+        1652,
+        1254,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000186.tif/299,1652,1254,95/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-85": [
+    {
+      "page": 465,
+      "canvas_index": 500,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/501/canvas/",
+      "xywh": [
+        217,
+        1138,
+        1250,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000501.tif/217,1138,1250,96/520,/0/default.jpg"
+    }
+  ],
+  "octavo-122-126": [
+    {
+      "page": 443,
+      "canvas_index": 478,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/479/canvas/",
+      "xywh": [
+        254,
+        1625,
+        1245,
+        183
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000479.tif/254,1625,1245,183/520,/0/default.jpg"
+    }
+  ],
+  "quarto-6": [
+    {
+      "page": 23,
+      "canvas_index": 58,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/59/canvas/",
+      "xywh": [
+        266,
+        1584,
+        1251,
+        138
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000059.tif/266,1584,1251,138/520,/0/default.jpg"
+    }
+  ],
+  "octavo-158": [
+    {
+      "page": 379,
+      "canvas_index": 414,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/415/canvas/",
+      "xywh": [
+        228,
+        1704,
+        1247,
+        149
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000415.tif/228,1704,1247,149/520,/0/default.jpg"
+    }
+  ],
+  "octavo-111": [
+    {
+      "page": 16,
+      "canvas_index": 51,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/52/canvas/",
+      "xywh": [
+        333,
+        1592,
+        1251,
+        285
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000052.tif/333,1592,1251,285/520,/0/default.jpg"
+    }
+  ],
+  "octavo-94": [
+    {
+      "page": 15,
+      "canvas_index": 50,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/51/canvas/",
+      "xywh": [
+        245,
+        1390,
+        1247,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000051.tif/245,1390,1247,143/520,/0/default.jpg"
+    }
+  ],
+  "octavo-35-36": [
+    {
+      "page": 15,
+      "canvas_index": 50,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/51/canvas/",
+      "xywh": [
+        245,
+        1543,
+        1248,
+        185
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000051.tif/245,1543,1248,185/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-34": [
+    {
+      "page": 7,
+      "canvas_index": 42,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/43/canvas/",
+      "xywh": [
+        244,
+        1320,
+        1248,
+        92
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000043.tif/244,1320,1248,92/520,/0/default.jpg"
+    }
+  ],
+  "octavo-176": [
+    {
+      "page": 339,
+      "canvas_index": 374,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/375/canvas/",
+      "xywh": [
+        205,
+        1233,
+        1252,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000375.tif/205,1233,1252,144/520,/0/default.jpg"
+    }
+  ],
+  "quarto-74": [
+    {
+      "page": 348,
+      "canvas_index": 383,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/384/canvas/",
+      "xywh": [
+        335,
+        429,
+        1251,
+        102
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000384.tif/335,429,1251,102/520,/0/default.jpg"
+    }
+  ],
+  "folio-128": [
+    {
+      "page": 82,
+      "canvas_index": 117,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/118/canvas/",
+      "xywh": [
+        354,
+        1985,
+        1255,
+        182
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000118.tif/354,1985,1255,182/520,/0/default.jpg"
+    }
+  ],
+  "octavo-3": [
+    {
+      "page": 30,
+      "canvas_index": 65,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/66/canvas/",
+      "xywh": [
+        334,
+        2042,
+        1253,
+        183
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000066.tif/334,2042,1253,183/520,/0/default.jpg"
+    }
+  ],
+  "quarto-54": [
+    {
+      "page": 103,
+      "canvas_index": 138,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/139/canvas/",
+      "xywh": [
+        229,
+        1267,
+        1246,
+        402
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000139.tif/229,1267,1246,402/520,/0/default.jpg"
+    }
+  ],
+  "octavo-58": [
+    {
+      "page": 25,
+      "canvas_index": 60,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/61/canvas/",
+      "xywh": [
+        243,
+        964,
+        1248,
+        236
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000061.tif/243,964,1248,236/520,/0/default.jpg"
+    }
+  ],
+  "octavo-91b": [
+    {
+      "page": 477,
+      "canvas_index": 512,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/513/canvas/",
+      "xywh": [
+        230,
+        1869,
+        1248,
+        90
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000513.tif/230,1869,1248,90/520,/0/default.jpg"
+    }
+  ],
+  "octavo-171": [
+    {
+      "page": 390,
+      "canvas_index": 425,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/426/canvas/",
+      "xywh": [
+        334,
+        551,
+        1255,
+        247
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000426.tif/334,551,1255,247/520,/0/default.jpg"
+    }
+  ],
+  "octavo-168": [
+    {
+      "page": 395,
+      "canvas_index": 430,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/431/canvas/",
+      "xywh": [
+        212,
+        1244,
+        1250,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000431.tif/212,1244,1250,132/520,/0/default.jpg"
+    }
+  ],
+  "folio-42": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        222,
+        1070,
+        1246,
+        136
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/222,1070,1246,136/520,/0/default.jpg"
+    }
+  ],
+  "folio-89": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        222,
+        1070,
+        1246,
+        136
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/222,1070,1246,136/520,/0/default.jpg"
+    }
+  ],
+  "octavo-231-237": [
+    {
+      "page": 436,
+      "canvas_index": 471,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/472/canvas/",
+      "xywh": [
+        349,
+        1346,
+        1251,
+        186
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000472.tif/349,1346,1251,186/520,/0/default.jpg"
+    }
+  ],
+  "octavo-48": [
+    {
+      "page": 15,
+      "canvas_index": 50,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/51/canvas/",
+      "xywh": [
+        242,
+        1740,
+        1250,
+        270
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000051.tif/242,1740,1250,270/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-8": [
+    {
+      "page": 432,
+      "canvas_index": 467,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/468/canvas/",
+      "xywh": [
+        332,
+        1798,
+        1252,
+        130
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000468.tif/332,1798,1252,130/520,/0/default.jpg"
+    }
+  ],
+  "folio-73": [
+    {
+      "page": 374,
+      "canvas_index": 409,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/410/canvas/",
+      "xywh": [
+        319,
+        1226,
+        1245,
+        237
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000410.tif/319,1226,1245,237/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-78-84": [
+    {
+      "page": 429,
+      "canvas_index": 464,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/465/canvas/",
+      "xywh": [
+        222,
+        1018,
+        1249,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000465.tif/222,1018,1249,144/520,/0/default.jpg"
+    }
+  ],
+  "quarto-71": [
+    {
+      "page": 381,
+      "canvas_index": 416,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/417/canvas/",
+      "xywh": [
+        236,
+        940,
+        1250,
+        134
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000417.tif/236,940,1250,134/520,/0/default.jpg"
+    }
+  ],
+  "octavo-191": [
+    {
+      "page": 381,
+      "canvas_index": 416,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/417/canvas/",
+      "xywh": [
+        234,
+        1201,
+        1253,
+        355
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000417.tif/234,1201,1253,355/520,/0/default.jpg"
+    }
+  ],
+  "octavo-121": [
+    {
+      "page": 16,
+      "canvas_index": 51,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/52/canvas/",
+      "xywh": [
+        333,
+        1890,
+        1254,
+        232
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000052.tif/333,1890,1254,232/520,/0/default.jpg"
+    }
+  ],
+  "folio-81": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        225,
+        1983,
+        1247,
+        91
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/225,1983,1247,91/520,/0/default.jpg"
+    }
+  ],
+  "octavo-181": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        229,
+        769,
+        1248,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/229,769,1248,141/520,/0/default.jpg"
+    }
+  ],
+  "octavo-240": [
+    {
+      "page": 23,
+      "canvas_index": 58,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/59/canvas/",
+      "xywh": [
+        270,
+        2043,
+        1249,
+        195
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000059.tif/270,2043,1249,195/520,/0/default.jpg"
+    }
+  ],
+  "octavo-175": [
+    {
+      "page": 390,
+      "canvas_index": 425,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/426/canvas/",
+      "xywh": [
+        334,
+        1311,
+        1254,
+        258
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000426.tif/334,1311,1254,258/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-14": [
+    {
+      "page": 398,
+      "canvas_index": 433,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/434/canvas/",
+      "xywh": [
+        330,
+        1420,
+        1251,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000434.tif/330,1420,1251,132/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-4": [
+    {
+      "page": 376,
+      "canvas_index": 411,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/412/canvas/",
+      "xywh": [
+        330,
+        523,
+        1236,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000412.tif/330,523,1236,188/520,/0/default.jpg"
+    }
+  ],
+  "quarto-25": [
+    {
+      "page": 376,
+      "canvas_index": 411,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/412/canvas/",
+      "xywh": [
+        317,
+        415,
+        1114,
+        48
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000412.tif/317,415,1114,48/520,/0/default.jpg"
+    }
+  ],
+  "folio-78": [
+    {
+      "page": 409,
+      "canvas_index": 444,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/445/canvas/",
+      "xywh": [
+        225,
+        1513,
+        1251,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000445.tif/225,1513,1251,100/520,/0/default.jpg"
+    }
+  ],
+  "octavo-244": [
+    {
+      "page": 409,
+      "canvas_index": 444,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/445/canvas/",
+      "xywh": [
+        222,
+        1208,
+        1252,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000445.tif/222,1208,1252,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-49-50": [
+    {
+      "page": 88,
+      "canvas_index": 123,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/124/canvas/",
+      "xywh": [
+        335,
+        2000,
+        1251,
+        136
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000124.tif/335,2000,1251,136/520,/0/default.jpg"
+    }
+  ],
+  "octavo-128": [
+    {
+      "page": 44,
+      "canvas_index": 79,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/80/canvas/",
+      "xywh": [
+        314,
+        639,
+        1253,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000080.tif/314,639,1253,188/520,/0/default.jpg"
+    }
+  ],
+  "octavo-112": [
+    {
+      "page": 392,
+      "canvas_index": 427,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/428/canvas/",
+      "xywh": [
+        343,
+        574,
+        1248,
+        173
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000428.tif/343,574,1248,173/520,/0/default.jpg"
+    }
+  ],
+  "quarto-39": [
+    {
+      "page": 399,
+      "canvas_index": 434,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/435/canvas/",
+      "xywh": [
+        207,
+        377,
+        1250,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000435.tif/207,377,1250,132/520,/0/default.jpg"
+    }
+  ],
+  "octavo-26": [
+    {
+      "page": 16,
+      "canvas_index": 51,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/52/canvas/",
+      "xywh": [
+        333,
+        551,
+        1248,
+        148
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000052.tif/333,551,1248,148/520,/0/default.jpg"
+    }
+  ],
+  "quarto-1-2": [
+    {
+      "page": 26,
+      "canvas_index": 61,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/62/canvas/",
+      "xywh": [
+        329,
+        909,
+        1253,
+        148
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000062.tif/329,909,1253,148/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-108": [
+    {
+      "page": 441,
+      "canvas_index": 476,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/477/canvas/",
+      "xywh": [
+        234,
+        903,
+        1249,
+        86
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000477.tif/234,903,1249,86/520,/0/default.jpg"
+    }
+  ],
+  "folio-115": [
+    {
+      "page": 272,
+      "canvas_index": 307,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/308/canvas/",
+      "xywh": [
+        338,
+        1902,
+        1251,
+        219
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000308.tif/338,1902,1251,219/520,/0/default.jpg"
+    }
+  ],
+  "octavo-101": [
+    {
+      "page": 35,
+      "canvas_index": 70,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/71/canvas/",
+      "xywh": [
+        248,
+        2000,
+        1245,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000071.tif/248,2000,1245,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-45": [
+    {
+      "page": 16,
+      "canvas_index": 51,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/52/canvas/",
+      "xywh": [
+        331,
+        876,
+        1251,
+        148
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000052.tif/331,876,1251,148/520,/0/default.jpg"
+    }
+  ],
+  "octavo-93": [
+    {
+      "page": 131,
+      "canvas_index": 166,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/167/canvas/",
+      "xywh": [
+        225,
+        1798,
+        1248,
+        105
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000167.tif/225,1798,1248,105/520,/0/default.jpg"
+    }
+  ],
+  "octavo-84": [
+    {
+      "page": 46,
+      "canvas_index": 81,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/82/canvas/",
+      "xywh": [
+        326,
+        731,
+        1253,
+        186
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000082.tif/326,731,1253,186/520,/0/default.jpg"
+    }
+  ],
+  "octavo-143b": [
+    {
+      "page": 371,
+      "canvas_index": 406,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/407/canvas/",
+      "xywh": [
+        217,
+        494,
+        1244,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000407.tif/217,494,1244,88/520,/0/default.jpg"
+    }
+  ],
+  "octavo-242": [
+    {
+      "page": 339,
+      "canvas_index": 374,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/375/canvas/",
+      "xywh": [
+        207,
+        829,
+        1252,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000375.tif/207,829,1252,188/520,/0/default.jpg"
+    }
+  ],
+  "folio-25": [
+    {
+      "page": 359,
+      "canvas_index": 394,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/395/canvas/",
+      "xywh": [
+        248,
+        2100,
+        1249,
+        106
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000395.tif/248,2100,1249,106/520,/0/default.jpg"
+    }
+  ],
+  "octavo-108": [
+    {
+      "page": 337,
+      "canvas_index": 372,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/373/canvas/",
+      "xywh": [
+        220,
+        630,
+        1250,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000373.tif/220,630,1250,99/520,/0/default.jpg"
+    }
+  ],
+  "quarto-19-20": [
+    {
+      "page": 134,
+      "canvas_index": 169,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/170/canvas/",
+      "xywh": [
+        333,
+        920,
+        1247,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000170.tif/333,920,1247,188/520,/0/default.jpg"
+    }
+  ],
+  "quarto-15-16": [
+    {
+      "page": 134,
+      "canvas_index": 169,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/170/canvas/",
+      "xywh": [
+        335,
+        723,
+        1245,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000170.tif/335,723,1245,188/520,/0/default.jpg"
+    }
+  ],
+  "octavo-110": [
+    {
+      "page": 443,
+      "canvas_index": 478,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/479/canvas/",
+      "xywh": [
+        250,
+        1256,
+        1247,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000479.tif/250,1256,1247,132/520,/0/default.jpg"
+    }
+  ],
+  "folio-5-6": [
+    {
+      "page": 398,
+      "canvas_index": 433,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/434/canvas/",
+      "xywh": [
+        332,
+        1230,
+        1249,
+        172
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000434.tif/332,1230,1249,172/520,/0/default.jpg"
+    }
+  ],
+  "folio-26": [
+    {
+      "page": 397,
+      "canvas_index": 432,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/433/canvas/",
+      "xywh": [
+        211,
+        1199,
+        1250,
+        178
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000433.tif/211,1199,1250,178/520,/0/default.jpg"
+    }
+  ],
+  "octavo-137": [
+    {
+      "page": 397,
+      "canvas_index": 432,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/433/canvas/",
+      "xywh": [
+        211,
+        1199,
+        1250,
+        178
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000433.tif/211,1199,1250,178/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-5": [
+    {
+      "page": 445,
+      "canvas_index": 480,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/481/canvas/",
+      "xywh": [
+        238,
+        1175,
+        1251,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000481.tif/238,1175,1251,95/520,/0/default.jpg"
+    }
+  ],
+  "folio-70": [
+    {
+      "page": 381,
+      "canvas_index": 416,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/417/canvas/",
+      "xywh": [
+        243,
+        1723,
+        1137,
+        52
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000417.tif/243,1723,1137,52/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-12": [
+    {
+      "page": 432,
+      "canvas_index": 467,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/468/canvas/",
+      "xywh": [
+        334,
+        2059,
+        1251,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000468.tif/334,2059,1251,145/520,/0/default.jpg"
+    }
+  ],
+  "folio-79": [
+    {
+      "page": 375,
+      "canvas_index": 410,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/411/canvas/",
+      "xywh": [
+        232,
+        2151,
+        1247,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000411.tif/232,2151,1247,95/520,/0/default.jpg"
+    }
+  ],
+  "folio-94": [
+    {
+      "page": 63,
+      "canvas_index": 98,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/99/canvas/",
+      "xywh": [
+        226,
+        358,
+        1246,
+        142
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000099.tif/226,358,1246,142/520,/0/default.jpg"
+    }
+  ],
+  "octavo-131": [
+    {
+      "page": 470,
+      "canvas_index": 505,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/506/canvas/",
+      "xywh": [
+        316,
+        712,
+        1249,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000506.tif/316,712,1249,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-174": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        224,
+        734,
+        1251,
+        140
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/224,734,1251,140/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-55-62": [
+    {
+      "page": 441,
+      "canvas_index": 476,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/477/canvas/",
+      "xywh": [
+        237,
+        1182,
+        1247,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000477.tif/237,1182,1247,88/520,/0/default.jpg"
+    }
+  ],
+  "folio-122": [
+    {
+      "page": 79,
+      "canvas_index": 114,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/115/canvas/",
+      "xywh": [
+        228,
+        1641,
+        1248,
+        241
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000115.tif/228,1641,1248,241/520,/0/default.jpg"
+    }
+  ],
+  "quarto-3": [
+    {
+      "page": 298,
+      "canvas_index": 333,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/334/canvas/",
+      "xywh": [
+        322,
+        946,
+        1247,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000334.tif/322,946,1247,188/520,/0/default.jpg"
+    }
+  ],
+  "octavo-95": [
+    {
+      "page": 48,
+      "canvas_index": 83,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/84/canvas/",
+      "xywh": [
+        350,
+        499,
+        1252,
+        324
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000084.tif/350,499,1252,324/520,/0/default.jpg"
+    }
+  ],
+  "octavo-245": [
+    {
+      "page": 131,
+      "canvas_index": 166,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/167/canvas/",
+      "xywh": [
+        224,
+        2057,
+        1246,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000167.tif/224,2057,1246,143/520,/0/default.jpg"
+    }
+  ],
+  "octavo-4": [
+    {
+      "page": 24,
+      "canvas_index": 59,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/60/canvas/",
+      "xywh": [
+        342,
+        756,
+        1248,
+        87
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000060.tif/342,756,1248,87/520,/0/default.jpg"
+    }
+  ],
+  "quarto-61": [
+    {
+      "page": 67,
+      "canvas_index": 102,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/103/canvas/",
+      "xywh": [
+        251,
+        796,
+        1247,
+        197
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000103.tif/251,796,1247,197/520,/0/default.jpg"
+    }
+  ],
+  "octavo-239": [
+    {
+      "page": 405,
+      "canvas_index": 440,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/441/canvas/",
+      "xywh": [
+        230,
+        1056,
+        1247,
+        187
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000441.tif/230,1056,1247,187/520,/0/default.jpg"
+    }
+  ],
+  "octavo-114": [
+    {
+      "page": 349,
+      "canvas_index": 384,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/385/canvas/",
+      "xywh": [
+        241,
+        750,
+        1249,
+        304
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000385.tif/241,750,1249,304/520,/0/default.jpg"
+    }
+  ],
+  "folio-104": [
+    {
+      "page": 223,
+      "canvas_index": 258,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/259/canvas/",
+      "xywh": [
+        232,
+        1585,
+        1250,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000259.tif/232,1585,1250,100/520,/0/default.jpg"
+    }
+  ],
+  "folio-113": [
+    {
+      "page": 97,
+      "canvas_index": 132,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/133/canvas/",
+      "xywh": [
+        233,
+        659,
+        1244,
+        225
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000133.tif/233,659,1244,225/520,/0/default.jpg"
+    }
+  ],
+  "folio-8": [
+    {
+      "page": 372,
+      "canvas_index": 407,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/408/canvas/",
+      "xywh": [
+        320,
+        2281,
+        1252,
+        94
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000408.tif/320,2281,1252,94/520,/0/default.jpg"
+    }
+  ],
+  "octavo-106-107": [
+    {
+      "page": 143,
+      "canvas_index": 178,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/179/canvas/",
+      "xywh": [
+        223,
+        1045,
+        1249,
+        146
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000179.tif/223,1045,1249,146/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-100": [
+    {
+      "page": 479,
+      "canvas_index": 514,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/515/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000515.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-94": [
+    {
+      "page": 438,
+      "canvas_index": 473,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/474/canvas/",
+      "xywh": [
+        344,
+        1140,
+        1251,
+        176
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000474.tif/344,1140,1251,176/520,/0/default.jpg"
+    }
+  ],
+  "folio-74": [
+    {
+      "page": 158,
+      "canvas_index": 193,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/194/canvas/",
+      "xywh": [
+        322,
+        2257,
+        1252,
+        94
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000194.tif/322,2257,1252,94/520,/0/default.jpg"
+    }
+  ],
+  "folio-76": [
+    {
+      "page": 32,
+      "canvas_index": 67,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/68/canvas/",
+      "xywh": [
+        344,
+        1387,
+        1250,
+        135
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000068.tif/344,1387,1250,135/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-72": [
+    {
+      "page": 429,
+      "canvas_index": 464,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/465/canvas/",
+      "xywh": [
+        220,
+        1324,
+        1251,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000465.tif/220,1324,1251,99/520,/0/default.jpg"
+    }
+  ],
+  "folio-68": [
+    {
+      "page": 376,
+      "canvas_index": 411,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/412/canvas/",
+      "xywh": [
+        313,
+        1363,
+        1249,
+        146
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000412.tif/313,1363,1249,146/520,/0/default.jpg"
+    }
+  ],
+  "folio-127": [
+    {
+      "page": 298,
+      "canvas_index": 333,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/334/canvas/",
+      "xywh": [
+        320,
+        1847,
+        1249,
+        279
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000334.tif/320,1847,1249,279/520,/0/default.jpg"
+    }
+  ],
+  "quarto-97": [
+    {
+      "page": 17,
+      "canvas_index": 52,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/53/canvas/",
+      "xywh": [
+        246,
+        1274,
+        1254,
+        180
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000053.tif/246,1274,1254,180/520,/0/default.jpg"
+    }
+  ],
+  "folio-110": [
+    {
+      "page": 388,
+      "canvas_index": 423,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/424/canvas/",
+      "xywh": [
+        339,
+        1915,
+        1252,
+        90
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000424.tif/339,1915,1252,90/520,/0/default.jpg"
+    }
+  ],
+  "octavo-115": [
+    {
+      "page": 149,
+      "canvas_index": 184,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/185/canvas/",
+      "xywh": [
+        249,
+        258,
+        1247,
+        2073
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000185.tif/249,258,1247,2073/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-23": [
+    {
+      "page": 478,
+      "canvas_index": 513,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/514/canvas/",
+      "xywh": [
+        338,
+        914,
+        1249,
+        86
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000514.tif/338,914,1249,86/520,/0/default.jpg"
+    }
+  ],
+  "folio-106": [
+    {
+      "page": 151,
+      "canvas_index": 186,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/187/canvas/",
+      "xywh": [
+        238,
+        521,
+        1246,
+        146
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000187.tif/238,521,1246,146/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-6": [
+    {
+      "page": 447,
+      "canvas_index": 482,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/483/canvas/",
+      "xywh": [
+        222,
+        948,
+        1249,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000483.tif/222,948,1249,97/520,/0/default.jpg"
+    },
+    {
+      "page": 508,
+      "canvas_index": 543,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/544/canvas/",
+      "role": "cross_reference",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000544.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "folio-63": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        223,
+        1864,
+        1246,
+        93
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/223,1864,1246,93/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-51": [
+    {
+      "page": 434,
+      "canvas_index": 469,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/470/canvas/",
+      "xywh": [
+        346,
+        2234,
+        1252,
+        136
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000470.tif/346,2234,1252,136/520,/0/default.jpg"
+    }
+  ],
+  "octavo-149": [
+    {
+      "page": 472,
+      "canvas_index": 507,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/508/canvas/",
+      "xywh": [
+        303,
+        1730,
+        1253,
+        234
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000508.tif/303,1730,1253,234/520,/0/default.jpg"
+    }
+  ],
+  "octavo-89-90": [
+    {
+      "page": 23,
+      "canvas_index": 58,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/59/canvas/",
+      "xywh": [
+        268,
+        1845,
+        1250,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000059.tif/268,1845,1250,188/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-76": [
+    {
+      "page": 419,
+      "canvas_index": 454,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/455/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000455.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-52-54": [
+    {
+      "page": 441,
+      "canvas_index": 476,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/477/canvas/",
+      "xywh": [
+        237,
+        1534,
+        1251,
+        131
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000477.tif/237,1534,1251,131/520,/0/default.jpg"
+    }
+  ],
+  "octavo-246-247": [
+    {
+      "page": 436,
+      "canvas_index": 471,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/472/canvas/",
+      "xywh": [
+        349,
+        1672,
+        1249,
+        192
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000472.tif/349,1672,1249,192/520,/0/default.jpg"
+    }
+  ],
+  "quarto-94-95": [
+    {
+      "page": 33,
+      "canvas_index": 68,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/69/canvas/",
+      "xywh": [
+        247,
+        785,
+        1252,
+        187
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000069.tif/247,785,1252,187/520,/0/default.jpg"
+    }
+  ],
+  "octavo-224-225": [
+    {
+      "page": 469,
+      "canvas_index": 504,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/505/canvas/",
+      "xywh": [
+        248,
+        681,
+        1248,
+        329
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000505.tif/248,681,1248,329/520,/0/default.jpg"
+    }
+  ],
+  "octavo-143a": [
+    {
+      "page": 382,
+      "canvas_index": 417,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/418/canvas/",
+      "xywh": [
+        313,
+        1941,
+        1253,
+        166
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000418.tif/313,1941,1253,166/520,/0/default.jpg"
+    }
+  ],
+  "quarto-50": [
+    {
+      "page": 80,
+      "canvas_index": 115,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/116/canvas/",
+      "xywh": [
+        335,
+        1598,
+        1246,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000116.tif/335,1598,1246,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-99": [
+    {
+      "page": 1,
+      "canvas_index": 36,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/37/canvas/",
+      "xywh": [
+        224,
+        1363,
+        1246,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000037.tif/224,1363,1246,133/520,/0/default.jpg"
+    }
+  ],
+  "folio-102": [
+    {
+      "page": 336,
+      "canvas_index": 371,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/372/canvas/",
+      "xywh": [
+        308,
+        2111,
+        1249,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000372.tif/308,2111,1249,141/520,/0/default.jpg"
+    }
+  ],
+  "folio-117": [
+    {
+      "page": 325,
+      "canvas_index": 360,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/361/canvas/",
+      "xywh": [
+        208,
+        1281,
+        1251,
+        147
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000361.tif/208,1281,1251,147/520,/0/default.jpg"
+    }
+  ],
+  "quarto-51": [
+    {
+      "page": 41,
+      "canvas_index": 76,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/77/canvas/",
+      "xywh": [
+        241,
+        1278,
+        1252,
+        98
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000077.tif/241,1278,1252,98/520,/0/default.jpg"
+    }
+  ],
+  "quarto-26": [
+    {
+      "page": 172,
+      "canvas_index": 207,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/208/canvas/",
+      "xywh": [
+        313,
+        724,
+        1243,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000208.tif/313,724,1243,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-97-98": [
+    {
+      "page": 36,
+      "canvas_index": 71,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/72/canvas/",
+      "xywh": [
+        332,
+        1186,
+        1252,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000072.tif/332,1186,1252,100/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-5": [
+    {
+      "page": 465,
+      "canvas_index": 500,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/501/canvas/",
+      "xywh": [
+        220,
+        2003,
+        1250,
+        130
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000501.tif/220,2003,1250,130/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-146": [
+    {
+      "page": 435,
+      "canvas_index": 470,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/471/canvas/",
+      "xywh": [
+        227,
+        393,
+        1247,
+        87
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000471.tif/227,393,1247,87/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-31-32": [
+    {
+      "page": 383,
+      "canvas_index": 418,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/419/canvas/",
+      "xywh": [
+        224,
+        1005,
+        1249,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000419.tif/224,1005,1249,99/520,/0/default.jpg"
+    }
+  ],
+  "octavo-238": [
+    {
+      "page": 19,
+      "canvas_index": 54,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/55/canvas/",
+      "xywh": [
+        251,
+        555,
+        1244,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000055.tif/251,555,1244,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-74": [
+    {
+      "page": 429,
+      "canvas_index": 464,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/465/canvas/",
+      "xywh": [
+        219,
+        1586,
+        1254,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000465.tif/219,1586,1254,88/520,/0/default.jpg"
+    }
+  ],
+  "folio-75": [
+    {
+      "page": 375,
+      "canvas_index": 410,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/411/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000411.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-28-29": [
+    {
+      "page": 18,
+      "canvas_index": 53,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/54/canvas/",
+      "xywh": [
+        362,
+        461,
+        1252,
+        229
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000054.tif/362,461,1252,229/520,/0/default.jpg"
+    }
+  ],
+  "octavo-32": [
+    {
+      "page": 18,
+      "canvas_index": 53,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/54/canvas/",
+      "xywh": [
+        362,
+        712,
+        1252,
+        104
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000054.tif/362,712,1252,104/520,/0/default.jpg"
+    }
+  ],
+  "octavo-230": [
+    {
+      "page": 165,
+      "canvas_index": 200,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/201/canvas/",
+      "xywh": [
+        246,
+        1524,
+        1248,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000201.tif/246,1524,1248,145/520,/0/default.jpg"
+    }
+  ],
+  "quarto-28": [
+    {
+      "page": 307,
+      "canvas_index": 342,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/343/canvas/",
+      "xywh": [
+        187,
+        2121,
+        1250,
+        150
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000343.tif/187,2121,1250,150/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-1-2": [
+    {
+      "page": 213,
+      "canvas_index": 248,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/249/canvas/",
+      "xywh": [
+        202,
+        1031,
+        1247,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000249.tif/202,1031,1247,100/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-5": [
+    {
+      "page": 417,
+      "canvas_index": 452,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/453/canvas/",
+      "xywh": [
+        214,
+        540,
+        1251,
+        191
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000453.tif/214,540,1251,191/520,/0/default.jpg"
+    }
+  ],
+  "octavo-27": [
+    {
+      "page": 64,
+      "canvas_index": 99,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/100/canvas/",
+      "xywh": [
+        355,
+        600,
+        1250,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000100.tif/355,600,1250,96/520,/0/default.jpg"
+    }
+  ],
+  "folio-27-30": [
+    {
+      "page": 465,
+      "canvas_index": 500,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/501/canvas/",
+      "xywh": [
+        217,
+        2152,
+        1252,
+        98
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000501.tif/217,2152,1252,98/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-27": [
+    {
+      "page": 446,
+      "canvas_index": 481,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/482/canvas/",
+      "xywh": [
+        312,
+        368,
+        1250,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000482.tif/312,368,1250,96/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-26": [
+    {
+      "page": 445,
+      "canvas_index": 480,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/481/canvas/",
+      "xywh": [
+        244,
+        2267,
+        1249,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000481.tif/244,2267,1249,96/520,/0/default.jpg"
+    }
+  ],
+  "quarto-40": [
+    {
+      "page": 101,
+      "canvas_index": 136,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/137/canvas/",
+      "xywh": [
+        225,
+        1498,
+        1254,
+        187
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000137.tif/225,1498,1254,187/520,/0/default.jpg"
+    }
+  ],
+  "octavo-100": [
+    {
+      "page": 188,
+      "canvas_index": 223,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/224/canvas/",
+      "xywh": [
+        325,
+        649,
+        1249,
+        94
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000224.tif/325,649,1249,94/520,/0/default.jpg"
+    }
+  ],
+  "octavo-88": [
+    {
+      "page": 36,
+      "canvas_index": 71,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/72/canvas/",
+      "xywh": [
+        330,
+        1294,
+        1254,
+        52
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000072.tif/330,1294,1254,52/520,/0/default.jpg"
+    }
+  ],
+  "octavo-251": [
+    {
+      "page": 478,
+      "canvas_index": 513,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/514/canvas/",
+      "xywh": [
+        337,
+        1021,
+        1250,
+        86
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000514.tif/337,1021,1250,86/520,/0/default.jpg"
+    }
+  ],
+  "octavo-172": [
+    {
+      "page": 391,
+      "canvas_index": 426,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/427/canvas/",
+      "xywh": [
+        217,
+        572,
+        1250,
+        102
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000427.tif/217,572,1250,102/520,/0/default.jpg"
+    }
+  ],
+  "quarto-88-89": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        229,
+        2023,
+        1252,
+        187
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/229,2023,1252,187/520,/0/default.jpg"
+    }
+  ],
+  "folio-59-62": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        227,
+        1167,
+        1251,
+        239
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/227,1167,1251,239/520,/0/default.jpg"
+    }
+  ],
+  "folio-107": [
+    {
+      "page": 347,
+      "canvas_index": 382,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/383/canvas/",
+      "xywh": [
+        237,
+        2253,
+        1255,
+        109
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000383.tif/237,2253,1255,109/520,/0/default.jpg"
+    }
+  ],
+  "folio-120": [
+    {
+      "page": 24,
+      "canvas_index": 59,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/60/canvas/",
+      "xywh": [
+        340,
+        1625,
+        1250,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000060.tif/340,1625,1250,99/520,/0/default.jpg"
+    }
+  ],
+  "octavo-127": [
+    {
+      "page": 172,
+      "canvas_index": 207,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/208/canvas/",
+      "xywh": [
+        310,
+        846,
+        1249,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000208.tif/310,846,1249,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-41": [
+    {
+      "page": 18,
+      "canvas_index": 53,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/54/canvas/",
+      "xywh": [
+        371,
+        1484,
+        1250,
+        105
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000054.tif/371,1484,1250,105/520,/0/default.jpg"
+    }
+  ],
+  "octavo-192": [
+    {
+      "page": 347,
+      "canvas_index": 382,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/383/canvas/",
+      "xywh": [
+        237,
+        812,
+        1249,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000383.tif/237,812,1249,100/520,/0/default.jpg"
+    }
+  ],
+  "octavo-91a": [
+    {
+      "page": 151,
+      "canvas_index": 186,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/187/canvas/",
+      "xywh": [
+        242,
+        1824,
+        1253,
+        137
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000187.tif/242,1824,1253,137/520,/0/default.jpg"
+    }
+  ],
+  "octavo-65": [
+    {
+      "page": 224,
+      "canvas_index": 259,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/260/canvas/",
+      "xywh": [
+        348,
+        1549,
+        1256,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000260.tif/348,1549,1256,143/520,/0/default.jpg"
+    }
+  ],
+  "octavo-148": [
+    {
+      "page": 361,
+      "canvas_index": 396,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/397/canvas/",
+      "xywh": [
+        226,
+        606,
+        1249,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000397.tif/226,606,1249,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-102": [
+    {
+      "page": 1,
+      "canvas_index": 36,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/37/canvas/",
+      "xywh": [
+        222,
+        1516,
+        1249,
+        268
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000037.tif/222,1516,1249,268/520,/0/default.jpg"
+    }
+  ],
+  "quarto-45": [
+    {
+      "page": 101,
+      "canvas_index": 136,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/137/canvas/",
+      "xywh": [
+        225,
+        2002,
+        1250,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000137.tif/225,2002,1250,145/520,/0/default.jpg"
+    }
+  ],
+  "quarto-46-47": [
+    {
+      "page": 101,
+      "canvas_index": 136,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/137/canvas/",
+      "xywh": [
+        225,
+        1850,
+        1250,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000137.tif/225,1850,1250,145/520,/0/default.jpg"
+    }
+  ],
+  "octavo-15": [
+    {
+      "page": 64,
+      "canvas_index": 99,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/100/canvas/",
+      "xywh": [
+        358,
+        1244,
+        1248,
+        185
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000100.tif/358,1244,1248,185/520,/0/default.jpg"
+    }
+  ],
+  "octavo-13": [
+    {
+      "page": 64,
+      "canvas_index": 99,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/100/canvas/",
+      "xywh": [
+        358,
+        1244,
+        1248,
+        185
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000100.tif/358,1244,1248,185/520,/0/default.jpg"
+    }
+  ],
+  "octavo-14": [
+    {
+      "page": 64,
+      "canvas_index": 99,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/100/canvas/",
+      "xywh": [
+        358,
+        1446,
+        1249,
+        187
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000100.tif/358,1446,1249,187/520,/0/default.jpg"
+    }
+  ],
+  "octavo-250": [
+    {
+      "page": 24,
+      "canvas_index": 59,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/60/canvas/",
+      "xywh": [
+        338,
+        1843,
+        1251,
+        85
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000060.tif/338,1843,1251,85/520,/0/default.jpg"
+    }
+  ],
+  "folio-86": [
+    {
+      "page": 372,
+      "canvas_index": 407,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/408/canvas/",
+      "xywh": [
+        316,
+        2219,
+        1256,
+        56
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000408.tif/316,2219,1256,56/520,/0/default.jpg"
+    }
+  ],
+  "folio-58": [
+    {
+      "page": 303,
+      "canvas_index": 338,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/339/canvas/",
+      "xywh": [
+        211,
+        652,
+        1249,
+        105
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000339.tif/211,652,1249,105/520,/0/default.jpg"
+    }
+  ],
+  "octavo-141": [
+    {
+      "page": 384,
+      "canvas_index": 419,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/420/canvas/",
+      "xywh": [
+        350,
+        382,
+        1247,
+        91
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000420.tif/350,382,1247,91/520,/0/default.jpg"
+    }
+  ],
+  "folio-15": [
+    {
+      "page": 151,
+      "canvas_index": 186,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/187/canvas/",
+      "xywh": [
+        242,
+        2130,
+        1247,
+        104
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000187.tif/242,2130,1247,104/520,/0/default.jpg"
+    }
+  ],
+  "octavo-82": [
+    {
+      "page": 201,
+      "canvas_index": 236,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/237/canvas/",
+      "xywh": [
+        241,
+        764,
+        1247,
+        134
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000237.tif/241,764,1247,134/520,/0/default.jpg"
+    }
+  ],
+  "octavo-69": [
+    {
+      "page": 386,
+      "canvas_index": 421,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/422/canvas/",
+      "xywh": [
+        349,
+        1035,
+        1251,
+        177
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000422.tif/349,1035,1251,177/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-92-93": [
+    {
+      "page": 421,
+      "canvas_index": 456,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/457/canvas/",
+      "xywh": [
+        242,
+        2149,
+        1248,
+        93
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000457.tif/242,2149,1248,93/520,/0/default.jpg"
+    }
+  ],
+  "octavo-113": [
+    {
+      "page": 18,
+      "canvas_index": 53,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/54/canvas/",
+      "xywh": [
+        381,
+        2097,
+        1250,
+        232
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000054.tif/381,2097,1250,232/520,/0/default.jpg"
+    }
+  ],
+  "folio-45": [
+    {
+      "page": 27,
+      "canvas_index": 62,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/63/canvas/",
+      "xywh": [
+        276,
+        1157,
+        1255,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000063.tif/276,1157,1255,141/520,/0/default.jpg"
+    }
+  ],
+  "octavo-133": [
+    {
+      "page": 32,
+      "canvas_index": 67,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/68/canvas/",
+      "xywh": [
+        346,
+        1732,
+        1250,
+        216
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000068.tif/346,1732,1250,216/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-38": [
+    {
+      "page": 446,
+      "canvas_index": 481,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/482/canvas/",
+      "xywh": [
+        312,
+        478,
+        995,
+        42
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000482.tif/312,478,995,42/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-15-17": [
+    {
+      "page": 446,
+      "canvas_index": 481,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/482/canvas/",
+      "xywh": [
+        312,
+        478,
+        995,
+        42
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000482.tif/312,478,995,42/520,/0/default.jpg"
+    }
+  ],
+  "folio-114": [
+    {
+      "page": 382,
+      "canvas_index": 417,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/418/canvas/",
+      "xywh": [
+        315,
+        1806,
+        1079,
+        120
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000418.tif/315,1806,1079,120/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-121": [
+    {
+      "page": 417,
+      "canvas_index": 452,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/453/canvas/",
+      "xywh": [
+        216,
+        982,
+        1251,
+        142
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000453.tif/216,982,1251,142/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-86-91": [
+    {
+      "page": 429,
+      "canvas_index": 464,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/465/canvas/",
+      "xywh": [
+        224,
+        2214,
+        1247,
+        138
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000465.tif/224,2214,1247,138/520,/0/default.jpg"
+    }
+  ],
+  "folio-4": [
+    {
+      "page": 369,
+      "canvas_index": 404,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/405/canvas/",
+      "xywh": [
+        207,
+        1216,
+        1249,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000405.tif/207,1216,1249,99/520,/0/default.jpg"
+    }
+  ],
+  "quarto-36": [
+    {
+      "page": 371,
+      "canvas_index": 406,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/407/canvas/",
+      "xywh": [
+        214,
+        935,
+        1248,
+        210
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000407.tif/214,935,1248,210/520,/0/default.jpg"
+    }
+  ],
+  "octavo-70": [
+    {
+      "page": 151,
+      "canvas_index": 186,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/187/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000187.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-170": [
+    {
+      "page": 390,
+      "canvas_index": 425,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/426/canvas/",
+      "xywh": [
+        334,
+        813,
+        1255,
+        267
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000426.tif/334,813,1255,267/520,/0/default.jpg"
+    }
+  ],
+  "octavo-71": [
+    {
+      "page": 134,
+      "canvas_index": 169,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/170/canvas/",
+      "xywh": [
+        331,
+        2089,
+        1252,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000170.tif/331,2089,1252,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-119": [
+    {
+      "page": 437,
+      "canvas_index": 472,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/473/canvas/",
+      "xywh": [
+        233,
+        843,
+        1247,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000473.tif/233,843,1247,96/520,/0/default.jpg"
+    }
+  ],
+  "octavo-60": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        317,
+        565,
+        1249,
+        175
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/317,565,1249,175/520,/0/default.jpg"
+    }
+  ],
+  "octavo-87": [
+    {
+      "page": 251,
+      "canvas_index": 286,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/287/canvas/",
+      "xywh": [
+        214,
+        476,
+        1251,
+        182
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000287.tif/214,476,1251,182/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-30-33": [
+    {
+      "page": 468,
+      "canvas_index": 503,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/504/canvas/",
+      "xywh": [
+        309,
+        1648,
+        1251,
+        92
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000504.tif/309,1648,1251,92/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-5-7": [
+    {
+      "page": 383,
+      "canvas_index": 418,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/419/canvas/",
+      "xywh": [
+        227,
+        1437,
+        1251,
+        93
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000419.tif/227,1437,1251,93/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-142-145": [
+    {
+      "page": 432,
+      "canvas_index": 467,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/468/canvas/",
+      "xywh": [
+        330,
+        1201,
+        1250,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000468.tif/330,1201,1250,88/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-122": [
+    {
+      "page": 422,
+      "canvas_index": 457,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/458/canvas/",
+      "xywh": [
+        338,
+        744,
+        1252,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000458.tif/338,744,1252,96/520,/0/default.jpg"
+    }
+  ],
+  "quarto-52": [
+    {
+      "page": 221,
+      "canvas_index": 256,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/257/canvas/",
+      "xywh": [
+        240,
+        1853,
+        1248,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000257.tif/240,1853,1248,188/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-6": [
+    {
+      "page": 470,
+      "canvas_index": 505,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/506/canvas/",
+      "xywh": [
+        318,
+        1502,
+        1252,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000506.tif/318,1502,1252,133/520,/0/default.jpg"
+    }
+  ],
+  "octavo-146": [
+    {
+      "page": 356,
+      "canvas_index": 391,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/392/canvas/",
+      "xywh": [
+        336,
+        1561,
+        1250,
+        147
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000392.tif/336,1561,1250,147/520,/0/default.jpg"
+    }
+  ],
+  "octavo-243": [
+    {
+      "page": 172,
+      "canvas_index": 207,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/208/canvas/",
+      "xywh": [
+        308,
+        1681,
+        1249,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000208.tif/308,1681,1249,100/520,/0/default.jpg"
+    }
+  ],
+  "octavo-19-24": [
+    {
+      "page": 64,
+      "canvas_index": 99,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/100/canvas/",
+      "xywh": [
+        358,
+        1994,
+        1250,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000100.tif/358,1994,1250,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-2": [
+    {
+      "page": 30,
+      "canvas_index": 65,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/66/canvas/",
+      "xywh": [
+        331,
+        1753,
+        1253,
+        272
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000066.tif/331,1753,1253,272/520,/0/default.jpg"
+    }
+  ],
+  "folio-99": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        314,
+        773,
+        1250,
+        86
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/314,773,1250,86/520,/0/default.jpg"
+    }
+  ],
+  "quarto-30": [
+    {
+      "page": 363,
+      "canvas_index": 398,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/399/canvas/",
+      "xywh": [
+        231,
+        702,
+        1252,
+        194
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000399.tif/231,702,1252,194/520,/0/default.jpg"
+    }
+  ],
+  "folio-31": [
+    {
+      "page": 224,
+      "canvas_index": 259,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/260/canvas/",
+      "xywh": [
+        342,
+        2266,
+        1255,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000260.tif/342,2266,1255,96/520,/0/default.jpg"
+    }
+  ],
+  "octavo-80": [
+    {
+      "page": 444,
+      "canvas_index": 479,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/480/canvas/",
+      "xywh": [
+        324,
+        1435,
+        1251,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000480.tif/324,1435,1251,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-201": [
+    {
+      "page": 90,
+      "canvas_index": 125,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/126/canvas/",
+      "xywh": [
+        336,
+        1512,
+        1251,
+        197
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000126.tif/336,1512,1251,197/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-9": [
+    {
+      "page": 90,
+      "canvas_index": 125,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/126/canvas/",
+      "xywh": [
+        335,
+        1414,
+        1249,
+        87
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000126.tif/335,1414,1249,87/520,/0/default.jpg"
+    }
+  ],
+  "octavo-138-140": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        315,
+        658,
+        1249,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/315,658,1249,95/520,/0/default.jpg"
+    }
+  ],
+  "octavo-49": [
+    {
+      "page": 19,
+      "canvas_index": 54,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/55/canvas/",
+      "xywh": [
+        255,
+        1599,
+        1249,
+        98
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000055.tif/255,1599,1249,98/520,/0/default.jpg"
+    }
+  ],
+  "octavo-46": [
+    {
+      "page": 53,
+      "canvas_index": 88,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/89/canvas/",
+      "xywh": [
+        234,
+        650,
+        1249,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000089.tif/234,650,1249,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-133-35": [
+    {
+      "page": 485,
+      "canvas_index": 520,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/521/canvas/",
+      "xywh": [
+        253,
+        1859,
+        1252,
+        90
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000521.tif/253,1859,1252,90/520,/0/default.jpg"
+    }
+  ],
+  "folio-50": [
+    {
+      "page": 286,
+      "canvas_index": 321,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/322/canvas/",
+      "xywh": [
+        329,
+        1512,
+        1251,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000322.tif/329,1512,1251,141/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-25": [
+    {
+      "page": 447,
+      "canvas_index": 482,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/483/canvas/",
+      "xywh": [
+        227,
+        1774,
+        1249,
+        103
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000483.tif/227,1774,1249,103/520,/0/default.jpg"
+    }
+  ],
+  "quarto-44": [
+    {
+      "page": 102,
+      "canvas_index": 137,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/138/canvas/",
+      "xywh": [
+        345,
+        628,
+        1248,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000138.tif/345,628,1248,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-177-178": [
+    {
+      "page": 327,
+      "canvas_index": 362,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/363/canvas/",
+      "xywh": [
+        222,
+        1473,
+        1252,
+        178
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000363.tif/222,1473,1252,178/520,/0/default.jpg"
+    }
+  ],
+  "quarto-85": [
+    {
+      "page": 470,
+      "canvas_index": 505,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/506/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000506.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-124": [
+    {
+      "page": 444,
+      "canvas_index": 479,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/480/canvas/",
+      "xywh": [
+        323,
+        1594,
+        1250,
+        142
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000480.tif/323,1594,1250,142/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-7": [
+    {
+      "page": 444,
+      "canvas_index": 479,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/480/canvas/",
+      "xywh": [
+        323,
+        1752,
+        1250,
+        190
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000480.tif/323,1752,1250,190/520,/0/default.jpg"
+    }
+  ],
+  "octavo-129-130": [
+    {
+      "page": 444,
+      "canvas_index": 479,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/480/canvas/",
+      "xywh": [
+        321,
+        1949,
+        1249,
+        135
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000480.tif/321,1949,1249,135/520,/0/default.jpg"
+    }
+  ],
+  "octavo-136": [
+    {
+      "page": 437,
+      "canvas_index": 472,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/473/canvas/",
+      "xywh": [
+        234,
+        1398,
+        1248,
+        177
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000473.tif/234,1398,1248,177/520,/0/default.jpg"
+    }
+  ],
+  "octavo-120": [
+    {
+      "page": 135,
+      "canvas_index": 170,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/171/canvas/",
+      "xywh": [
+        229,
+        351,
+        1247,
+        150
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000171.tif/229,351,1247,150/520,/0/default.jpg"
+    }
+  ],
+  "octavo-195": [
+    {
+      "page": 6,
+      "canvas_index": 41,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/42/canvas/",
+      "xywh": [
+        322,
+        2189,
+        1253,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000042.tif/322,2189,1253,145/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-13-14": [
+    {
+      "page": 468,
+      "canvas_index": 503,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/504/canvas/",
+      "xywh": [
+        308,
+        1758,
+        1252,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000504.tif/308,1758,1252,88/520,/0/default.jpg"
+    }
+  ],
+  "quarto-83-84": [
+    {
+      "page": 472,
+      "canvas_index": 507,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/508/canvas/",
+      "xywh": [
+        301,
+        2172,
+        1252,
+        189
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000508.tif/301,2172,1252,189/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-45": [
+    {
+      "page": 135,
+      "canvas_index": 170,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/171/canvas/",
+      "xywh": [
+        229,
+        512,
+        1249,
+        105
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000171.tif/229,512,1249,105/520,/0/default.jpg"
+    }
+  ],
+  "octavo-199": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        315,
+        1098,
+        1181,
+        52
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/315,1098,1181,52/520,/0/default.jpg"
+    }
+  ],
+  "folio-44": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        220,
+        1236,
+        1248,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/220,1236,1248,100/520,/0/default.jpg"
+    }
+  ],
+  "folio-53": [
+    {
+      "page": 286,
+      "canvas_index": 321,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/322/canvas/",
+      "xywh": [
+        332,
+        1660,
+        1246,
+        104
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000322.tif/332,1660,1246,104/520,/0/default.jpg"
+    }
+  ],
+  "folio-48-49": [
+    {
+      "page": 286,
+      "canvas_index": 321,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/322/canvas/",
+      "xywh": [
+        329,
+        1764,
+        1249,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000322.tif/329,1764,1249,100/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-10": [
+    {
+      "page": 434,
+      "canvas_index": 469,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/470/canvas/",
+      "xywh": [
+        340,
+        1244,
+        1256,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000470.tif/340,1244,1256,96/520,/0/default.jpg"
+    }
+  ],
+  "octavo-248-249": [
+    {
+      "page": 439,
+      "canvas_index": 474,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/475/canvas/",
+      "xywh": [
+        235,
+        781,
+        1251,
+        135
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000475.tif/235,781,1251,135/520,/0/default.jpg"
+    }
+  ],
+  "folio-11": [
+    {
+      "page": 376,
+      "canvas_index": 411,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/412/canvas/",
+      "xywh": [
+        311,
+        1624,
+        1251,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000412.tif/311,1624,1251,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-103": [
+    {
+      "page": 2,
+      "canvas_index": 37,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/38/canvas/",
+      "xywh": [
+        359,
+        557,
+        1249,
+        226
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000038.tif/359,557,1249,226/520,/0/default.jpg"
+    }
+  ],
+  "folio-91-92": [
+    {
+      "page": 167,
+      "canvas_index": 202,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/203/canvas/",
+      "xywh": [
+        259,
+        967,
+        1249,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000203.tif/259,967,1249,144/520,/0/default.jpg"
+    }
+  ],
+  "folio-77": [
+    {
+      "page": 303,
+      "canvas_index": 338,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/339/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000339.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "folio-84": [
+    {
+      "page": 363,
+      "canvas_index": 398,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/399/canvas/",
+      "xywh": [
+        237,
+        2157,
+        1254,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000399.tif/237,2157,1254,95/520,/0/default.jpg"
+    }
+  ],
+  "folio-32": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        216,
+        537,
+        1251,
+        103
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/216,537,1251,103/520,/0/default.jpg"
+    }
+  ],
+  "folio-35": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        219,
+        659,
+        1248,
+        137
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/219,659,1248,137/520,/0/default.jpg"
+    }
+  ],
+  "folio-54": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        313,
+        1378,
+        1253,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/313,1378,1253,133/520,/0/default.jpg"
+    }
+  ],
+  "folio-33": [
+    {
+      "page": 373,
+      "canvas_index": 408,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/409/canvas/",
+      "xywh": [
+        218,
+        826,
+        1249,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000409.tif/218,826,1249,99/520,/0/default.jpg"
+    }
+  ],
+  "octavo-132": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        313,
+        1541,
+        1253,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/313,1541,1253,95/520,/0/default.jpg"
+    }
+  ],
+  "quarto-90-92": [
+    {
+      "page": 471,
+      "canvas_index": 506,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/507/canvas/",
+      "xywh": [
+        263,
+        651,
+        1249,
+        223
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000507.tif/263,651,1249,223/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-15": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        309,
+        1620,
+        1251,
+        87
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/309,1620,1251,87/520,/0/default.jpg"
+    }
+  ],
+  "folio-93": [
+    {
+      "page": 65,
+      "canvas_index": 100,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/101/canvas/",
+      "xywh": [
+        228,
+        356,
+        1248,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000101.tif/228,356,1248,144/520,/0/default.jpg"
+    }
+  ],
+  "folio-97": [
+    {
+      "page": 135,
+      "canvas_index": 170,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/171/canvas/",
+      "xywh": [
+        231,
+        748,
+        1251,
+        330
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000171.tif/231,748,1251,330/520,/0/default.jpg"
+    }
+  ],
+  "octavo-66": [
+    {
+      "page": 109,
+      "canvas_index": 144,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/145/canvas/",
+      "xywh": [
+        245,
+        634,
+        1246,
+        151
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000145.tif/245,634,1246,151/520,/0/default.jpg"
+    }
+  ],
+  "octavo-190": [
+    {
+      "page": 436,
+      "canvas_index": 471,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/472/canvas/",
+      "xywh": [
+        347,
+        1952,
+        1251,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000472.tif/347,1952,1251,97/520,/0/default.jpg"
+    }
+  ],
+  "quarto-64": [
+    {
+      "page": 120,
+      "canvas_index": 155,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/156/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000156.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-33-34": [
+    {
+      "page": 20,
+      "canvas_index": 55,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/56/canvas/",
+      "xywh": [
+        370,
+        1362,
+        1248,
+        149
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000056.tif/370,1362,1248,149/520,/0/default.jpg"
+    }
+  ],
+  "octavo-92": [
+    {
+      "page": 91,
+      "canvas_index": 126,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/127/canvas/",
+      "xywh": [
+        255,
+        1234,
+        1250,
+        144
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000127.tif/255,1234,1250,144/520,/0/default.jpg"
+    }
+  ],
+  "octavo-47": [
+    {
+      "page": 20,
+      "canvas_index": 55,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/56/canvas/",
+      "xywh": [
+        370,
+        1950,
+        1252,
+        237
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000056.tif/370,1950,1252,237/520,/0/default.jpg"
+    }
+  ],
+  "octavo-96": [
+    {
+      "page": 31,
+      "canvas_index": 66,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/67/canvas/",
+      "xywh": [
+        258,
+        691,
+        1251,
+        95
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000067.tif/258,691,1251,95/520,/0/default.jpg"
+    }
+  ],
+  "octavo-220": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        310,
+        1736,
+        1248,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/310,1736,1248,96/520,/0/default.jpg"
+    }
+  ],
+  "quarto-60": [
+    {
+      "page": 188,
+      "canvas_index": 223,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/224/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000224.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-169": [
+    {
+      "page": 338,
+      "canvas_index": 373,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/374/canvas/",
+      "xywh": [
+        345,
+        1259,
+        1254,
+        174
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000374.tif/345,1259,1254,174/520,/0/default.jpg"
+    }
+  ],
+  "octavo-150": [
+    {
+      "page": 371,
+      "canvas_index": 406,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/407/canvas/",
+      "xywh": [
+        210,
+        1974,
+        1249,
+        98
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000407.tif/210,1974,1249,98/520,/0/default.jpg"
+    }
+  ],
+  "octavo-134": [
+    {
+      "page": 140,
+      "canvas_index": 175,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/176/canvas/",
+      "xywh": [
+        334,
+        1443,
+        1254,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000176.tif/334,1443,1254,132/520,/0/default.jpg"
+    }
+  ],
+  "octavo-159-167": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        312,
+        1452,
+        1249,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/312,1452,1249,143/520,/0/default.jpg"
+    }
+  ],
+  "folio-20-24": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        312,
+        1335,
+        1248,
+        91
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/312,1335,1248,91/520,/0/default.jpg"
+    }
+  ],
+  "octavo-144": [
+    {
+      "page": 354,
+      "canvas_index": 389,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/390/canvas/",
+      "xywh": [
+        340,
+        430,
+        1248,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000390.tif/340,430,1248,133/520,/0/default.jpg"
+    }
+  ],
+  "folio-87": [
+    {
+      "page": 375,
+      "canvas_index": 410,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/411/canvas/",
+      "xywh": [
+        228,
+        1280,
+        1247,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000411.tif/228,1280,1247,143/520,/0/default.jpg"
+    }
+  ],
+  "quarto-17": [
+    {
+      "page": 381,
+      "canvas_index": 416,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/417/canvas/",
+      "xywh": [
+        234,
+        1570,
+        1251,
+        146
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000417.tif/234,1570,1251,146/520,/0/default.jpg"
+    }
+  ],
+  "octavo-219": [
+    {
+      "page": 467,
+      "canvas_index": 502,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/503/canvas/",
+      "xywh": [
+        229,
+        1292,
+        1252,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000503.tif/229,1292,1252,99/520,/0/default.jpg"
+    }
+  ],
+  "folio-88": [
+    {
+      "page": 399,
+      "canvas_index": 434,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/435/canvas/",
+      "xywh": [
+        206,
+        543,
+        1252,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000435.tif/206,543,1252,143/520,/0/default.jpg"
+    }
+  ],
+  "octavo-79": [
+    {
+      "page": 445,
+      "canvas_index": 480,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/481/canvas/",
+      "xywh": [
+        238,
+        651,
+        1249,
+        106
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000481.tif/238,651,1249,106/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-157-160": [
+    {
+      "page": 479,
+      "canvas_index": 514,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/515/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000515.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-6": [
+    {
+      "page": 479,
+      "canvas_index": 514,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/515/canvas/",
+      "xywh": [
+        212,
+        865,
+        1249,
+        132
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000515.tif/212,865,1249,132/520,/0/default.jpg"
+    }
+  ],
+  "octavo-31": [
+    {
+      "page": 16,
+      "canvas_index": 51,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/52/canvas/",
+      "xywh": [
+        333,
+        1475,
+        1249,
+        98
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000052.tif/333,1475,1249,98/520,/0/default.jpg"
+    }
+  ],
+  "octavo-30": [
+    {
+      "page": 21,
+      "canvas_index": 56,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/57/canvas/",
+      "xywh": [
+        239,
+        649,
+        1246,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000057.tif/239,649,1246,141/520,/0/default.jpg"
+    }
+  ],
+  "octavo-151": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        229,
+        1694,
+        1250,
+        140
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/229,1694,1250,140/520,/0/default.jpg"
+    }
+  ],
+  "quarto-48": [
+    {
+      "page": 225,
+      "canvas_index": 260,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/261/canvas/",
+      "xywh": [
+        214,
+        1283,
+        1253,
+        106
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000261.tif/214,1283,1253,106/520,/0/default.jpg"
+    }
+  ],
+  "octavo-156": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        221,
+        582,
+        1251,
+        139
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/221,582,1251,139/520,/0/default.jpg"
+    }
+  ],
+  "octavo-109": [
+    {
+      "page": 137,
+      "canvas_index": 172,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/173/canvas/",
+      "xywh": [
+        226,
+        2066,
+        1252,
+        286
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000173.tif/226,2066,1252,286/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-111": [
+    {
+      "page": 427,
+      "canvas_index": 462,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/463/canvas/",
+      "xywh": [
+        229,
+        1318,
+        1252,
+        277
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000463.tif/229,1318,1252,277/520,/0/default.jpg"
+    }
+  ],
+  "octavo-42": [
+    {
+      "page": 21,
+      "canvas_index": 56,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/57/canvas/",
+      "xywh": [
+        232,
+        1434,
+        1254,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000057.tif/232,1434,1254,145/520,/0/default.jpg"
+    }
+  ],
+  "octavo-147": [
+    {
+      "page": 383,
+      "canvas_index": 418,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/419/canvas/",
+      "xywh": [
+        223,
+        427,
+        1248,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000419.tif/223,427,1248,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-205": [
+    {
+      "page": 462,
+      "canvas_index": 497,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/498/canvas/",
+      "xywh": [
+        324,
+        2113,
+        1254,
+        141
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000498.tif/324,2113,1254,141/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-36": [
+    {
+      "page": 471,
+      "canvas_index": 506,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/507/canvas/",
+      "xywh": [
+        263,
+        1397,
+        1248,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000507.tif/263,1397,1248,143/520,/0/default.jpg"
+    }
+  ],
+  "octavo-241": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "xywh": [
+        315,
+        2097,
+        1252,
+        145
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/315,2097,1252,145/520,/0/default.jpg"
+    }
+  ],
+  "octavo-5": [
+    {
+      "page": 152,
+      "canvas_index": 187,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/188/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000188.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-4": [
+    {
+      "page": 416,
+      "canvas_index": 451,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/452/canvas/",
+      "xywh": [
+        342,
+        366,
+        1252,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000452.tif/342,366,1252,96/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-12": [
+    {
+      "page": 478,
+      "canvas_index": 513,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/514/canvas/",
+      "xywh": [
+        329,
+        1916,
+        1251,
+        143
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000514.tif/329,1916,1251,143/520,/0/default.jpg"
+    }
+  ],
+  "quarto-anhang-7": [
+    {
+      "page": 462,
+      "canvas_index": 497,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/498/canvas/",
+      "xywh": [
+        324,
+        2277,
+        1254,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000498.tif/324,2277,1254,97/520,/0/default.jpg"
+    }
+  ],
+  "folio-1-3": [
+    {
+      "page": 398,
+      "canvas_index": 433,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/434/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000434.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "folio-118": [
+    {
+      "page": 25,
+      "canvas_index": 60,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/61/canvas/",
+      "xywh": [
+        238,
+        744,
+        1251,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000061.tif/238,744,1251,101/520,/0/default.jpg"
+    }
+  ],
+  "octavo-37-40": [
+    {
+      "page": 2,
+      "canvas_index": 37,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/38/canvas/",
+      "xywh": [
+        354,
+        1285,
+        1251,
+        188
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000038.tif/354,1285,1251,188/520,/0/default.jpg"
+    }
+  ],
+  "quarto-38": [
+    {
+      "page": 388,
+      "canvas_index": 423,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/424/canvas/",
+      "xywh": [
+        339,
+        1589,
+        1254,
+        90
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000424.tif/339,1589,1254,90/520,/0/default.jpg"
+    }
+  ],
+  "folio-131": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        227,
+        661,
+        1251,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/227,661,1251,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-130": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        227,
+        661,
+        1251,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/227,661,1251,97/520,/0/default.jpg"
+    }
+  ],
+  "octavo-anhang-131": [
+    {
+      "page": 418,
+      "canvas_index": 453,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/454/canvas/",
+      "xywh": [
+        333,
+        593,
+        1252,
+        153
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000454.tif/333,593,1252,153/520,/0/default.jpg"
+    }
+  ],
+  "octavo-91d": [
+    {
+      "page": 477,
+      "canvas_index": 512,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/513/canvas/",
+      "page_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000513.tif/full/1200,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-33": [
+    {
+      "page": 383,
+      "canvas_index": 418,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/419/canvas/",
+      "xywh": [
+        225,
+        1222,
+        1205,
+        52
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000419.tif/225,1222,1205,52/520,/0/default.jpg"
+    }
+  ],
+  "octavo-152": [
+    {
+      "page": 383,
+      "canvas_index": 418,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/419/canvas/",
+      "xywh": [
+        226,
+        1285,
+        1252,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000419.tif/226,1285,1252,133/520,/0/default.jpg"
+    }
+  ],
+  "quarto-70": [
+    {
+      "page": 174,
+      "canvas_index": 209,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/210/canvas/",
+      "xywh": [
+        305,
+        354,
+        1245,
+        281
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000210.tif/305,354,1245,281/520,/0/default.jpg"
+    }
+  ],
+  "octavo-85b": [
+    {
+      "page": 222,
+      "canvas_index": 257,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/258/canvas/",
+      "xywh": [
+        340,
+        1568,
+        1250,
+        87
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000258.tif/340,1568,1250,87/520,/0/default.jpg"
+    }
+  ],
+  "octavo-85a": [
+    {
+      "page": 222,
+      "canvas_index": 257,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/258/canvas/",
+      "xywh": [
+        340,
+        1461,
+        1249,
+        86
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000258.tif/340,1461,1249,86/520,/0/default.jpg"
+    }
+  ],
+  "octavo-153": [
+    {
+      "page": 366,
+      "canvas_index": 401,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/402/canvas/",
+      "xywh": [
+        330,
+        2130,
+        1253,
+        89
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000402.tif/330,2130,1253,89/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-22": [
+    {
+      "page": 418,
+      "canvas_index": 453,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/454/canvas/",
+      "xywh": [
+        335,
+        853,
+        1251,
+        99
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000454.tif/335,853,1251,99/520,/0/default.jpg"
+    }
+  ],
+  "quarto-73": [
+    {
+      "page": 306,
+      "canvas_index": 341,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/342/canvas/",
+      "xywh": [
+        337,
+        417,
+        1251,
+        164
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000342.tif/337,417,1251,164/520,/0/default.jpg"
+    }
+  ],
+  "quarto-18": [
+    {
+      "page": 298,
+      "canvas_index": 333,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/334/canvas/",
+      "xywh": [
+        318,
+        1581,
+        1248,
+        149
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000334.tif/318,1581,1248,149/520,/0/default.jpg"
+    }
+  ],
+  "folio-36": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        238,
+        635,
+        1245,
+        96
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/238,635,1245,96/520,/0/default.jpg"
+    }
+  ],
+  "octavo-7": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        238,
+        752,
+        1247,
+        133
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/238,752,1247,133/520,/0/default.jpg"
+    }
+  ],
+  "quarto-7": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        238,
+        914,
+        1249,
+        223
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/238,914,1249,223/520,/0/default.jpg"
+    }
+  ],
+  "folio-37": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        240,
+        1166,
+        1248,
+        146
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/240,1166,1248,146/520,/0/default.jpg"
+    }
+  ],
+  "octavo-8": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        242,
+        1328,
+        1244,
+        97
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/242,1328,1244,97/520,/0/default.jpg"
+    }
+  ],
+  "folio-39": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        242,
+        1444,
+        1246,
+        138
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/242,1444,1246,138/520,/0/default.jpg"
+    }
+  ],
+  "quarto-4-5": [
+    {
+      "page": 153,
+      "canvas_index": 188,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/189/canvas/",
+      "xywh": [
+        242,
+        1604,
+        1248,
+        138
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000189.tif/242,1604,1248,138/520,/0/default.jpg"
+    }
+  ],
+  "octavo-117": [
+    {
+      "page": 400,
+      "canvas_index": 435,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/436/canvas/",
+      "xywh": [
+        350,
+        998,
+        1250,
+        102
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000436.tif/350,998,1250,102/520,/0/default.jpg"
+    }
+  ],
+  "octavo-73": [
+    {
+      "page": 414,
+      "canvas_index": 449,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/450/canvas/",
+      "xywh": [
+        315,
+        368,
+        1251,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000450.tif/315,368,1251,100/520,/0/default.jpg"
+    }
+  ],
+  "octavo-213-215": [
+    {
+      "page": 466,
+      "canvas_index": 501,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/502/canvas/",
+      "xywh": [
+        308,
+        287,
+        1247,
+        2093
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000502.tif/308,287,1247,2093/520,/0/default.jpg"
+    }
+  ],
+  "octavo-217-218": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        227,
+        1094,
+        1251,
+        89
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/227,1094,1251,89/520,/0/default.jpg"
+    }
+  ],
+  "octavo-75": [
+    {
+      "page": 22,
+      "canvas_index": 57,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/58/canvas/",
+      "xywh": [
+        378,
+        2250,
+        1251,
+        93
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000058.tif/378,2250,1251,93/520,/0/default.jpg"
+    }
+  ],
+  "octavo-43": [
+    {
+      "page": 22,
+      "canvas_index": 57,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/58/canvas/",
+      "xywh": [
+        365,
+        1083,
+        1256,
+        101
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000058.tif/365,1083,1256,101/520,/0/default.jpg"
+    }
+  ],
+  "quarto-24": [
+    {
+      "page": 37,
+      "canvas_index": 72,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/73/canvas/",
+      "xywh": [
+        245,
+        1509,
+        1248,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000073.tif/245,1509,1248,100/520,/0/default.jpg"
+    }
+  ],
+  "quarto-33-35": [
+    {
+      "page": 371,
+      "canvas_index": 406,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/407/canvas/",
+      "xywh": [
+        212,
+        291,
+        1249,
+        2117
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000407.tif/212,291,1249,2117/520,/0/default.jpg"
+    }
+  ],
+  "octavo-211-212": [
+    {
+      "page": 463,
+      "canvas_index": 498,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/499/canvas/",
+      "xywh": [
+        231,
+        1203,
+        1246,
+        325
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000499.tif/231,1203,1246,325/520,/0/default.jpg"
+    }
+  ],
+  "folio-13": [
+    {
+      "page": 71,
+      "canvas_index": 106,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/107/canvas/",
+      "xywh": [
+        254,
+        2161,
+        1252,
+        186
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000107.tif/254,2161,1252,186/520,/0/default.jpg"
+    }
+  ],
+  "quarto-23": [
+    {
+      "page": 23,
+      "canvas_index": 58,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/59/canvas/",
+      "xywh": [
+        257,
+        347,
+        1245,
+        139
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000059.tif/257,347,1245,139/520,/0/default.jpg"
+    }
+  ],
+  "quarto-22": [
+    {
+      "page": 154,
+      "canvas_index": 189,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/190/canvas/",
+      "xywh": [
+        321,
+        362,
+        1250,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000190.tif/321,362,1250,100/520,/0/default.jpg"
+    }
+  ],
+  "quarto-31": [
+    {
+      "page": 23,
+      "canvas_index": 58,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/59/canvas/",
+      "xywh": [
+        259,
+        500,
+        1247,
+        329
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000059.tif/259,500,1247,329/520,/0/default.jpg"
+    }
+  ],
+  "quarto-66-68": [
+    {
+      "page": 135,
+      "canvas_index": 170,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/171/canvas/",
+      "xywh": [
+        241,
+        263,
+        1249,
+        2084
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000171.tif/241,263,1249,2084/520,/0/default.jpg"
+    }
+  ],
+  "octavo-193-194": [
+    {
+      "page": 405,
+      "canvas_index": 440,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/441/canvas/",
+      "xywh": [
+        226,
+        942,
+        1252,
+        88
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000441.tif/226,942,1252,88/520,/0/default.jpg"
+    }
+  ],
+  "quarto-21": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        220,
+        365,
+        1252,
+        103
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/220,365,1252,103/520,/0/default.jpg"
+    }
+  ],
+  "quarto-99": [
+    {
+      "page": 367,
+      "canvas_index": 402,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/403/canvas/",
+      "xywh": [
+        222,
+        474,
+        1249,
+        100
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000403.tif/222,474,1249,100/520,/0/default.jpg"
+    }
+  ],
+  "folio-64-65": [
+    {
+      "page": 136,
+      "canvas_index": 171,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/172/canvas/",
+      "xywh": [
+        337,
+        886,
+        1244,
+        258
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000172.tif/337,886,1244,258/520,/0/default.jpg"
+    }
+  ],
+  "octavo-81": [
+    {
+      "page": 222,
+      "canvas_index": 257,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/258/canvas/",
+      "xywh": [
+        342,
+        1668,
+        1248,
+        285
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000258.tif/342,1668,1248,285/520,/0/default.jpg"
+    }
+  ],
+  "quarto-32": [
+    {
+      "page": 92,
+      "canvas_index": 127,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/128/canvas/",
+      "xywh": [
+        303,
+        2107,
+        1251,
+        237
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000128.tif/303,2107,1251,237/520,/0/default.jpg"
+    }
+  ],
+  "folio-19": [
+    {
+      "page": 154,
+      "canvas_index": 189,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/190/canvas/",
+      "xywh": [
+        319,
+        642,
+        1250,
+        50
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000190.tif/319,642,1250,50/520,/0/default.jpg"
+    }
+  ],
+  "folio-18": [
+    {
+      "page": 154,
+      "canvas_index": 189,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/190/canvas/",
+      "xywh": [
+        321,
+        578,
+        1249,
+        54
+      ],
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000190.tif/321,578,1249,54/520,/0/default.jpg"
+    }
+  ],
+  "klein-format-anhang-35": [
+    {
+      "page": 7,
+      "canvas_index": 42,
+      "canvas": "https://digital.zlb.de/viewer/api/v1/records/34431674/pages/43/canvas/",
+      "xywh": [
+        244,
+        1320,
+        1248,
+        92
+      ],
+      "role": "shared_reference",
+      "via": "klein-format-anhang-34",
+      "region_image": "https://digital.zlb.de/viewer/api/v1/records/34431674/files/images/00000043.tif/244,1320,1248,92/520,/0/default.jpg"
+    }
+  ]
+}

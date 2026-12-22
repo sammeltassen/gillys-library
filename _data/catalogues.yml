@@ -1,0 +1,14 @@
+gilly_1801:
+  label: 1801 sale catalogue
+  manifest: https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/manifest/
+obd_1825:
+  label: Oberbaudeputation (1825)
+obd_1848:
+  label: Oberbaudeputation (1848)
+  manifest: https://www.e-rara.ch/i3f/v20/22802993/manifest
+akademie_1854:
+  label: Akademie der Künste (1854)
+  manifest: https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/manifest.json
+akademie_1893:
+  label: Akademie der Künste (1893)
+  manifest: https://digital.zlb.de/viewer/api/v1/records/34431674/manifest/

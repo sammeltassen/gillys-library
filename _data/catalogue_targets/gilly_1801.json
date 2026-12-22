@@ -1,0 +1,7464 @@
+{
+  "folio-43": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        678,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/5-314.webp"
+    }
+  ],
+  "octavo-104-105": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1344,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/18-637.webp"
+    }
+  ],
+  "folio-10": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        2236,
+        3077,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/3-1035.webp"
+    }
+  ],
+  "octavo-anhang-85": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1057,
+        3005,
+        167
+      ],
+      "image": "/assets/img/catalogue/1801/34-501.webp"
+    }
+  ],
+  "octavo-122-126": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        857,
+        3044,
+        284
+      ],
+      "image": "/assets/img/catalogue/1801/19-401.webp"
+    }
+  ],
+  "quarto-56": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1006,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/12-477.webp"
+    }
+  ],
+  "octavo-173": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        3565,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/20-1690.webp"
+    }
+  ],
+  "quarto-6": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2612,
+        3029,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/9-1228.webp"
+    }
+  ],
+  "octavo-158": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2483,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/20-1177.webp"
+    }
+  ],
+  "octavo-111": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        2070,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/18-981.webp"
+    }
+  ],
+  "octavo-94": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        3050,
+        3057,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/17-1421.webp"
+    }
+  ],
+  "octavo-35-36": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        3323,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/14-1575.webp"
+    }
+  ],
+  "klein-format-anhang-34": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2762,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-1222.webp"
+    }
+  ],
+  "klein-format-anhang-35": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2853,
+        3219,
+        90
+      ],
+      "image": "/assets/img/catalogue/1801/36-1262.webp"
+    }
+  ],
+  "octavo-52": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        2409,
+        3044,
+        267
+      ],
+      "image": "/assets/img/catalogue/1801/15-1127.webp"
+    }
+  ],
+  "octavo-63": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1274,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/16-604.webp"
+    }
+  ],
+  "folio-51": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1802,
+        3077,
+        115
+      ],
+      "image": "/assets/img/catalogue/1801/5-834.webp"
+    }
+  ],
+  "octavo-57": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        3443,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/15-1611.webp"
+    }
+  ],
+  "octavo-176": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        844,
+        3044,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/21-395.webp"
+    }
+  ],
+  "octavo-145": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        3569,
+        3044,
+        113
+      ],
+      "image": "/assets/img/catalogue/1801/19-1670.webp"
+    }
+  ],
+  "quarto-74": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        619,
+        3050,
+        101
+      ],
+      "image": "/assets/img/catalogue/1801/13-289.webp"
+    }
+  ],
+  "octavo-180": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1297,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/21-607.webp"
+    }
+  ],
+  "octavo-anhang-107": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2454,
+        3005,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/34-1163.webp"
+    }
+  ],
+  "folio-128": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        1002,
+        3029,
+        183
+      ],
+      "image": "/assets/img/catalogue/1801/9-471.webp"
+    }
+  ],
+  "octavo-3": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        2902,
+        3050,
+        118
+      ],
+      "image": "/assets/img/catalogue/1801/13-1355.webp"
+    }
+  ],
+  "quarto-54": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        643,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/12-305.webp"
+    }
+  ],
+  "octavo-58": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        468,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/16-222.webp"
+    }
+  ],
+  "klein-format-anhang-4": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        3636,
+        3023,
+        100
+      ],
+      "image": "/assets/img/catalogue/1801/35-1713.webp"
+    }
+  ],
+  "octavo-171": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        3289,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/20-1559.webp"
+    }
+  ],
+  "octavo-168": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2755,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/20-1306.webp"
+    }
+  ],
+  "quarto-8": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2965,
+        3029,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/9-1394.webp"
+    }
+  ],
+  "octavo-78": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        479,
+        3057,
+        187
+      ],
+      "image": "/assets/img/catalogue/1801/17-223.webp"
+    }
+  ],
+  "octavo-anhang-67-68": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2718,
+        3016,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/33-1283.webp"
+    }
+  ],
+  "folio-42": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        495,
+        3077,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/5-229.webp"
+    }
+  ],
+  "folio-89": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        940,
+        3050,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/7-439.webp"
+    }
+  ],
+  "octavo-231-237": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        3456,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-1638.webp"
+    }
+  ],
+  "octavo-48": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1550,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/15-725.webp"
+    }
+  ],
+  "octavo-188": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2186,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/21-1023.webp"
+    }
+  ],
+  "octavo-anhang-154-155": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2645,
+        3023,
+        185
+      ],
+      "image": "/assets/img/catalogue/1801/35-1246.webp"
+    }
+  ],
+  "octavo-anhang-8": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        825,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/32-391.webp"
+    }
+  ],
+  "folio-73": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1664,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/6-789.webp"
+    }
+  ],
+  "octavo-anhang-78-84": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        892,
+        3005,
+        171
+      ],
+      "image": "/assets/img/catalogue/1801/34-423.webp"
+    }
+  ],
+  "quarto-71": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        3291,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/12-1560.webp"
+    }
+  ],
+  "octavo-191": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2635,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/21-1233.webp"
+    }
+  ],
+  "folio-46-47": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1277,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/5-591.webp"
+    }
+  ],
+  "octavo-121": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        684,
+        3044,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/19-320.webp"
+    }
+  ],
+  "folio-81": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2928,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/6-1388.webp"
+    }
+  ],
+  "octavo-181": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1398,
+        3044,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/21-654.webp"
+    }
+  ],
+  "octavo-240": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        616,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/23-291.webp"
+    }
+  ],
+  "octavo-175": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        669,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/21-313.webp"
+    }
+  ],
+  "octavo-221-222": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2399,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-1137.webp"
+    }
+  ],
+  "klein-format-14": [
+    {
+      "page": 24,
+      "canvas_index": 23,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/25/canvas/",
+      "xywh": [
+        84,
+        985,
+        3005,
+        158
+      ],
+      "image": "/assets/img/catalogue/1801/24-467.webp"
+    }
+  ],
+  "klein-format-4": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2936,
+        3016,
+        106
+      ],
+      "image": "/assets/img/catalogue/1801/23-1386.webp"
+    }
+  ],
+  "quarto-25": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        2926,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/10-1387.webp"
+    }
+  ],
+  "folio-96": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2045,
+        3050,
+        197
+      ],
+      "image": "/assets/img/catalogue/1801/7-955.webp"
+    }
+  ],
+  "folio-78": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2546,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/6-1207.webp"
+    }
+  ],
+  "octavo-244": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        1328,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-627.webp"
+    }
+  ],
+  "octavo-anhang-39-41": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        3265,
+        3005,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/32-1547.webp"
+    }
+  ],
+  "octavo-anhang-49-50": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1498,
+        3016,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/33-707.webp"
+    }
+  ],
+  "octavo-128": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1312,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/19-614.webp"
+    }
+  ],
+  "octavo-112": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        2245,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/18-1064.webp"
+    }
+  ],
+  "quarto-39": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1787,
+        3044,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/11-836.webp"
+    }
+  ],
+  "octavo-anhang-43": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        553,
+        3016,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/33-261.webp"
+    }
+  ],
+  "octavo-26": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2249,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/14-1066.webp"
+    }
+  ],
+  "octavo-25": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2078,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/14-985.webp"
+    }
+  ],
+  "quarto-1-2": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2019,
+        3029,
+        264
+      ],
+      "image": "/assets/img/catalogue/1801/9-949.webp"
+    }
+  ],
+  "octavo-anhang-112-120": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        3114,
+        3005,
+        165
+      ],
+      "image": "/assets/img/catalogue/1801/34-1476.webp"
+    }
+  ],
+  "octavo-anhang-108": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2540,
+        3005,
+        165
+      ],
+      "image": "/assets/img/catalogue/1801/34-1204.webp"
+    }
+  ],
+  "folio-115": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2097,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/8-994.webp"
+    }
+  ],
+  "octavo-216": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1854,
+        3005,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/22-879.webp"
+    }
+  ],
+  "octavo-101": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        875,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/18-415.webp"
+    }
+  ],
+  "octavo-17": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1521,
+        3005,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/14-721.webp"
+    }
+  ],
+  "octavo-45": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1007,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/15-471.webp"
+    }
+  ],
+  "octavo-93": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        2878,
+        3057,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/17-1341.webp"
+    }
+  ],
+  "klein-format-anhang-21": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1639,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-725.webp"
+    }
+  ],
+  "folio-100": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2699,
+        3050,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/7-1260.webp"
+    }
+  ],
+  "octavo-84": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1393,
+        3057,
+        253
+      ],
+      "image": "/assets/img/catalogue/1801/17-649.webp"
+    }
+  ],
+  "quarto-29": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        468,
+        3044,
+        256
+      ],
+      "image": "/assets/img/catalogue/1801/11-219.webp"
+    }
+  ],
+  "octavo-143b": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        3123,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/19-1461.webp"
+    }
+  ],
+  "quarto-65": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        2487,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/12-1179.webp"
+    }
+  ],
+  "octavo-242": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        972,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-459.webp"
+    }
+  ],
+  "folio-25": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        1061,
+        3005,
+        338
+      ],
+      "image": "/assets/img/catalogue/1801/4-503.webp"
+    }
+  ],
+  "octavo-229": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        3101,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-1470.webp"
+    }
+  ],
+  "octavo-108": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1686,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/18-799.webp"
+    }
+  ],
+  "quarto-19-20": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        1972,
+        3005,
+        251
+      ],
+      "image": "/assets/img/catalogue/1801/10-935.webp"
+    }
+  ],
+  "quarto-15-16": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        1304,
+        3005,
+        257
+      ],
+      "image": "/assets/img/catalogue/1801/10-618.webp"
+    }
+  ],
+  "octavo-110": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1894,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/18-898.webp"
+    }
+  ],
+  "folio-5-6": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        1618,
+        3077,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/3-749.webp"
+    }
+  ],
+  "klein-format-anhang-8-10": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        870,
+        3219,
+        88
+      ],
+      "image": "/assets/img/catalogue/1801/36-385.webp"
+    }
+  ],
+  "klein-format-anhang-13": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1119,
+        3219,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/36-495.webp"
+    }
+  ],
+  "klein-format-anhang-11": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        952,
+        3219,
+        88
+      ],
+      "image": "/assets/img/catalogue/1801/36-421.webp"
+    }
+  ],
+  "klein-format-anhang-12": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1033,
+        3219,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/36-457.webp"
+    }
+  ],
+  "klein-format-anhang-7": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        703,
+        3219,
+        174
+      ],
+      "image": "/assets/img/catalogue/1801/36-311.webp"
+    }
+  ],
+  "folio-105": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        3530,
+        3050,
+        176
+      ],
+      "image": "/assets/img/catalogue/1801/7-1648.webp"
+    }
+  ],
+  "folio-26": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        1392,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/4-660.webp"
+    }
+  ],
+  "octavo-137": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2332,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/19-1091.webp"
+    }
+  ],
+  "octavo-56": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        3272,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/15-1531.webp"
+    }
+  ],
+  "octavo-anhang-123": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        3525,
+        3005,
+        86
+      ],
+      "image": "/assets/img/catalogue/1801/34-1671.webp"
+    }
+  ],
+  "klein-format-anhang-5": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        522,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-231.webp"
+    }
+  ],
+  "octavo-anhang-10": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1104,
+        3005,
+        196
+      ],
+      "image": "/assets/img/catalogue/1801/32-523.webp"
+    }
+  ],
+  "klein-format-anhang-18": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1381,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-611.webp"
+    }
+  ],
+  "octavo-1": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        2555,
+        3050,
+        263
+      ],
+      "image": "/assets/img/catalogue/1801/13-1193.webp"
+    }
+  ],
+  "folio-9": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        2059,
+        3077,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/3-953.webp"
+    }
+  ],
+  "folio-70": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1124,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/6-533.webp"
+    }
+  ],
+  "octavo-51": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        2156,
+        3044,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/15-1009.webp"
+    }
+  ],
+  "quarto-49": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        3189,
+        3044,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/11-1492.webp"
+    }
+  ],
+  "klein-format-8": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        3209,
+        3016,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/23-1515.webp"
+    }
+  ],
+  "octavo-anhang-12": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1397,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/32-662.webp"
+    }
+  ],
+  "folio-79": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2648,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/6-1255.webp"
+    }
+  ],
+  "folio-94": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        1690,
+        3050,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/7-789.webp"
+    }
+  ],
+  "octavo-131": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1588,
+        3044,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/19-743.webp"
+    }
+  ],
+  "octavo-174": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        498,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/21-233.webp"
+    }
+  ],
+  "octavo-50": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1904,
+        3044,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/15-891.webp"
+    }
+  ],
+  "octavo-anhang-55-62": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1960,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/33-925.webp"
+    }
+  ],
+  "folio-122": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        3363,
+        3005,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/8-1594.webp"
+    }
+  ],
+  "quarto-37": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1522,
+        3044,
+        171
+      ],
+      "image": "/assets/img/catalogue/1801/11-712.webp"
+    }
+  ],
+  "quarto-3": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2276,
+        3029,
+        174
+      ],
+      "image": "/assets/img/catalogue/1801/9-1070.webp"
+    }
+  ],
+  "octavo-95": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        3234,
+        3057,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/17-1507.webp"
+    }
+  ],
+  "octavo-245": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        1502,
+        3016,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/23-709.webp"
+    }
+  ],
+  "octavo-4": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        3013,
+        3050,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/13-1407.webp"
+    }
+  ],
+  "quarto-61": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1768,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/12-838.webp"
+    }
+  ],
+  "quarto-anhang-8-9": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        2001,
+        3009,
+        271
+      ],
+      "image": "/assets/img/catalogue/1801/31-947.webp"
+    }
+  ],
+  "octavo-239": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        521,
+        3016,
+        102
+      ],
+      "image": "/assets/img/catalogue/1801/23-246.webp"
+    }
+  ],
+  "octavo-114": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        2593,
+        3005,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/18-1229.webp"
+    }
+  ],
+  "folio-119": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2821,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/8-1337.webp"
+    }
+  ],
+  "folio-104": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        3345,
+        3050,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/7-1562.webp"
+    }
+  ],
+  "folio-113": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1736,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/8-823.webp"
+    }
+  ],
+  "klein-format-1": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2559,
+        3016,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/23-1208.webp"
+    }
+  ],
+  "folio-55": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2433,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/5-1126.webp"
+    }
+  ],
+  "folio-56": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2608,
+        3077,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/5-1207.webp"
+    }
+  ],
+  "octavo-anhang-66": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2536,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/33-1197.webp"
+    }
+  ],
+  "folio-8": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        1890,
+        3077,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/3-875.webp"
+    }
+  ],
+  "octavo-59": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        648,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/16-307.webp"
+    }
+  ],
+  "quarto-41": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2129,
+        3044,
+        111
+      ],
+      "image": "/assets/img/catalogue/1801/11-996.webp"
+    }
+  ],
+  "octavo-106-107": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1513,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/18-717.webp"
+    }
+  ],
+  "octavo-anhang-100": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1800,
+        3005,
+        91
+      ],
+      "image": "/assets/img/catalogue/1801/34-853.webp"
+    }
+  ],
+  "octavo-anhang-94": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1386,
+        3005,
+        169
+      ],
+      "image": "/assets/img/catalogue/1801/34-657.webp"
+    }
+  ],
+  "quarto-anhang-13": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        2732,
+        3009,
+        142
+      ],
+      "image": "/assets/img/catalogue/1801/31-1293.webp"
+    }
+  ],
+  "octavo-anhang-140": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1978,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-932.webp"
+    }
+  ],
+  "quarto-43": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2481,
+        3044,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/11-1161.webp"
+    }
+  ],
+  "folio-74": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1770,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/6-839.webp"
+    }
+  ],
+  "folio-76": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2120,
+        3005,
+        255
+      ],
+      "image": "/assets/img/catalogue/1801/6-1005.webp"
+    }
+  ],
+  "octavo-anhang-75": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        563,
+        3005,
+        165
+      ],
+      "image": "/assets/img/catalogue/1801/34-267.webp"
+    }
+  ],
+  "octavo-anhang-72": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        3440,
+        3016,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/33-1624.webp"
+    }
+  ],
+  "octavo-189": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2357,
+        3044,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/21-1103.webp"
+    }
+  ],
+  "klein-format-anhang-2": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        3458,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-1629.webp"
+    }
+  ],
+  "quarto-69": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        2854,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/12-1353.webp"
+    }
+  ],
+  "folio-68": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        696,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/6-330.webp"
+    }
+  ],
+  "folio-127": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        896,
+        3029,
+        113
+      ],
+      "image": "/assets/img/catalogue/1801/9-421.webp"
+    }
+  ],
+  "octavo-118": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        3373,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/18-1599.webp"
+    }
+  ],
+  "octavo-anhang-129": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1119,
+        3023,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/35-527.webp"
+    }
+  ],
+  "folio-110": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1331,
+        3005,
+        120
+      ],
+      "image": "/assets/img/catalogue/1801/8-631.webp"
+    }
+  ],
+  "octavo-115": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        2846,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/18-1349.webp"
+    }
+  ],
+  "octavo-anhang-23": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2509,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/32-1189.webp"
+    }
+  ],
+  "octavo-anhang-16": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1937,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/32-918.webp"
+    }
+  ],
+  "folio-106": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        534,
+        3005,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/8-253.webp"
+    }
+  ],
+  "octavo-64": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1445,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/16-685.webp"
+    }
+  ],
+  "klein-format-anhang-37": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        3099,
+        3219,
+        88
+      ],
+      "image": "/assets/img/catalogue/1801/36-1371.webp"
+    }
+  ],
+  "klein-format-anhang-6": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        613,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-271.webp"
+    }
+  ],
+  "folio-63": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        3323,
+        3077,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/5-1538.webp"
+    }
+  ],
+  "octavo-anhang-51": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1676,
+        3016,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/33-791.webp"
+    }
+  ],
+  "octavo-149": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        998,
+        3005,
+        251
+      ],
+      "image": "/assets/img/catalogue/1801/20-473.webp"
+    }
+  ],
+  "folio-103": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        3163,
+        3050,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/7-1477.webp"
+    }
+  ],
+  "octavo-89-90": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        2269,
+        3057,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/17-1057.webp"
+    }
+  ],
+  "octavo-anhang-69": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2896,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/33-1367.webp"
+    }
+  ],
+  "quarto-10": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        3389,
+        3029,
+        253
+      ],
+      "image": "/assets/img/catalogue/1801/9-1593.webp"
+    }
+  ],
+  "quarto-12": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        614,
+        3005,
+        268
+      ],
+      "image": "/assets/img/catalogue/1801/10-291.webp"
+    }
+  ],
+  "octavo-135": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2050,
+        3044,
+        113
+      ],
+      "image": "/assets/img/catalogue/1801/19-959.webp"
+    }
+  ],
+  "octavo-anhang-1": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        3147,
+        3009,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/31-1489.webp"
+    }
+  ],
+  "octavo-86": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1816,
+        3057,
+        185
+      ],
+      "image": "/assets/img/catalogue/1801/17-846.webp"
+    }
+  ],
+  "octavo-anhang-76": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        722,
+        3005,
+        91
+      ],
+      "image": "/assets/img/catalogue/1801/34-342.webp"
+    }
+  ],
+  "octavo-anhang-52-54": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1782,
+        3016,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/33-841.webp"
+    }
+  ],
+  "octavo-246-247": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        1674,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-790.webp"
+    }
+  ],
+  "octavo-55": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        3093,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/15-1447.webp"
+    }
+  ],
+  "octavo-53a": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        2669,
+        3044,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/15-1249.webp"
+    }
+  ],
+  "octavo-54": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        2922,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/15-1367.webp"
+    }
+  ],
+  "quarto-94-95": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1981,
+        3050,
+        193
+      ],
+      "image": "/assets/img/catalogue/1801/13-925.webp"
+    }
+  ],
+  "quarto-76-82": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        891,
+        3050,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/13-416.webp"
+    }
+  ],
+  "quarto-27": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        3209,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/10-1521.webp"
+    }
+  ],
+  "octavo-224-225": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2677,
+        3005,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/22-1269.webp"
+    }
+  ],
+  "octavo-143a": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2952,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/19-1381.webp"
+    }
+  ],
+  "quarto-59": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1479,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/12-701.webp"
+    }
+  ],
+  "octavo-anhang-71": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        3258,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/33-1538.webp"
+    }
+  ],
+  "quarto-50": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        3285,
+        3044,
+        113
+      ],
+      "image": "/assets/img/catalogue/1801/11-1537.webp"
+    }
+  ],
+  "folio-7": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        1791,
+        3077,
+        106
+      ],
+      "image": "/assets/img/catalogue/1801/3-829.webp"
+    }
+  ],
+  "folio-108": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        899,
+        3005,
+        264
+      ],
+      "image": "/assets/img/catalogue/1801/8-426.webp"
+    }
+  ],
+  "octavo-99": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        525,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/18-249.webp"
+    }
+  ],
+  "folio-80": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2825,
+        3005,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/6-1339.webp"
+    }
+  ],
+  "folio-102": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        3058,
+        3050,
+        111
+      ],
+      "image": "/assets/img/catalogue/1801/7-1428.webp"
+    }
+  ],
+  "folio-117": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2453,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/8-1163.webp"
+    }
+  ],
+  "quarto-51": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        3392,
+        3044,
+        100
+      ],
+      "image": "/assets/img/catalogue/1801/11-1587.webp"
+    }
+  ],
+  "quarto-26": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        3099,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/10-1469.webp"
+    }
+  ],
+  "octavo-anhang-21-22": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2404,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/32-1139.webp"
+    }
+  ],
+  "octavo-97-98": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        3582,
+        3057,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/17-1669.webp"
+    }
+  ],
+  "quarto-anhang-5": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        1314,
+        3009,
+        262
+      ],
+      "image": "/assets/img/catalogue/1801/31-622.webp"
+    }
+  ],
+  "octavo-12": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        840,
+        3005,
+        114
+      ],
+      "image": "/assets/img/catalogue/1801/14-398.webp"
+    }
+  ],
+  "octavo-anhang-64": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2241,
+        3016,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/33-1058.webp"
+    }
+  ],
+  "octavo-anhang-147": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2477,
+        3023,
+        89
+      ],
+      "image": "/assets/img/catalogue/1801/35-1167.webp"
+    }
+  ],
+  "octavo-anhang-146": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2316,
+        3023,
+        168
+      ],
+      "image": "/assets/img/catalogue/1801/35-1091.webp"
+    }
+  ],
+  "klein-format-anhang-31-32": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2584,
+        3219,
+        95
+      ],
+      "image": "/assets/img/catalogue/1801/36-1143.webp"
+    }
+  ],
+  "octavo-anhang-156": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2823,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-1330.webp"
+    }
+  ],
+  "octavo-238": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        3633,
+        3005,
+        101
+      ],
+      "image": "/assets/img/catalogue/1801/22-1722.webp"
+    }
+  ],
+  "octavo-anhang-125": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        554,
+        3023,
+        87
+      ],
+      "image": "/assets/img/catalogue/1801/35-261.webp"
+    }
+  ],
+  "octavo-anhang-74": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        3654,
+        3016,
+        106
+      ],
+      "image": "/assets/img/catalogue/1801/33-1725.webp"
+    }
+  ],
+  "folio-75": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1943,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/6-921.webp"
+    }
+  ],
+  "octavo-anhang-106": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2293,
+        3005,
+        167
+      ],
+      "image": "/assets/img/catalogue/1801/34-1087.webp"
+    }
+  ],
+  "octavo-28-29": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2597,
+        3005,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/14-1231.webp"
+    }
+  ],
+  "octavo-32": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        3048,
+        3005,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/14-1445.webp"
+    }
+  ],
+  "octavo-230": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        3278,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-1554.webp"
+    }
+  ],
+  "octavo-74": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        3107,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/16-1473.webp"
+    }
+  ],
+  "klein-format-anhang-29": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2335,
+        3219,
+        95
+      ],
+      "image": "/assets/img/catalogue/1801/36-1033.webp"
+    }
+  ],
+  "quarto-55": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        827,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/12-392.webp"
+    }
+  ],
+  "octavo-83": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1215,
+        3057,
+        185
+      ],
+      "image": "/assets/img/catalogue/1801/17-566.webp"
+    }
+  ],
+  "quarto-28": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        3386,
+        3005,
+        249
+      ],
+      "image": "/assets/img/catalogue/1801/10-1605.webp"
+    }
+  ],
+  "quarto-63": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        2129,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/12-1009.webp"
+    }
+  ],
+  "quarto-anhang-1-2": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        1101,
+        3009,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/31-521.webp"
+    }
+  ],
+  "quarto-anhang-3-4": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        1211,
+        3009,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/31-573.webp"
+    }
+  ],
+  "octavo-anhang-5": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        509,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/32-241.webp"
+    }
+  ],
+  "octavo-27": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2420,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/14-1147.webp"
+    }
+  ],
+  "folio-27-30": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        1565,
+        3005,
+        249
+      ],
+      "image": "/assets/img/catalogue/1801/4-742.webp"
+    }
+  ],
+  "octavo-62": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1099,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/16-521.webp"
+    }
+  ],
+  "octavo-202": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        686,
+        3005,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/22-325.webp"
+    }
+  ],
+  "klein-format-anhang-27": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2159,
+        3219,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/36-955.webp"
+    }
+  ],
+  "klein-format-anhang-26": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2073,
+        3219,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/36-917.webp"
+    }
+  ],
+  "octavo-anhang-18-20": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2302,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/32-1091.webp"
+    }
+  ],
+  "octavo-226-228": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2930,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/22-1389.webp"
+    }
+  ],
+  "quarto-40": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1960,
+        3044,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/11-917.webp"
+    }
+  ],
+  "octavo-100": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        696,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/18-330.webp"
+    }
+  ],
+  "octavo-88": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        2170,
+        3057,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/17-1011.webp"
+    }
+  ],
+  "octavo-67": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1962,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/16-930.webp"
+    }
+  ],
+  "octavo-251": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2112,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-997.webp"
+    }
+  ],
+  "octavo-203": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        785,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/22-372.webp"
+    }
+  ],
+  "klein-format-anhang-14": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1212,
+        3219,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/36-536.webp"
+    }
+  ],
+  "octavo-172": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        3390,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/20-1607.webp"
+    }
+  ],
+  "quarto-88-89": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1540,
+        3050,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/13-719.webp"
+    }
+  ],
+  "folio-59-62": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        3148,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/5-1457.webp"
+    }
+  ],
+  "folio-111": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1445,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/8-685.webp"
+    }
+  ],
+  "folio-107": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        787,
+        3005,
+        118
+      ],
+      "image": "/assets/img/catalogue/1801/8-373.webp"
+    }
+  ],
+  "folio-120": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2998,
+        3005,
+        196
+      ],
+      "image": "/assets/img/catalogue/1801/8-1421.webp"
+    }
+  ],
+  "octavo-127": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1135,
+        3044,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/19-531.webp"
+    }
+  ],
+  "octavo-41": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        425,
+        3044,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/15-199.webp"
+    }
+  ],
+  "octavo-192": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2815,
+        3044,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/21-1317.webp"
+    }
+  ],
+  "octavo-91a": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        2453,
+        3057,
+        255
+      ],
+      "image": "/assets/img/catalogue/1801/17-1143.webp"
+    }
+  ],
+  "octavo-65": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1620,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/16-768.webp"
+    }
+  ],
+  "octavo-anhang-96-99": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1711,
+        3005,
+        95
+      ],
+      "image": "/assets/img/catalogue/1801/34-811.webp"
+    }
+  ],
+  "octavo-148": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        899,
+        3005,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/20-426.webp"
+    }
+  ],
+  "octavo-77": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        3550,
+        3005,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/16-1683.webp"
+    }
+  ],
+  "octavo-76": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        3373,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/16-1599.webp"
+    }
+  ],
+  "octavo-102": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        977,
+        3005,
+        118
+      ],
+      "image": "/assets/img/catalogue/1801/18-463.webp"
+    }
+  ],
+  "quarto-45": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2832,
+        3044,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/11-1325.webp"
+    }
+  ],
+  "quarto-46-47": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2930,
+        3044,
+        165
+      ],
+      "image": "/assets/img/catalogue/1801/11-1371.webp"
+    }
+  ],
+  "octavo-15": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1234,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/14-585.webp"
+    }
+  ],
+  "octavo-13": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        947,
+        3005,
+        114
+      ],
+      "image": "/assets/img/catalogue/1801/14-449.webp"
+    }
+  ],
+  "octavo-16": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1340,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/14-635.webp"
+    }
+  ],
+  "octavo-14": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1055,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/14-500.webp"
+    }
+  ],
+  "octavo-184": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1665,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/21-779.webp"
+    }
+  ],
+  "folio-129": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        1178,
+        3029,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/9-554.webp"
+    }
+  ],
+  "octavo-250": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2021,
+        3016,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/23-954.webp"
+    }
+  ],
+  "folio-86": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        3601,
+        3005,
+        101
+      ],
+      "image": "/assets/img/catalogue/1801/6-1707.webp"
+    }
+  ],
+  "octavo-186-187": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2015,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/21-943.webp"
+    }
+  ],
+  "folio-57": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2789,
+        3077,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/5-1291.webp"
+    }
+  ],
+  "folio-58": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2968,
+        3077,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/5-1374.webp"
+    }
+  ],
+  "octavo-141": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2605,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/19-1219.webp"
+    }
+  ],
+  "folio-15": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        3331,
+        3077,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/3-1542.webp"
+    }
+  ],
+  "octavo-82": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1114,
+        3057,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/17-519.webp"
+    }
+  ],
+  "quarto-14": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        1044,
+        3005,
+        266
+      ],
+      "image": "/assets/img/catalogue/1801/10-495.webp"
+    }
+  ],
+  "folio-12": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        2586,
+        3077,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/3-1197.webp"
+    }
+  ],
+  "octavo-69": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2234,
+        3005,
+        255
+      ],
+      "image": "/assets/img/catalogue/1801/16-1059.webp"
+    }
+  ],
+  "octavo-anhang-3": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        3434,
+        3009,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/31-1625.webp"
+    }
+  ],
+  "klein-format-anhang-1": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        3369,
+        3023,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/35-1587.webp"
+    }
+  ],
+  "octavo-anhang-92-93": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1306,
+        3005,
+        86
+      ],
+      "image": "/assets/img/catalogue/1801/34-619.webp"
+    }
+  ],
+  "octavo-113": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        2420,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/18-1147.webp"
+    }
+  ],
+  "folio-45": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1031,
+        3077,
+        253
+      ],
+      "image": "/assets/img/catalogue/1801/5-477.webp"
+    }
+  ],
+  "octavo-133": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1778,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/19-832.webp"
+    }
+  ],
+  "klein-format-anhang-38": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        3180,
+        3219,
+        102
+      ],
+      "image": "/assets/img/catalogue/1801/36-1407.webp"
+    }
+  ],
+  "klein-format-anhang-15-17": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1304,
+        3219,
+        84
+      ],
+      "image": "/assets/img/catalogue/1801/36-577.webp"
+    }
+  ],
+  "octavo-anhang-65": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2345,
+        3016,
+        197
+      ],
+      "image": "/assets/img/catalogue/1801/33-1107.webp"
+    }
+  ],
+  "folio-114": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1913,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/8-907.webp"
+    }
+  ],
+  "octavo-anhang-121": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        3272,
+        3005,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/34-1551.webp"
+    }
+  ],
+  "klein-format-11-12": [
+    {
+      "page": 24,
+      "canvas_index": 23,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/25/canvas/",
+      "xywh": [
+        84,
+        530,
+        3005,
+        205
+      ],
+      "image": "/assets/img/catalogue/1801/24-251.webp"
+    }
+  ],
+  "octavo-157": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2314,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/20-1097.webp"
+    }
+  ],
+  "octavo-anhang-86-91": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1217,
+        3005,
+        95
+      ],
+      "image": "/assets/img/catalogue/1801/34-577.webp"
+    }
+  ],
+  "folio-4": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        1443,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/3-668.webp"
+    }
+  ],
+  "quarto-36": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1419,
+        3044,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/11-664.webp"
+    }
+  ],
+  "folio-69": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        880,
+        3005,
+        251
+      ],
+      "image": "/assets/img/catalogue/1801/6-417.webp"
+    }
+  ],
+  "octavo-anhang-110": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2863,
+        3005,
+        95
+      ],
+      "image": "/assets/img/catalogue/1801/34-1357.webp"
+    }
+  ],
+  "octavo-70": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2483,
+        3005,
+        101
+      ],
+      "image": "/assets/img/catalogue/1801/16-1177.webp"
+    }
+  ],
+  "octavo-170": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        3107,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/20-1473.webp"
+    }
+  ],
+  "octavo-anhang-126": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        635,
+        3023,
+        168
+      ],
+      "image": "/assets/img/catalogue/1801/35-299.webp"
+    }
+  ],
+  "octavo-71": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2578,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/16-1222.webp"
+    }
+  ],
+  "octavo-119": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        3550,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/18-1683.webp"
+    }
+  ],
+  "octavo-60": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        827,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/16-392.webp"
+    }
+  ],
+  "octavo-87": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1994,
+        3057,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/17-929.webp"
+    }
+  ],
+  "octavo-anhang-95": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1549,
+        3005,
+        169
+      ],
+      "image": "/assets/img/catalogue/1801/34-734.webp"
+    }
+  ],
+  "octavo-anhang-30-33": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2978,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/32-1411.webp"
+    }
+  ],
+  "klein-format-5-7": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        3036,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-1433.webp"
+    }
+  ],
+  "octavo-anhang-142-145": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2229,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-1050.webp"
+    }
+  ],
+  "octavo-anhang-122": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        3365,
+        3005,
+        167
+      ],
+      "image": "/assets/img/catalogue/1801/34-1595.webp"
+    }
+  ],
+  "octavo-18": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1624,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/14-770.webp"
+    }
+  ],
+  "octavo-223": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2576,
+        3005,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/22-1221.webp"
+    }
+  ],
+  "quarto-52": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        3486,
+        3044,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/11-1631.webp"
+    }
+  ],
+  "octavo-anhang-132": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1458,
+        3023,
+        91
+      ],
+      "image": "/assets/img/catalogue/1801/35-687.webp"
+    }
+  ],
+  "quarto-anhang-6": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        1570,
+        3009,
+        260
+      ],
+      "image": "/assets/img/catalogue/1801/31-743.webp"
+    }
+  ],
+  "octavo-146": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        542,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/20-257.webp"
+    }
+  ],
+  "octavo-9-11": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        662,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/14-314.webp"
+    }
+  ],
+  "octavo-116": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        3023,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/18-1433.webp"
+    }
+  ],
+  "octavo-anhang-105": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2133,
+        3005,
+        167
+      ],
+      "image": "/assets/img/catalogue/1801/34-1011.webp"
+    }
+  ],
+  "octavo-243": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        1146,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/23-541.webp"
+    }
+  ],
+  "octavo-204": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        886,
+        3005,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/22-420.webp"
+    }
+  ],
+  "octavo-anhang-137": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1713,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-807.webp"
+    }
+  ],
+  "octavo-53b": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        2669,
+        3044,
+        259
+      ],
+      "image": "/assets/img/catalogue/1801/15-1249.webp"
+    }
+  ],
+  "octavo-19-24": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        1802,
+        3005,
+        283
+      ],
+      "image": "/assets/img/catalogue/1801/14-854.webp"
+    }
+  ],
+  "octavo-2": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        2812,
+        3050,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/13-1313.webp"
+    }
+  ],
+  "folio-99": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2512,
+        3050,
+        193
+      ],
+      "image": "/assets/img/catalogue/1801/7-1173.webp"
+    }
+  ],
+  "octavo-155": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1962,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/20-930.webp"
+    }
+  ],
+  "quarto-30": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        718,
+        3044,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/11-336.webp"
+    }
+  ],
+  "folio-31": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        1808,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/4-857.webp"
+    }
+  ],
+  "octavo-80": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        835,
+        3057,
+        114
+      ],
+      "image": "/assets/img/catalogue/1801/17-389.webp"
+    }
+  ],
+  "octavo-201": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        517,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/22-245.webp"
+    }
+  ],
+  "klein-format-9": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        3387,
+        3016,
+        176
+      ],
+      "image": "/assets/img/catalogue/1801/23-1599.webp"
+    }
+  ],
+  "octavo-138-140": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2503,
+        3044,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/19-1171.webp"
+    }
+  ],
+  "octavo-49": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1725,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/15-807.webp"
+    }
+  ],
+  "octavo-anhang-128": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        964,
+        3023,
+        161
+      ],
+      "image": "/assets/img/catalogue/1801/35-454.webp"
+    }
+  ],
+  "octavo-46": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1186,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/15-555.webp"
+    }
+  ],
+  "octavo-anhang-133-35": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1543,
+        3023,
+        98
+      ],
+      "image": "/assets/img/catalogue/1801/35-727.webp"
+    }
+  ],
+  "klein-format-10": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        3557,
+        3016,
+        176
+      ],
+      "image": "/assets/img/catalogue/1801/23-1679.webp"
+    }
+  ],
+  "folio-50": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1631,
+        3077,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/5-755.webp"
+    }
+  ],
+  "klein-format-anhang-25": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1987,
+        3219,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/36-879.webp"
+    }
+  ],
+  "klein-format-anhang-3": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        3545,
+        3023,
+        98
+      ],
+      "image": "/assets/img/catalogue/1801/35-1670.webp"
+    }
+  ],
+  "folio-95": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        1874,
+        3050,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/7-875.webp"
+    }
+  ],
+  "quarto-44": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2648,
+        3044,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/11-1239.webp"
+    }
+  ],
+  "octavo-179": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1122,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/21-525.webp"
+    }
+  ],
+  "octavo-177-178": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1022,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/21-478.webp"
+    }
+  ],
+  "quarto-85": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1238,
+        3050,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/13-578.webp"
+    }
+  ],
+  "octavo-anhang-124": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        3605,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/34-1709.webp"
+    }
+  ],
+  "octavo-anhang-7": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        720,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/32-341.webp"
+    }
+  ],
+  "octavo-129-130": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1413,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/19-661.webp"
+    }
+  ],
+  "octavo-136": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2156,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/19-1009.webp"
+    }
+  ],
+  "octavo-120": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        504,
+        3044,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/19-236.webp"
+    }
+  ],
+  "octavo-195": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        3165,
+        3044,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/21-1481.webp"
+    }
+  ],
+  "octavo-anhang-48": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1392,
+        3016,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/33-657.webp"
+    }
+  ],
+  "octavo-anhang-13-14": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1576,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/32-747.webp"
+    }
+  ],
+  "quarto-83-84": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1064,
+        3050,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/13-497.webp"
+    }
+  ],
+  "octavo-anhang-45": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        913,
+        3016,
+        195
+      ],
+      "image": "/assets/img/catalogue/1801/33-431.webp"
+    }
+  ],
+  "octavo-142": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        2781,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/19-1301.webp"
+    }
+  ],
+  "octavo-199": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        3460,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/21-1619.webp"
+    }
+  ],
+  "folio-44": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        853,
+        3077,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/5-395.webp"
+    }
+  ],
+  "klein-format-anhang-23": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1811,
+        3219,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/36-801.webp"
+    }
+  ],
+  "folio-53": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2016,
+        3077,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/5-933.webp"
+    }
+  ],
+  "folio-52": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1910,
+        3077,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/5-884.webp"
+    }
+  ],
+  "folio-48-49": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        1452,
+        3077,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/5-672.webp"
+    }
+  ],
+  "quarto-anhang-10": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        2265,
+        3009,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/31-1072.webp"
+    }
+  ],
+  "quarto-anhang-11": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        2449,
+        3009,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/31-1159.webp"
+    }
+  ],
+  "quarto-93": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1878,
+        3050,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/13-877.webp"
+    }
+  ],
+  "quarto-13": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        875,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/10-415.webp"
+    }
+  ],
+  "octavo-248-249": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        1847,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-872.webp"
+    }
+  ],
+  "folio-123": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        3548,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/8-1682.webp"
+    }
+  ],
+  "folio-125": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        704,
+        3029,
+        102
+      ],
+      "image": "/assets/img/catalogue/1801/9-331.webp"
+    }
+  ],
+  "folio-11": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        2409,
+        3077,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/3-1115.webp"
+    }
+  ],
+  "octavo-103": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1089,
+        3005,
+        262
+      ],
+      "image": "/assets/img/catalogue/1801/18-516.webp"
+    }
+  ],
+  "folio-116": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2272,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/8-1077.webp"
+    }
+  ],
+  "folio-91-92": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        1309,
+        3050,
+        285
+      ],
+      "image": "/assets/img/catalogue/1801/7-611.webp"
+    }
+  ],
+  "folio-77": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        2369,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/6-1123.webp"
+    }
+  ],
+  "folio-66-67": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        508,
+        3005,
+        194
+      ],
+      "image": "/assets/img/catalogue/1801/6-241.webp"
+    }
+  ],
+  "octavo-196": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        3255,
+        3044,
+        113
+      ],
+      "image": "/assets/img/catalogue/1801/21-1523.webp"
+    }
+  ],
+  "folio-84": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        3321,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/6-1574.webp"
+    }
+  ],
+  "octavo-anhang-139": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1887,
+        3023,
+        98
+      ],
+      "image": "/assets/img/catalogue/1801/35-889.webp"
+    }
+  ],
+  "folio-32": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        1985,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/4-941.webp"
+    }
+  ],
+  "folio-35": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2424,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/4-1149.webp"
+    }
+  ],
+  "folio-34": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2257,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/4-1070.webp"
+    }
+  ],
+  "folio-54": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        2191,
+        3077,
+        248
+      ],
+      "image": "/assets/img/catalogue/1801/5-1014.webp"
+    }
+  ],
+  "folio-33": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2158,
+        3005,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/4-1023.webp"
+    }
+  ],
+  "quarto-53": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        458,
+        3005,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/12-217.webp"
+    }
+  ],
+  "klein-format-anhang-19": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1471,
+        3219,
+        88
+      ],
+      "image": "/assets/img/catalogue/1801/36-651.webp"
+    }
+  ],
+  "octavo-anhang-34-38": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        3088,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/32-1463.webp"
+    }
+  ],
+  "octavo-anhang-44": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        731,
+        3016,
+        189
+      ],
+      "image": "/assets/img/catalogue/1801/33-345.webp"
+    }
+  ],
+  "octavo-132": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1678,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/19-785.webp"
+    }
+  ],
+  "quarto-90-92": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1707,
+        3050,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/13-797.webp"
+    }
+  ],
+  "octavo-anhang-15": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1752,
+        3005,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/32-830.webp"
+    }
+  ],
+  "folio-14": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        3081,
+        3077,
+        257
+      ],
+      "image": "/assets/img/catalogue/1801/3-1426.webp"
+    }
+  ],
+  "folio-93": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        1587,
+        3050,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/7-741.webp"
+    }
+  ],
+  "folio-97": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2236,
+        3050,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/7-1044.webp"
+    }
+  ],
+  "octavo-154": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1791,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/20-849.webp"
+    }
+  ],
+  "octavo-44": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        823,
+        3044,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/15-385.webp"
+    }
+  ],
+  "octavo-66": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        1787,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/16-847.webp"
+    }
+  ],
+  "octavo-190": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2460,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/21-1151.webp"
+    }
+  ],
+  "quarto-64": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        2312,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/12-1096.webp"
+    }
+  ],
+  "octavo-anhang-161": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2993,
+        3023,
+        132
+      ],
+      "image": "/assets/img/catalogue/1801/35-1410.webp"
+    }
+  ],
+  "octavo-33-34": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        3145,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/14-1491.webp"
+    }
+  ],
+  "folio-72": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1487,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/6-705.webp"
+    }
+  ],
+  "octavo-anhang-46": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1102,
+        3016,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/33-520.webp"
+    }
+  ],
+  "octavo-anhang-148-153": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2560,
+        3023,
+        91
+      ],
+      "image": "/assets/img/catalogue/1801/35-1206.webp"
+    }
+  ],
+  "octavo-92": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        2702,
+        3057,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/17-1259.webp"
+    }
+  ],
+  "octavo-47": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        1366,
+        3044,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/15-639.webp"
+    }
+  ],
+  "octavo-96": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        3410,
+        3057,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/17-1589.webp"
+    }
+  ],
+  "octavo-72": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2757,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/16-1307.webp"
+    }
+  ],
+  "octavo-220": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2302,
+        3005,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/22-1091.webp"
+    }
+  ],
+  "quarto-60": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1589,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/12-753.webp"
+    }
+  ],
+  "octavo-169": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2939,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/20-1393.webp"
+    }
+  ],
+  "folio-101": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2874,
+        3050,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/7-1342.webp"
+    }
+  ],
+  "quarto-11": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        445,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/10-211.webp"
+    }
+  ],
+  "folio-85": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        3430,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/6-1626.webp"
+    }
+  ],
+  "klein-format-2": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2739,
+        3016,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/23-1293.webp"
+    }
+  ],
+  "klein-format-3": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        2843,
+        3016,
+        100
+      ],
+      "image": "/assets/img/catalogue/1801/23-1342.webp"
+    }
+  ],
+  "octavo-150": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1243,
+        3005,
+        116
+      ],
+      "image": "/assets/img/catalogue/1801/20-589.webp"
+    }
+  ],
+  "folio-132": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        1544,
+        3029,
+        168
+      ],
+      "image": "/assets/img/catalogue/1801/9-726.webp"
+    }
+  ],
+  "octavo-134": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        1879,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/19-879.webp"
+    }
+  ],
+  "klein-format-13": [
+    {
+      "page": 24,
+      "canvas_index": 23,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/25/canvas/",
+      "xywh": [
+        84,
+        728,
+        3005,
+        264
+      ],
+      "image": "/assets/img/catalogue/1801/24-345.webp"
+    }
+  ],
+  "octavo-159-167": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2589,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/20-1227.webp"
+    }
+  ],
+  "folio-20-24": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        894,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/4-424.webp"
+    }
+  ],
+  "octavo-anhang-101": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1884,
+        3005,
+        89
+      ],
+      "image": "/assets/img/catalogue/1801/34-893.webp"
+    }
+  ],
+  "octavo-144": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        3473,
+        3044,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/19-1625.webp"
+    }
+  ],
+  "quarto-58": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1302,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/12-617.webp"
+    }
+  ],
+  "folio-87": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        512,
+        3050,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/7-239.webp"
+    }
+  ],
+  "octavo-anhang-127": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        796,
+        3023,
+        174
+      ],
+      "image": "/assets/img/catalogue/1801/35-375.webp"
+    }
+  ],
+  "quarto-57": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1183,
+        3005,
+        124
+      ],
+      "image": "/assets/img/catalogue/1801/12-561.webp"
+    }
+  ],
+  "quarto-17": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        1555,
+        3005,
+        247
+      ],
+      "image": "/assets/img/catalogue/1801/10-737.webp"
+    }
+  ],
+  "octavo-219": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        2131,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/22-1010.webp"
+    }
+  ],
+  "folio-88": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        685,
+        3050,
+        261
+      ],
+      "image": "/assets/img/catalogue/1801/7-320.webp"
+    }
+  ],
+  "octavo-anhang-47": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        1207,
+        3016,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/33-570.webp"
+    }
+  ],
+  "octavo-79": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        659,
+        3057,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/17-307.webp"
+    }
+  ],
+  "octavo-anhang-157-160": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2910,
+        3023,
+        89
+      ],
+      "image": "/assets/img/catalogue/1801/35-1371.webp"
+    }
+  ],
+  "octavo-anhang-6": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        614,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/32-291.webp"
+    }
+  ],
+  "quarto-72": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        3472,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/12-1646.webp"
+    }
+  ],
+  "klein-format-anhang-28": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2251,
+        3219,
+        90
+      ],
+      "image": "/assets/img/catalogue/1801/36-996.webp"
+    }
+  ],
+  "octavo-31": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2871,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/14-1361.webp"
+    }
+  ],
+  "octavo-anhang-42": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        3451,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/32-1635.webp"
+    }
+  ],
+  "octavo-anhang-136": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1635,
+        3023,
+        85
+      ],
+      "image": "/assets/img/catalogue/1801/35-770.webp"
+    }
+  ],
+  "octavo-30": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        2696,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/14-1278.webp"
+    }
+  ],
+  "octavo-anhang-141": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        2065,
+        3023,
+        170
+      ],
+      "image": "/assets/img/catalogue/1801/35-973.webp"
+    }
+  ],
+  "klein-format-anhang-30": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2423,
+        3219,
+        167
+      ],
+      "image": "/assets/img/catalogue/1801/36-1072.webp"
+    }
+  ],
+  "octavo-anhang-73": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        3544,
+        3016,
+        117
+      ],
+      "image": "/assets/img/catalogue/1801/33-1673.webp"
+    }
+  ],
+  "octavo-151": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1352,
+        3005,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/20-641.webp"
+    }
+  ],
+  "quarto-48": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        3088,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/11-1445.webp"
+    }
+  ],
+  "octavo-156": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        2135,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/20-1012.webp"
+    }
+  ],
+  "octavo-109": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        1787,
+        3005,
+        114
+      ],
+      "image": "/assets/img/catalogue/1801/18-847.webp"
+    }
+  ],
+  "klein-format-anhang-24": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1896,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-839.webp"
+    }
+  ],
+  "quarto-86": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1334,
+        3050,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/13-623.webp"
+    }
+  ],
+  "octavo-anhang-77": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        806,
+        3005,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/34-382.webp"
+    }
+  ],
+  "octavo-185": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1844,
+        3044,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/21-863.webp"
+    }
+  ],
+  "octavo-anhang-111": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2951,
+        3005,
+        169
+      ],
+      "image": "/assets/img/catalogue/1801/34-1399.webp"
+    }
+  ],
+  "quarto-75": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        713,
+        3050,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/13-333.webp"
+    }
+  ],
+  "octavo-42": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        611,
+        3044,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/15-286.webp"
+    }
+  ],
+  "octavo-143c": [
+    {
+      "page": 19,
+      "canvas_index": 18,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/20/canvas/",
+      "xywh": [
+        85,
+        3298,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/19-1543.webp"
+    }
+  ],
+  "octavo-147": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        715,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/20-339.webp"
+    }
+  ],
+  "octavo-205": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        983,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/22-466.webp"
+    }
+  ],
+  "octavo-anhang-63": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        2142,
+        3016,
+        106
+      ],
+      "image": "/assets/img/catalogue/1801/33-1011.webp"
+    }
+  ],
+  "klein-format-anhang-36": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2936,
+        3219,
+        170
+      ],
+      "image": "/assets/img/catalogue/1801/36-1299.webp"
+    }
+  ],
+  "octavo-anhang-70": [
+    {
+      "page": 33,
+      "canvas_index": 32,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/34/canvas/",
+      "xywh": [
+        85,
+        3078,
+        3016,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/33-1453.webp"
+    }
+  ],
+  "folio-130": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        1349,
+        3029,
+        111
+      ],
+      "image": "/assets/img/catalogue/1801/9-634.webp"
+    }
+  ],
+  "octavo-241": [
+    {
+      "page": 23,
+      "canvas_index": 22,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/24/canvas/",
+      "xywh": [
+        85,
+        799,
+        3016,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/23-377.webp"
+    }
+  ],
+  "octavo-5": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        3185,
+        3050,
+        109
+      ],
+      "image": "/assets/img/catalogue/1801/13-1487.webp"
+    }
+  ],
+  "octavo-61": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        996,
+        3005,
+        110
+      ],
+      "image": "/assets/img/catalogue/1801/16-472.webp"
+    }
+  ],
+  "octavo-200": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        3561,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/21-1666.webp"
+    }
+  ],
+  "octavo-anhang-4": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        3540,
+        3009,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/31-1675.webp"
+    }
+  ],
+  "quarto-anhang-12": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        2631,
+        3009,
+        108
+      ],
+      "image": "/assets/img/catalogue/1801/31-1245.webp"
+    }
+  ],
+  "quarto-anhang-7": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        1824,
+        3009,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/31-863.webp"
+    }
+  ],
+  "folio-1-3": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        1270,
+        3077,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/3-588.webp"
+    }
+  ],
+  "folio-118": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        2637,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/8-1250.webp"
+    }
+  ],
+  "folio-124": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        453,
+        3029,
+        257
+      ],
+      "image": "/assets/img/catalogue/1801/9-213.webp"
+    }
+  ],
+  "folio-109": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1156,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/8-548.webp"
+    }
+  ],
+  "octavo-37-40": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        3496,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/14-1657.webp"
+    }
+  ],
+  "quarto-38": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1686,
+        3044,
+        107
+      ],
+      "image": "/assets/img/catalogue/1801/11-789.webp"
+    }
+  ],
+  "octavo-anhang-102-104": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        1966,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/34-932.webp"
+    }
+  ],
+  "klein-format-anhang-20": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1553,
+        3219,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/36-687.webp"
+    }
+  ],
+  "octavo-anhang-109": [
+    {
+      "page": 34,
+      "canvas_index": 33,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/35/canvas/",
+      "xywh": [
+        84,
+        2698,
+        3005,
+        171
+      ],
+      "image": "/assets/img/catalogue/1801/34-1279.webp"
+    }
+  ],
+  "octavo-anhang-17": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2121,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/32-1005.webp"
+    }
+  ],
+  "folio-131": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        1453,
+        3029,
+        98
+      ],
+      "image": "/assets/img/catalogue/1801/9-683.webp"
+    }
+  ],
+  "octavo-anhang-130": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1208,
+        3023,
+        168
+      ],
+      "image": "/assets/img/catalogue/1801/35-569.webp"
+    }
+  ],
+  "octavo-anhang-131": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1369,
+        3023,
+        96
+      ],
+      "image": "/assets/img/catalogue/1801/35-645.webp"
+    }
+  ],
+  "quarto-87": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        1433,
+        3050,
+        114
+      ],
+      "image": "/assets/img/catalogue/1801/13-669.webp"
+    }
+  ],
+  "klein-format-anhang-33": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        2672,
+        3219,
+        97
+      ],
+      "image": "/assets/img/catalogue/1801/36-1182.webp"
+    }
+  ],
+  "octavo-182-183": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        1567,
+        3044,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/21-733.webp"
+    }
+  ],
+  "octavo-152": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1443,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/20-684.webp"
+    }
+  ],
+  "octavo-anhang-2": [
+    {
+      "page": 31,
+      "canvas_index": 30,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/32/canvas/",
+      "xywh": [
+        85,
+        3252,
+        3009,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/31-1539.webp"
+    }
+  ],
+  "quarto-70": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        3036,
+        3005,
+        262
+      ],
+      "image": "/assets/img/catalogue/1801/12-1439.webp"
+    }
+  ],
+  "octavo-68": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2139,
+        3005,
+        101
+      ],
+      "image": "/assets/img/catalogue/1801/16-1014.webp"
+    }
+  ],
+  "quarto-62": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        1947,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/12-923.webp"
+    }
+  ],
+  "octavo-85a": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        1640,
+        3057,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/17-764.webp"
+    }
+  ],
+  "octavo-anhang-9": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        1007,
+        3005,
+        103
+      ],
+      "image": "/assets/img/catalogue/1801/32-477.webp"
+    }
+  ],
+  "octavo-153": [
+    {
+      "page": 20,
+      "canvas_index": 19,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/21/canvas/",
+      "xywh": [
+        84,
+        1614,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/20-765.webp"
+    }
+  ],
+  "klein-format-anhang-22": [
+    {
+      "page": 36,
+      "canvas_index": 35,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/37/canvas/",
+      "xywh": [
+        90,
+        1729,
+        3219,
+        88
+      ],
+      "image": "/assets/img/catalogue/1801/36-765.webp"
+    }
+  ],
+  "quarto-9": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        3138,
+        3029,
+        257
+      ],
+      "image": "/assets/img/catalogue/1801/9-1475.webp"
+    }
+  ],
+  "quarto-73": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        430,
+        3050,
+        195
+      ],
+      "image": "/assets/img/catalogue/1801/13-201.webp"
+    }
+  ],
+  "quarto-18": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        1795,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/10-851.webp"
+    }
+  ],
+  "octavo-anhang-138": [
+    {
+      "page": 35,
+      "canvas_index": 34,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/36/canvas/",
+      "xywh": [
+        85,
+        1800,
+        3023,
+        93
+      ],
+      "image": "/assets/img/catalogue/1801/35-848.webp"
+    }
+  ],
+  "folio-36": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2597,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/4-1231.webp"
+    }
+  ],
+  "octavo-7": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        3455,
+        3050,
+        201
+      ],
+      "image": "/assets/img/catalogue/1801/13-1613.webp"
+    }
+  ],
+  "quarto-7": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2787,
+        3029,
+        185
+      ],
+      "image": "/assets/img/catalogue/1801/9-1310.webp"
+    }
+  ],
+  "folio-37": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2770,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/4-1313.webp"
+    }
+  ],
+  "folio-38": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        2947,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/4-1397.webp"
+    }
+  ],
+  "octavo-8": [
+    {
+      "page": 14,
+      "canvas_index": 13,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/15/canvas/",
+      "xywh": [
+        84,
+        479,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/14-227.webp"
+    }
+  ],
+  "folio-39": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        3120,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/4-1479.webp"
+    }
+  ],
+  "octavo-6": [
+    {
+      "page": 13,
+      "canvas_index": 12,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/14/canvas/",
+      "xywh": [
+        86,
+        3288,
+        3050,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/13-1535.webp"
+    }
+  ],
+  "folio-40": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        3295,
+        3005,
+        262
+      ],
+      "image": "/assets/img/catalogue/1801/4-1562.webp"
+    }
+  ],
+  "folio-41": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        3550,
+        3005,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/4-1683.webp"
+    }
+  ],
+  "quarto-4-5": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        2444,
+        3029,
+        174
+      ],
+      "image": "/assets/img/catalogue/1801/9-1149.webp"
+    }
+  ],
+  "octavo-117": [
+    {
+      "page": 18,
+      "canvas_index": 17,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/19/canvas/",
+      "xywh": [
+        84,
+        3196,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/18-1515.webp"
+    }
+  ],
+  "octavo-73": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        2930,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/16-1389.webp"
+    }
+  ],
+  "octavo-213-215": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1681,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/22-797.webp"
+    }
+  ],
+  "octavo-206-209": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1162,
+        3005,
+        179
+      ],
+      "image": "/assets/img/catalogue/1801/22-551.webp"
+    }
+  ],
+  "octavo-210": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1335,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/22-633.webp"
+    }
+  ],
+  "octavo-217-218": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1954,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-926.webp"
+    }
+  ],
+  "folio-15-16": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        3502,
+        3077,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/3-1621.webp"
+    }
+  ],
+  "octavo-75": [
+    {
+      "page": 16,
+      "canvas_index": 15,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/17/canvas/",
+      "xywh": [
+        84,
+        3280,
+        3005,
+        99
+      ],
+      "image": "/assets/img/catalogue/1801/16-1555.webp"
+    }
+  ],
+  "octavo-43": [
+    {
+      "page": 15,
+      "canvas_index": 14,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/16/canvas/",
+      "xywh": [
+        85,
+        714,
+        3044,
+        115
+      ],
+      "image": "/assets/img/catalogue/1801/15-334.webp"
+    }
+  ],
+  "quarto-24": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        2743,
+        3005,
+        190
+      ],
+      "image": "/assets/img/catalogue/1801/10-1300.webp"
+    }
+  ],
+  "quarto-33-35": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1246,
+        3044,
+        180
+      ],
+      "image": "/assets/img/catalogue/1801/11-583.webp"
+    }
+  ],
+  "octavo-anhang-26-29": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2801,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/32-1327.webp"
+    }
+  ],
+  "octavo-anhang-24-25": [
+    {
+      "page": 32,
+      "canvas_index": 31,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/33/canvas/",
+      "xywh": [
+        84,
+        2619,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/32-1241.webp"
+    }
+  ],
+  "octavo-211-212": [
+    {
+      "page": 22,
+      "canvas_index": 21,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/23/canvas/",
+      "xywh": [
+        84,
+        1504,
+        3005,
+        184
+      ],
+      "image": "/assets/img/catalogue/1801/22-713.webp"
+    }
+  ],
+  "octavo-197-198": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        3362,
+        3044,
+        105
+      ],
+      "image": "/assets/img/catalogue/1801/21-1573.webp"
+    }
+  ],
+  "folio-13": [
+    {
+      "page": 3,
+      "canvas_index": 2,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/4/canvas/",
+      "xywh": [
+        86,
+        2755,
+        3077,
+        333
+      ],
+      "image": "/assets/img/catalogue/1801/3-1275.webp"
+    }
+  ],
+  "quarto-23": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        2563,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/10-1215.webp"
+    }
+  ],
+  "quarto-22": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        2388,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/10-1132.webp"
+    }
+  ],
+  "quarto-31": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        896,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/11-419.webp"
+    }
+  ],
+  "quarto-66-68": [
+    {
+      "page": 12,
+      "canvas_index": 11,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/13/canvas/",
+      "xywh": [
+        84,
+        2669,
+        3005,
+        192
+      ],
+      "image": "/assets/img/catalogue/1801/12-1265.webp"
+    }
+  ],
+  "octavo-193-194": [
+    {
+      "page": 21,
+      "canvas_index": 20,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/22/canvas/",
+      "xywh": [
+        85,
+        2984,
+        3044,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/21-1396.webp"
+    }
+  ],
+  "quarto-21": [
+    {
+      "page": 10,
+      "canvas_index": 9,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/11/canvas/",
+      "xywh": [
+        84,
+        2217,
+        3005,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/10-1051.webp"
+    }
+  ],
+  "folio-64-65": [
+    {
+      "page": 5,
+      "canvas_index": 4,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/6/canvas/",
+      "xywh": [
+        86,
+        3508,
+        3077,
+        177
+      ],
+      "image": "/assets/img/catalogue/1801/5-1624.webp"
+    }
+  ],
+  "octavo-81": [
+    {
+      "page": 17,
+      "canvas_index": 16,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/18/canvas/",
+      "xywh": [
+        86,
+        942,
+        3057,
+        178
+      ],
+      "image": "/assets/img/catalogue/1801/17-439.webp"
+    }
+  ],
+  "folio-98": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        2345,
+        3050,
+        173
+      ],
+      "image": "/assets/img/catalogue/1801/7-1095.webp"
+    }
+  ],
+  "quarto-32": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        1071,
+        3044,
+        182
+      ],
+      "image": "/assets/img/catalogue/1801/11-501.webp"
+    }
+  ],
+  "folio-90": [
+    {
+      "page": 7,
+      "canvas_index": 6,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/8/canvas/",
+      "xywh": [
+        86,
+        1124,
+        3050,
+        191
+      ],
+      "image": "/assets/img/catalogue/1801/7-525.webp"
+    }
+  ],
+  "folio-19": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        715,
+        3005,
+        186
+      ],
+      "image": "/assets/img/catalogue/1801/4-339.webp"
+    }
+  ],
+  "folio-18": [
+    {
+      "page": 4,
+      "canvas_index": 3,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/5/canvas/",
+      "xywh": [
+        84,
+        546,
+        3005,
+        175
+      ],
+      "image": "/assets/img/catalogue/1801/4-259.webp"
+    }
+  ],
+  "quarto-42": [
+    {
+      "page": 11,
+      "canvas_index": 10,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/12/canvas/",
+      "xywh": [
+        85,
+        2233,
+        3044,
+        254
+      ],
+      "image": "/assets/img/catalogue/1801/11-1045.webp"
+    }
+  ],
+  "folio-121": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        3188,
+        3005,
+        181
+      ],
+      "image": "/assets/img/catalogue/1801/8-1511.webp"
+    }
+  ],
+  "folio-71": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        1306,
+        3005,
+        188
+      ],
+      "image": "/assets/img/catalogue/1801/6-619.webp"
+    }
+  ],
+  "folio-82": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        3103,
+        3005,
+        118
+      ],
+      "image": "/assets/img/catalogue/1801/6-1471.webp"
+    }
+  ],
+  "folio-83": [
+    {
+      "page": 6,
+      "canvas_index": 5,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/7/canvas/",
+      "xywh": [
+        84,
+        3215,
+        3005,
+        112
+      ],
+      "image": "/assets/img/catalogue/1801/6-1524.webp"
+    }
+  ],
+  "folio-112": [
+    {
+      "page": 8,
+      "canvas_index": 7,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/9/canvas/",
+      "xywh": [
+        84,
+        1624,
+        3005,
+        118
+      ],
+      "image": "/assets/img/catalogue/1801/8-770.webp"
+    }
+  ],
+  "folio-126": [
+    {
+      "page": 9,
+      "canvas_index": 8,
+      "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/3519073331/pages/10/canvas/",
+      "xywh": [
+        85,
+        800,
+        3029,
+        102
+      ],
+      "image": "/assets/img/catalogue/1801/9-376.webp"
+    }
+  ]
+}
