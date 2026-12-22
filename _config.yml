@@ -20,6 +20,7 @@ iiif_summary: >-
   Digitized books and related editions linked to Friedrich Gilly’s library, in bibliography order.
 
 exclude:
+  - README.md
   - scripts
   - source_data
   - Gemfile
