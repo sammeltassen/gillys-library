@@ -1,0 +1,5 @@
+---
+layout: null
+catalogue: akademie_1893
+---
+{% include annotation-page.json %}

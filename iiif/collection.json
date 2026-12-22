@@ -1,0 +1,37 @@
+---
+layout: null
+---
+{% assign manifests = site.data.iiif_manifests -%}
+{% assign cover = manifests | where_exp: "entry", "entry.thumbnail" | first -%}
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": {{ page.url | absolute_url | jsonify }},
+  "type": "Collection",
+  "label": { "en": [{{ site.title | append: " · Digital editions" | jsonify }}] },
+  "summary": { "en": [{{ site.iiif_summary | jsonify }}] },
+  "metadata": [
+    { "label": { "en": ["Manifests"] }, "value": { "none": ["{{ manifests.size }}"] } }
+  ],
+  "homepage": [
+    { "id": {{ '/' | absolute_url | jsonify }}, "type": "Text", "label": { "en": ["Catalogue"] }, "format": "text/html" }
+  ],
+  "provider": [
+    { "id": {{ '/about/' | absolute_url | jsonify }}, "type": "Agent", "label": { "en": [{{ site.title | jsonify }}] } }
+  ],
+  {% if cover %}"thumbnail": [{ "id": {{ cover.thumbnail | absolute_url | jsonify }}, "type": "Image", "format": "image/webp" }],{% endif %}
+  "items": [
+    {% for entry in manifests -%}
+    {
+      "id": {{ entry.url | jsonify }},
+      "type": "Manifest",
+      "label": { "none": [{{ entry.label | jsonify }}] },
+      {% if entry.thumbnail %}"thumbnail": [{ "id": {{ entry.thumbnail | absolute_url | jsonify }}, "type": "Image", "format": "image/webp" }],{% endif %}
+      "homepage": [
+        {% for record in entry.records -%}
+        { "id": {{ '/items/' | append: record[0] | append: '/' | absolute_url | jsonify }}, "type": "Text", "label": { "en": [{{ record[1] | prepend: 'Catalogue entry · ' | jsonify }}] }, "format": "text/html" }{% unless forloop.last %},{% endunless %}
+        {% endfor -%}
+      ]
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor -%}
+  ]
+}

@@ -1,0 +1,38 @@
+{%- comment -%}Prefer the title or opening page across all editions. Use a plate only if no opening preview exists.{%- endcomment -%}
+{%- assign preview_page = nil -%}
+{%- assign preview_manifest = nil -%}
+{%- assign preview_credit = nil -%}
+{%- assign cover_choices = 'start_page,plate' | split: ',' -%}
+{%- for choice in cover_choices -%}
+  {%- for edition in include.editions -%}
+    {%- for link in edition.links -%}
+      {%- if link.type == 'iiif' and link.status != 'unconfirmed' -%}
+        {%- assign candidate = site.data.edition_pages[link.url][choice] -%}
+        {%- if candidate.thumbnail -%}
+          {%- assign preview_page = candidate -%}
+          {%- assign preview_manifest = link.url -%}
+          {%- assign preview_credit = site.data.content_providers[edition.provider].name -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if preview_page -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if preview_page -%}{%- break -%}{%- endif -%}
+
+  {%- for edition in include.editions -%}
+    {%- assign candidate = site.data.edition_pages[edition.url][choice] -%}
+    {%- for link in edition.links -%}
+      {%- if link.type == 'digitized_volume' and site.data.edition_pages[link.url][choice].thumbnail -%}
+        {%- assign candidate = site.data.edition_pages[link.url][choice] -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if candidate.thumbnail -%}
+      {%- assign preview_page = candidate -%}
+      {%- assign preview_credit = site.data.content_providers[edition.provider].name -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if preview_page -%}{%- break -%}{%- endif -%}
+{%- endfor -%}

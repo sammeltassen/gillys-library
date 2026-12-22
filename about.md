@@ -1,0 +1,227 @@
+---
+layout: article
+title: About the catalogue
+permalink: /about/
+---
+<nav class="reading-sidebar" aria-labelledby="contents" markdown="1">
+<h2 id="contents">Contents</h2>
+
+* Table of contents
+{:toc}
+
+</nav>
+
+<article class="reading-text" markdown="1">
+<figure class="portrait">
+  <img src="{{ site.portrait | relative_url | escape }}" alt="Portrait of Friedrich Gilly">
+  <figcaption><em>Portrait of Friedrich Gilly</em> by Friedrich Georg Weitsch (1758–1828). <a href="https://smb.museum-digital.de/index.php?t=objekt&amp;oges=143969">Alte Nationalgalerie, Berlin</a>.</figcaption>
+</figure>
+
+This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world.
+
+Michael Bollé and María Ocón Fernández generously shared the research behind their [2019 bibliography](#secondary-literature). Their work supplies the bibliographic details and descriptions in this catalogue. If a title is missing, incomplete or incorrect in the 1801 sale catalogue, the title from the bibliography appears in square brackets.
+
+## Introduction
+
+By Barry Bergdoll
+
+*Originally published in: The Burlington Magazine 162, December 2020 as a review of Die Büchersammlung Friedrich Gillys. Republished here with the author's permission.*
+
+Just three years after the Prussian king Friedrich William III signed a decree in March 1799 organising the Berlin Bauakademie, the earliest state-sponsored school of architecture in the German-speaking lands, the new school’s teaching collections grew exponentially with the purchase of the architectural library assembled by a recently deceased young faculty member, Friedrich Gilly (1772–1800). As he came of age in the 1790s, Gilly had been hailed as a precocious genius both by architects and by the Romantic poets he frequented, notably Wilhelm Heinrich Wackenroder and Ludwig Tieck. His stirring architectural designs, most of which remained on paper, attracted more attention than his handful of largely private commissions in the countryside. His unbuilt proposal for a pure Grecian Doric temple in memory of Frederick the Great, raised on a stepped platform in the centre of Leipziger Platz, Berlin, included a newly redesigned city gate in the form of a radically abstracted propylaeum that stole the show at the 1796 Academy exhibition.
+
+<figure>
+  <img src="{{ '/assets/img/gilly-denkmal.jpg' | relative_url }}" alt="Entwurf zu einem Denkmal für Friedrich den Großen auf dem Leipziger Platz in Berlin" width="800" height="391">
+  <figcaption><em>Entwurf zu einem Denkmal für Friedrich den Großen auf dem Leipziger Platz in Berlin by Friedrich Gilly (1796)</em>. <a href="https://smb.museum-digital.de/index.php?t=objekt&amp;oges=96886">Kupferstichkabinett, Staatliche Museen zu Berlin</a>.</figcaption>
+</figure>
+
+It was taken as gospel throughout the nineteenth century that this image alone inspired the teenage Karl Friedrich Schinkel to drop his plans to study music and to enroll in the private architectural school organised by Gilly’s father, David, the forerunner of the Bauakademie.
+
+With Friedrich Gilly’s death from consumption aged only twenty-eight, his memory was to become an almost legendary part of the growing ethos that Berlin hosted a school not only as a pedagogical undertaking but a ‘Berlin School’ of brilliant designers, dedicated to a uniﬁed reinvigoration of classical culture to meet both the practical and representational demands of Prussia. The young architect’s library of several hundred volumes was catalogued for sale in 1801 and acquired in toto in 1802 by the Bauakademie, now housed in the upper ﬂoor of the newly completed Royal Mint designed by Gilly’s brother-in-law Heinrich Gentz, a building whose distinctive formal expression was to occasion lively debates over the question of style in public buildings. The Bauakademie took over from the Academy of Arts the role as the locus of the project to create a uniﬁed Prussian architecture, its curriculum reinforced by a rapidly amassed collection of architectural models, engravings and, most importantly, books.
+
+<figure>
+  <img src="{{ '/assets/img/gilly-fries.jpg' | relative_url }}" alt="Relieffries an der Alten Münze zu Berlin" width="800" height="107" loading="lazy">
+  <figcaption><em>Relieffries an der Alten Münze zu Berlin by Friedrich Gilly (before 1800)</em>. <a href="https://smb.museum-digital.de/index.php?t=objekt&amp;oges=95266">Kupferstichkabinett, Staatliche Museen zu Berlin</a>.</figcaption>
+</figure>
+
+Although Gilly’s erudition was referred to by his ﬁrst biographers, the precise contents of his library remained unknown until some twenty-ﬁve years ago. The discovery in the Prussian State archives of the apparently sole surviving copy of a printed inventory of 1801, thought to have been drawn up by David Gilly, opened up new possibilities for understanding the sources of Berlin *Klassizimus* in what has long been seen as one of its most inventive moments. A facsimile was published in 1994 as an appendix to Fritz Neumeyer’s anthology of the small corpus of Gilly’s writings as evidence of his deep knowledge of classics, antiquities and modern architectural theory.[^1] Gilly’s actual books were thought to have been lost in bombings in the Second World War, which destroyed the library of the Technische Hochschule, a successor institution to the Bauakademie. The volume under review is born of the discovery just a few years ago that a signiﬁcant number of his books survive in the collection of what is today the Universität der Künste Berlin, the descendant of the eighteenth-century Prussian art academy.
+
+<figure class="catalogue-title-page">
+  <img src="{{ '/assets/img/verzeichniss.jpg' | relative_url }}" alt="Verzeichniß der von dem verstorbenen Professor und Hof-Bau-Inspektor Gilly hinterlassenen auserlesenen Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen und artistischen Inhaltes" width="800" height="954" loading="lazy">
+  <figcaption><em>Verzeichniß der von dem verstorbenen Professor und Hof-Bau-Inspektor Gilly hinterlassenen auserlesenen Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen und artistischen Inhaltes (Berlin, 1801)</em>. <a href="https://haab-digital.klassik-stiftung.de/viewer/resolver?urn=urn:nbn:de:gbv:32-1-10030771341">Goethes Privatbibliothek in der Klassik Stiftung Weimar</a>.</figcaption>
+</figure>
+
+A valuable essay on the complex institutional landscape of art and architecture education in late eighteenthcentury Berlin, as well as of the bibliographic vicissitudes of Berlin art and architecture libraries, opens this impeccable scholarly tool, which has been edited by two of Berlin’s leading scholars of modern architectural institutions. Concise and informative entries on each of the books, as well as an easy-to-use graphic coding highlighting the entries that correspond to the surviving copies from Gilly’s collection, make this book as valuable for historians of architectural literature in general as it is for further study of the interdisciplinary matrix that nourished the select private society of young architects that Gilly gathered around him in a club based on a romantic notion of Plato’s academy.[^2] This ‘private society’ included not only Schinkel, who would shape royal Berlin after the Napoleonic Wars, but also his counterpart in Ludwig I’s Munich, Leo von Klenze.
+
+Michael Bollé, who has almost singlehandedly deepened understanding of Berlin’s vibrant architectural culture in the ﬁnal years of the eighteenth century, contributes an essay at the end of the volume that provides an overview of Gilly’s library, pointing out not only its great strengths in travel literature, Classical history and inclusion of most of the important architectural and aesthetic treatises of the eighteenth century, but also some very surprising gaps, most notably some of the most inﬂuential texts of the mid-eighteenth century, such as the Abbé Laugier’s controversial *Essai sur l’architecture* (1753). But, as Bollé is quick to point out, conclusions drawn from the inventory need to be qualiﬁed by noting the limitations in our knowledge of the books in Berlin’s private and state collections at the time, including the large libraries of David Gilly and of Heinrich Gentz, whose importance in Berlin architectural culture continues unjustly in the shadow of the romanticised reputation of the younger Gilly. Further complicating matters is evidence that the Gillys, father and son, acquired books in Paris, for instance, not only for themselves but for the library of the Bauakademie, emphasising how entwined this family of architects was with the institutions that they helped craft. Largely a work of bibliographical research, this beautifully produced volume reveals in the end more about the institutional frame of Berlin’s ﬁrst internationally admired period in architecture than about the designs that were produced then, leaving the impact of Gilly the bibliophile on Gilly the designer of buildings, furniture and city plans for further scholarly interpretation.
+
+[^1]: F. Neumeyer, ed.: *Friedrich Gilly: Essays on Architecture, 1796–1799*, transl. David Britt, Los Angeles 1994, pp.183–218.
+
+[^2]: On this subject, see R. Bothe, ed.: exh. cat. *Friedrich Gilly, 1772–1800, und die Privatgesellschaft junger Architekten*, Berlin (Staatliche Museen) 1984.
+
+* Notes
+{:footnotes}
+
+## Catalogues and holdings
+{: #library-catalogues}
+
+- <a class="manifest" href="https://haab-digital.klassik-stiftung.de/viewer/image/3519073331/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.gilly_1801.manifest }}"><em>Verzeichnis der von dem verstorbenen Professor und Hof-Bau-Inspektor Gilly hinterlassenen auserlesenen
+Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen und artistischen Inhaltes.</em> Berlin 1801.</a> From Goethes Privatbibliothek in der Klassik Stiftung Weimar.
+- <a class="manifest" href="https://www.e-rara.ch/content/titleinfo/22802993" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.obd_1848.manifest }}"><em>Verzeichniss der in der Bibliothek der königl. Ober-Baudeputation vorhandenen Werke</em> (1848)</a>
+- <a class="manifest" href="https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1854.manifest }}"><em>Verzeichniss der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin</em> (1854)</a>
+- <a class="manifest" href="https://digital.zlb.de/viewer/image/34431674/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1893.manifest }}"><em>Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin</em> (1893)</a>
+- [View the *Sammlung Friedrich Gilly* of the Berlin University of the Arts in which 180 original works have survived.](https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=lsr32%2Cexact%2CSammlung%20Friedrich%20Gilly%2CAND&search_scope=default_scope&vid=UDK&mode=advanced)
+
+## Secondary literature
+- {% include gilly-bibliography-source.html %}
+- [Friedrich Gilly (1994) *Essays on Architecture, 1796-1799,* Santa Monica, CA: Getty Center for the History of Art and the Humanities.](http://www.getty.edu/publications/virtuallibrary/0892362812.html) With an introduction by Fritz Neumeyer and a facsimile of the 1801 sale catalogue.
+
+## Credits
+
+<dl>
+  <dt>Research by</dt>
+  <dd><a href="https://www.udk-berlin.de/studium/architektur/fachgebiete/architekturgeschichte-und-architekturtheorie/team/publikationen-prof-dr-michael-bolle/">Michael Bollé</a><br>
+    <a href="https://uni-heidelberg.academia.edu/Mar%C3%ADaOcónFernández">María Ocón Fernández</a></dd>
+  <dt>Website by</dt>
+  <dd><a href="{{ site.author.url | escape }}">{{ site.author.name | escape }}</a></dd>
+  <dt>Source code</dt>
+  <dd><a href="{{ site.repository_url | escape }}">GitHub</a></dd>
+  <dt>Web technologies</dt>
+  <dd><a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://shopify.github.io/liquid/">Liquid</a> for generating the site<br>
+    <a href="https://watercss.kognise.dev/">Water.css</a> for styling and <a href="https://fonts.google.com/specimen/Bodoni+Moda">Bodoni Moda</a> for typography<br>
+    <a href="https://lucaong.github.io/minisearch/">MiniSearch</a> for full-text search in the browser<br>
+    <a href="https://universalviewer.io/">Universal Viewer</a> for viewing digitized books via <a href="https://iiif.io/">IIIF</a><br>
+    <a href="https://schema.org/">Schema.org</a> and <a href="https://json-ld.org/">JSON-LD</a> for structured data<br>
+    <a href="https://github.com/features/actions">GitHub Actions</a> and <a href="https://pages.github.com/">GitHub Pages</a> for publishing</dd>
+</dl>
+
+<section id="exports" markdown="1">
+## Open data
+
+- **Catalogue** ({{ site.data.index.size }}) · <a href="{{ '/data/catalogue.json' | relative_url }}" download aria-label="Download the catalogue as JSON">JSON</a>&nbsp;·&nbsp;<a href="{{ '/data/catalogue.csv' | relative_url }}" download aria-label="Download the catalogue as CSV">CSV</a>
+- **Digital editions** ({{ site.data.digital.size }}) · <a href="{{ '/data/digital-editions.json' | relative_url }}" download aria-label="Download digital editions as JSON">JSON</a>&nbsp;·&nbsp;<a href="{{ '/data/digital-editions.csv' | relative_url }}" download aria-label="Download digital editions as CSV">CSV</a>
+
+Use the [persistent identifier (`pid`)](#record-identifiers) to match digital editions to catalogue records. Each catalogue record has a unique `pid`. Several digital editions can share it. The CSV files contain one row per entry, with nested fields such as catalogue references and lists of links encoded as JSON.
+
+Browse the [source data on GitHub]({{ site.repository_url }}/tree/master/_data), including the YAML files for [catalogue records]({{ site.repository_url }}/blob/master/_data/index.yaml) and [digital editions]({{ site.repository_url }}/blob/master/_data/digital.yaml).
+
+The [International Image Interoperability Framework (IIIF)](https://iiif.io/) is a set of open standards that let you view and compare digitized books from different libraries in a single viewer.
+
+{% assign collection_path = '/iiif/collection.json' | relative_url -%}
+{% assign collection_url = collection_path | prepend: site.public_url -%}
+The [IIIF collection of digital editions]({{ collection_path }}) contains {{ site.data.iiif_manifests.size }} manifests in bibliography order.<br>
+Open in {% include external-viewers.html resource=collection_url label="the digital editions collection" %}
+
+Every item page links to a Schema.org JSON-LD record under **Share this record**. For example, [Folio 43]({{ '/items/folio-43/record.json' | relative_url }}) includes the two digitized volumes and their IIIF manifests.
+
+<details markdown="1">
+<summary>How catalogue identifiers work</summary>
+
+The `pid` in each item’s URL usually combines the book format (`folio`, `quarto`, `octavo` or `klein-format`) with the lot number or range in the 1801 sale catalogue. For example, [`octavo-104-105`]({{ '/items/octavo-104-105/' | relative_url }}) covers lots 104 and 105. The appendix (*Anhang*) has its own numbering, so its identifiers include `anhang`, as in [`octavo-anhang-85`]({{ '/items/octavo-anhang-85/' | relative_url }}).
+{: #record-identifiers}
+
+**Repeated or shared numbers.** The 1801 catalogue prints Octavo 143 three times. In printed order, the records are [`octavo-143a`]({{ '/items/octavo-143a/' | relative_url }}), [`octavo-143b`]({{ '/items/octavo-143b/' | relative_url }}) and [`octavo-143c`]({{ '/items/octavo-143c/' | relative_url }}). The same lettering distinguishes two works listed together under Octavo 53 (`octavo-53a` and `octavo-53b`). Where the range already distinguishes the entries, as with `folio-15` and `folio-15-16`, no letters are needed.
+
+**Works without a separate 1801 lot.** The catalogue includes 15 such works. The `catalogue_basis` field records how each is documented.
+
+- **Handover record (*Übergabeprotokoll*).** Eleven works received numbers in bibliography order, continuing after the last printed lot in each format. The site assigns `quarto-96` through `quarto-99` and `octavo-252` through `octavo-258`.
+- **Works bound with another book (*Beiband*).** Four works use the host volume’s number with a letter suffix. For example, [`octavo-91a`]({{ '/items/octavo-91a/' | relative_url }}) is the host for `octavo-91b`, `octavo-91c` and `octavo-91d`. Each of these records points back to the host in `bound_with_pid`.
+
+For the printed lot numbers, use the `lots` list in `catalogue_location`. It expands abbreviated ranges such as [`octavo-anhang-133-35`]({{ '/items/octavo-anhang-133-35/' | relative_url }}) to 133, 134 and 135. Records without a separate lot omit `lots`.
+</details>
+
+<details markdown="1">
+<summary>Catalogue fields</summary>
+
+`pid` · `index`
+:   The record’s persistent identifier and its position in bibliography order.
+
+`author` · `title` · `publisher`
+:   The author and title identified by the researchers. The imprint in `publisher` can include the edition, number of volumes, place, publisher and date.
+
+`original_title` · `catalogue_as_transcribed`
+:   The wording of the 1801 entry and, where it differs, the researchers’ transcription.
+
+`format` · `catalogue_location`
+:   The catalogue reference as written and its structured form, with book format, section (`main` or `appendix`) and lot numbers (`lots`) where available.
+
+`catalogue_basis` · `handover_title` · `bound_with_pid`
+:   The evidence for a work without its own lot, any title quoted at handover and the identifier of the host volume for works bound together.
+
+`inventory_title_missing` · `inventory_title_partial` · `inventory_title_incorrect`
+:   A value of `true` marks a missing, incomplete or incorrect 1801 title. The listing supplies a title in square brackets.
+
+`inventory_description_errors` · `inventory_description_doubts`
+:   Details in the 1801 entry that researchers identified as wrong or questioned, such as the date or attribution.
+
+`identification_status` · `title_source` · `identification_note`
+:   These mark unverified works, name the source of the title and give the researchers’ tentative identification.
+
+`description` · `index_cross_reference` · `source_emphasis`
+:   Research commentary with Markdown footnotes, cross-references from the alphabetical bibliography and passages marked in italics or underlined in the source.
+
+`highlight` · `replacement_or_other_collection`
+:   Black headings in the research manuscript (`true`) indicate surviving copies and grey headings (`false`) indicate displaced or missing copies. The second flag marks a replacement acquired after 1802 or a copy from another collection.
+
+`udk` · `udk_as_written`
+:   The shelfmark at the Universität der Künste Berlin and any variant form in the manuscript.
+
+`extent` · `illustrations` · `binding` · `orientation` · `orientation_qualifier`
+:   Pagination or collation, illustrations and binding. A landscape format can be qualified as `possible`.
+
+`ownership` · `annotations` · `remarks` · `other_details`
+:   Ownership marks and earlier shelfmarks, inscriptions, the researchers’ remarks and other details of the copy.
+
+`catalogue_references`
+:   Citations grouped by library catalogue and year. Each citation can include page numbers (`pages`), the original wording (`text`) and cross-references.
+
+`price_references`
+:   Historical prices grouped by source. Each entry preserves the wording (`text`) and gives individual `quotes` as an `amount` or range (`minimum`, `maximum`) in the original currencies. A `qualifier` can specify the edition or unit of sale.
+
+In both reference fields, `null` represents an explicit dash in the manuscript. An absent key means the manuscript gives no information for that source.
+</details>
+
+<details markdown="1">
+<summary>Catalogue annotations</summary>
+
+Download the annotations as IIIF JSON or open the scanned catalogues in a viewer.
+
+<ul>
+  {% for source in site.data.catalogues %}
+    {% assign catalogue = source[1] %}
+    {% if catalogue.manifest %}
+      <li>
+        <strong>{{ catalogue.label | escape }}</strong> ·
+        <a href="{{ '/annotations/' | append: source[0] | append: '.json' | relative_url }}" aria-label="Annotations for {{ catalogue.label | escape }}">Annotations</a> ·
+        {% include external-viewers.html resource=catalogue.manifest label=catalogue.label %}
+      </li>
+    {% endif %}
+  {% endfor %}
+</ul>
+</details>
+
+<details markdown="1">
+<summary>Digital edition fields</summary>
+
+`pid`
+:   Links a digital edition to its catalogue record. One entry can cover a single volume or a set.
+
+`provider` · `contributor`
+:   The institution hosting the digital edition and, where credited, the institution supplying it. Both use keys from the [content provider table]({{ site.repository_url }}/blob/master/_data/content_providers.yaml).
+
+`title` · `date` · `imprint` · `volume`
+:   Title, publication date and imprint of the digitized edition. The repository’s `volume` label can identify a volume, part or copy.
+
+`match` · `note`
+:   The value `related_edition` flags a known difference from the catalogued edition. Notes explain differences, translations or incomplete coverage.
+
+`status`
+:   `verified` means access was confirmed at the time of review. `catalogue_attested` means a library catalogue documents the digitization but access to the reader remains unconfirmed.
+
+`url` · `also_at` · `thumb`
+:   The edition’s homepage or reader, a corresponding scan at another site and a thumbnail URL, where available.
+
+`links`
+:   Additional resources, each with a `type`, `title` and `url`. For example, `iiif` identifies a Presentation manifest and `iiif_image` an image service. A link can have its own `status` or a `role` of `alternate`.
+</details>
+</section>
+</article>

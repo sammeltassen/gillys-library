@@ -1,0 +1,12 @@
+{%- comment -%}Shared by the HTML head and the standalone record.json.{%- endcomment -%}
+{%- assign record_url = page.record_path | absolute_url -%}
+{%- capture heading -%}{% include item-title.html item=page.item %}{%- endcapture -%}
+{%- assign heading = heading | normalize_whitespace -%}
+{%- capture source -%}{% include gilly-bibliography-source.html %}{%- endcapture -%}
+{%- assign source = source | strip_html | normalize_whitespace -%}
+{%- include select-item-cover.html editions=page.editions -%}
+{%- assign thumbnail = nil -%}
+{%- if preview_page.thumbnail -%}
+  {%- assign thumbnail = preview_page.thumbnail | absolute_url -%}
+{%- endif -%}
+{%- assign json_ld = page | item_json_ld: record_url, heading, source, thumbnail -%}

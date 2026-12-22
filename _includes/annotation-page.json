@@ -1,0 +1,25 @@
+{% assign collection = site.data.catalogues[page.catalogue] -%}
+{% assign entries = site.data.catalogue_targets[page.catalogue] -%}
+{% assign first_annotation = true -%}
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": {{ page.url | absolute_url | jsonify }},
+  "type": "AnnotationPage",
+  "items": [
+    {% for entry in entries %}{% for passage in entry[1] %}
+      {% unless first_annotation %},{% endunless %}{% assign first_annotation = false %}
+      {
+        "id": {{ page.url | absolute_url | append: '#' | append: entry[0] | append: '-' | append: forloop.index | jsonify }},
+        "type": "Annotation",
+        "motivation": "linking",
+        {% if passage.role %}"label": { "en": [ {% case passage.role %}{% when 'disputed' %}"Reported page, work absent"{% when 'shared_reference' %}"Shared catalogue reference"{% when 'located_elsewhere' %}"Entry on page {{ passage.page }}, cited as {{ passage.cited_page }}"{% else %}"Catalogue cross-reference"{% endcase %} ] },{% endif %}
+        "body": { "id": {{ '/items/' | append: entry[0] | append: '/' | absolute_url | jsonify }}, "type": "Text", "format": "text/html" },
+        "target": {
+          "type": "SpecificResource",
+          "source": { "id": {{ passage.canvas | jsonify }}, "type": "Canvas", "partOf": [{ "id": {{ collection.manifest | jsonify }}, "type": "Manifest" }] }
+          {% if passage.xywh %}, "selector": { "type": "FragmentSelector", "conformsTo": "http://www.w3.org/TR/media-frags/", "value": "xywh={{ passage.xywh | join: ',' }}" }{% endif %}
+        }
+      }
+    {% endfor %}{% endfor %}
+  ]
+}

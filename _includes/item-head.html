@@ -1,0 +1,38 @@
+{%- include item-data.html -%}
+{%- capture byline -%}{% include item-byline.html item=include.item %}{%- endcapture -%}
+{%- capture summary -%}
+  {{- byline | strip_html -}}
+  {%- if include.item.publisher and include.item.publisher != '-' %}
+    · {{ include.item.publisher | without_footnotes | strip | escape }}
+  {%- endif %}
+  · {{ include.item.description | default: include.item.title | without_footnotes | escape }}
+{%- endcapture -%}
+{%- assign summary = summary | catalogue_excerpt: 32 -%}
+<title>{{ heading }} · {{ site.title | escape }}</title>
+    <link rel="canonical" href="{{ record_url | escape }}">
+    <link rel="alternate" type="application/json" title="Schema.org JSON-LD" href="{{ page.json_path | absolute_url | escape }}">
+    <script type="application/ld+json">{{ json_ld }}</script>
+    <meta name="description" content="{{ summary }}">
+    <meta name="DC.title" content="{{ include.item.title | normalize_whitespace | escape }}">
+    {%- if include.item.author and include.item.author != '-' %}
+    <meta name="author" content="{{ include.item.author | escape }}">
+    <meta name="DC.creator" content="{{ include.item.author | escape }}">
+    {%- endif %}
+    <meta name="DC.identifier" content="{{ record_url | escape }}">
+    <meta name="DC.source" content="{{ source | escape }}">
+    <meta property="og:type" content="book">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:url" content="{{ record_url | escape }}">
+    <meta property="og:title" content="{{ heading }}">
+    <meta property="og:description" content="{{ summary }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ heading }}">
+    <meta name="twitter:description" content="{{ summary }}">
+    {%- if thumbnail %}
+    {%- capture image_alt -%}{{ preview_page.label | escape }} · {{ preview_credit | escape }}{%- endcapture %}
+    <meta name="thumbnail" content="{{ thumbnail | escape }}">
+    <meta property="og:image" content="{{ thumbnail | escape }}">
+    <meta property="og:image:alt" content="{{ image_alt }}">
+    <meta name="twitter:image" content="{{ thumbnail | escape }}">
+    <meta name="twitter:image:alt" content="{{ image_alt }}">
+    {%- endif -%}

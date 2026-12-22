@@ -1,23 +1,42 @@
-{% assign editions = site.data.digital | where: "pid", include.pid %}
-{% if editions.size >= 1 %}
-    <a class="digital hidden">yes</a>
-    <table>
-        <tr>
-            <th>Digital editions</th>
-        </tr>
-    {% for edition in editions %}
-        <tr>
-            <th><a target="_blank" href="{{ edition.url }}">{{ edition.org }}</a></th>
-        </tr>
-        {% if edition.links %}
-        {% for link in edition.links %}
-        <tr>
-            <td><a class="manifest" href="{% if link.url contains "manifest" %}assets/uv/uv.html#?manifest={% endif %}{{ link.url }}">{{ link.title }}</a></td>
-        </tr>
-        {% endfor %}
+{% if include.editions.size > 0 %}
+  <ul class="edition-list">
+    {% for edition in include.editions %}
+      {% assign provider = site.data.content_providers[edition.provider] %}
+      <li data-provider="{{ edition.provider | escape }}"{% if edition.contributor %} data-contributor="{{ edition.contributor | escape }}"{% endif %}>
+        {% include edition-readers.html edition=edition credit=provider.name %}
+        <div class="edition-provider">
+          <strong>{% if provider.url %}<a href="{{ provider.url | escape }}">{{ provider.name | escape }}</a>{% else %}{{ provider.name | escape }}{% endif %}</strong>
+          {% if edition.contributor %} · {{ site.data.content_providers[edition.contributor].name | escape }}{% endif %}
+        </div>
+        {% if edition.title or edition.date or edition.volume %}
+          <p>
+            {{ edition.title | escape }}
+            {% if edition.date %} ({{ edition.date | escape }}){% endif %}
+            {% if edition.volume %}
+              {% assign designation = edition.volume | append: '' %}
+              · <span title="Repository volume, part or copy designation">{% if designation.size == 1 and '0123456789' contains designation %}Volume {% endif %}{{ designation | escape }}</span>
+            {% endif %}
+          </p>
         {% endif %}
+        <a class="edition-homepage" href="{{ edition.url | escape }}">Edition homepage<span class="sr-only"> at {{ provider.name | escape }}</span></a>
+        {% if edition.match == 'related_edition' %}<p><em>Related edition</em></p>{% endif %}
+        {% if edition.note %}<p>{{ edition.note | escape }}</p>{% endif %}
+        {% if edition.status == 'unconfirmed' %}<p><em>Previously listed. Access could not be confirmed.</em></p>{% endif %}
+        {% if edition.status == 'catalogue_attested' %}<p><em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em></p>{% endif %}
+        {% if edition.also_at %}<p>Corresponding <a href="{{ edition.also_at | escape }}">Bavarian State Library scan</a></p>{% endif %}
+        {% if edition.links and edition.links.size > 0 %}
+          <details class="edition-sources">
+            <summary>Source links</summary>
+            <ul>
+              {% for link in edition.links %}
+                <li><a href="{{ link.url | escape }}">{{ link.title | escape }}</a>{% if link.status == 'unconfirmed' %} <em>(access unconfirmed)</em>{% endif %}</li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endif %}
+      </li>
     {% endfor %}
-    </table>
+  </ul>
 {% else %}
-    <p>No digital editions added (yet).</p>
+  <p>No digital editions added (yet).</p>
 {% endif %}

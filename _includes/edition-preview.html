@@ -1,0 +1,9 @@
+{%- assign destination = include.page.external_url | default: include.fallback -%}
+{%- if include.manifest and include.page.thumbnail -%}
+  {%- assign destination = include.page.thumbnail | relative_url -%}
+{%- endif -%}
+<a class="{% if include.page.thumbnail %}book-preview{% else %}reader-link{% endif %}{% if include.manifest %} manifest{% endif %}" href="{{ destination | escape }}"{% if include.manifest %} data-viewer="{% include viewer-url.html manifest=include.manifest target=include.page %}"{% endif %} title="{{ include.credit | escape }}">
+  {% if include.page.thumbnail %}<img loading="lazy" decoding="async" src="{{ include.page.thumbnail | relative_url }}" alt="{{ include.page.label | escape }} · {{ include.credit | escape }}">{% endif %}
+  {% if include.designation %}<span class="edition-designation">{{ include.designation | escape }}</span>{% endif %}
+  {% if include.action %}<span class="viewer-action">{% if include.manifest %}{% if include.page.thumbnail %}View image{% else %}View edition{% endif %}{% else %}{{ include.action }}{% endif %}</span>{% endif %}
+</a>

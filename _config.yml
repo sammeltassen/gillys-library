@@ -1,2 +1,26 @@
-url: "https://www.gillys-library.org" # the base hostname & protocol for your site, e.g. http://example.com
-title: "Gilly's Library" # the name of your site, e.g. ACME Corp.
+title: "Gilly's Library"
+url: &public_url https://www.gillys-library.org
+# Hosted IIIF viewers need the published URL even when Jekyll serves on localhost.
+public_url: *public_url
+lang: en-US
+author:
+  name: Jules Schoonman
+  url: https://sammeltassen.nl
+repository_url: https://github.com/sammeltassen/gillys-library
+portrait: /assets/img/gilly.jpg
+
+description: >-
+  A digital reconstruction of the library of Berlin architect Friedrich Gilly (1772–1800),
+  with links to digitized copies and related editions.
+keywords: [architecture, library, folio, Gilly, Berlin, Schinkel, "1800"]
+catalogue_intro: >-
+  A digital reconstruction of the library of Berlin architect Friedrich Gilly (1772–1800),
+  based on the 1801 sale catalogue and the research of Michael Bollé and María Ocón Fernández.
+iiif_summary: >-
+  Digitized books and related editions linked to Friedrich Gilly’s library, in bibliography order.
+
+exclude:
+  - scripts
+  - source_data
+  - Gemfile
+  - Gemfile.lock

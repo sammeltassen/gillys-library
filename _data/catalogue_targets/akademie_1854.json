@@ -1,0 +1,4146 @@
+{
+  "folio-43": [
+    {
+      "page": 122,
+      "canvas_index": 133,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0134",
+      "xywh": [
+        119,
+        1237,
+        965,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/133-119-1237-965-114.webp"
+    }
+  ],
+  "octavo-104-105": [
+    {
+      "page": 124,
+      "canvas_index": 135,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0136",
+      "xywh": [
+        123,
+        1677,
+        966,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/135-123-1677-966-77.webp"
+    }
+  ],
+  "folio-10": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "xywh": [
+        177,
+        1323,
+        904,
+        40
+      ],
+      "image": "/assets/img/catalogue/1854/115-177-1323-904-40.webp"
+    }
+  ],
+  "octavo-anhang-85": [
+    {
+      "page": 147,
+      "canvas_index": 158,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0159",
+      "xywh": [
+        18,
+        1017,
+        1066,
+        118
+      ],
+      "image": "/assets/img/catalogue/1854/158-18-1017-1066-118.webp"
+    }
+  ],
+  "octavo-122-126": [
+    {
+      "page": 124,
+      "canvas_index": 135,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0136",
+      "xywh": [
+        123,
+        1602,
+        966,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/135-123-1602-966-70.webp"
+    }
+  ],
+  "quarto-6": [
+    {
+      "page": 60,
+      "canvas_index": 71,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0072",
+      "xywh": [
+        121,
+        256,
+        967,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/71-121-256-967-75.webp"
+    },
+    {
+      "page": 175,
+      "canvas_index": 186,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0187",
+      "role": "cross_reference",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/175.jpg"
+    }
+  ],
+  "octavo-158": [
+    {
+      "page": 148,
+      "canvas_index": 159,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0160",
+      "xywh": [
+        122,
+        1270,
+        968,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/159-122-1270-968-114.webp"
+    }
+  ],
+  "octavo-111": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        24,
+        1316,
+        966,
+        105
+      ],
+      "image": "/assets/img/catalogue/1854/12-24-1316-966-105.webp"
+    }
+  ],
+  "octavo-94": [
+    {
+      "page": 3,
+      "canvas_index": 14,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0015",
+      "xywh": [
+        24,
+        908,
+        962,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/14-24-908-962-75.webp"
+    }
+  ],
+  "octavo-35-36": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        25,
+        1538,
+        964,
+        107
+      ],
+      "image": "/assets/img/catalogue/1854/12-25-1538-964-107.webp"
+    }
+  ],
+  "octavo-176": [
+    {
+      "page": 82,
+      "canvas_index": 93,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0094",
+      "xywh": [
+        15,
+        891,
+        1070,
+        152
+      ],
+      "image": "/assets/img/catalogue/1854/93-15-891-1070-152.webp"
+    }
+  ],
+  "quarto-74": [
+    {
+      "page": 142,
+      "canvas_index": 153,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0154",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/142.jpg"
+    }
+  ],
+  "folio-128": [
+    {
+      "page": 78,
+      "canvas_index": 89,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0090",
+      "xywh": [
+        56,
+        1427,
+        1008,
+        227
+      ],
+      "image": "/assets/img/catalogue/1854/89-56-1427-1008-227.webp"
+    }
+  ],
+  "octavo-3": [
+    {
+      "page": 62,
+      "canvas_index": 73,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0074",
+      "xywh": [
+        121,
+        1347,
+        961,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/73-121-1347-961-75.webp"
+    }
+  ],
+  "quarto-54": [
+    {
+      "page": 36,
+      "canvas_index": 47,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0048",
+      "xywh": [
+        128,
+        856,
+        963,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/47-128-856-963-69.webp"
+    }
+  ],
+  "octavo-58": [
+    {
+      "page": 53,
+      "canvas_index": 64,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0065",
+      "xywh": [
+        35,
+        182,
+        1069,
+        145
+      ],
+      "image": "/assets/img/catalogue/1854/64-35-182-1069-145.webp"
+    }
+  ],
+  "octavo-171": [
+    {
+      "page": 105,
+      "canvas_index": 116,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0117",
+      "xywh": [
+        37,
+        961,
+        965,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/116-37-961-965-115.webp"
+    }
+  ],
+  "octavo-168": [
+    {
+      "page": 168,
+      "canvas_index": 179,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0180",
+      "xywh": [
+        109,
+        878,
+        966,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/179-109-878-966-115.webp"
+    }
+  ],
+  "folio-42": [
+    {
+      "page": 98,
+      "canvas_index": 109,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0110",
+      "xywh": [
+        123,
+        296,
+        966,
+        40
+      ],
+      "image": "/assets/img/catalogue/1854/109-123-296-966-40.webp"
+    }
+  ],
+  "folio-89": [
+    {
+      "page": 98,
+      "canvas_index": 109,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0110",
+      "xywh": [
+        123,
+        296,
+        966,
+        40
+      ],
+      "image": "/assets/img/catalogue/1854/109-123-296-966-40.webp"
+    }
+  ],
+  "octavo-231-237": [
+    {
+      "page": 157,
+      "canvas_index": 168,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0169",
+      "xywh": [
+        36,
+        1092,
+        966,
+        71
+      ],
+      "image": "/assets/img/catalogue/1854/168-36-1092-966-71.webp"
+    }
+  ],
+  "octavo-48": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/002.jpg"
+    }
+  ],
+  "octavo-anhang-8": [
+    {
+      "page": 63,
+      "canvas_index": 74,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0075",
+      "xywh": [
+        36,
+        1486,
+        959,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/74-36-1486-959-77.webp"
+    }
+  ],
+  "folio-73": [
+    {
+      "page": 111,
+      "canvas_index": 122,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0123",
+      "xywh": [
+        29,
+        1263,
+        963,
+        74
+      ],
+      "image": "/assets/img/catalogue/1854/122-29-1263-963-74.webp"
+    }
+  ],
+  "octavo-anhang-78-84": [
+    {
+      "page": 162,
+      "canvas_index": 173,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0174",
+      "xywh": [
+        121,
+        926,
+        967,
+        151
+      ],
+      "image": "/assets/img/catalogue/1854/173-121-926-967-151.webp"
+    }
+  ],
+  "quarto-71": [
+    {
+      "page": 149,
+      "canvas_index": 160,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0161",
+      "xywh": [
+        23,
+        625,
+        964,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/160-23-625-964-113.webp"
+    }
+  ],
+  "octavo-191": [
+    {
+      "page": 149,
+      "canvas_index": 160,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0161",
+      "xywh": [
+        20,
+        738,
+        1091,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/160-20-738-1091-114.webp"
+    }
+  ],
+  "octavo-121": [
+    {
+      "page": 40,
+      "canvas_index": 51,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0052",
+      "xywh": [
+        116,
+        1159,
+        969,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/51-116-1159-969-115.webp"
+    }
+  ],
+  "folio-81": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        123,
+        1194,
+        968,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/113-123-1194-968-76.webp"
+    }
+  ],
+  "octavo-181": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        26,
+        781,
+        962,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/148-26-781-962-116.webp"
+    }
+  ],
+  "octavo-240": [
+    {
+      "page": 53,
+      "canvas_index": 64,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0065",
+      "xywh": [
+        36,
+        1262,
+        965,
+        193
+      ],
+      "image": "/assets/img/catalogue/1854/64-36-1262-965-193.webp"
+    }
+  ],
+  "klein-format-14": [
+    {
+      "page": 103,
+      "canvas_index": 114,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0115",
+      "xywh": [
+        46,
+        1327,
+        1071,
+        118
+      ],
+      "image": "/assets/img/catalogue/1854/114-46-1327-1071-118.webp"
+    }
+  ],
+  "klein-format-4": [
+    {
+      "page": 150,
+      "canvas_index": 161,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0162",
+      "xywh": [
+        120,
+        1036,
+        968,
+        71
+      ],
+      "image": "/assets/img/catalogue/1854/161-120-1036-968-71.webp"
+    }
+  ],
+  "quarto-25": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        26,
+        1603,
+        962,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/108-26-1603-962-114.webp"
+    }
+  ],
+  "folio-78": [
+    {
+      "page": 84,
+      "canvas_index": 95,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0096",
+      "xywh": [
+        122,
+        1015,
+        967,
+        83
+      ],
+      "image": "/assets/img/catalogue/1854/95-122-1015-967-83.webp"
+    }
+  ],
+  "octavo-244": [
+    {
+      "page": 96,
+      "canvas_index": 107,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0108",
+      "xywh": [
+        118,
+        333,
+        966,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/107-118-333-966-79.webp"
+    }
+  ],
+  "octavo-anhang-49-50": [
+    {
+      "page": 167,
+      "canvas_index": 178,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0179",
+      "xywh": [
+        40,
+        1370,
+        964,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/178-40-1370-964-70.webp"
+    }
+  ],
+  "octavo-128": [
+    {
+      "page": 41,
+      "canvas_index": 52,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0053",
+      "xywh": [
+        35,
+        184,
+        961,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/52-35-184-961-78.webp"
+    }
+  ],
+  "octavo-112": [
+    {
+      "page": 33,
+      "canvas_index": 44,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0045",
+      "xywh": [
+        27,
+        437,
+        965,
+        111
+      ],
+      "image": "/assets/img/catalogue/1854/44-27-437-965-111.webp"
+    }
+  ],
+  "quarto-39": [
+    {
+      "page": 158,
+      "canvas_index": 169,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0170",
+      "xywh": [
+        109,
+        1506,
+        964,
+        106
+      ],
+      "image": "/assets/img/catalogue/1854/169-109-1506-964-106.webp"
+    }
+  ],
+  "octavo-anhang-108": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        5,
+        1613,
+        1029,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/75-5-1613-1029-77.webp"
+    }
+  ],
+  "folio-115": [
+    {
+      "page": 148,
+      "canvas_index": 159,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0160",
+      "xywh": [
+        123,
+        1570,
+        967,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/159-123-1570-967-112.webp"
+    }
+  ],
+  "octavo-101": [
+    {
+      "page": 40,
+      "canvas_index": 51,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0052",
+      "xywh": [
+        118,
+        883,
+        964,
+        92
+      ],
+      "image": "/assets/img/catalogue/1854/51-118-883-964-92.webp"
+    }
+  ],
+  "octavo-45": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        124,
+        378,
+        967,
+        107
+      ],
+      "image": "/assets/img/catalogue/1854/13-124-378-967-107.webp"
+    }
+  ],
+  "octavo-93": [
+    {
+      "page": 92,
+      "canvas_index": 103,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0104",
+      "xywh": [
+        18,
+        512,
+        1061,
+        151
+      ],
+      "image": "/assets/img/catalogue/1854/103-18-512-1061-151.webp"
+    }
+  ],
+  "folio-100": [
+    {
+      "page": 51,
+      "canvas_index": 62,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0063",
+      "xywh": [
+        32,
+        961,
+        964,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/62-32-961-964-115.webp"
+    }
+  ],
+  "octavo-84": [
+    {
+      "page": 42,
+      "canvas_index": 53,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0054",
+      "xywh": [
+        75,
+        1311,
+        1009,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/53-75-1311-1009-115.webp"
+    }
+  ],
+  "octavo-143b": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        57,
+        1682,
+        1036,
+        346
+      ],
+      "image": "/assets/img/catalogue/1854/113-57-1682-1036-346.webp"
+    }
+  ],
+  "octavo-242": [
+    {
+      "page": 108,
+      "canvas_index": 119,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0120",
+      "xywh": [
+        72,
+        1360,
+        1017,
+        162
+      ],
+      "image": "/assets/img/catalogue/1854/119-72-1360-1017-162.webp"
+    }
+  ],
+  "folio-25": [
+    {
+      "page": 158,
+      "canvas_index": 169,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0170",
+      "xywh": [
+        108,
+        906,
+        965,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/169-108-906-965-113.webp"
+    }
+  ],
+  "octavo-229": [
+    {
+      "page": 172,
+      "canvas_index": 183,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0184",
+      "xywh": [
+        121,
+        546,
+        966,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/183-121-546-966-70.webp"
+    }
+  ],
+  "octavo-108": [
+    {
+      "page": 26,
+      "canvas_index": 37,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0038",
+      "xywh": [
+        113,
+        1384,
+        964,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/37-113-1384-964-76.webp"
+    }
+  ],
+  "quarto-19-20": [
+    {
+      "page": 92,
+      "canvas_index": 103,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0104",
+      "xywh": [
+        111,
+        324,
+        968,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/103-111-324-968-116.webp"
+    }
+  ],
+  "quarto-15-16": [
+    {
+      "page": 96,
+      "canvas_index": 107,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0108",
+      "xywh": [
+        114,
+        1677,
+        964,
+        82
+      ],
+      "image": "/assets/img/catalogue/1854/107-114-1677-964-82.webp"
+    }
+  ],
+  "octavo-110": [
+    {
+      "page": 124,
+      "canvas_index": 135,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0136",
+      "xywh": [
+        83,
+        1338,
+        1006,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/135-83-1338-1006-113.webp"
+    }
+  ],
+  "folio-5-6": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "xywh": [
+        21,
+        989,
+        1060,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/115-21-989-1060-114.webp"
+    }
+  ],
+  "folio-26": [
+    {
+      "page": 157,
+      "canvas_index": 168,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0169",
+      "xywh": [
+        28,
+        1651,
+        973,
+        80
+      ],
+      "image": "/assets/img/catalogue/1854/168-28-1651-973-80.webp"
+    }
+  ],
+  "octavo-137": [
+    {
+      "page": 157,
+      "canvas_index": 168,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0169",
+      "xywh": [
+        28,
+        1651,
+        973,
+        80
+      ],
+      "image": "/assets/img/catalogue/1854/168-28-1651-973-80.webp"
+    }
+  ],
+  "octavo-anhang-123": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        24,
+        891,
+        1078,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/176-24-891-1078-76.webp"
+    }
+  ],
+  "klein-format-anhang-5": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        26,
+        816,
+        963,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/176-26-816-963-76.webp"
+    }
+  ],
+  "folio-70": [
+    {
+      "page": 105,
+      "canvas_index": 116,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0117",
+      "xywh": [
+        39,
+        178,
+        960,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/116-39-178-960-75.webp"
+    }
+  ],
+  "quarto-49": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        30,
+        407,
+        966,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/164-30-407-966-75.webp"
+    }
+  ],
+  "klein-format-8": [
+    {
+      "page": 111,
+      "canvas_index": 122,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0123",
+      "xywh": [
+        29,
+        186,
+        961,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/122-29-186-961-75.webp"
+    }
+  ],
+  "octavo-anhang-12": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        25,
+        1428,
+        965,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/12-25-1428-965-113.webp"
+    }
+  ],
+  "folio-79": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        39,
+        589,
+        963,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/162-39-589-963-76.webp"
+    }
+  ],
+  "folio-94": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        4,
+        444,
+        1003,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/86-4-444-1003-114.webp"
+    }
+  ],
+  "octavo-131": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "xywh": [
+        181,
+        1659,
+        901,
+        41
+      ],
+      "image": "/assets/img/catalogue/1854/115-181-1659-901-41.webp"
+    }
+  ],
+  "octavo-174": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        33,
+        443,
+        959,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/110-33-443-959-76.webp"
+    }
+  ],
+  "octavo-anhang-55-62": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        179,
+        1190,
+        903,
+        56
+      ],
+      "image": "/assets/img/catalogue/1854/75-179-1190-903-56.webp"
+    }
+  ],
+  "folio-122": [
+    {
+      "page": 78,
+      "canvas_index": 89,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0090",
+      "xywh": [
+        100,
+        1240,
+        964,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/89-100-1240-964-77.webp"
+    }
+  ],
+  "quarto-3": [
+    {
+      "page": 60,
+      "canvas_index": 71,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0072",
+      "xywh": [
+        120,
+        518,
+        968,
+        182
+      ],
+      "image": "/assets/img/catalogue/1854/71-120-518-968-182.webp"
+    }
+  ],
+  "octavo-95": [
+    {
+      "page": 44,
+      "canvas_index": 55,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0056",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/044.jpg"
+    }
+  ],
+  "octavo-4": [
+    {
+      "page": 53,
+      "canvas_index": 64,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0065",
+      "xywh": [
+        36,
+        370,
+        960,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/64-36-370-960-70.webp"
+    }
+  ],
+  "quarto-61": [
+    {
+      "page": 77,
+      "canvas_index": 88,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0089",
+      "xywh": [
+        40,
+        372,
+        963,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/88-40-372-963-78.webp"
+    }
+  ],
+  "octavo-239": [
+    {
+      "page": 93,
+      "canvas_index": 104,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0105",
+      "xywh": [
+        29,
+        491,
+        1077,
+        106
+      ],
+      "image": "/assets/img/catalogue/1854/104-29-491-1077-106.webp"
+    }
+  ],
+  "octavo-114": [
+    {
+      "page": 105,
+      "canvas_index": 116,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0117",
+      "xywh": [
+        33,
+        438,
+        1078,
+        158
+      ],
+      "image": "/assets/img/catalogue/1854/116-33-438-1078-158.webp"
+    }
+  ],
+  "folio-104": [
+    {
+      "page": 70,
+      "canvas_index": 81,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0082",
+      "xywh": [
+        2,
+        1262,
+        1089,
+        155
+      ],
+      "image": "/assets/img/catalogue/1854/81-2-1262-1089-155.webp"
+    }
+  ],
+  "folio-113": [
+    {
+      "page": 70,
+      "canvas_index": 81,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0082",
+      "xywh": [
+        127,
+        1639,
+        965,
+        108
+      ],
+      "image": "/assets/img/catalogue/1854/81-127-1639-965-108.webp"
+    }
+  ],
+  "folio-8": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        118,
+        597,
+        967,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/113-118-597-967-113.webp"
+    }
+  ],
+  "octavo-106-107": [
+    {
+      "page": 86,
+      "canvas_index": 97,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0098",
+      "xywh": [
+        23,
+        887,
+        1070,
+        191
+      ],
+      "image": "/assets/img/catalogue/1854/97-23-887-1070-191.webp"
+    }
+  ],
+  "octavo-anhang-100": [
+    {
+      "page": 166,
+      "canvas_index": 177,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0178",
+      "xywh": [
+        123,
+        172,
+        967,
+        82
+      ],
+      "image": "/assets/img/catalogue/1854/177-123-172-967-82.webp"
+    }
+  ],
+  "octavo-anhang-94": [
+    {
+      "page": 163,
+      "canvas_index": 174,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0175",
+      "xywh": [
+        26,
+        1609,
+        1032,
+        159
+      ],
+      "image": "/assets/img/catalogue/1854/174-26-1609-1032-159.webp"
+    }
+  ],
+  "quarto-43": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        45,
+        369,
+        961,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/86-45-369-961-76.webp"
+    }
+  ],
+  "folio-74": [
+    {
+      "page": 56,
+      "canvas_index": 67,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0068",
+      "xywh": [
+        104,
+        809,
+        967,
+        81
+      ],
+      "image": "/assets/img/catalogue/1854/67-104-809-967-81.webp"
+    }
+  ],
+  "folio-76": [
+    {
+      "page": 54,
+      "canvas_index": 65,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0066",
+      "xywh": [
+        108,
+        1391,
+        969,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/65-108-1391-969-113.webp"
+    }
+  ],
+  "octavo-anhang-72": [
+    {
+      "page": 162,
+      "canvas_index": 173,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0174",
+      "xywh": [
+        121,
+        1195,
+        968,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/173-121-1195-968-69.webp"
+    }
+  ],
+  "klein-format-anhang-2": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        128,
+        448,
+        963,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/175-128-448-963-78.webp"
+    }
+  ],
+  "folio-68": [
+    {
+      "page": 150,
+      "canvas_index": 161,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0162",
+      "xywh": [
+        57,
+        1712,
+        1036,
+        316
+      ],
+      "image": "/assets/img/catalogue/1854/161-57-1712-1036-316.webp"
+    },
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/151.jpg"
+    }
+  ],
+  "folio-110": [
+    {
+      "page": 154,
+      "canvas_index": 165,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0166",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/154.jpg"
+    }
+  ],
+  "octavo-115": [
+    {
+      "page": 86,
+      "canvas_index": 97,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0098",
+      "xywh": [
+        123,
+        740,
+        967,
+        71
+      ],
+      "image": "/assets/img/catalogue/1854/97-123-740-967-71.webp"
+    }
+  ],
+  "octavo-anhang-23": [
+    {
+      "page": 169,
+      "canvas_index": 180,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0181",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/169.jpg"
+    }
+  ],
+  "folio-106": [
+    {
+      "page": 54,
+      "canvas_index": 65,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0066",
+      "xywh": [
+        106,
+        717,
+        969,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/65-106-717-969-114.webp"
+    }
+  ],
+  "klein-format-anhang-37": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        127,
+        523,
+        965,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/175-127-523-965-76.webp"
+    }
+  ],
+  "folio-63": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        186,
+        1270,
+        841,
+        38
+      ],
+      "image": "/assets/img/catalogue/1854/113-186-1270-841-38.webp"
+    }
+  ],
+  "octavo-anhang-51": [
+    {
+      "page": 138,
+      "canvas_index": 149,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0150",
+      "xywh": [
+        112,
+        1191,
+        1004,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/149-112-1191-1004-77.webp"
+    }
+  ],
+  "octavo-149": [
+    {
+      "page": 160,
+      "canvas_index": 171,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0172",
+      "xywh": [
+        108,
+        1275,
+        970,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/171-108-1275-970-114.webp"
+    }
+  ],
+  "folio-103": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "xywh": [
+        112,
+        1263,
+        968,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/69-112-1263-968-112.webp"
+    }
+  ],
+  "octavo-89-90": [
+    {
+      "page": 62,
+      "canvas_index": 73,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0074",
+      "xywh": [
+        122,
+        560,
+        966,
+        150
+      ],
+      "image": "/assets/img/catalogue/1854/73-122-560-966-150.webp"
+    }
+  ],
+  "octavo-anhang-76": [
+    {
+      "page": 167,
+      "canvas_index": 178,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0179",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/167.jpg"
+    }
+  ],
+  "octavo-anhang-52-54": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        80,
+        1277,
+        1000,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/75-80-1277-1000-78.webp"
+    }
+  ],
+  "octavo-246-247": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        178,
+        675,
+        904,
+        38
+      ],
+      "image": "/assets/img/catalogue/1854/75-178-675-904-38.webp"
+    }
+  ],
+  "quarto-94-95": [
+    {
+      "page": 61,
+      "canvas_index": 72,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0073",
+      "xywh": [
+        32,
+        1299,
+        960,
+        110
+      ],
+      "image": "/assets/img/catalogue/1854/72-32-1299-960-110.webp"
+    }
+  ],
+  "octavo-224-225": [
+    {
+      "page": 156,
+      "canvas_index": 167,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0168",
+      "xywh": [
+        103,
+        283,
+        966,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/167-103-283-966-114.webp"
+    }
+  ],
+  "octavo-143a": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        42,
+        1490,
+        962,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/164-42-1490-962-75.webp"
+    }
+  ],
+  "quarto-50": [
+    {
+      "page": 79,
+      "canvas_index": 90,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0091",
+      "xywh": [
+        28,
+        258,
+        960,
+        82
+      ],
+      "image": "/assets/img/catalogue/1854/90-28-258-960-82.webp"
+    }
+  ],
+  "octavo-99": [
+    {
+      "page": 4,
+      "canvas_index": 15,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0016",
+      "xywh": [
+        130,
+        1059,
+        968,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/15-130-1059-968-76.webp"
+    }
+  ],
+  "folio-102": [
+    {
+      "page": 144,
+      "canvas_index": 155,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0156",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/144.jpg"
+    }
+  ],
+  "folio-117": [
+    {
+      "page": 139,
+      "canvas_index": 150,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0151",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/139.jpg"
+    }
+  ],
+  "quarto-51": [
+    {
+      "page": 41,
+      "canvas_index": 52,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0053",
+      "xywh": [
+        36,
+        635,
+        962,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/52-36-635-962-76.webp"
+    }
+  ],
+  "quarto-26": [
+    {
+      "page": 112,
+      "canvas_index": 123,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0124",
+      "xywh": [
+        175,
+        1421,
+        872,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/123-175-1421-872-39.webp"
+    }
+  ],
+  "octavo-97-98": [
+    {
+      "page": 34,
+      "canvas_index": 45,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0046",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/034.jpg"
+    }
+  ],
+  "quarto-anhang-5": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        33,
+        1598,
+        960,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/162-33-1598-960-79.webp"
+    }
+  ],
+  "octavo-12": [
+    {
+      "page": 37,
+      "canvas_index": 48,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0049",
+      "xywh": [
+        26,
+        1374,
+        962,
+        81
+      ],
+      "image": "/assets/img/catalogue/1854/48-26-1374-962-81.webp"
+    }
+  ],
+  "octavo-238": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        25,
+        741,
+        964,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/176-25-741-964-76.webp"
+    }
+  ],
+  "octavo-anhang-74": [
+    {
+      "page": 167,
+      "canvas_index": 178,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0179",
+      "xywh": [
+        105,
+        249,
+        527,
+        33
+      ],
+      "image": "/assets/img/catalogue/1854/178-105-249-527-33.webp"
+    }
+  ],
+  "octavo-28-29": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        25,
+        942,
+        968,
+        107
+      ],
+      "image": "/assets/img/catalogue/1854/12-25-942-968-107.webp"
+    }
+  ],
+  "octavo-32": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/001.jpg"
+    }
+  ],
+  "octavo-230": [
+    {
+      "page": 110,
+      "canvas_index": 121,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0122",
+      "xywh": [
+        105,
+        1183,
+        986,
+        144
+      ],
+      "image": "/assets/img/catalogue/1854/121-105-1183-986-144.webp"
+    }
+  ],
+  "quarto-55": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        122,
+        1120,
+        968,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/113-122-1120-968-78.webp"
+    }
+  ],
+  "quarto-28": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        24,
+        1651,
+        964,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/12-24-1651-964-112.webp"
+    }
+  ],
+  "octavo-anhang-5": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        28,
+        181,
+        965,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/176-28-181-965-115.webp"
+    }
+  ],
+  "octavo-27": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/075.jpg"
+    }
+  ],
+  "folio-27-30": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        34,
+        1488,
+        962,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/162-34-1488-962-114.webp"
+    }
+  ],
+  "octavo-202": [
+    {
+      "page": 6,
+      "canvas_index": 17,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0018",
+      "xywh": [
+        105,
+        1425,
+        970,
+        188
+      ],
+      "image": "/assets/img/catalogue/1854/17-105-1425-970-188.webp"
+    }
+  ],
+  "klein-format-anhang-27": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        127,
+        298,
+        964,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/175-127-298-964-79.webp"
+    }
+  ],
+  "klein-format-anhang-26": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        188,
+        260,
+        903,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/175-188-260-903-39.webp"
+    }
+  ],
+  "quarto-40": [
+    {
+      "page": 37,
+      "canvas_index": 48,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0049",
+      "xywh": [
+        28,
+        1115,
+        1079,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/48-28-1115-1079-78.webp"
+    }
+  ],
+  "octavo-100": [
+    {
+      "page": 121,
+      "canvas_index": 132,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0133",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/121.jpg"
+    }
+  ],
+  "octavo-88": [
+    {
+      "page": 35,
+      "canvas_index": 46,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0047",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/035.jpg"
+    }
+  ],
+  "octavo-67": [
+    {
+      "page": 134,
+      "canvas_index": 145,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0146",
+      "xywh": [
+        120,
+        889,
+        970,
+        150
+      ],
+      "image": "/assets/img/catalogue/1854/145-120-889-970-150.webp"
+    }
+  ],
+  "octavo-251": [
+    {
+      "page": 169,
+      "canvas_index": 180,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0181",
+      "xywh": [
+        81,
+        404,
+        902,
+        38
+      ],
+      "image": "/assets/img/catalogue/1854/180-81-404-902-38.webp"
+    }
+  ],
+  "octavo-172": [
+    {
+      "page": 156,
+      "canvas_index": 167,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0168",
+      "xywh": [
+        103,
+        996,
+        968,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/167-103-996-968-112.webp"
+    }
+  ],
+  "quarto-88-89": [
+    {
+      "page": 138,
+      "canvas_index": 149,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0150",
+      "xywh": [
+        114,
+        1078,
+        965,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/149-114-1078-965-76.webp"
+    }
+  ],
+  "folio-59-62": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        30,
+        517,
+        963,
+        224
+      ],
+      "image": "/assets/img/catalogue/1854/110-30-517-963-224.webp"
+    }
+  ],
+  "folio-111": [
+    {
+      "page": 57,
+      "canvas_index": 68,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0069",
+      "xywh": [
+        32,
+        408,
+        963,
+        68
+      ],
+      "image": "/assets/img/catalogue/1854/68-32-408-963-68.webp"
+    }
+  ],
+  "folio-107": [
+    {
+      "page": 145,
+      "canvas_index": 156,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0157",
+      "xywh": [
+        33,
+        1125,
+        1054,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/156-33-1125-1054-70.webp"
+    }
+  ],
+  "folio-120": [
+    {
+      "page": 53,
+      "canvas_index": 64,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0065",
+      "xywh": [
+        35,
+        445,
+        962,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/64-35-445-962-69.webp"
+    }
+  ],
+  "octavo-127": [
+    {
+      "page": 112,
+      "canvas_index": 123,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0124",
+      "xywh": [
+        112,
+        1458,
+        966,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/123-112-1458-966-77.webp"
+    }
+  ],
+  "octavo-41": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        26,
+        1054,
+        966,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/12-26-1054-966-78.webp"
+    }
+  ],
+  "octavo-192": [
+    {
+      "page": 28,
+      "canvas_index": 39,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0040",
+      "xywh": [
+        102,
+        1195,
+        966,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/39-102-1195-966-76.webp"
+    }
+  ],
+  "octavo-91a": [
+    {
+      "page": 101,
+      "canvas_index": 112,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0113",
+      "xywh": [
+        35,
+        594,
+        963,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/112-35-594-963-78.webp"
+    }
+  ],
+  "octavo-65": [
+    {
+      "page": 82,
+      "canvas_index": 93,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0094",
+      "xywh": [
+        115,
+        1450,
+        969,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/93-115-1450-969-77.webp"
+    }
+  ],
+  "octavo-148": [
+    {
+      "page": 144,
+      "canvas_index": 155,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0156",
+      "xywh": [
+        0,
+        632,
+        1070,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/155-0-632-1070-79.webp"
+    }
+  ],
+  "octavo-102": [
+    {
+      "page": 4,
+      "canvas_index": 15,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0016",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/004.jpg"
+    }
+  ],
+  "quarto-45": [
+    {
+      "page": 38,
+      "canvas_index": 49,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0050",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/038.jpg"
+    }
+  ],
+  "quarto-46-47": [
+    {
+      "page": 54,
+      "canvas_index": 65,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0066",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/054.jpg"
+    }
+  ],
+  "octavo-15": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        48,
+        817,
+        962,
+        106
+      ],
+      "image": "/assets/img/catalogue/1854/86-48-817-962-106.webp"
+    }
+  ],
+  "octavo-13": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        111,
+        927,
+        741,
+        40
+      ],
+      "image": "/assets/img/catalogue/1854/86-111-927-741-40.webp"
+    }
+  ],
+  "octavo-14": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        47,
+        741,
+        961,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/86-47-741-961-78.webp"
+    }
+  ],
+  "octavo-250": [
+    {
+      "page": 53,
+      "canvas_index": 64,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0065",
+      "xywh": [
+        38,
+        1188,
+        961,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/64-38-1188-961-79.webp"
+    }
+  ],
+  "folio-86": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        120,
+        446,
+        963,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/113-120-446-963-76.webp"
+    }
+  ],
+  "folio-58": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/058.jpg"
+    }
+  ],
+  "octavo-141": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "xywh": [
+        113,
+        1038,
+        969,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/69-113-1038-969-114.webp"
+    }
+  ],
+  "folio-15": [
+    {
+      "page": 103,
+      "canvas_index": 114,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0115",
+      "xywh": [
+        44,
+        1182,
+        963,
+        152
+      ],
+      "image": "/assets/img/catalogue/1854/114-44-1182-963-152.webp"
+    }
+  ],
+  "octavo-82": [
+    {
+      "page": 41,
+      "canvas_index": 52,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0053",
+      "xywh": [
+        36,
+        786,
+        963,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/52-36-786-963-113.webp"
+    }
+  ],
+  "quarto-14": [
+    {
+      "page": 37,
+      "canvas_index": 48,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0049",
+      "xywh": [
+        26,
+        929,
+        1033,
+        191
+      ],
+      "image": "/assets/img/catalogue/1854/48-26-929-1033-191.webp"
+    }
+  ],
+  "folio-12": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        27,
+        633,
+        963,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/108-27-633-963-116.webp"
+    }
+  ],
+  "octavo-69": [
+    {
+      "page": 134,
+      "canvas_index": 145,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0146",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/134.jpg"
+    }
+  ],
+  "octavo-anhang-92-93": [
+    {
+      "page": 169,
+      "canvas_index": 180,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0181",
+      "xywh": [
+        21,
+        815,
+        964,
+        280
+      ],
+      "image": "/assets/img/catalogue/1854/180-21-815-964-280.webp"
+    }
+  ],
+  "octavo-113": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        123,
+        750,
+        967,
+        118
+      ],
+      "image": "/assets/img/catalogue/1854/13-123-750-967-118.webp"
+    }
+  ],
+  "folio-45": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "xywh": [
+        6,
+        1675,
+        1072,
+        391
+      ],
+      "image": "/assets/img/catalogue/1854/69-6-1675-1072-391.webp"
+    }
+  ],
+  "octavo-133": [
+    {
+      "page": 125,
+      "canvas_index": 136,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0137",
+      "xywh": [
+        20,
+        530,
+        963,
+        81
+      ],
+      "image": "/assets/img/catalogue/1854/136-20-530-963-81.webp"
+    }
+  ],
+  "folio-114": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        33,
+        557,
+        964,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/164-33-557-964-77.webp"
+    }
+  ],
+  "octavo-anhang-121": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        125,
+        1271,
+        967,
+        152
+      ],
+      "image": "/assets/img/catalogue/1854/175-125-1271-967-152.webp"
+    }
+  ],
+  "klein-format-11-12": [
+    {
+      "page": 6,
+      "canvas_index": 17,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0018",
+      "xywh": [
+        108,
+        1351,
+        969,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/17-108-1351-969-75.webp"
+    }
+  ],
+  "octavo-157": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        127,
+        1569,
+        967,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/113-127-1569-967-78.webp"
+    }
+  ],
+  "folio-4": [
+    {
+      "page": 103,
+      "canvas_index": 114,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0115",
+      "xywh": [
+        39,
+        549,
+        963,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/114-39-549-963-75.webp"
+    }
+  ],
+  "quarto-36": [
+    {
+      "page": 148,
+      "canvas_index": 159,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0160",
+      "xywh": [
+        45,
+        1044,
+        1045,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/159-45-1044-1045-116.webp"
+    }
+  ],
+  "octavo-170": [
+    {
+      "page": 156,
+      "canvas_index": 167,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0168",
+      "xywh": [
+        103,
+        657,
+        967,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/167-103-657-967-78.webp"
+    }
+  ],
+  "octavo-71": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        26,
+        667,
+        961,
+        120
+      ],
+      "image": "/assets/img/catalogue/1854/148-26-667-961-120.webp"
+    }
+  ],
+  "octavo-119": [
+    {
+      "page": 77,
+      "canvas_index": 88,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0089",
+      "xywh": [
+        37,
+        1111,
+        962,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/88-37-1111-962-115.webp"
+    }
+  ],
+  "octavo-60": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "xywh": [
+        178,
+        1584,
+        904,
+        42
+      ],
+      "image": "/assets/img/catalogue/1854/115-178-1584-904-42.webp"
+    }
+  ],
+  "octavo-87": [
+    {
+      "page": 35,
+      "canvas_index": 46,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0047",
+      "xywh": [
+        32,
+        178,
+        1053,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/46-32-178-1053-69.webp"
+    }
+  ],
+  "octavo-anhang-30-33": [
+    {
+      "page": 152,
+      "canvas_index": 163,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0164",
+      "xywh": [
+        104,
+        1372,
+        969,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/163-104-1372-969-113.webp"
+    }
+  ],
+  "klein-format-5-7": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        34,
+        782,
+        966,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/164-34-782-966-77.webp"
+    }
+  ],
+  "octavo-anhang-142-145": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        176,
+        259,
+        903,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/75-176-259-903-39.webp"
+    }
+  ],
+  "octavo-anhang-122": [
+    {
+      "page": 167,
+      "canvas_index": 178,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0179",
+      "xywh": [
+        42,
+        997,
+        969,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/178-42-997-969-78.webp"
+    }
+  ],
+  "quarto-52": [
+    {
+      "page": 123,
+      "canvas_index": 134,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0135",
+      "xywh": [
+        28,
+        1195,
+        962,
+        110
+      ],
+      "image": "/assets/img/catalogue/1854/134-28-1195-962-110.webp"
+    }
+  ],
+  "quarto-anhang-6": [
+    {
+      "page": 161,
+      "canvas_index": 172,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0173",
+      "xywh": [
+        29,
+        644,
+        966,
+        151
+      ],
+      "image": "/assets/img/catalogue/1854/172-29-644-966-151.webp"
+    }
+  ],
+  "octavo-146": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        38,
+        1564,
+        967,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/164-38-1564-967-115.webp"
+    }
+  ],
+  "octavo-243": [
+    {
+      "page": 112,
+      "canvas_index": 123,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0124",
+      "xywh": [
+        111,
+        1346,
+        966,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/123-111-1346-966-76.webp"
+    }
+  ],
+  "octavo-19-24": [
+    {
+      "page": 75,
+      "canvas_index": 86,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0087",
+      "xywh": [
+        49,
+        965,
+        960,
+        107
+      ],
+      "image": "/assets/img/catalogue/1854/86-49-965-960-107.webp"
+    }
+  ],
+  "octavo-2": [
+    {
+      "page": 61,
+      "canvas_index": 72,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0073",
+      "xywh": [
+        27,
+        518,
+        963,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/72-27-518-963-76.webp"
+    }
+  ],
+  "folio-99": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        118,
+        297,
+        965,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/113-118-297-965-77.webp"
+    }
+  ],
+  "quarto-30": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        26,
+        1232,
+        963,
+        152
+      ],
+      "image": "/assets/img/catalogue/1854/108-26-1232-963-152.webp"
+    }
+  ],
+  "folio-31": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        124,
+        1307,
+        968,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/113-124-1307-968-114.webp"
+    }
+  ],
+  "octavo-80": [
+    {
+      "page": 98,
+      "canvas_index": 109,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0110",
+      "xywh": [
+        0,
+        633,
+        1110,
+        83
+      ],
+      "image": "/assets/img/catalogue/1854/109-0-633-1110-83.webp"
+    }
+  ],
+  "octavo-201": [
+    {
+      "page": 69,
+      "canvas_index": 80,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0081",
+      "xywh": [
+        23,
+        439,
+        961,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/80-23-439-961-69.webp"
+    }
+  ],
+  "klein-format-9": [
+    {
+      "page": 69,
+      "canvas_index": 80,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0081",
+      "xywh": [
+        85,
+        514,
+        898,
+        38
+      ],
+      "image": "/assets/img/catalogue/1854/80-85-514-898-38.webp"
+    }
+  ],
+  "octavo-138-140": [
+    {
+      "page": 146,
+      "canvas_index": 157,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0158",
+      "xywh": [
+        102,
+        1608,
+        967,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/157-102-1608-967-112.webp"
+    }
+  ],
+  "octavo-49": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        124,
+        1089,
+        966,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/13-124-1089-966-77.webp"
+    }
+  ],
+  "octavo-46": [
+    {
+      "page": 82,
+      "canvas_index": 93,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0094",
+      "xywh": [
+        115,
+        1599,
+        969,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/93-115-1599-969-69.webp"
+    }
+  ],
+  "octavo-anhang-133-35": [
+    {
+      "page": 169,
+      "canvas_index": 180,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0181",
+      "xywh": [
+        20,
+        665,
+        964,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/180-20-665-964-78.webp"
+    }
+  ],
+  "klein-format-10": [
+    {
+      "page": 31,
+      "canvas_index": 42,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0043",
+      "xywh": [
+        32,
+        741,
+        965,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/42-32-741-965-113.webp"
+    }
+  ],
+  "quarto-44": [
+    {
+      "page": 37,
+      "canvas_index": 48,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0049",
+      "xywh": [
+        25,
+        1449,
+        963,
+        111
+      ],
+      "image": "/assets/img/catalogue/1854/48-25-1449-963-111.webp"
+    }
+  ],
+  "octavo-177-178": [
+    {
+      "page": 140,
+      "canvas_index": 151,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0152",
+      "xywh": [
+        119,
+        818,
+        968,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/151-119-818-968-113.webp"
+    }
+  ],
+  "quarto-85": [
+    {
+      "page": 161,
+      "canvas_index": 172,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0173",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/161.jpg"
+    }
+  ],
+  "octavo-anhang-124": [
+    {
+      "page": 77,
+      "canvas_index": 88,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0089",
+      "xywh": [
+        35,
+        1230,
+        964,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/88-35-1230-964-115.webp"
+    }
+  ],
+  "octavo-anhang-7": [
+    {
+      "page": 124,
+      "canvas_index": 135,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0136",
+      "xywh": [
+        122,
+        1451,
+        967,
+        154
+      ],
+      "image": "/assets/img/catalogue/1854/135-122-1451-967-154.webp"
+    }
+  ],
+  "octavo-129-130": [
+    {
+      "page": 77,
+      "canvas_index": 88,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0089",
+      "xywh": [
+        35,
+        1417,
+        963,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/88-35-1417-963-113.webp"
+    }
+  ],
+  "octavo-120": [
+    {
+      "page": 94,
+      "canvas_index": 105,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0106",
+      "xywh": [
+        103,
+        968,
+        965,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/105-103-968-965-76.webp"
+    }
+  ],
+  "octavo-195": [
+    {
+      "page": 68,
+      "canvas_index": 79,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0080",
+      "xywh": [
+        115,
+        382,
+        965,
+        79
+      ],
+      "image": "/assets/img/catalogue/1854/79-115-382-965-79.webp"
+    }
+  ],
+  "octavo-anhang-13-14": [
+    {
+      "page": 152,
+      "canvas_index": 163,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0164",
+      "xywh": [
+        106,
+        1636,
+        967,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/163-106-1636-967-78.webp"
+    }
+  ],
+  "quarto-83-84": [
+    {
+      "page": 160,
+      "canvas_index": 171,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0172",
+      "xywh": [
+        95,
+        1375,
+        983,
+        89
+      ],
+      "image": "/assets/img/catalogue/1854/171-95-1375-983-89.webp"
+    }
+  ],
+  "octavo-199": [
+    {
+      "page": 126,
+      "canvas_index": 137,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0138",
+      "xywh": [
+        188,
+        820,
+        903,
+        37
+      ],
+      "image": "/assets/img/catalogue/1854/137-188-820-903-37.webp"
+    }
+  ],
+  "folio-44": [
+    {
+      "page": 102,
+      "canvas_index": 113,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0114",
+      "xywh": [
+        119,
+        709,
+        966,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/113-119-709-966-75.webp"
+    }
+  ],
+  "folio-53": [
+    {
+      "page": 60,
+      "canvas_index": 71,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0072",
+      "xywh": [
+        122,
+        1007,
+        965,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/71-122-1007-965-75.webp"
+    }
+  ],
+  "folio-48-49": [
+    {
+      "page": 60,
+      "canvas_index": 71,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0072",
+      "xywh": [
+        119,
+        1082,
+        968,
+        117
+      ],
+      "image": "/assets/img/catalogue/1854/71-119-1082-968-117.webp"
+    }
+  ],
+  "quarto-anhang-10": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/064.jpg"
+    }
+  ],
+  "octavo-248-249": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        26,
+        555,
+        962,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/176-26-555-962-76.webp"
+    }
+  ],
+  "folio-11": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        39,
+        253,
+        964,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/162-39-253-964-113.webp"
+    }
+  ],
+  "octavo-103": [
+    {
+      "page": 4,
+      "canvas_index": 15,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0016",
+      "xywh": [
+        130,
+        648,
+        967,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/15-130-648-967-112.webp"
+    }
+  ],
+  "folio-91-92": [
+    {
+      "page": 105,
+      "canvas_index": 116,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0117",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/105.jpg"
+    }
+  ],
+  "folio-77": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/058.jpg"
+    }
+  ],
+  "folio-84": [
+    {
+      "page": 152,
+      "canvas_index": 163,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0164",
+      "xywh": [
+        103,
+        700,
+        967,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/163-103-700-967-75.webp"
+    }
+  ],
+  "folio-32": [
+    {
+      "page": 101,
+      "canvas_index": 112,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0113",
+      "xywh": [
+        36,
+        1263,
+        963,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/112-36-1263-963-113.webp"
+    }
+  ],
+  "folio-35": [
+    {
+      "page": 101,
+      "canvas_index": 112,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0113",
+      "xywh": [
+        36,
+        1485,
+        961,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/112-36-1485-961-76.webp"
+    }
+  ],
+  "folio-54": [
+    {
+      "page": 101,
+      "canvas_index": 112,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0113",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/101.jpg"
+    }
+  ],
+  "folio-33": [
+    {
+      "page": 101,
+      "canvas_index": 112,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0113",
+      "xywh": [
+        100,
+        1450,
+        473,
+        30
+      ],
+      "image": "/assets/img/catalogue/1854/112-100-1450-473-30.webp"
+    }
+  ],
+  "octavo-132": [
+    {
+      "page": 125,
+      "canvas_index": 136,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0137",
+      "xywh": [
+        21,
+        754,
+        961,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/136-21-754-961-76.webp"
+    }
+  ],
+  "quarto-90-92": [
+    {
+      "page": 138,
+      "canvas_index": 149,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0150",
+      "xywh": [
+        115,
+        405,
+        965,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/149-115-405-965-76.webp"
+    }
+  ],
+  "octavo-anhang-15": [
+    {
+      "page": 147,
+      "canvas_index": 158,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0159",
+      "xywh": [
+        19,
+        868,
+        961,
+        150
+      ],
+      "image": "/assets/img/catalogue/1854/158-19-868-961-150.webp"
+    }
+  ],
+  "folio-97": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        27,
+        898,
+        963,
+        106
+      ],
+      "image": "/assets/img/catalogue/1854/108-27-898-963-106.webp"
+    }
+  ],
+  "octavo-44": [
+    {
+      "page": 4,
+      "canvas_index": 15,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0016",
+      "xywh": [
+        130,
+        302,
+        966,
+        121
+      ],
+      "image": "/assets/img/catalogue/1854/15-130-302-966-121.webp"
+    }
+  ],
+  "octavo-66": [
+    {
+      "page": 134,
+      "canvas_index": 145,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0146",
+      "xywh": [
+        121,
+        248,
+        966,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/145-121-248-966-116.webp"
+    }
+  ],
+  "octavo-190": [
+    {
+      "page": 64,
+      "canvas_index": 75,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0076",
+      "xywh": [
+        115,
+        601,
+        965,
+        40
+      ],
+      "image": "/assets/img/catalogue/1854/75-115-601-965-40.webp"
+    }
+  ],
+  "quarto-64": [
+    {
+      "page": 3,
+      "canvas_index": 14,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0015",
+      "xywh": [
+        20,
+        982,
+        965,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/14-20-982-965-69.webp"
+    }
+  ],
+  "octavo-33-34": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        17,
+        490,
+        1073,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/13-17-490-1073-115.webp"
+    }
+  ],
+  "octavo-92": [
+    {
+      "page": 94,
+      "canvas_index": 105,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0106",
+      "xywh": [
+        106,
+        254,
+        977,
+        111
+      ],
+      "image": "/assets/img/catalogue/1854/105-106-254-977-111.webp"
+    }
+  ],
+  "octavo-47": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        124,
+        190,
+        965,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/13-124-190-965-77.webp"
+    }
+  ],
+  "octavo-96": [
+    {
+      "page": 61,
+      "canvas_index": 72,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0073",
+      "xywh": [
+        28,
+        443,
+        962,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/72-28-443-962-69.webp"
+    }
+  ],
+  "octavo-220": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        36,
+        1228,
+        961,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/162-36-1228-961-69.webp"
+    }
+  ],
+  "quarto-60": [
+    {
+      "page": 122,
+      "canvas_index": 133,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0134",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/122.jpg"
+    }
+  ],
+  "octavo-169": [
+    {
+      "page": 212,
+      "canvas_index": 223,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0224",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/212.jpg"
+    }
+  ],
+  "folio-85": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        26,
+        1381,
+        963,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/108-26-1381-963-113.webp"
+    }
+  ],
+  "octavo-150": [
+    {
+      "page": 150,
+      "canvas_index": 161,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0162",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/150.jpg"
+    }
+  ],
+  "octavo-134": [
+    {
+      "page": 125,
+      "canvas_index": 136,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0137",
+      "xywh": [
+        21,
+        680,
+        963,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/136-21-680-963-75.webp"
+    }
+  ],
+  "octavo-159-167": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        35,
+        1409,
+        960,
+        83
+      ],
+      "image": "/assets/img/catalogue/1854/162-35-1409-960-83.webp"
+    }
+  ],
+  "folio-20-24": [
+    {
+      "page": 151,
+      "canvas_index": 162,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0163",
+      "xywh": [
+        35,
+        1301,
+        962,
+        116
+      ],
+      "image": "/assets/img/catalogue/1854/162-35-1301-962-116.webp"
+    }
+  ],
+  "octavo-144": [
+    {
+      "page": 141,
+      "canvas_index": 152,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0153",
+      "xywh": [
+        26,
+        190,
+        963,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/152-26-190-963-70.webp"
+    }
+  ],
+  "quarto-58": [
+    {
+      "page": 155,
+      "canvas_index": 166,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0167",
+      "xywh": [
+        119,
+        1678,
+        836,
+        41
+      ],
+      "image": "/assets/img/catalogue/1854/166-119-1678-836-41.webp"
+    }
+  ],
+  "folio-87": [
+    {
+      "page": 150,
+      "canvas_index": 161,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0162",
+      "xywh": [
+        100,
+        1524,
+        992,
+        189
+      ],
+      "image": "/assets/img/catalogue/1854/161-100-1524-992-189.webp"
+    }
+  ],
+  "quarto-17": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        37,
+        1370,
+        961,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/110-37-1370-961-115.webp"
+    }
+  ],
+  "octavo-219": [
+    {
+      "page": 158,
+      "canvas_index": 169,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0170",
+      "xywh": [
+        109,
+        369,
+        962,
+        88
+      ],
+      "image": "/assets/img/catalogue/1854/169-109-369-962-88.webp"
+    }
+  ],
+  "folio-88": [
+    {
+      "page": 103,
+      "canvas_index": 114,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0115",
+      "xywh": [
+        46,
+        1443,
+        962,
+        117
+      ],
+      "image": "/assets/img/catalogue/1854/114-46-1443-962-117.webp"
+    }
+  ],
+  "octavo-79": [
+    {
+      "page": 124,
+      "canvas_index": 135,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0136",
+      "xywh": [
+        122,
+        1264,
+        967,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/135-122-1264-967-77.webp"
+    }
+  ],
+  "octavo-anhang-157-160": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/165.jpg"
+    }
+  ],
+  "octavo-anhang-6": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        25,
+        1673,
+        961,
+        82
+      ],
+      "image": "/assets/img/catalogue/1854/176-25-1673-961-82.webp"
+    }
+  ],
+  "octavo-31": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/002.jpg"
+    }
+  ],
+  "octavo-30": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        26,
+        1130,
+        964,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/12-26-1130-964-75.webp"
+    }
+  ],
+  "octavo-151": [
+    {
+      "page": 138,
+      "canvas_index": 149,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0150",
+      "xywh": [
+        173,
+        1153,
+        772,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/149-173-1153-772-39.webp"
+    }
+  ],
+  "quarto-48": [
+    {
+      "page": 215,
+      "canvas_index": 226,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0227",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/215.jpg"
+    }
+  ],
+  "octavo-156": [
+    {
+      "page": 103,
+      "canvas_index": 114,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0115",
+      "xywh": [
+        37,
+        176,
+        961,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/114-37-176-961-113.webp"
+    }
+  ],
+  "octavo-109": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        30,
+        1107,
+        1088,
+        267
+      ],
+      "image": "/assets/img/catalogue/1854/110-30-1107-1088-267.webp"
+    }
+  ],
+  "octavo-42": [
+    {
+      "page": 1,
+      "canvas_index": 12,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0013",
+      "xywh": [
+        25,
+        1203,
+        967,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/12-25-1203-967-115.webp"
+    }
+  ],
+  "octavo-147": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        36,
+        1483,
+        963,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/110-36-1483-963-114.webp"
+    }
+  ],
+  "octavo-205": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        25,
+        1270,
+        963,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/148-25-1270-963-113.webp"
+    }
+  ],
+  "klein-format-anhang-36": [
+    {
+      "page": 159,
+      "canvas_index": 170,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0171",
+      "xywh": [
+        32,
+        1424,
+        962,
+        78
+      ],
+      "image": "/assets/img/catalogue/1854/170-32-1424-962-78.webp"
+    }
+  ],
+  "octavo-anhang-70": [
+    {
+      "page": 146,
+      "canvas_index": 157,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0158",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/146.jpg"
+    }
+  ],
+  "octavo-241": [
+    {
+      "page": 100,
+      "canvas_index": 111,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0112",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/100.jpg"
+    }
+  ],
+  "octavo-5": [
+    {
+      "page": 100,
+      "canvas_index": 111,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0112",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/100.jpg"
+    }
+  ],
+  "octavo-61": [
+    {
+      "page": 82,
+      "canvas_index": 93,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0094",
+      "xywh": [
+        116,
+        1525,
+        968,
+        68
+      ],
+      "image": "/assets/img/catalogue/1854/93-116-1525-968-68.webp"
+    }
+  ],
+  "octavo-anhang-4": [
+    {
+      "page": 167,
+      "canvas_index": 178,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0179",
+      "xywh": [
+        40,
+        1184,
+        966,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/178-40-1184-966-76.webp"
+    }
+  ],
+  "quarto-anhang-12": [
+    {
+      "page": 162,
+      "canvas_index": 173,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0174",
+      "xywh": [
+        122,
+        856,
+        966,
+        72
+      ],
+      "image": "/assets/img/catalogue/1854/173-122-856-966-72.webp"
+    }
+  ],
+  "quarto-anhang-7": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        25,
+        891,
+        964,
+        155
+      ],
+      "image": "/assets/img/catalogue/1854/148-25-891-964-155.webp"
+    }
+  ],
+  "folio-1-3": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/104.jpg"
+    }
+  ],
+  "folio-118": [
+    {
+      "page": 61,
+      "canvas_index": 72,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0073",
+      "xywh": [
+        27,
+        331,
+        963,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/72-27-331-963-76.webp"
+    }
+  ],
+  "octavo-37-40": [
+    {
+      "page": 4,
+      "canvas_index": 15,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0016",
+      "xywh": [
+        1,
+        872,
+        1097,
+        114
+      ],
+      "image": "/assets/img/catalogue/1854/15-1-872-1097-114.webp"
+    }
+  ],
+  "quarto-38": [
+    {
+      "page": 154,
+      "canvas_index": 165,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0166",
+      "xywh": [
+        177,
+        363,
+        886,
+        41
+      ],
+      "image": "/assets/img/catalogue/1854/165-177-363-886-41.webp"
+    }
+  ],
+  "octavo-anhang-102-104": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        127,
+        186,
+        964,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/175-127-186-964-76.webp"
+    }
+  ],
+  "folio-131": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        26,
+        1494,
+        1081,
+        74
+      ],
+      "image": "/assets/img/catalogue/1854/148-26-1494-1081-74.webp"
+    }
+  ],
+  "octavo-anhang-130": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        26,
+        1494,
+        1081,
+        74
+      ],
+      "image": "/assets/img/catalogue/1854/148-26-1494-1081-74.webp"
+    }
+  ],
+  "octavo-anhang-131": [
+    {
+      "page": 165,
+      "canvas_index": 176,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0177",
+      "xywh": [
+        27,
+        366,
+        962,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/176-27-366-962-76.webp"
+    }
+  ],
+  "klein-format-anhang-33": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        35,
+        632,
+        962,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/164-35-632-962-76.webp"
+    }
+  ],
+  "octavo-152": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        34,
+        706,
+        964,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/164-34-706-964-77.webp"
+    }
+  ],
+  "quarto-70": [
+    {
+      "page": 51,
+      "canvas_index": 62,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0063",
+      "xywh": [
+        30,
+        1406,
+        1010,
+        152
+      ],
+      "image": "/assets/img/catalogue/1854/62-30-1406-1010-152.webp"
+    }
+  ],
+  "octavo-85a": [
+    {
+      "page": 114,
+      "canvas_index": 125,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0126",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/114.jpg"
+    }
+  ],
+  "octavo-153": [
+    {
+      "page": 98,
+      "canvas_index": 109,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0110",
+      "xywh": [
+        51,
+        1641,
+        1039,
+        80
+      ],
+      "image": "/assets/img/catalogue/1854/109-51-1641-1039-80.webp"
+    }
+  ],
+  "klein-format-anhang-22": [
+    {
+      "page": 164,
+      "canvas_index": 175,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0176",
+      "xywh": [
+        128,
+        1533,
+        965,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/175-128-1533-965-77.webp"
+    }
+  ],
+  "quarto-73": [
+    {
+      "page": 58,
+      "canvas_index": 69,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0070",
+      "xywh": [
+        113,
+        1150,
+        967,
+        115
+      ],
+      "image": "/assets/img/catalogue/1854/69-113-1150-967-115.webp"
+    }
+  ],
+  "quarto-18": [
+    {
+      "page": 160,
+      "canvas_index": 171,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0172",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/160.jpg"
+    }
+  ],
+  "folio-36": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        28,
+        518,
+        1069,
+        301
+      ],
+      "image": "/assets/img/catalogue/1854/70-28-518-1069-301.webp"
+    }
+  ],
+  "octavo-7": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/059.jpg"
+    }
+  ],
+  "quarto-7": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        30,
+        853,
+        965,
+        153
+      ],
+      "image": "/assets/img/catalogue/1854/70-30-853-965-153.webp"
+    }
+  ],
+  "folio-37": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        30,
+        1003,
+        965,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/70-30-1003-965-76.webp"
+    }
+  ],
+  "folio-39": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        33,
+        1153,
+        1020,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/70-33-1153-1020-77.webp"
+    }
+  ],
+  "folio-41": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        36,
+        1599,
+        961,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/70-36-1599-961-76.webp"
+    }
+  ],
+  "quarto-4-5": [
+    {
+      "page": 59,
+      "canvas_index": 70,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0071",
+      "xywh": [
+        33,
+        1301,
+        963,
+        77
+      ],
+      "image": "/assets/img/catalogue/1854/70-33-1301-963-77.webp"
+    }
+  ],
+  "octavo-117": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/104.jpg"
+    }
+  ],
+  "octavo-73": [
+    {
+      "page": 96,
+      "canvas_index": 107,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0108",
+      "xywh": [
+        121,
+        258,
+        963,
+        80
+      ],
+      "image": "/assets/img/catalogue/1854/107-121-258-963-80.webp"
+    }
+  ],
+  "octavo-213-215": [
+    {
+      "page": 146,
+      "canvas_index": 157,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0158",
+      "xywh": [
+        102,
+        1349,
+        968,
+        157
+      ],
+      "image": "/assets/img/catalogue/1854/157-102-1349-968-157.webp"
+    }
+  ],
+  "octavo-217-218": [
+    {
+      "page": 138,
+      "canvas_index": 149,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0150",
+      "xywh": [
+        113,
+        548,
+        966,
+        87
+      ],
+      "image": "/assets/img/catalogue/1854/149-113-548-966-87.webp"
+    }
+  ],
+  "folio-15-16": [
+    {
+      "page": 12,
+      "canvas_index": 23,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0024",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/012.jpg"
+    }
+  ],
+  "octavo-75": [
+    {
+      "page": 3,
+      "canvas_index": 14,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0015",
+      "xywh": [
+        29,
+        272,
+        964,
+        69
+      ],
+      "image": "/assets/img/catalogue/1854/14-29-272-964-69.webp"
+    }
+  ],
+  "octavo-43": [
+    {
+      "page": 3,
+      "canvas_index": 14,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0015",
+      "xywh": [
+        29,
+        347,
+        961,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/14-29-347-961-76.webp"
+    }
+  ],
+  "quarto-24": [
+    {
+      "page": 35,
+      "canvas_index": 46,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0047",
+      "xywh": [
+        29,
+        813,
+        967,
+        111
+      ],
+      "image": "/assets/img/catalogue/1854/46-29-813-967-111.webp"
+    }
+  ],
+  "quarto-33-35": [
+    {
+      "page": 150,
+      "canvas_index": 161,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0162",
+      "xywh": [
+        119,
+        399,
+        968,
+        146
+      ],
+      "image": "/assets/img/catalogue/1854/161-119-399-968-146.webp"
+    }
+  ],
+  "octavo-211-212": [
+    {
+      "page": 137,
+      "canvas_index": 148,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0149",
+      "xywh": [
+        25,
+        1381,
+        970,
+        112
+      ],
+      "image": "/assets/img/catalogue/1854/148-25-1381-970-112.webp"
+    }
+  ],
+  "folio-13": [
+    {
+      "page": 77,
+      "canvas_index": 88,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0089",
+      "xywh": [
+        37,
+        858,
+        965,
+        110
+      ],
+      "image": "/assets/img/catalogue/1854/88-37-858-965-110.webp"
+    }
+  ],
+  "quarto-23": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        123,
+        265,
+        966,
+        107
+      ],
+      "image": "/assets/img/catalogue/1854/13-123-265-966-107.webp"
+    }
+  ],
+  "quarto-22": [
+    {
+      "page": 100,
+      "canvas_index": 111,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0112",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/100.jpg"
+    }
+  ],
+  "quarto-31": [
+    {
+      "page": 2,
+      "canvas_index": 13,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0014",
+      "xywh": [
+        106,
+        977,
+        985,
+        113
+      ],
+      "image": "/assets/img/catalogue/1854/13-106-977-985-113.webp"
+    }
+  ],
+  "quarto-66-68": [
+    {
+      "page": 94,
+      "canvas_index": 105,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0106",
+      "xywh": [
+        104,
+        781,
+        964,
+        118
+      ],
+      "image": "/assets/img/catalogue/1854/105-104-781-964-118.webp"
+    }
+  ],
+  "quarto-21": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "xywh": [
+        30,
+        294,
+        960,
+        76
+      ],
+      "image": "/assets/img/catalogue/1854/110-30-294-960-76.webp"
+    }
+  ],
+  "quarto-99": [
+    {
+      "page": 99,
+      "canvas_index": 110,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0111",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/099.jpg"
+    }
+  ],
+  "folio-64-65": [
+    {
+      "page": 97,
+      "canvas_index": 108,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0109",
+      "xywh": [
+        30,
+        300,
+        959,
+        70
+      ],
+      "image": "/assets/img/catalogue/1854/108-30-300-959-70.webp"
+    }
+  ],
+  "octavo-81": [
+    {
+      "page": 114,
+      "canvas_index": 125,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0126",
+      "xywh": [
+        179,
+        892,
+        903,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/125-179-892-903-39.webp"
+    }
+  ],
+  "quarto-32": [
+    {
+      "page": 70,
+      "canvas_index": 81,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0082",
+      "xywh": [
+        124,
+        929,
+        966,
+        109
+      ],
+      "image": "/assets/img/catalogue/1854/81-124-929-966-109.webp"
+    }
+  ],
+  "folio-19": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/104.jpg"
+    }
+  ],
+  "folio-18": [
+    {
+      "page": 104,
+      "canvas_index": 115,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0116",
+      "xywh": [
+        179,
+        1436,
+        902,
+        39
+      ],
+      "image": "/assets/img/catalogue/1854/115-179-1436-902-39.webp"
+    }
+  ],
+  "folio-112": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        32,
+        333,
+        963,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/164-32-333-963-75.webp"
+    }
+  ],
+  "folio-126": [
+    {
+      "page": 153,
+      "canvas_index": 164,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0165",
+      "xywh": [
+        30,
+        407,
+        966,
+        75
+      ],
+      "image": "/assets/img/catalogue/1854/164-30-407-966-75.webp"
+    }
+  ],
+  "octavo-245": [
+    {
+      "page": 31,
+      "canvas_index": 42,
+      "canvas": "https://digi.ub.uni-heidelberg.de/diglit/iiif/adk_best_1854_1/canvas/0043",
+      "role": "disputed",
+      "page_image": "https://digi.ub.uni-heidelberg.de/diglitData/image/adk_best_1854_1/3/031.jpg"
+    }
+  ]
+}
