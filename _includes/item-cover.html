@@ -1,0 +1,6 @@
+{% include select-item-cover.html editions=include.editions %}
+{% if preview_page %}
+  {% include edition-preview.html manifest=preview_manifest page=preview_page credit=preview_credit %}
+{% else %}
+  <span class="empty-cover" role="img" aria-label="No thumbnail available"></span>
+{% endif %}

@@ -1,0 +1,24 @@
+{% assign native_page = site.data.edition_pages[include.edition.url].start_page %}
+{% assign readers = include.edition.links | where_exp: 'link', "link.type == 'iiif' or link.type == 'digitized_volume'" | where_exp: 'link', "link.status != 'unconfirmed' and link.role != 'alternate'" %}
+{% if native_page.external_url or native_page.thumbnail or readers.size > 0 %}
+  <div class="edition-readers">
+    {% if native_page.external_url or native_page.thumbnail %}
+      {% include edition-preview.html page=native_page fallback=include.edition.url credit=include.credit action="Open in viewer" %}
+    {% endif %}
+    {% for reader in readers %}
+      {% assign opening = site.data.edition_pages[reader.url].start_page %}
+      {% assign manifest = nil %}
+      {% assign fallback = reader.url %}
+      {% if reader.type == 'iiif' %}
+        {% assign manifest = reader.url %}
+        {% assign fallback = include.edition.url %}
+      {% endif %}
+      {% assign designation = nil %}
+      {% if readers.size > 1 %}
+        {% assign designation = reader.title | remove_first: 'IIIF manifest · ' %}
+        {% if designation == 'IIIF manifest' %}{% capture designation %}Scan {{ forloop.index }}{% endcapture %}{% endif %}
+      {% endif %}
+      {% include edition-preview.html manifest=manifest page=opening fallback=fallback credit=include.credit designation=designation action="Open in viewer" %}
+    {% endfor %}
+  </div>
+{% endif %}

@@ -1,0 +1,14 @@
+{% assign scan = include.target.region_image | default: include.target.page_image | default: include.manifest %}
+{% if include.target.image %}{% assign scan = include.target.image | relative_url %}{% endif %}
+<a class="manifest source-link{% if include.target.xywh %} inventory-clipping{% endif %}" href="{{ scan | escape }}" data-viewer="{% include viewer-url.html manifest=include.manifest target=include.target %}">
+  {% case include.target.role %}
+    {% when 'cross_reference' %}Cross-reference on page {{ include.target.page }}
+    {% when 'disputed' %}Reported page {{ include.target.page }} (work absent)
+    {% when 'shared_reference' %}Shared reference on page {{ include.target.page }}
+    {% when 'located_elsewhere' %}Entry on page {{ include.target.page }} (cited as {{ include.target.cited_page }})
+    {% else %}{% if include.target.xywh %}View passage on page{% else %}View page{% endif %} {{ include.target.page }}
+  {% endcase %}
+  {% if include.target.image or include.target.region_image %}
+    <img loading="lazy" decoding="async" src="{{ scan | escape }}" alt="{{ include.label | escape }}, entry on page {{ include.target.page }}">
+  {% endif %}
+</a>

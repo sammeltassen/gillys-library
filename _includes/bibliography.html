@@ -1,0 +1,21 @@
+<table class="metadata">
+  {% unless page.layout == 'item' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endunless %}
+  <tr><th scope="row">Bibliographic title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
+  {% if page.layout == 'list' and include.item.original_title %}
+    <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}</th><td class="transcription">{% include metadata-value.html value=include.item.original_title %}</td></tr>
+  {% endif %}
+  {% if include.item.inventory_title_missing or include.item.inventory_title_partial or include.item.inventory_title_incorrect %}
+    <tr><th scope="row">Listing title</th><td>The title in brackets comes from the 2019 bibliography.
+      {% if include.item.inventory_title_missing %}The 1801 sale catalogue gives no separate title for this work.{% elsif include.item.inventory_title_incorrect %}The 1801 sale catalogue gives an incorrect title or attribution.{% else %}The 1801 sale catalogue gives only part of the title.{% endif %}
+    </td></tr>
+  {% endif %}
+  {% if include.item.inventory_description_errors or include.item.inventory_description_doubts %}
+    <tr><th scope="row">1801 description</th><td>{% if include.item.inventory_description_errors %}Documented error in {{ include.item.inventory_description_errors | join: ', ' | replace: '_', ' ' }}.{% endif %}{% if include.item.inventory_description_doubts %}The research questions the {{ include.item.inventory_description_doubts | join: ', ' | replace: '_', ' ' }}.{% endif %}
+      {% for remark in include.item.remarks %}{% include metadata-value.html value=remark %}{% endfor %}
+    </td></tr>
+  {% endif %}
+  {% if include.item.handover_title %}<tr><th scope="row">Handover title</th><td>{{ include.item.handover_title | escape }}</td></tr>{% endif %}
+  {% if include.item.publisher %}<tr><th scope="row">Imprint</th><td class="publisher">{% include metadata-value.html value=include.item.publisher %}</td></tr>{% endif %}
+  {% if include.item.udk %}<tr><th scope="row">UdK</th><td class="udk"><a href="https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,{{ include.item.udk | truncate: 7, '' | url_encode }}&amp;tab=default_tab&amp;search_scope=default_scope&amp;vid=UDK&amp;facet=domain,include,Sammlung%20Friedrich%20Gilly&amp;lang=de_DE&amp;offset=0">{{ include.item.udk | escape }}</a></td></tr>{% endif %}
+  {% if page.layout != 'item' and include.item.description %}<tr><th scope="row">Description</th><td class="description">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}
+</table>

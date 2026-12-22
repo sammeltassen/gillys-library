@@ -1,0 +1,1 @@
+{{- '/assets/uv/uv.html' | relative_url -}}#?manifest={{ include.manifest | url_encode }}{%- if include.target -%}&amp;cv={{ include.target.canvas_index }}{%- if include.target.xywh -%}&amp;xywh={{ include.target.xywh | join: ',' }}{%- endif -%}{%- endif -%}

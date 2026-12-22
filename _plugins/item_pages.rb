@@ -1,0 +1,61 @@
+# frozen_string_literal: true
+
+require "set"
+
+module GillysLibrary
+  class ItemPages < Jekyll::Generator
+    def generate(site)
+      records = site.data.fetch("index").sort_by { |item| item.fetch("index") }
+      editions = site.data.fetch("digital").group_by { |edition| edition["pid"] }
+      identifiers = Set.new
+
+      records.each_with_index do |item, index|
+        pid = item["pid"]
+        unless pid.is_a?(String) && pid.match?(/\A[a-z0-9]+(?:-[a-z0-9]+)*\z/)
+          raise Jekyll::Errors::FatalException, "Invalid inventory identifier: #{pid.inspect}"
+        end
+        unless identifiers.add?(pid)
+          raise Jekyll::Errors::FatalException, "Duplicate inventory identifier: #{pid}"
+        end
+
+        directory = "items/#{pid}"
+        page = Jekyll::PageWithoutAFile.new(site, site.source, directory, "index.html")
+        json = Jekyll::PageWithoutAFile.new(site, site.source, directory, "record.json")
+        record = {
+          "item" => item,
+          "editions" => editions.fetch(pid, []),
+          "record_path" => page.url,
+          "json_path" => json.url
+        }
+        page.data.merge!(record)
+        page.data["layout"] = "item"
+        page.data["position"] = index + 1
+        page.data["previous_item"] = records[index - 1] if index.positive?
+        page.data["next_item"] = records[index + 1]
+        site.pages << page
+
+        json.data.merge!(record)
+        json.data["layout"] = nil
+        json.content = "{% include item-data.html %}{{ json_ld }}\n"
+        site.pages << json
+      end
+    end
+  end
+
+  module CatalogueFilters
+    # Catalogue notes follow the transcription as Markdown footnote definitions.
+    def without_footnotes(value)
+      value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
+    end
+
+    def catalogue_excerpt(text, limit)
+      words = text.split
+      excerpt = words.first(limit).join(" ")
+      return excerpt if words.size <= limit || excerpt.end_with?(".", "!", "?")
+
+      excerpt.sub(/[,:]\z/, "") + "…"
+    end
+  end
+end
+
+Liquid::Template.register_filter(GillysLibrary::CatalogueFilters)

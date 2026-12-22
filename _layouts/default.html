@@ -1,28 +1,40 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | escape }}">
   <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="utf-8">
-    <title>{{ site.title }}</title>
-	<meta name="title" content="{{ site.title }}">
-	<meta name="author" content="Jules Schoonman">
-	<meta name="description" content="Digital index of the library of Berlin architect Friedrich Gilly (1772 – 1800)">
-	<meta name="keywords" content="architecture, library, folio, Gilly, Berlin, Schinkel, 1800">
-	<meta property="og:image" content="{{ '/assets/img/gilly.jpg' | absolute_url }}">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bodoni+Moda:r,ri,b,bi|UnifrakturMaguntia">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script src="//cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
-	<script src="//cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
-    <link rel="stylesheet" href="{{ 'assets/css/main.css' | relative_url }}">  </head>
+    {%- if page.layout == 'item' %}
+      {% include item-head.html item=page.item %}
+    {%- else %}
+      <title>{% unless page.title == site.title %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+      <meta name="author" content="{{ site.author.name | escape }}">
+      <meta name="description" content="{{ site.description | escape }}">
+      <meta name="keywords" content="{{ site.keywords | join: ', ' | escape }}">
+      <meta property="og:image" content="{{ site.portrait | absolute_url | escape }}">
+    {%- endif %}
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bodoni+Moda:r,ri,b,bi">
+    <link rel="stylesheet" href="{{ '/assets/css/water.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    {% if page.layout == 'item' %}<link rel="stylesheet" href="{{ '/assets/css/item.css' | relative_url }}">{% endif %}
+  </head>
   <body>
-  	<article>
-  		<section>
-			{{ content }}
-		</section>
+    <header class="site-header">
+      {% if page.layout == 'list' %}<h1>{% endif %}
+      <a class="site-name" href="{{ '/' | relative_url }}">
+        <img src="{{ site.portrait | relative_url | escape }}" alt="" width="60" height="60">{{ site.title | escape }}
+      </a>
+      {% if page.layout == 'list' %}</h1>{% endif %}
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.layout == 'list' %} aria-current="page"{% endif %}>Catalogue</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      </nav>
+    </header>
+    <main{% if page.layout == 'article' %} class="reading-page"{% endif %}>
+      {{ content }}
+    </main>
+    <dialog id="manifest-viewer" aria-label="Universal Viewer">
+      <button type="button" aria-label="Close viewer" autofocus>×</button>
+    </dialog>
+    <script defer src="{{ '/assets/js/manifest-viewer.js' | relative_url }}"></script>
   </body>
 </html>
-
-

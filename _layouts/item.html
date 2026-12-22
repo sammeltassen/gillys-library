@@ -1,0 +1,71 @@
+---
+layout: default
+---
+{% assign item = page.item %}
+{% capture inventories %}{% include catalogue-citations.html item=item %}{% endcapture %}
+{% assign inventories = inventories | strip %}
+{% assign permalink = page.url | absolute_url %}
+<article class="item-page">
+  <nav class="item-toolbar" aria-label="Catalogue navigation">
+    <a href="{{ '/' | relative_url }}#{{ item.pid }}">Catalogue entry</a>
+    <span class="item-position">{{ page.position }} of {{ site.data.index.size }}</span>
+  </nav>
+
+  <header class="item-heading">
+    <div class="item-cover">{% include item-cover.html editions=page.editions %}</div>
+    <div>
+      <p class="item-lot">{% include item-lot.html item=item %}</p>
+      <h1>{% include item-title.html item=item %}</h1>
+      {% if item.author and item.author != '-' %}<p class="item-author">{{ item.author | escape }}</p>{% endif %}
+      <nav class="item-jumps" aria-label="Record sections">
+        {% unless inventories == empty %}<a href="#inventories">Catalogues and holdings</a>{% endunless %}
+        <a href="#digital-editions">Digital editions</a>
+        <a href="#share">Share</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="item-columns">
+    <div class="item-main">
+      <section aria-labelledby="bibliography">
+        <h2 id="bibliography">Bibliographic details</h2>
+        {% include bibliography.html item=item %}
+      </section>
+      {% if item.description %}
+        <section aria-labelledby="description">
+          <h2 id="description">Description</h2>
+          <div class="item-description" lang="de">{% include metadata-value.html value=item.description %}</div>
+        </section>
+      {% endif %}
+      {{ inventories }}
+      <footer class="item-credit">
+        Bibliographic information{% if item.description %} and description{% endif %} from
+        {% include gilly-bibliography-source.html %}
+      </footer>
+    </div>
+
+    <aside class="item-sidebar" aria-label="Editions and sharing">
+      <section aria-labelledby="digital-editions">
+        <h2 id="digital-editions">Digital editions</h2>
+        {% include digital.html editions=page.editions %}
+      </section>
+      <section aria-labelledby="share">
+        <h2 id="share">Share this record</h2>
+        <div class="share-link">
+          <input type="url" aria-label="Permanent link to this record" id="record-url" readonly value="{{ permalink | escape }}">
+          <button type="button" id="copy-record-link" hidden>Copy link</button>
+        </div>
+        <div id="copy-status" role="status"></div>
+        <a href="{{ page.json_path | relative_url }}" type="application/json">View record as JSON-LD</a>
+      </section>
+    </aside>
+  </div>
+
+  {% if page.previous_item or page.next_item %}
+    <nav class="adjacent-records" aria-label="Adjacent records in bibliography order">
+      {% if page.previous_item %}<a rel="prev" href="{{ '/items/' | append: page.previous_item.pid | append: '/' | relative_url }}"><span>← Previous record</span><strong>{% include item-title.html item=page.previous_item %}</strong></a>{% endif %}
+      {% if page.next_item %}<a rel="next" href="{{ '/items/' | append: page.next_item.pid | append: '/' | relative_url }}"><span>Next record →</span><strong>{% include item-title.html item=page.next_item %}</strong></a>{% endif %}
+    </nav>
+  {% endif %}
+</article>
+<script defer src="{{ '/assets/js/share-record.js' | relative_url }}"></script>

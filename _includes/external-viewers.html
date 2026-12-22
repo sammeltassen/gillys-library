@@ -1,0 +1,4 @@
+{%- assign resource = include.resource | url_encode -%}
+<a href="https://projectmirador.org/embed/?iiif-content={{ resource }}" aria-label="Open {{ include.label | escape }} in Mirador">Mirador</a> ·
+<a href="https://www.universalviewer.dev/uv.html#?manifest={{ resource }}" aria-label="Open {{ include.label | escape }} in Universal Viewer">Universal Viewer</a> ·
+<a href="https://theseusviewer.org/?iiif-content={{ resource }}" aria-label="Open {{ include.label | escape }} in Theseus">Theseus</a>
