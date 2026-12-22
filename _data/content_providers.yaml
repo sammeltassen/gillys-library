@@ -1,0 +1,316 @@
+---
+arachne:
+  name: iDAI.objects Arachne
+  url: https://arachne.dainst.org
+  roles:
+  - host
+  iiif: not_observed
+architrave:
+  name: ARCHITRAVE · TextGrid Repository
+  url: https://architrave.eu
+  roles:
+  - host
+  iiif: verified
+bauhaus:
+  name: Bauhaus-Universität Weimar
+  url: https://digitalesammlungen.uni-weimar.de
+  roles:
+  - host
+  iiif: verified
+biblioteca-de-la-universidad-de-sevilla:
+  name: Biblioteca de la Universidad de Sevilla
+  roles:
+  - contributor
+bibliothek-der-kunstsammlungen-weimar:
+  name: Bibliothek der Kunstsammlungen Weimar
+  roles:
+  - contributor
+bibliotheque-jesuite-des-fontaines:
+  name: Bibliothèque jésuite des Fontaines
+  roles:
+  - contributor
+biu-sante:
+  name: Bibliothèque interuniversitaire de santé (Paris)
+  roles:
+  - contributor
+central-library-of-geography-and-environmental-protection-institute-of-geography-and-spatial-organization-pas:
+  name: Central Library of Geography and Environmental Protection. Institute of Geography and Spatial Organization PAS
+  roles:
+  - contributor
+cologne:
+  name: University of Cologne
+  roles:
+  - contributor
+columbia-university:
+  name: Columbia University
+  roles:
+  - contributor
+complutense-university-of-madrid:
+  name: Complutense University of Madrid
+  roles:
+  - contributor
+ddb:
+  name: Deutsche Digitale Bibliothek
+  url: https://www.deutsche-digitale-bibliothek.de
+  roles:
+  - host
+  iiif: image_only
+dresden:
+  name: SLUB Dresden · Sachsen.digital
+  url: https://sachsen.digital
+  roles:
+  - host
+  iiif: verified
+duke-university-libraries:
+  name: Duke University Libraries
+  roles:
+  - contributor
+emory-university-robert-w-woodruff-library:
+  name: Emory University, Robert W. Woodruff Library
+  roles:
+  - contributor
+erara:
+  name: e-rara
+  url: https://www.e-rara.ch
+  roles:
+  - host
+  iiif: verified
+eth-zurich:
+  name: ETH-Bibliothek Zürich
+  roles:
+  - contributor
+florence:
+  name: National Central Library of Florence
+  roles:
+  - contributor
+francke:
+  name: Bibliothek der Franckeschen Stiftungen
+  url: https://digital.francke-halle.de
+  roles:
+  - host
+  - contributor
+  iiif: unconfirmed
+gallica:
+  name: Bibliothèque nationale de France · Gallica
+  url: https://gallica.bnf.fr
+  roles:
+  - host
+  iiif: verified
+getty:
+  name: Getty Research Institute
+  roles:
+  - contributor
+ghent-university:
+  name: Ghent University
+  roles:
+  - contributor
+goettingen:
+  name: Niedersächsische Staats- und Universitätsbibliothek Göttingen
+  url: https://gdz.sub.uni-goettingen.de
+  roles:
+  - host
+  iiif: verified
+google:
+  name: Google Books
+  url: https://books.google.com
+  roles:
+  - host
+  iiif: not_observed
+halle:
+  name: Universitäts- und Landesbibliothek Sachsen-Anhalt
+  url: https://digitale.bibliothek.uni-halle.de
+  roles:
+  - host
+  iiif: verified
+harvard-university:
+  name: Harvard University
+  roles:
+  - contributor
+heidelberg:
+  name: Universitätsbibliothek Heidelberg
+  url: https://digi.ub.uni-heidelberg.de
+  roles:
+  - host
+  iiif: verified
+ia:
+  name: Internet Archive
+  url: https://archive.org
+  roles:
+  - host
+  iiif: verified
+inha:
+  name: Institut national d’histoire de l’art
+  url: https://bibliotheque-numerique.inha.fr
+  roles:
+  - host
+  iiif: verified
+jena:
+  name: Thüringer Universitäts- und Landesbibliothek Jena
+  url: https://collections.thulb.uni-jena.de
+  roles:
+  - host
+  iiif: verified
+john-carter-brown-library:
+  name: John Carter Brown Library
+  roles:
+  - contributor
+koninklijke-bibliotheek-nationale-bibliotheek-van-nederland:
+  name: Koninklijke Bibliotheek, Nationale bibliotheek van Nederland
+  roles:
+  - contributor
+mdz:
+  name: Bayerische Staatsbibliothek · Münchener Digitalisierungszentrum
+  url: https://www.digitale-sammlungen.de
+  roles:
+  - host
+  - contributor
+  iiif: verified
+met:
+  name: The Metropolitan Museum of Art
+  url: https://www.metmuseum.org
+  roles:
+  - host
+  iiif: not_observed
+mpg:
+  name: Max Planck Digital Library · Digital Collections
+  url: https://dlc.mpg.de
+  roles:
+  - host
+  iiif: verified
+naples:
+  name: National Library of Naples
+  roles:
+  - contributor
+national-central-library-of-rome:
+  name: National Central Library of Rome
+  roles:
+  - contributor
+national-library-of-the-netherlands-original-from-the-university-of-amsterdam:
+  name: National Library of the Netherlands (original from the University of Amsterdam)
+  roles:
+  - contributor
+new-york-public-library:
+  name: New York Public Library
+  roles:
+  - contributor
+onb:
+  name: Österreichische Nationalbibliothek
+  roles:
+  - contributor
+oxford-university:
+  name: Oxford University
+  roles:
+  - contributor
+paderborn:
+  name: Universitätsbibliothek Paderborn
+  url: https://digital.ub.uni-paderborn.de
+  roles:
+  - host
+  iiif: verified
+polona:
+  name: Biblioteka Narodowa · Polona
+  url: https://polona.pl
+  roles:
+  - host
+  iiif: image_only
+princeton:
+  name: Princeton University Library
+  url: https://library.princeton.edu
+  roles:
+  - host
+  - contributor
+  iiif: verified
+radboud:
+  name: Radboud Universiteitsbibliotheek · Digitale Bijzondere Collecties
+  url: https://bijzonderecollecties.ubn.ru.nl/
+  roles:
+  - host
+  iiif: verified
+rice-university-fondren-library:
+  name: Rice University, Fondren Library
+  roles:
+  - contributor
+rijksmuseum:
+  name: Rijksmuseum
+  url: https://www.rijksmuseum.nl
+  roles:
+  - host
+  iiif: image_only
+royal-academy:
+  name: Royal Academy of Arts
+  url: https://www.royalacademy.org.uk
+  roles:
+  - host
+  iiif: not_observed
+sbb:
+  name: Staatsbibliothek zu Berlin
+  url: https://digital.staatsbibliothek-berlin.de
+  roles:
+  - host
+  iiif: verified
+smithsonian-libraries:
+  name: Smithsonian Libraries
+  roles:
+  - contributor
+the-british-library:
+  name: The British Library
+  roles:
+  - contributor
+the-george-peabody-library-the-johns-hopkins-university-sheridan-libraries:
+  name: The George Peabody Library, The Johns Hopkins University Sheridan Libraries
+  roles:
+  - contributor
+the-newberry-library:
+  name: The Newberry Library
+  roles:
+  - contributor
+tours:
+  name: Architectura · Université de Tours
+  url: https://architectura.univ-tours.fr
+  roles:
+  - host
+  iiif: not_observed
+tub:
+  name: Universitätsbibliothek der TU Berlin
+  url: https://digital.ub.tu-berlin.de
+  roles:
+  - host
+  iiif: not_observed
+university-library-university-of-north-carolina-at-chapel-hill:
+  name: University Library, University of North Carolina at Chapel Hill
+  roles:
+  - contributor
+university-of-california-libraries:
+  name: University of California Libraries
+  roles:
+  - contributor
+university-of-lausanne:
+  name: University of Lausanne
+  roles:
+  - contributor
+university-of-michigan:
+  name: University of Michigan
+  roles:
+  - contributor
+weimar-haab:
+  name: Herzogin Anna Amalia Bibliothek
+  url: https://haab-digital.klassik-stiftung.de
+  roles:
+  - host
+  iiif: verified
+wellcome-library:
+  name: Wellcome Library
+  roles:
+  - contributor
+wisc:
+  name: University of Wisconsin–Madison Libraries
+  url: https://search.library.wisc.edu
+  roles:
+  - host
+  iiif: not_observed
+bielefeld:
+  name: Universitätsbibliothek Bielefeld
+  url: https://ds.ub.uni-bielefeld.de
+  roles:
+  - host
+  iiif: verified
