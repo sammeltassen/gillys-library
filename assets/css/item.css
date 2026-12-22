@@ -93,7 +93,6 @@
 .item-main td > :first-child, .item-description > :first-child { margin-top: 0; }
 .item-main td > :last-child, .item-description > :last-child { margin-bottom: 0; }
 .item-description { font-size: 1.05rem; line-height: 1.65; }
-.item-credit { font-size: .9rem; line-height: 1.55; }
 .item-page .footnotes { margin-top: 1rem; font-size: .9rem; }
 .item-page .footnotes ol { padding-left: 1.6rem; }
 .item-page .inventory-records {

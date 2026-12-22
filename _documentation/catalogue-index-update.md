@@ -28,7 +28,7 @@ The thumbnail and sharing tags use the same image as the item page, with an abso
 
 The **Digital editions** lists show each volume’s title page or other selected opening scan in colour. Clicking a thumbnail opens the IIIF viewer or the repository’s reader at the page shown. The edition homepage and provider homepage are separate links, and **Source links** contains the supplied manifests and other machine-readable records.
 
-The bibliographic credit ends the main column, below the inventories. Previous and next links at the foot of the page show the neighbouring titles in the bibliography order of the YAML `index` field. The sequence stops at the first and last records. The record position appears above the title.
+The bibliographic credit appears on the About page and in each record’s JSON-LD. Previous and next links at the foot of the page show the neighbouring titles in the bibliography order of the YAML `index` field. The sequence stops at the first and last records. The record position appears above the title.
 
 During `bundle exec jekyll build` and `bundle exec jekyll serve`, [the item generator](../_plugins/item_pages.rb) reads `_data/index.yaml` and creates HTML and JSON-LD in memory for every record. Jekyll writes `index.html` and `record.json` to `_site/items/<pid>/`. Edit the YAML to add, change or remove records. Each record needs a unique `pid` and a numeric `index` for bibliography order. Restart a running Jekyll server after changing Ruby plugins.
 
