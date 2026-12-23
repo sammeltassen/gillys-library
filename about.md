@@ -144,6 +144,8 @@ For the printed lot numbers, use the `lots` list in `catalogue_location`. It exp
 <details markdown="1">
 <summary>Catalogue fields</summary>
 
+The catalogue preserves emphasis from the research manuscript within the text of `title`, `description`, `ownership` and `annotations`. In the data downloads, Markdown underscores mark italics (`_Portu Iccio_`) and inline HTML marks underlining (`<u>herauf</u>gezogen`).
+
 `pid` · `index`
 :   The record’s persistent identifier and its position in bibliography order.
 
@@ -180,8 +182,8 @@ For the printed lot numbers, use the `lots` list in `catalogue_location`. It exp
 `identification_status` · `title_source` · `identification_note`
 :   These mark unverified works, name the source of the title and give the researchers’ tentative identification.
 
-`description` · `index_cross_reference` · `source_emphasis`
-:   Research commentary with Markdown footnotes, cross-references from the alphabetical bibliography and passages marked in italics or underlined in the source.
+`description` · `index_cross_reference`
+:   Research commentary with Markdown footnotes and cross-references from the alphabetical bibliography.
 
 `highlight` · `replacement_or_other_collection`
 :   Black headings in the research manuscript (`true`) indicate surviving copies and grey headings (`false`) indicate displaced or missing copies. The second flag marks a replacement acquired after 1802 or a copy from another collection.

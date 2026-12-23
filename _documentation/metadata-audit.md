@@ -27,8 +27,14 @@ The saved Pandoc export retains the copy and provenance fields visible in Word. 
 | `ownership` · `annotations` · `remarks` · `other_details` | Ownership and shelfmark evidence, inscriptions, Vermerk and Sonstiges. The latter three fields can hold several statements. Volume-specific qualifications stay with their statements. |
 | `price_references` | A mapping keyed by the price source. A populated key holds the original statement in `text` and a `quotes` list. Each monetary amount is a mapping from denomination to number. A `qualifier` records the edition, paper, unit of sale or other condition where given. |
 | Markdown footnotes | A call such as `[^folio-10-1]` and its definition live in the same YAML string. Labels combine the site PID and a local sequence. Each string can be rendered independently. The ledger below preserves manuscript note numbers as source locators. |
-| `source_emphasis` | Italicized or underlined words and figures are recorded with the field they qualify. Short or repeated strings carry surrounding context. This preserves evidence such as the underlining in the theatre-curtain annotation at #349. Raised letters and numerals use Unicode. |
+| Inline emphasis | Markdown underscores mark italics. Inline HTML `<u>…</u>` marks single underlining, including partial words and individual shelfmark characters. Raised letters and numerals use Unicode. |
 | `identification_status` · `title_source` · `identification_note` | For #544–548 the 1801 quotation supplies a searchable display title. The source calls the titles unverified and tentatively describes them as bound collections of engravings (443.1 and 444.1). It supplies no author or imprint for these lots. |
+
+## Inline emphasis
+
+The 34 passages formerly listed under `source_emphasis` in 22 records now carry their formatting directly in the YAML, JSON and CSV values. The ledger below retains the original field name and Word locations. Italics occur twice in `title` and eight times in `description`. Underlining occurs 17 times in `ownership`, three times in `annotations` and four times in `description`. The item pages and catalogue details render these marks. Search, page metadata, JSON-LD and IIIF labels use plain text.
+
+The manuscript confirms the first occurrence of “Ideen zu einer Geschichte der Münzkunst” in Octavo 93 (74.18), the prefix “herauf” and the first “aufgezogen wurde” in Octavo 136 (302.33, 302.37), and both instances of “Portu Iccio” in Octavo 143c (389.2). The use of underscores keeps literal asterisks in birth dates and anonymized names intact.
 
 ## Schema revision
 
