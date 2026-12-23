@@ -148,6 +148,8 @@ For the printed lot numbers, use the `lots` list in `catalogue_location`. It exp
 
 The catalogue preserves emphasis from the research manuscript within the text of `title`, `description`, `ownership` and `annotations`. In the data downloads, Markdown underscores mark italics (`_Portu Iccio_`) and inline HTML marks underlining (`<u>herauf</u>gezogen`).
 
+References to other works use Markdown links such as `[Octavo 78](/items/octavo-78/)`. The wording comes from the bibliography. AI helped identify the corresponding records. References to several works may open the catalogue filtered by author.
+
 `pid` · `index`
 :   The record’s persistent identifier and its position in bibliography order.
 

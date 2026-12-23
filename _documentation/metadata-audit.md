@@ -45,6 +45,16 @@ The collection footnote labels use the collection `id` and a local sequence, so 
 | Inline emphasis | Markdown underscores mark italics. Inline HTML `<u>…</u>` marks single underlining, including partial words and individual shelfmark characters. Raised letters and numerals use Unicode. |
 | `identification_status` · `title_source` · `identification_note` | For #544–548 the 1801 quotation supplies a searchable display title. The source calls the titles unverified and tentatively describes them as bound collections of engravings (443.1 and 444.1). It supplies no author or imprint for these lots. |
 
+## Cross-references between works
+
+The [cross-reference log](catalogue-cross-references.csv) records 270 Markdown links in 175 records, including 12 links in footnotes. Descriptions contain 229 links. The rest occur in remarks, other details, ownership, catalogue and price references, bindings, annotations and illustrations. Each row gives the source record, field path (zero-based array positions), occurrence within the field (counting from 1), footnote where applicable, transcribed wording and destination.
+
+Of these links, 259 point to individual works and one leads to the Piranesi introduction. Ten open author filters for groups of works. These rows have no single target PID. Their URL fragments point to a relevant entry even without JavaScript. An author filter can include further works by that author. In Octavo 37–40 the upper date limit of 1774 selects the three Lambert editions in Octavo 13–15 and excludes Octavo 16 (1799).
+
+The destinations are editorial interpretations. The link text preserves the wording of the bibliography. For example, “Octavo 91” in Octavo 44 refers to Chambers (91c), while a binding reference in 91b points to Krubsacius (91a). In Quarto 3, “folgenden Titel” refers to Sturm’s translation, now the preceding entry, Quarto 37. The binding evidence in Octavo 85b identifies 85a despite the wording “übernächster Titel”.
+
+Page citations such as “S. 78”, references to outside literature, self-references and uncertain destinations remain plain text. In Quarto Anhang 3–4, “Odyssee (s. folgenden Titel)” has no separate destination. Both Homer translations share the record, and the next entry is Horace.
+
 ## Inline emphasis
 
 The 34 passages formerly listed under `source_emphasis` in 22 records now carry their formatting directly in the YAML, JSON and CSV values. The ledger below retains the original field name and Word locations. Italics occur twice in `title` and eight times in `description`. Underlining occurs 17 times in `ownership`, three times in `annotations` and four times in `description`. The item pages and catalogue details render these marks. Search, page metadata, JSON-LD and IIIF labels use plain text.

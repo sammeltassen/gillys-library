@@ -1,0 +1,271 @@
+index,source_pid,field,occurrence,footnote,label,target_pid,href
+1,folio-43,description,1,,Folio 59-62,folio-59-62,/items/folio-59-62/
+2,octavo-104-105,description,1,,Anhang Octavo 124,octavo-anhang-124,/items/octavo-anhang-124/
+6,octavo-122-126,description,1,,Quarto 56,quarto-56,/items/quarto-56/
+7,quarto-56,description,1,,Anhang Quarto 10,quarto-anhang-10,/items/quarto-anhang-10/
+7,quarto-56,description,2,,11,quarto-anhang-11,/items/quarto-anhang-11/
+15,klein-format-anhang-35,description,1,,vorigen Titel,klein-format-anhang-34,/items/klein-format-anhang-34/
+15,klein-format-anhang-35,catalogue_references.akademie_1893.0.text,1,,vorigen Titel,klein-format-anhang-34,/items/klein-format-anhang-34/
+19,octavo-57,description,1,,Quarto 94-95,quarto-94-95,/items/quarto-94-95/
+25,folio-128,description,1,,Folio 122,folio-122,/items/folio-122/
+28,octavo-58,description,1,,Octavo 37-40,octavo-37-40,/items/octavo-37-40/
+30,octavo-91b,description,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+30,octavo-91b,binding,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+30,octavo-91b,ownership,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+33,quarto-8,description,1,,Folio 46-47,folio-46-47,/items/folio-46-47/
+34,octavo-78,description,1,,Folio 93,folio-93,/items/folio-93/
+36,folio-42,description,1,,Folio 54,folio-54,/items/folio-54/
+36,folio-42,description,2,,Folio 89,folio-89,/items/folio-89/
+37,folio-89,description,1,,Folio 42,folio-42,/items/folio-42/
+37,folio-89,description,2,,Folio 54,folio-54,/items/folio-54/
+37,folio-89,description,3,,Folio 59-62,folio-59-62,/items/folio-59-62/
+46,octavo-191,description,1,,Quarto 71,quarto-71,/items/quarto-71/
+46,octavo-191,description,2,,Quarto 71,quarto-71,/items/quarto-71/
+50,octavo-181,description,1,,Folio 1,folio-1-3,/items/folio-1-3/
+52,octavo-175,description,1,,Octavo 44,octavo-44,/items/octavo-44/
+53,octavo-221-222,description,1,,Octavo 216,octavo-216,/items/octavo-216/
+55,klein-format-4,description,1,,Quarto 25,quarto-25,/items/quarto-25/
+56,quarto-25,description,1,,vorigen Eintrag,klein-format-4,/items/klein-format-4/
+59,octavo-244,description,1,octavo-244-6,Octavo 169,octavo-169,/items/octavo-169/
+67,octavo-25,description,1,,Folio 42,folio-42,/items/folio-42/
+67,octavo-25,description,2,,Quarto 15-16,quarto-15-16,/items/quarto-15-16/
+67,octavo-25,description,3,,Quarto 19-20,quarto-19-20,/items/quarto-19-20/
+67,octavo-25,description,4,,Octavo 230,octavo-230,/items/octavo-230/
+67,octavo-25,description,5,,Quarto 46-47,quarto-46-47,/items/quarto-46-47/
+67,octavo-25,description,6,,Octavo 33-34,octavo-33-34,/items/octavo-33-34/
+67,octavo-25,description,7,,Folio 87,folio-87,/items/folio-87/
+67,octavo-25,description,8,,Octavo 37-40,octavo-37-40,/items/octavo-37-40/
+67,octavo-25,description,9,,Quarto 22,quarto-22,/items/quarto-22/
+67,octavo-25,description,10,,Quarto 23,quarto-23,/items/quarto-23/
+67,octavo-25,description,11,,Quarto 31,quarto-31,/items/quarto-31/
+72,octavo-216,description,1,,Octavo 221-222,octavo-221-222,/items/octavo-221-222/
+74,octavo-17,description,1,,Octavo 14,octavo-14,/items/octavo-14/
+76,octavo-93,annotations.0,1,octavo-93-1,Orbis Antiqui Monumentis Suis Illustrati Primae Lineae,octavo-anhang-45,/items/octavo-anhang-45/
+78,folio-100,description,1,,Folio 69,folio-69,/items/folio-69/
+81,octavo-143b,remarks.0,1,,"Somnerus, William",octavo-143c,/items/octavo-143c/
+81,octavo-143b,remarks.0,2,,"Girardin, René-Louis de",octavo-143a,/items/octavo-143a/
+84,folio-25,description,1,,Folio 20-24,folio-20-24,/items/folio-20-24/
+87,quarto-19-20,description,1,,Anhang Octavo 142-45,octavo-anhang-142-145,/items/octavo-anhang-142-145/
+90,octavo-91c,description,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+90,octavo-91c,binding,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+90,octavo-91c,ownership,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+91,folio-5-6,description,1,,Folio 1-3,folio-1-3,/items/folio-1-3/
+91,folio-5-6,description,2,folio-5-6-3,Folio 1-3,folio-1-3,/items/folio-1-3/
+92,klein-format-anhang-8-10,description,1,,folgende Titel,,/?author=Chemin-Dupont%C3%A8s%2C%20Jean-Baptiste#klein-format-anhang-13
+99,octavo-137,description,1,,Folio 26,folio-26,/items/folio-26/
+107,folio-70,description,1,,Folio 12,folio-12,/items/folio-12/
+107,folio-70,description,2,,Folio Nr. 10,folio-10,/items/folio-10/
+116,octavo-174,description,1,,Octavo 109,octavo-109,/items/octavo-109/
+116,octavo-174,description,2,,Octavo 81,octavo-81,/items/octavo-81/
+119,folio-122,description,1,,Folio 128,folio-128,/items/folio-128/
+120,quarto-37,description,1,,folgenden Werkes,quarto-3,/items/quarto-3/
+121,quarto-3,description,1,,folgenden Titel,quarto-37,/items/quarto-37/
+121,quarto-3,remarks.0,1,,vorigen Titel,quarto-37,/items/quarto-37/
+124,octavo-4,description,1,,Octavo 5,octavo-5,/items/octavo-5/
+133,folio-55,description,1,,Folio 56,folio-56,/items/folio-56/
+134,folio-56,description,1,,Quarto 27,quarto-27,/items/quarto-27/
+134,folio-56,description,2,,vorigen Titels,folio-55,/items/folio-55/
+139,octavo-106-107,description,1,,vorigen Titel,quarto-41,/items/quarto-41/
+140,octavo-anhang-100,description,1,,Scheller,octavo-anhang-6,/items/octavo-anhang-6/
+143,octavo-anhang-140,description,1,,Heinrich August Ottokar Reichard,octavo-anhang-46,/items/octavo-anhang-46/
+148,octavo-anhang-75,description,1,,Anhang Octavo 51,octavo-anhang-51,/items/octavo-anhang-51/
+149,octavo-anhang-72,description,1,,Anhang Octavo 141,octavo-anhang-141,/items/octavo-anhang-141/
+154,folio-127,remarks.0,1,,Folio 126,folio-126,/items/folio-126/
+159,octavo-115,description,1,,vorige Titel,,/?author=F%C3%A9libien%20des%20Avaux%2C%20Andr%C3%A9#quarto-97
+162,folio-106,illustrations,1,,Folio 51,folio-51,/items/folio-51/
+164,klein-format-anhang-37,description,1,,folgende Titel,klein-format-anhang-6,/items/klein-format-anhang-6/
+171,octavo-anhang-69,description,1,,Anhang Octavo 42,octavo-anhang-42,/items/octavo-anhang-42/
+172,quarto-10,description,1,,folgenden Titel,quarto-12,/items/quarto-12/
+172,quarto-10,description,2,,Quarto 11,quarto-11,/items/quarto-11/
+173,quarto-12,description,1,,vorherigen Titel,quarto-10,/items/quarto-10/
+176,octavo-86,description,1,,Octavo 143,octavo-143a,/items/octavo-143a/
+179,octavo-246-247,description,1,,Octavo 119,octavo-119,/items/octavo-119/
+185,quarto-27,description,1,,Folio 56,folio-56,/items/folio-56/
+186,octavo-224-225,description,1,,Octavo 44,octavo-44,/items/octavo-44/
+187,octavo-143a,description,1,,De la composition des paysages,octavo-86,/items/octavo-86/
+187,octavo-143a,description,2,,Octavo 141,octavo-141,/items/octavo-141/
+187,octavo-143a,other_details.0,1,,"Somnerus, William",octavo-143c,/items/octavo-143c/
+187,octavo-143a,other_details.0,2,,"Capaccio, Giulio Cesare",octavo-143b,/items/octavo-143b/
+188,quarto-59,description,1,,Folio 107,folio-107,/items/folio-107/
+193,octavo-99,description,1,,Octavo 37-40,octavo-37-40,/items/octavo-37-40/
+193,octavo-99,description,2,,Octavo 32,octavo-32,/items/octavo-32/
+193,octavo-99,description,3,,Octavo 251,octavo-251,/items/octavo-251/
+195,folio-102,description,1,,Giambattista Falda,folio-68,/items/folio-68/
+200,octavo-97-98,description,1,,Carl Ludwig Junker,octavo-88,/items/octavo-88/
+205,octavo-anhang-146,description,1,,Octavo 109,octavo-109,/items/octavo-109/
+205,octavo-anhang-146,ownership,1,,Octavo 70,octavo-70,/items/octavo-70/
+214,octavo-28-29,description,1,,Critik der Urtheilskraft,octavo-251,/items/octavo-251/
+215,octavo-32,description,1,,Critik der Urtheilskraft,octavo-251,/items/octavo-251/
+215,octavo-32,description,2,,Octavo 49,octavo-49,/items/octavo-49/
+215,octavo-32,description,3,,Octavo 99,octavo-99,/items/octavo-99/
+215,octavo-32,description,4,,Octavo 35-36,octavo-35-36,/items/octavo-35-36/
+216,octavo-230,description,1,,Paul Friedrich Achat Nitsch,,/?author=Nitsch%2C%20Paul%20Friedrich%20Achat#octavo-129-130
+222,quarto-63,description,1,,Octavo 53,octavo-53a,/items/octavo-53a/
+223,octavo-255,description,1,,Anhang Octavo 4,octavo-anhang-4,/items/octavo-anhang-4/
+223,octavo-255,remarks.0,1,,"Anhang Octavo, Nr. 4",octavo-anhang-4,/items/octavo-anhang-4/
+226,octavo-anhang-5,description,1,,Octavo 230,octavo-230,/items/octavo-230/
+228,folio-27-30,description,1,,Folio 20-24,folio-20-24,/items/folio-20-24/
+230,octavo-202,description,1,,Folio 15,folio-15,/items/folio-15/
+231,klein-format-anhang-27,description,1,,Anhang Klein Format 26,klein-format-anhang-26,/items/klein-format-anhang-26/
+232,klein-format-anhang-26,description,1,,Anhang Klein Format 27,klein-format-anhang-27,/items/klein-format-anhang-27/
+237,octavo-88,description,1,,Octavo 37-40,octavo-37-40,/items/octavo-37-40/
+242,octavo-172,description,1,,Folio 10,folio-10,/items/folio-10/
+242,octavo-172,description,2,octavo-172-4,Octavo 192,octavo-192,/items/octavo-192/
+246,folio-107,description,1,,Quarto 59,quarto-59,/items/quarto-59/
+247,folio-120,description,1,,Folio 107,folio-107,/items/folio-107/
+248,octavo-127,description,1,,Octavo 201,octavo-201,/items/octavo-201/
+248,octavo-127,description,2,,Octavo 97-98,octavo-97-98,/items/octavo-97-98/
+248,octavo-127,description,3,,Octavo 242,octavo-242,/items/octavo-242/
+249,octavo-41,description,1,,Octavo 251,octavo-251,/items/octavo-251/
+251,octavo-91a,description,1,,folgenden Titel,octavo-65,/items/octavo-65/
+251,octavo-91a,description,2,octavo-91a-6,Folio 109,folio-109,/items/folio-109/
+251,octavo-91a,description,3,octavo-91a-6,Folio 123,folio-123,/items/folio-123/
+251,octavo-91a,annotations.0,1,,Catalogus von auserlesenen Sorten Obst-Bäumen,octavo-91d,/items/octavo-91d/
+251,octavo-91a,other_details.0,1,,Ueber die orientalische Gartenkunst,octavo-91c,/items/octavo-91c/
+251,octavo-91a,other_details.0,2,,Sonderbare Erzählungen aus der Naturgeschichte,octavo-91b,/items/octavo-91b/
+251,octavo-91a,other_details.0,3,,Catalogus von auserlesenen Garten Obst-Bäumen,octavo-91d,/items/octavo-91d/
+252,octavo-65,description,1,,Folio 106,folio-106,/items/folio-106/
+252,octavo-65,description,2,,Octavo 91,octavo-91a,/items/octavo-91a/
+254,octavo-148,description,1,,Folio 111,folio-111,/items/folio-111/
+257,octavo-76,description,1,,vorigen Titel,octavo-77,/items/octavo-77/
+257,octavo-76,description,2,,Octavo 77,octavo-77,/items/octavo-77/
+258,octavo-102,description,1,,Octavo 103,octavo-103,/items/octavo-103/
+258,octavo-102,description,2,,Octavo 226-228,octavo-226-228,/items/octavo-226-228/
+259,quarto-45,description,1,,Quarto 46-47,quarto-46-47,/items/quarto-46-47/
+260,quarto-46-47,description,1,,vorigen Titels,quarto-45,/items/quarto-45/
+261,octavo-15,description,1,,Octavo 13,octavo-13,/items/octavo-13/
+262,octavo-13,description,1,,vorigen Titels,octavo-15,/items/octavo-15/
+262,octavo-13,description,2,,Octavo 15,octavo-15,/items/octavo-15/
+263,octavo-16,description,1,,Allgemeine Theorie der schönen Künste,octavo-37-40,/items/octavo-37-40/
+273,folio-15,description,1,,Folio 1-3,folio-1-3,/items/folio-1-3/
+273,folio-15,description,2,,Folio 88,folio-88,/items/folio-88/
+273,folio-15,remarks.0,1,,Loggie di Raffaele,folio-15-16,/items/folio-15-16/
+273,folio-15,remarks.0,2,,No. 15–16,folio-15-16,/items/folio-15-16/
+275,quarto-14,description,1,,Folio 91-92,folio-91-92,/items/folio-91-92/
+277,folio-12,description,1,,Folio 70,folio-70,/items/folio-70/
+277,folio-12,description,2,,Folio 132,folio-132,/items/folio-132/
+278,octavo-69,description,1,,Quarto 66-68,quarto-66-68,/items/quarto-66-68/
+280,klein-format-anhang-1,description,1,,vorigen Titel,octavo-anhang-3,/items/octavo-anhang-3/
+282,octavo-113,description,1,,Quarto 66-68,quarto-66-68,/items/quarto-66-68/
+283,folio-45,description,1,,Octavo 9-11,octavo-9-11,/items/octavo-9-11/
+283,folio-45,description,2,,Quarto 8,quarto-8,/items/quarto-8/
+285,klein-format-anhang-38,remarks.0,1,,folgenden Titel,klein-format-anhang-15-17,/items/klein-format-anhang-15-17/
+286,klein-format-anhang-15-17,remarks.0,1,,vorigen Titel,klein-format-anhang-38,/items/klein-format-anhang-38/
+295,folio-69,description,1,,Folio 100,folio-100,/items/folio-100/
+297,octavo-70,other_details.0,1,,Hausen,octavo-anhang-146,/items/octavo-anhang-146/
+302,octavo-119,description,1,,vorhergehenden Titel,octavo-71,/items/octavo-71/
+308,octavo-anhang-142-145,description,1,,Anhang Octavo 69,octavo-anhang-69,/items/octavo-anhang-69/
+308,octavo-anhang-142-145,description,2,,Octavo 230,octavo-230,/items/octavo-230/
+314,quarto-anhang-6,description,1,,Quarto 85,quarto-85,/items/quarto-85/
+317,octavo-116,description,1,,Octavo 177-178,octavo-177-178,/items/octavo-177-178/
+329,octavo-80,description,1,,folgenden Titel,,/?author=Moritz%2C%20Karl%20Philipp#octavo-201
+330,octavo-201,description,1,,Octavo 127,octavo-127,/items/octavo-127/
+332,octavo-138-140,description,1,,Octavo 43,octavo-43,/items/octavo-43/
+332,octavo-138-140,description,2,,Octavo 213-215,octavo-213-215,/items/octavo-213-215/
+339,klein-format-anhang-25,description,1,,folgenden Titel,klein-format-anhang-3,/items/klein-format-anhang-3/
+343,octavo-179,description,1,,folgenden Ausgabe,octavo-177-178,/items/octavo-177-178/
+344,octavo-177-178,catalogue_references.obd_1848.0.text,1,,Anhang oder Nachrichten von den Baumeistern,octavo-179,/items/octavo-179/
+345,quarto-85,description,1,,Anhang Quarto 6,quarto-anhang-6,/items/quarto-anhang-6/
+348,octavo-129-130,description,1,,Nr. 136,octavo-136,/items/octavo-136/
+348,octavo-129-130,description,2,,Octavo 230,octavo-230,/items/octavo-230/
+349,octavo-136,description,1,,Octavo 129-30,octavo-129-130,/items/octavo-129-130/
+349,octavo-136,description,2,,Octavo 72,octavo-72,/items/octavo-72/
+349,octavo-136,annotations.0,1,octavo-136-1,Stuart und Revett,folio-1-3,/items/folio-1-3/
+357,octavo-199,description,1,,Octavo 78,octavo-78,/items/octavo-78/
+363,quarto-anhang-10,description,1,,folgenden Titel,quarto-anhang-11,/items/quarto-anhang-11/
+364,quarto-anhang-11,description,1,,vorigen Titel,quarto-anhang-10,/items/quarto-anhang-10/
+365,quarto-93,description,1,,folgenden Titel,quarto-13,/items/quarto-13/
+365,quarto-93,description,2,,Quarto 12,quarto-12,/items/quarto-12/
+372,folio-116,description,1,,Folio 39,folio-39,/items/folio-39/
+374,folio-77,remarks.0,1,,folgenden Titel,folio-66-67,/items/folio-66-67/
+375,folio-66-67,description,1,,vorherigen Titel,folio-77,/items/folio-77/
+376,octavo-196,description,1,,Octavo 78,octavo-78,/items/octavo-78/
+380,folio-35,description,1,,Folio 15,folio-15,/items/folio-15/
+388,octavo-132,description,1,,Folio 109,folio-109,/items/folio-109/
+388,octavo-132,description,2,,Folio 9,folio-9,/items/folio-9/
+388,octavo-132,description,3,,Folio 106,folio-106,/items/folio-106/
+390,octavo-anhang-15,description,1,,Chemin-Dupontès,,/?author=Chemin-Dupont%C3%A8s%2C%20Jean-Baptiste#klein-format-anhang-8-10
+392,folio-93,description,1,,Octavo 13-16,,/?author=Lambert%2C%20Johann%20Heinrich#octavo-15
+395,octavo-44,description,1,,Octavo 224,octavo-224-225,/items/octavo-224-225/
+395,octavo-44,description,2,,Octavo 45,octavo-45,/items/octavo-45/
+395,octavo-44,description,3,,Octavo 91,octavo-91c,/items/octavo-91c/
+400,octavo-33-34,description,1,,Octavo 58,octavo-58,/items/octavo-58/
+405,octavo-47,description,1,,Octavo 94,octavo-94,/items/octavo-94/
+406,octavo-96,description,1,,Quarto 57,quarto-57,/items/quarto-57/
+410,octavo-169,description,1,,Octavo 143,octavo-143a,/items/octavo-143a/
+411,folio-101,description,1,,"Riem, Andreas",quarto-60,/items/quarto-60/
+412,quarto-11,description,1,,Quarto 10,quarto-10,/items/quarto-10/
+412,quarto-11,description,2,,12,quarto-12,/items/quarto-12/
+416,octavo-150,description,1,,beiden vorigen Titel,,/?author=Rossi%2C%20Filippo%20de#klein-format-2
+416,octavo-150,description,2,,Klein Format 4,klein-format-4,/items/klein-format-4/
+420,octavo-159-167,description,1,,folgenden Titel,folio-20-24,/items/folio-20-24/
+420,octavo-159-167,description,2,octavo-159-167-2,Folio 27–30,folio-27-30,/items/folio-27-30/
+420,octavo-159-167,other_details.0,1,,Folio 20-24,folio-20-24,/items/folio-20-24/
+421,folio-20-24,description,1,,Folio 27-30,folio-27-30,/items/folio-27-30/
+421,folio-20-24,description,2,,vorigen Titel,octavo-159-167,/items/octavo-159-167/
+423,octavo-144,description,1,,Octavo 143,octavo-143a,/items/octavo-143a/
+428,quarto-17,description,1,,Quarto 15-16,quarto-15-16,/items/quarto-15-16/
+428,quarto-17,description,2,,Folio 26,folio-26,/items/folio-26/
+430,folio-88,description,1,,Folio 15,folio-15,/items/folio-15/
+430,folio-88,description,2,,Folio 1-3,folio-1-3,/items/folio-1-3/
+430,folio-88,description,3,,Kilian,,/?author=Kilian%2C%20Georg%20Christoph#folio-89
+432,octavo-79,description,1,octavo-79-2,Quarto 30,quarto-30,/items/quarto-30/
+434,octavo-anhang-6,description,1,octavo-anhang-6-1,Octavo 70,octavo-70,/items/octavo-70/
+438,octavo-anhang-42,description,1,,Anhang Octavo 69,octavo-anhang-69,/items/octavo-anhang-69/
+440,octavo-30,description,1,,Critik der Urtheilskraft,octavo-251,/items/octavo-251/
+440,octavo-30,description,2,,folgenden Autors,octavo-anhang-141,/items/octavo-anhang-141/
+442,klein-format-anhang-30,description,1,,Anhang Kleinformat 28,klein-format-anhang-28,/items/klein-format-anhang-28/
+446,octavo-156,description,1,,Octavo 153,octavo-153,/items/octavo-153/
+446,octavo-156,description,2,,Folio 59-62,folio-59-62,/items/folio-59-62/
+454,octavo-42,other_details.0,1,,Octavo 41,octavo-41,/items/octavo-41/
+455,octavo-143c,other_details.0,1,,"Capaccio, Giulio Cesare",octavo-143b,/items/octavo-143b/
+455,octavo-143c,other_details.0,2,,"Girardin, René-Louis de",octavo-143a,/items/octavo-143a/
+457,octavo-205,description,1,,Octavo 211-212,octavo-211-212,/items/octavo-211-212/
+461,folio-130,description,1,,Folio 127,folio-127,/items/folio-127/
+461,folio-130,price_references.heinsius_1793.text,1,,Folio 127,folio-127,/items/folio-127/
+463,octavo-5,catalogue_references.obd_1848.0.text,1,,die Baukunst der Alten,octavo-241,/items/octavo-241/
+464,octavo-61,description,1,,folgenden Titel,octavo-200,/items/octavo-200/
+464,octavo-61,description,2,,Geschichte der Baukunst der Alten,octavo-5,/items/octavo-5/
+464,octavo-61,description,3,,Die Baukunst der Alten,octavo-241,/items/octavo-241/
+464,octavo-61,description,4,,Quarto 33-35,quarto-33-35,/items/quarto-33-35/
+465,octavo-200,description,1,,vorigem Werk,octavo-61,/items/octavo-61/
+465,octavo-200,description,2,,Octavo 58,octavo-58,/items/octavo-58/
+465,octavo-200,description,3,,Octavo 5,octavo-5,/items/octavo-5/
+465,octavo-200,description,4,,Quarto 31,quarto-31,/items/quarto-31/
+469,folio-1-3,description,1,,Folio 41,folio-41,/items/folio-41/
+469,folio-1-3,description,2,,Folio 15,folio-15,/items/folio-15/
+470,folio-118,description,1,,Folio 109,folio-109,/items/folio-109/
+472,folio-109,description,1,,Folio 119,folio-119,/items/folio-119/
+473,octavo-37-40,description,1,,"Mayer, Quarto",quarto-98,/items/quarto-98/
+473,octavo-37-40,description,2,,Octavo 13-15,,/?author=Lambert%2C%20Johann%20Heinrich&to=1774#octavo-15
+473,octavo-37-40,description,3,,Octavo 102,octavo-102,/items/octavo-102/
+480,folio-131,description,1,,folgenden Titel,octavo-anhang-130,/items/octavo-anhang-130/
+480,folio-131,description,2,,folgenden Titel,octavo-anhang-130,/items/octavo-anhang-130/
+480,folio-131,catalogue_references.akademie_1893.0.text,1,,Anhang Octavo 130,octavo-anhang-130,/items/octavo-anhang-130/
+481,octavo-anhang-130,remarks.0,1,,vorigen Titel,folio-131,/items/folio-131/
+484,octavo-91d,description,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+484,octavo-91d,binding,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+484,octavo-91d,ownership,1,,Octavo 91,octavo-91a,/items/octavo-91a/
+490,octavo-68,description,1,,Octavo 91,octavo-91c,/items/octavo-91c/
+490,octavo-68,description,2,,Krubsacius,octavo-91a,/items/octavo-91a/
+492,octavo-85b,ownership,1,,Octavo 85,octavo-85a,/items/octavo-85a/
+493,octavo-85a,other_details.0,1,,Ueber die Vasa Murrina,octavo-85b,/items/octavo-85b/
+501,folio-36,description,1,,Quarto 7,quarto-7,/items/quarto-7/
+506,octavo-8,description,1,,Octavo 6,octavo-6,/items/octavo-6/
+506,octavo-8,description,2,,Folio 39,folio-39,/items/folio-39/
+506,octavo-8,description,3,,folgenden Titel,folio-39,/items/folio-39/
+507,folio-39,description,1,,folgenden Titel,octavo-6,/items/octavo-6/
+508,octavo-6,description,1,,Octavo 8,octavo-8,/items/octavo-8/
+512,octavo-117,description,1,,Octavo 231-237,octavo-231-237,/items/octavo-231-237/
+513,octavo-73,description,1,,Octavo 85,,/?author=Veltheim%2C%20August%20Ferdinand%20von#octavo-85b
+517,octavo-217-218,description,1,,Folio 18,folio-18,/items/folio-18/
+517,octavo-217-218,description,2,,19,folio-19,/items/folio-19/
+517,octavo-217-218,description,3,octavo-217-218-3,Quarto 85,quarto-85,/items/quarto-85/
+518,folio-15-16,remarks.0,1,,Le Roy,folio-15,/items/folio-15/
+522,quarto-33-35,description,1,,Giambattista Piranesi,folio-32,/items/folio-32/#collection
+525,octavo-211-212,description,1,,Octavo 205,octavo-205,/items/octavo-205/
+529,quarto-22,description,1,,Folio 15,folio-15,/items/folio-15/
+533,quarto-21,description,1,,folgenden Titel,quarto-99,/items/quarto-99/
+534,quarto-99,description,1,,vorigen Schrift,quarto-21,/items/quarto-21/
+540,folio-19,description,1,,folgende Titel,folio-18,/items/folio-18/
+541,folio-18,price_references.heinsius_1793.text,1,folio-18-3,Folio 19,folio-19,/items/folio-19/
