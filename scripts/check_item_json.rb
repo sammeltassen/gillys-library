@@ -301,6 +301,39 @@ end
 
 base_path = id.path.delete_suffix("/iiif/collection.json")
 abort "Missing bibliography link" unless about.include?(%(href="#{base_path}/sources/"))
+access = YAML.safe_load_file(File.join(root, "_data/source_access.yml"))
+access.each do |group, entries|
+  entries.each_key { |key| sources.fetch(group).fetch(key) }
+end
+literature.each do |key, entry|
+  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  links = access.fetch("literature").fetch(key, {})
+  expected = []
+  if (pid = links["pid"])
+    item = items.find { |work| work["pid"] == pid }
+    abort "#{key}: invalid Gilly record" unless item && row.include?(CGI.escapeHTML(item.fetch("format")))
+    expected << "#{base_path}/items/#{pid}/"
+  end
+  links.fetch("editions", {}).each_value do |url|
+    abort "#{key}: invalid edition URL" unless URI(url).is_a?(URI::HTTPS) && URI(url).host
+    expected << url
+  end
+  links.fetch("dnb", {}).each_value do |idn|
+    abort "#{key}: invalid DNB identifier" unless /\A\d{8,9}[\dX]\z/.match?(idn)
+    expected << "https://d-nb.info/#{idn}"
+  end
+  expected << entry["evidence"] if entry["evidence"]
+  rendered = row[%r{<dd class="source-links".*?</dd>}m].to_s.scan(/href="([^"]+)"/).flatten
+  abort "#{key}: incorrect access links" unless rendered.map { |href| CGI.unescapeHTML(href) } == expected.uniq
+end
+access.fetch("archives").each do |key, url|
+  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  abort "#{key}: missing file link" unless URI(url).fragment && row.include?(%(href="#{CGI.escapeHTML(url)}"))
+end
+access.fetch("repositories").each do |key, inventory|
+  section = bibliography[%r{<h3 [^>]*id="#{key}".*?<dl}m]
+  abort "#{key}: missing inventory" unless section.include?(%(href="#{CGI.escapeHTML(inventory.fetch("url"))}"))
+end
 puts "Verified #{source_ids.size} bibliography anchors and item tooltips."
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
 catalogue_links([items, collections]).each do |text, path|

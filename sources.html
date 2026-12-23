@@ -4,6 +4,7 @@ title: Bibliography and abbreviations
 permalink: /sources/
 ---
 {% assign sources = site.data.sources %}
+{% assign access = site.data.source_access %}
 <nav class="reading-sidebar" aria-labelledby="contents">
   <h2 id="contents">Contents</h2>
   <ul>
@@ -23,11 +24,14 @@ permalink: /sources/
   <p>{% include gilly-bibliography-source.html %}</p>
 
   <h2 id="literature">Literature</h2>
-  <p>The {% include ai-tag.html context="bibliographic additions" %} tag marks references added to the online bibliography after publication. Each addition links to supporting evidence. The <a href="{{ site.repository_url }}/blob/main/_documentation/sources.md">research log</a> explains how we identified the references and where uncertainties remain.</p>
+  <p>The {% include ai-tag.html context="bibliographic additions" %} tag marks references added to the online bibliography after publication. Each addition links to supporting evidence.</p>
+  <p>Links lead to Gilly’s catalogue, digital editions or German National Library (DNB) records. Some publishers and libraries require a subscription or sign-in.</p>
   <dl lang="de">
     {% for pair in sources.literature %}
       {% assign entry = pair[1] %}
-      <div id="{{ pair[0] }}">
+      {% assign key = pair[0] %}
+      {% assign links = access.literature[key] %}
+      <div id="{{ key }}">
         <dt>{{ entry.label | escape }}
           {% if entry.origin == "editorial" %}
             <span lang="en">{% include ai-tag.html context="addition to the online bibliography" %}</span>
@@ -35,7 +39,26 @@ permalink: /sources/
             <small lang="en">{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small>
           {% endif %}
         </dt>
-        <dd>{{ entry.citation | escape }}{% if entry.origin == "editorial" %} <small lang="en"><a href="{{ entry.evidence | escape }}" aria-label="Evidence for {{ entry.label | escape }}">Evidence</a></small>{% endif %}</dd>
+        <dd>{{ entry.citation | escape }}</dd>
+        {% if links or entry.evidence %}
+          <dd class="source-links" lang="en">
+            {% if links.pid %}
+              {% assign work = site.data.index | where: "pid", links.pid | first %}
+              <a href="{{ '/items/' | append: links.pid | append: '/' | relative_url }}">Gilly’s Library · {{ work.format | escape }}{% if links.coverage %} ({{ links.coverage | escape }}){% endif %}</a>
+            {% endif %}
+            {% assign evidence = entry.evidence %}
+            {% for edition in links.editions %}
+              <a href="{{ edition[1] | escape }}" aria-label="{{ edition[0] | escape }} for {{ entry.label | escape }}">{{ edition[0] | escape }}</a>
+              {% if edition[1] == evidence %}{% assign evidence = nil %}{% endif %}
+            {% endfor %}
+            {% for record in links.dnb %}
+              <a href="https://d-nb.info/{{ record[1] }}" aria-label="{{ record[0] | escape }} for {{ entry.label | escape }}">{{ record[0] | escape }}</a>
+            {% endfor %}
+            {% if evidence %}
+              <a href="{{ evidence | escape }}" aria-label="Evidence for {{ entry.label | escape }}">Evidence</a>
+            {% endif %}
+          </dd>
+        {% endif %}
         {% if entry.note %}<dd lang="en"><small>{{ entry.note | escape }}</small></dd>{% endif %}
       </div>
     {% endfor %}
@@ -44,15 +67,25 @@ permalink: /sources/
   <h2 id="archives">Archival sources</h2>
   <p lang="de">{{ sources.archive_note | escape }}</p>
   {% for repository in sources.repositories %}
-    <h3 lang="de" id="{{ repository[0] }}">{{ repository[1].name | escape }}</h3>
+    {% assign repository_key = repository[0] %}
+    {% assign inventory = access.repositories[repository_key] %}
+    <h3 lang="de" id="{{ repository_key }}">{{ repository[1].name | escape }}</h3>
+    {% if inventory %}<p><a href="{{ inventory.url | escape }}">{{ inventory.label | escape }}</a></p>{% endif %}
     <dl lang="de">
       {% for pair in sources.archives %}
         {% assign entry = pair[1] %}
-        {% unless entry.repository == repository[0] %}{% continue %}{% endunless %}
-        <div id="{{ pair[0] }}">
+        {% unless entry.repository == repository_key %}{% continue %}{% endunless %}
+        {% assign key = pair[0] %}
+        {% assign finding_aid = access.archives[key] %}
+        <div id="{{ key }}">
           <dt>{{ entry.shelfmark | default: entry.title | escape }} <small lang="en">p. {{ entry.pages.first }}</small></dt>
           <dd>{% if entry.shelfmark %}{{ entry.title | escape }}{% else %}{{ repository[1].name | escape }}{% endif %}</dd>
           {% if entry.abbreviated %}<dd>Abgekürzt: {{ entry.abbreviated | escape }}</dd>{% endif %}
+          {% if finding_aid %}
+            <dd class="source-links" lang="en">
+              <a href="{{ finding_aid | escape }}" aria-label="View inventory entry for {{ entry.shelfmark | escape }}">View inventory entry</a>
+            </dd>
+          {% endif %}
         </div>
       {% endfor %}
     </dl>

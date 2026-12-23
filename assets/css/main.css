@@ -100,6 +100,7 @@ body {
 .source-list [id] { scroll-margin-top: 2rem; }
 .source-list dl > div { padding: .85rem 0; border-top: 1px solid var(--border); }
 .source-list dt { margin: 0; }
+.source-list .source-links { display: flex; flex-wrap: wrap; gap: .15rem 1rem; font-size: .9rem; }
 .source-list small { font-size: .85rem; font-weight: normal; color: var(--text-muted); }
 .source-list :is(dt, h2) small { white-space: nowrap; }
 .source-list :target { background: var(--background-alt); box-shadow: -.3rem 0 var(--links); padding-inline: .75rem; }
