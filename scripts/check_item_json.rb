@@ -16,6 +16,24 @@ digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
 
+CATALOGUE_LINK = %r{\[([^\[\]\n]+)\]\((/[^)\n]+)\)}
+
+def catalogue_links(value)
+  case value
+  when Hash then catalogue_links(value.values)
+  when Array then value.flat_map { |entry| catalogue_links(entry) }
+  when String then value.scan(CATALOGUE_LINK)
+  else []
+  end
+end
+
+def check_links(label, expected, html, base_path)
+  expected.tally.each do |(text, path), count|
+    link = %(<a href="#{CGI.escapeHTML(base_path + path)}">#{CGI.escapeHTML(text)}</a>)
+    abort "#{label}: missing cross-reference #{text} to #{path}" unless html.scan(link).size >= count
+  end
+end
+
 def check_emphasis(label, values, html)
   expected = values.flatten.compact.join("\n").scan(%r{\b_([^_\n]+)_\b|<u>([^<]+)</u>}).map do |italic, underline|
     italic ? ["em", italic] : ["u", underline]
@@ -70,6 +88,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     end
   end
   url = record.fetch("url")
+  base_path = URI(url).path.delete_suffix("/items/#{pid}/")
+  check_links(pid, catalogue_links(item), html, base_path)
+  abort "#{pid}: unrendered links in page metadata" if html.partition("</head>").first.match?(CATALOGUE_LINK)
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
   abort "#{pid}: incorrect thumbnail" unless record["thumbnailUrl"] == html[/<meta name="thumbnail" content="([^"]+)"/, 1]
@@ -157,6 +178,31 @@ end
 base_path = id.path.delete_suffix("/iiif/collection.json")
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
 listing = File.read(File.join(output, "index.html"))
+listing_links = items.flat_map do |item|
+  visible = item.values_at("title", "description", "original_title", "publisher")
+  visible << item["remarks"] if item["inventory_description_errors"] || item["inventory_description_doubts"]
+  catalogue_links(visible)
+end
+check_links("Catalogue", listing_links, listing, base_path)
+catalogue_links(items).each do |text, path|
+  target = URI(path)
+  if target.path == "/"
+    filters = CGI.parse(target.query)
+    author = filters.fetch("author").first
+    matches = items.select { |item| item.dig("analysis", "contributors").include?(author) }
+    if filters.key?("to")
+      last_year = Integer(filters["to"].first)
+      matches.select! { |item| Array(item.dig("analysis", "year_ranges")).any? { |start, _| start <= last_year } }
+    end
+    abort "#{text}: empty catalogue filter" if matches.empty?
+    if target.fragment && (!listing.include?(%(id="#{target.fragment}")) || matches.none? { |item| item["pid"] == target.fragment })
+      abort "#{text}: missing catalogue entry #{target.fragment} in filtered results"
+    end
+  else
+    page = File.join(output, target.path, "index.html")
+    abort "#{text}: missing destination #{path}" unless File.file?(page) && (!target.fragment || File.read(page).include?(%(id="#{target.fragment}")))
+  end
+end
 check_emphasis("Catalogue", items.map { |item| item.values_at("title", "description") }, listing)
 abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_path}/about/#use-of-ai"))
 price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
@@ -234,7 +280,9 @@ items.each do |item|
   html = File.read(File.join(output, "items", pid, "index.html"))
   sources.each do |key, value|
     review = by_citation.delete([pid, key])
-    abort "#{pid}: missing or stale #{key} review" unless review&.one? && review.first["cited_text"] == value["text"].strip
+    # The scan review records the transcription before editorial links were added.
+    transcription = value["text"].gsub(CATALOGUE_LINK, '\1').strip
+    abort "#{pid}: missing or stale #{key} review" unless review&.one? && review.first["cited_text"] == transcription
     locations = passages[[pid, key]]
     abort "#{pid}: incorrect #{key} locators" unless locations.sort == review.first["passages"].to_s.split(" | ").sort
     if locations.empty?
