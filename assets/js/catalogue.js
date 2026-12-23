@@ -18,11 +18,12 @@
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ſ/g, 's').toLowerCase();
   // Both versions are searchable regardless of the reading preference.
-  // Index the prose without the translation badges and language controls.
+  // Keep the highlighted words searchable, but exclude editorial comments.
   const field = (element, name) => [...element.querySelectorAll('.' + name)].map(cell => {
     if (!cell.querySelector('.translation')) return cell.textContent;
     const copy = cell.cloneNode(true);
     for (const label of copy.querySelectorAll('.version-label')) label.replaceWith(' ');
+    for (const tip of copy.querySelectorAll('[role="tooltip"]')) tip.remove();
     return copy.textContent;
   }).join(' ').trim();
   const records = [...list.children].map(element => ({

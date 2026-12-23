@@ -110,7 +110,7 @@ layout: default
     <section class="catalogue-results" aria-label="Catalogue results">
       <ul id="catalogue-list" class="list">
       {% for item in site.data.index %}
-        {% assign english = site.data.english.items[item.pid] %}
+        {% assign english = site.data.display_english.items[item.pid] %}
         {% assign editions = site.data.digital | where: 'pid', item.pid %}
         {% assign identified = editions | where_exp: 'e', "e.status != 'unconfirmed'" %}
         {% assign has_iiif = false %}
@@ -127,6 +127,7 @@ layout: default
         {% assign sale = site.data.catalogue_targets.gilly_1801[item.pid] | first %}
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
         {% capture facets %}{{ item.catalogue_location.format }}
+          {% for priority in site.data.review_priorities[item.pid] %}{{ priority }} {% endfor %}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
           {% if item.udk %}udk{% endif %}
           {% if item.replacement_or_other_collection %}replacement{% elsif item.udk %}surviving{% endif %}

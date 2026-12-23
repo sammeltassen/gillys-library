@@ -19,6 +19,9 @@ manifests = Hash.new { |hash, id| hash[id] = [] }
 listing = File.read(File.join(output, "index.html"))
 facets = listing.scan(/<details class="facet" data-name="([^"]+)"/).flatten
 abort "Incorrect catalogue facet order" unless facets.first(7) == %w[format author year place language subject collection]
+abort "Missing final translation review facet" unless facets.last == "translation-reviews" &&
+  listing.scan(/name="translation-reviews" value="([^"]+)"/).flatten.sort == %w[high normal]
+tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
 place_facet = listing[%r{<details class="facet" data-name="place".*?</details>}m]
 abort "Missing place finder" unless place_facet.include?('class="facet-search"') &&
                                    place_facet.include?('data-field="publication_places"') && place_facet.include?('data-missing="No place recorded"')
@@ -31,7 +34,10 @@ shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^
 copy_fields = labels.fetch("copy_fields")
 sources = YAML.safe_load_file(File.join(root, "_data/sources.yml"))
 english = JSON.parse(File.read(File.join(output, "data/translations-en.json")))
+drafts = YAML.safe_load_file(File.join(root, "_data/translations/en/items.yml"))
+draft_intros = YAML.safe_load_file(File.join(root, "_data/translations/en/collections.yml"))
 abort "Translation downloads differ" unless english == YAML.safe_load_file(File.join(output, "data/translations-en.yml"))
+abort "Review markup in translation exports" if english.to_json.match?(/\{==|\{>>|marked_text/)
 abort "Incomplete English glossary" unless english.dig("glossary", "abbreviations").keys.sort == sources.fetch("abbreviations").keys.sort
 catalogues = YAML.safe_load_file(File.join(root, "_data/catalogues.yml"))
 bibliography = File.read(File.join(output, "sources/index.html"))
@@ -135,6 +141,26 @@ def passages(value)
   end
 end
 
+# Treat the inline comments as the live queue, so resolving an issue does not
+# require rewriting the historical CSV. Shared introductions appear only on items.
+def check_reviews(label, html, drafts, exported)
+  raw = passages(drafts)
+  pattern = /\{==(.+?)==\}\{>>(high|normal) \| (.+?) \| (.+?)<<\}/
+  expected = raw.flat_map { |text| text.scan(pattern) }.map do |phrase, priority, category, question|
+    [priority, phrase, "#{priority.capitalize} priority · #{category}", question.sub(/\A\[\^[^\]]+\]: /, "")]
+  end
+  clean = raw.map { |text| text.gsub(pattern, '\1') }
+  abort "#{label}: review altered translation text" unless clean.tally == passages(exported).tally
+  abort "#{label}: raw review markup in HTML" if html.match?(/\{==|==\}|\{&gt;&gt;/)
+  marks = html.scan(%r{<span class="translation-review" data-priority="(\w+)"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\2" role="tooltip"><strong>([^<]+)</strong>([^<]+)</span></span>})
+  actual = marks.map { |priority, _, *fields| [priority, *fields.map { |text| CGI.unescapeHTML(text) }] }
+  abort "#{label}: incorrect review tooltips" unless actual.tally == expected.tally && actual.size == html.scan('class="translation-review"').size
+  expected.map(&:first).uniq.sort
+end
+
+review_ids = listing.scan(/id="(review-\d+)"/).flatten
+abort "Duplicate review tooltip IDs in listing" unless review_ids.uniq == review_ids
+
 def check_translations(label, html, texts, base_path)
   controls = html.scan(/class="translation-options"/).size
   abort "#{label}: unexpected language controls" unless controls == (texts.empty? ? 0 : 1)
@@ -200,11 +226,17 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     abort "#{pid}: changed 1801 transcription" unless english_title == transcription
   end
   introductions = groups.map { |group| english.dig("collections", group.fetch("id")) }
+  draft = drafts.fetch(pid, {})
+  draft_groups = groups.map { |group| draft_intros[group.fetch("id")] }
+  priorities = check_reviews(pid, html, [draft, draft_groups], [translated, introductions])
+  abort "#{pid}: incorrect translation review facets" unless tokens.fetch(pid).split.grep(/\A(high|normal)\z/).sort == priorities
   check_translations(pid, html, passages([translated, introductions]), base_path)
   unless translated.empty? && introductions.compact.empty?
     abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>Catalogue entry</a>\s*<div class="translation-options"})
   end
-  listed = translated.values_at("original_title", "publisher", "description", *copy_fields.keys)
+  listed_fields = ["original_title", "publisher", "description", *copy_fields.keys]
+  listed = translated.values_at(*listed_fields)
+  check_reviews("#{pid} listing", details.fetch(pid), draft.values_at(*listed_fields), listed)
   check_translations("#{pid} listing", details.fetch(pid), passages(listed), base_path)
   if translated["description"]
     versions = record.dig("mainEntity", "description")
@@ -456,7 +488,6 @@ abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_
 price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
 by_citation = reviews.group_by { |row| [row["pid"], row["citation"]] }
-tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
 %w[surviving replacement annotations illustrations].each do |key|
   abort "Missing Research option for #{key}" unless listing.scan(%(name="research" value="#{key}")).one?
   expected = items.select do |item|

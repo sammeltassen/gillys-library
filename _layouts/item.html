@@ -2,9 +2,9 @@
 layout: default
 ---
 {% assign item = page.item %}
-{% assign english = site.data.english.items[item.pid] %}
+{% assign english = site.data.display_english.items[item.pid] %}
 {% assign collections = site.data.collections | where_exp: "entry", "entry.pids contains item.pid" %}
-{% assign translated_collections = collections | where_exp: "entry", "site.data.english.collections[entry.id] != nil" %}
+{% assign translated_collections = collections | where_exp: "entry", "site.data.display_english.collections[entry.id] != nil" %}
 {% capture prices %}{% include price-references.html item=item %}{% endcapture %}
 {% assign prices = prices | strip %}
 {% capture inventories %}{% include catalogue-citations.html item=item %}{% endcapture %}

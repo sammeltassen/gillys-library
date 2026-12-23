@@ -487,7 +487,34 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .metadata td p:last-child, .metadata .footnotes ol { margin-bottom: 0; }
 .source-list { position: relative; }
 .ai-reference { padding-block: .2em; }
-:is(.source-reference, .ai-reference) [role="tooltip"] {
+.translation-review {
+  --review-color: #297c9d;
+  padding-block: .2em;
+}
+.translation-review[data-priority="high"] { --review-color: #bd6510; }
+.translation-review mark {
+  color: inherit;
+  background: color-mix(in srgb, var(--review-color) 13%, transparent);
+  padding: 0;
+  text-decoration: underline dotted var(--review-color) .1em;
+  text-underline-offset: .15em;
+  cursor: help;
+}
+.translation-review[data-priority="high"] mark { text-decoration-style: solid; }
+.translation-review:is(:hover, :focus-within) mark {
+  background: color-mix(in srgb, var(--review-color) 24%, transparent);
+}
+.translation-review mark:focus-visible { outline: 2px solid var(--review-color); }
+.translation-review [role="tooltip"] strong {
+  display: block;
+  margin-bottom: .2rem;
+  font-size: .88rem;
+}
+@media (prefers-color-scheme: dark) {
+  .translation-review { --review-color: #86cfe6; }
+  .translation-review[data-priority="high"] { --review-color: #ffba68; }
+}
+:is(.source-reference, .ai-reference, .translation-review) [role="tooltip"] {
   display: none;
   position: absolute;
   z-index: 3;
@@ -513,11 +540,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   text-align: left;
   user-select: text;
 }
-:is(.source-reference, .ai-reference):is(:hover, :focus-within, .leaving):not(.dismissed) [role="tooltip"] { display: block; }
-:is(.source-reference, .ai-reference) [role="tooltip"][style] { margin-top: 0; }
+:is(.source-reference, .ai-reference, .translation-review):is(:hover, :focus-within, .leaving):not(.dismissed) [role="tooltip"] { display: block; }
+:is(.source-reference, .ai-reference, .translation-review) [role="tooltip"][style] { margin-top: 0; }
 @supports (anchor-scope: --reference) {
-  :is(.source-reference, .ai-reference) { anchor-name: --reference; anchor-scope: --reference; }
-  :is(.source-reference, .ai-reference) [role="tooltip"]:not([style]) {
+  :is(.source-reference, .ai-reference, .translation-review) { anchor-name: --reference; anchor-scope: --reference; }
+  :is(.source-reference, .ai-reference, .translation-review) [role="tooltip"]:not([style]) {
     position-anchor: --reference;
     top: anchor(bottom);
     left: clamp(0px, anchor(left), 100% - min(31rem, 100%));
@@ -526,7 +553,8 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   }
 }
 @media print {
-  :is(.source-reference, .ai-reference) [role="tooltip"] { display: none !important; }
+  :is(.source-reference, .ai-reference, .translation-review) [role="tooltip"] { display: none !important; }
+  .translation-review mark { background: none; text-decoration: none; }
 }
 .ai-tag {
   display: inline-block;

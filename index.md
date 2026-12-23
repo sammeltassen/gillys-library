@@ -68,4 +68,10 @@ facets:
       incorrect: Erroneous 1801 title
       source-error: Documented error in the 1801 description
       source-doubt: 1801 description questioned in the research
+  # Temporary filter for the English translation review.
+  translation-reviews:
+    label: Translation reviews
+    options:
+      high: High priority
+      normal: Normal priority
 ---

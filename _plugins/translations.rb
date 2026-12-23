@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "digest"
+require "cgi"
 
 module GillysLibrary
   # Only current translations are available to templates and data exports.
@@ -8,19 +9,65 @@ module GillysLibrary
   class Translations < Jekyll::Generator
     priority :high
 
+    # CriticMarkup highlights with an adjacent review comment. Keep the comment
+    # out of Markdown, especially when it quotes a footnote definition.
+    REVIEW = /\{==([^{}\n]+)==\}\{>>(high|normal) \| ([^{}|\n]+) \| ([^{}\n]+)<<\}/
+    DELIMITER = /\{==|==\}|\{>>|<<\}/
+
     def generate(site)
       data = site.data
       english = data.fetch("translations").fetch("en")
       @batches = english.fetch("provenance")
       items = data.fetch("index").to_h { |item| [item.fetch("pid"), item] }
       texts = data.fetch("collections").to_h { |entry| [entry.fetch("id"), entry.fetch("text")] }
-      data["english"] = english.merge(
+      @notes = data["translation_notes"] = {}
+      @priorities = data["review_priorities"] = {}
+      @members = data.fetch("collections").to_h { |entry| [entry.fetch("id"), entry.fetch("pids")] }
+      data["display_english"] = {
         "items" => current(english.fetch("items"), items, "items") || {},
         "collections" => current(english.fetch("collections"), texts, "collections") || {}
-      )
+      }
+      # Only the HTML templates need the marked passages. All exports and
+      # JSON-LD continue to read the same clean, source-checked translation.
+      data["english"] = english.merge(without_marks(data["display_english"]))
     end
 
     private
+
+    def without_marks(value)
+      case value
+      when Array then value.map { |child| without_marks(child) }
+      when Hash
+        return value.except("marked_text") if value.key?("text")
+
+        value.transform_values { |child| without_marks(child) }
+      end
+    end
+
+    def prepare_reviews(entry, path)
+      text = entry.fetch("text")
+      return entry unless text.is_a?(String) && text.match?(DELIMITER)
+
+      type, key = path.split(".", 3)
+      # A shared introduction is reviewed once but appears on every member page.
+      pids = type == "collections" ? @members.fetch(key) : [key]
+      marked = text.gsub(REVIEW) do
+        phrase, priority, category, question = Regexp.last_match.captures
+        if [phrase, category, question].any? { |part| part.strip.empty? || part.match?(DELIMITER) }
+          raise Jekyll::Errors::FatalException, "Invalid translation review at #{path}"
+        end
+        pids.each { |pid| @priorities[pid] = Array(@priorities[pid]) | [priority] }
+        id = "review-#{@notes.size + 1}"
+        @notes[id] = { priority: priority, category: category, question: question.sub(/\A\[\^[^\]]+\]: /, "") }
+        "{==#{id}:#{phrase}==}"
+      end
+      clean = text.gsub(REVIEW, '\1')
+      if clean.match?(DELIMITER) || entry["review_status"] == "reviewed"
+        raise Jekyll::Errors::FatalException, "Invalid or unresolved translation review at #{path}"
+      end
+
+      entry.merge("text" => clean, "marked_text" => marked)
+    end
 
     def current(entries, source, path)
       return if entries.nil?
@@ -40,8 +87,9 @@ module GillysLibrary
         hash = digest(source)
         return stale(path, entries) unless hash && entries.fetch("source_hash") == hash
 
-        validate(entries, original_text(source), path)
-        return entries
+        translation = prepare_reviews(entries, path)
+        validate(translation, original_text(source), path)
+        return translation
       end
 
       fields = entries.to_h { |key, entry| [key, current(entry, source&.[](key), "#{path}.#{key}")] }.compact
@@ -78,4 +126,27 @@ module GillysLibrary
       end
     end
   end
+
+  module TranslationReviews
+    # Apply the wrapper after escaping and formatting the translated Markdown.
+    def translation_reviews(html)
+      notes = @context.registers[:site].data.fetch("translation_notes")
+      result = html.gsub(/\{==(review-\d+):([^\n]+?)==\}/) do
+        id, phrase = Regexp.last_match.captures
+        note = notes.fetch(id)
+        priority = note.fetch(:priority)
+        category = CGI.escapeHTML(note.fetch(:category))
+        question = CGI.escapeHTML(note.fetch(:question))
+        %(<span class="translation-review" data-priority="#{priority}">) \
+          + %(<mark tabindex="0" aria-describedby="#{id}">#{phrase}</mark>) \
+          + %(<span id="#{id}" role="tooltip"><strong>#{priority.capitalize} priority · #{category}</strong>#{question}</span></span>)
+      end
+      if result.match?(Translations::DELIMITER)
+        raise Jekyll::Errors::FatalException, "Unrendered translation review in #{html[0, 100]}"
+      end
+      result
+    end
+  end
 end
+
+Liquid::Template.register_filter(GillysLibrary::TranslationReviews)

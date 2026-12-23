@@ -304,6 +304,8 @@ For digital editions, AI helped match works to library records, select pages for
 
 On a catalogue record, select **English**, **German** or **Both** at the top of the page. In English, the **AI** tag beside a heading or field label identifies a translation from Michael Bollé and María Ocón Fernández’s German research manuscript. In the comparison view the tag appears beside **English**. The translations await human review. Where a translation is missing, the manuscript text remains visible.
 
+The **Translation reviews** filter lists records with specific questions about the English draft, including shared collection introductions. Hover over, tap or focus an underlined passage to read the question. A solid amber underline marks high priority and a dotted blue underline marks normal priority. Choose **Both** to compare the passage with the German original.
+
 The English drafts cover the descriptions and notes throughout the catalogue, including the shared introductions to [Palladio]({{ '/items/folio-53/' | relative_url }}#collection), [Piranesi]({{ '/items/folio-32/' | relative_url }}#collection), [Vitruvius]({{ '/items/folio-36/' | relative_url }}#collection) and [Winckelmann]({{ '/items/quarto-23/' | relative_url }}#collection). Some records have notes but no separate description in the manuscript.
 
 The English text expands abbreviations in prose and uses short forms such as *vol.*, *no.*, *p.* and *pp.* in references. Titles, inscriptions, quoted catalogue entries and archival identifiers retain their original wording. Check the German before citing a passage, especially where a date, attribution or reading is uncertain.
