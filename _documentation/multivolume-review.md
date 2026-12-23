@@ -1,8 +1,12 @@
 # How much of each work can readers open?
 
-22 December 2026 · [Record-by-record review](multivolume-review.csv) · [Additional IIIF manifests](multivolume-candidates.csv)
+22–23 December 2026 · [Record-by-record review](multivolume-review.csv) · [Additional IIIF manifests](multivolume-candidates.csv)
 
-**56 records have apparent gaps in their linked volumes.** Another seven open on a different part from the one described. The candidate list includes 45 manifests for missing parts across 30 of the 56 records, plus the requested volume for one of the seven mismatches. These are findings for review. The catalogue links, inventory data and production cache are unchanged.
+**55 records have apparent gaps in their linked volumes.** Another seven open on a different part from the one described. The 22 December candidate list includes 45 manifests for missing parts across 30 records, plus the requested volume for one of the seven mismatches.
+
+The [23 December search](digital-editions-recheck.csv) added links for seven records in this review. Milizia’s three parts are represented, as are all three volumes of the Paris guide in a later edition. Merville still lacks volume 2 and Jombert lacks part 1. Both Panvinio records now have scans whose internal divisions need checking. One Berlin copy represents the six copies of *Lettres sur Dresde*.
+
+The [Google Books library review](google-books-libraries.csv) located both volumes of Borch’s *Briefe* and Smith’s *Gallische Alterthümer* at the Austrian National Library. Vienna also supplies both volumes of the 1780 Amberg *Ilias*. The bibliography tentatively identifies another printing for Gilly.
 
 ## Folio 43
 
@@ -36,14 +40,14 @@ The initial screen covered 548 [inventory records](../_data/index.yaml) and 788 
 
 | Review status | Records | Meaning |
 | --- | ---: | --- |
-| `partial` | 56 | Some of the expected set can be identified. At least one additional part lacks clear coverage in the linked readers. |
+| `partial` | 55 | Some of the expected set can be identified. At least one additional part lacks clear coverage in the linked readers. |
 | `different_part` | 7 | The identified scan opens on a different part or falls outside the recorded range. |
-| `review` | 18 | Boundaries, numbering, supplements or ownership need further evidence. |
-| `represented` | 19 | The expected divisions are represented, sometimes in one scan. |
-| `other_edition` | 2 | All positions are represented using another edition or a mix of editions. |
+| `review` | 20 | Boundaries, numbering, supplements or ownership need further evidence. |
+| `represented` | 22 | The expected divisions are represented, sometimes in one scan. |
+| `other_edition` | 4 | All positions are represented using another edition or a mix of editions. |
 | `selection` | 8 | The inventory concerns a selection from a larger work, sometimes an unidentified volume. |
-| `no_link` | 12 | These multipart entries have no digital edition linked. |
-| `copies` | 4 | The sale describes repeated copies of one work. One of these four records lacks a digital edition. |
+| `no_link` | 6 | These multipart entries have no digital edition linked. |
+| `copies` | 4 | The sale describes repeated copies of one work. |
 
 The comparison used the 1801 wording, the handover where relevant, and the bibliographic descriptions in Michael Bollé and María Ocón Fernández, *Die Büchersammlung Friedrich Gillys (1772–1800)* (2019). The log notes conflicts with the surviving copies. On the digital side, evidence includes provider labels, [opening pages](edition-page-review.csv), cached manifest ranges, binding notes and selected internal pages or OCR. Multiple hosts for the same part count once. A general series homepage can lead to volumes that have no direct reader on the site.
 

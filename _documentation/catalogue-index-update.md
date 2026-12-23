@@ -42,7 +42,7 @@ On 22 December 2026 all 548 item pages gained a **View record as JSON-LD** link 
 
 The [WebPage](https://schema.org/WebPage) describes the catalogue entry, including its persistent identifier, displayed title, bibliographic citation and thumbnail when available. Its `mainEntity` describes the [Book](https://schema.org/Book) using the bibliographic title. The five unidentified collections of prints use the broader `CreativeWork` type. Combined or uncertain author and editor statements remain in `creditText`. Only clear individual attributions receive a separate `author`. The imprint stays intact in `publication.name`. A single unambiguous year can also appear in `datePublished`. Footnotes remain in the HTML. The export omits their markers and definitions.
 
-The 793 digital edition entries appear under `mentions`, each with its own repository and link. These include the four preparatory drawings for Folio 105. A related edition’s publication date belongs to that edition. Each `mentions[].subjectOf[].url` points to a primary IIIF Presentation manifest.
+The 884 digital edition entries appear under `mentions`, each with its own repository and link. The host appears as `provider` and the institution supplying the copy as `contributor`, where known. This credit applies to the digital copy. The entries include the four preparatory drawings for Folio 105. A related edition’s publication date belongs to that edition. Each `mentions[].subjectOf[].url` points to a primary IIIF Presentation manifest.
 
 ### Schema.org field mapping
 
@@ -87,7 +87,7 @@ After building, run `bundle exec ruby scripts/check_item_json.rb` to compare the
 
 ![Inventory records with scans, editions and thumbnails, and the seven most represented content providers on 13 December](catalogue-index-coverage.png)
 
-Since this 13 December snapshot, the Internet Archive count has risen from 282 to 283 inventory records. The catalogue now lists 30 providers, including the Royal Academy of Arts, the Deutsche Digitale Bibliothek and Radboud Universiteitsbibliotheek. Another 23 records gained IIIF access and opening previews through Gallica (18), Halle (4) and the Deutsche Digitale Bibliothek (1). Radboud added IIIF access for Octavo 168, which already had a Google Books preview. All 481 records with digital editions now have at least one verified access route.
+Since this 13 December snapshot, the Internet Archive count has risen from 282 to 294 inventory records. The catalogue now lists 35 hosts, including the Royal Academy of Arts, the Deutsche Digitale Bibliothek and Radboud Universiteitsbibliotheek. Another 23 records gained IIIF access and opening previews through Gallica (18), Halle (4) and the Deutsche Digitale Bibliothek (1). Radboud added IIIF access for Octavo 168, which already had a Google Books preview. All 516 records with digital editions have at least one verified access route.
 
 ## Titles and identification
 
@@ -129,15 +129,34 @@ For future updates, keep the local viewer page and replace the bundled `dist/umd
 
 | Measure | Count |
 | --- | ---: |
-| Inventory records with verified digital access | 483 |
-| Inventory records with IIIF access | 439 |
-| Inventory records with a local opening preview | 477 |
-| Distinct digitizations or volumes with a local opening preview | 809 |
-| Distinct digitizations or volumes with a local plate preview | 353 |
-| Catalogue records with a saved plate preview | 198 |
-| Distinct IIIF responses cached, including inventories and collections | 757 |
+| Inventory records with verified digital access | 516 |
+| Inventory records with IIIF access | 470 |
+| Inventory records with a local opening preview | 510 |
+| Distinct digitizations or volumes with a local opening preview | 898 |
+| Distinct digitizations or volumes with a local plate preview | 377 |
+| Catalogue records with a saved plate preview | 217 |
+| Distinct IIIF responses cached, including inventories and collections | 814 |
 
-The data has 795 access records. A set can contain several digitized volumes, and multiple inventory records can refer to one scan. The edition review therefore records 828 access-record and volume combinations. The page data stores the selected canvas or native page, the selection method, the image URL and the local WebP. Repository rights URIs are retained where supplied. [Edition review](edition-page-review.csv) · [Changed edition links](edition-link-changes.csv) · [Selected pages and plates](../_data/edition_pages.json)
+The data has 884 access records. A set can contain several digitized volumes, and multiple inventory records can refer to one scan. The edition review therefore records 917 access-record and volume combinations. The page data stores the selected canvas or native page, the selection method, the image URL where reusable and the local WebP. Repository rights URIs are retained where supplied. [Edition review](edition-page-review.csv) · [Changed edition links](edition-link-changes.csv) · [Selected pages and plates](../_data/edition_pages.json)
+
+**23 December 2026 · Google Books source libraries**
+
+All 65 Google Books volumes across 59 catalogue records carry an “Original from” credit in their bibliographic information. The [library log](google-books-libraries.csv) preserves the wording, date of digitization, source URL, normalized contributor key and any matching library reader and manifest. Google remains the host. A credit naming a local library such as Bamberg, Augsburg or Coburg identifies that institution as the contributor. The Bavarian State Library hosts the matching IIIF reader. The Google Books digitization date is separate from the publication date.
+
+The [Austrian](https://labs.onb.ac.at/en/dataset/catalogue/) and [Bavarian](https://www.digitale-sammlungen.de/de/schnittstellen) library records yielded **20 corresponding scans**. Each Google entry links to its counterpart with `also_at`. Each counterpart has its own entry with a checked IIIF manifest and a MODS or MARCXML record. We compared the title, imprint, volume and visible markings, including the [Dresden title page](https://www.digitale-sammlungen.de/en/view/bsb10469975?page=5) and the Bamberg shelfmark in [Budberg’s essay](https://books.google.com/books?id=n4c85PflLBcC&hl=en&source=gbs_navlinks_s). A library credit on its own does not establish a match. For the other 45 Google entries no corresponding IIIF reader was verified.
+
+Four additional Vienna scans supply the second part of Borch, the first volumes of Stolberg’s Homer and Smith’s *Gallische Alterthümer*, and the [1789 first division of the Repertorium](https://data.onb.ac.at/ABO/%2BZ157062409). They have independent entries without a Google counterpart. Together these 24 manifests add IIIF coverage to 16 catalogue records. The IIIF collection contains 806 distinct manifests.
+
+**23 December 2026 · Search for missing digital editions**
+
+The [search log](digital-editions-recheck.csv) covers all 60 identified records without a digital edition at the start of this pass. It records searches, comparison identifiers and decisions for each PID. The five unidentified works were excluded. The search used title fragments, surnames, dates, spelling variants and publishers. Ten records had BnF, ESTC or STCN matches in `_data/bibliography.yaml` on `codex/bibliographic-matches`. These helped check editions. A catalogue entry alone was insufficient evidence of an accessible copy.
+
+Of the 60 records, 19 have a matching digitization, nine have only partial coverage, five have only related editions and 27 remain unresolved. These categories describe the best link for each work. They do not certify every leaf or establish ownership of a specific impression. The 65 new links include 19 Google Books scans, 14 Internet Archive scans, 15 Rijksmuseum sheets, seven Met prints, five Musenalm selections, three Munich scans, one e-rara volume and one Cnum edition. The build includes 33 additional IIIF manifests across 15 catalogue records. All 65 have opening previews, including the print itself for individual sheets. There are also 18 new plate previews.
+
+- [Holland’s Pisé](https://archive.org/details/bim_eighteenth-century_communications-to-the-bo_1797_1/page/n568/mode/1up) starts in the appendix on cottages. The viewer opens at canvas index 568. [Milizia](https://books.google.com/books?id=q3Qv6H-Hm3sC) has three separate scans. [Le voyageur à Paris](https://books.google.com/books?id=2Oe_mZT5SvQC) has all three volumes in a single scan of the 1800 edition. The [multi-volume log](multivolume-review.csv) records the remaining gaps.
+- For Folio 115, the Met’s [Piazza San Marco](https://www.metmuseum.org/art/collection/search/814976) and six companion views were compared with the [illustrated description of Brustolon’s expanding series](https://www.robinhalwas.com/index.php?controller=attachment&id_attachment=127&name=018022-Brustolon.pdf). For Folio 101, the Rijksmuseum groups the [warrior heads](https://www.rijksmuseum.nl/en/collection/object/Mannenkop-met-gesloten-ogen--575e2a654954e03e38c2875053b91236) and helmets under the Berlin Zeughaus. Five composite sheets have only a possible association with Rode’s *Larven*. The notes retain that qualification.
+- The French [1792 calendar](https://musenalm.de/almanach/827/) and the German [1793 issue](https://musenalm.de/almanach/828/) show the two frontispiece portraits described in the bibliography. The 1793 link is marked as a related edition because Gilly’s listing is French.
+- Google Books uses signed image addresses for the [Dresden title page](https://books.google.com/books?id=mI1CAAAAcAAJ&pg=PR1) and [Patte’s Louvre engraving](https://books.google.com/books?id=qPFPAAAAcAAJ&pg=PA11). The stable reader links and local previews are retained. The thumbnail restoration script skips these two images.
 
 **22 December 2026 · Radboud Universiteitsbibliotheek.** Octavo 168 now includes [Arkstée’s Nijmegen edition of 1788](https://bijzonderecollecties.ubn.ru.nl/digital/collection/p21010coll14/id/720071), printed by Isaac van Campen (shelfmark OD 241 c 77). The 1801 sale catalogue specifies Amsterdam 1739. The 1733 Google Books copy remains available. Radboud’s [record](https://bijzonderecollecties.ubn.ru.nl/digital/api/singleitem/collection/p21010coll14/id/720071) notes the loss of the title page and some engravings. The viewer opens at the surviving half-title on image 5 of 399. A separate preview preserves the folding plate on image 150.
 

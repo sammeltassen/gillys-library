@@ -2,6 +2,8 @@
 
 28 November 2026 · Original audit
 
+**Update, 23 December 2026.** The [follow-up search](digital-editions-recheck.csv) added digital material for another 33 records. The [updated counts and notes](catalogue-index-update.md#digital-editions) include partial sets, individual museum prints and related editions.
+
 **Update, 22 December 2026.** The figures below document the November audit. The [December review](catalogue-index-update.md#digital-editions) verified IIIF Presentation 3 manifests for all 46 Gallica editions across 37 inventory items and IIIF Presentation 2 manifests for all six Halle editions. Four unconfirmed HathiTrust readers were replaced with Getty scans on Internet Archive. Internet Archive now has 289 access records for 283 items. The catalogue maintainer confirmed access to the Royal Academy of Arts edition of folio 10, resolving the last of the five unconfirmed readers.
 
 The catalogue now identifies digital material for **481 of 548 items**. Of the 471 items that previously had no link, **404** now have a match. The original file listed 123 access records for 77 items.
