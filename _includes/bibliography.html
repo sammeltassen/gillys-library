@@ -65,7 +65,10 @@
     </td></tr>
   {% endif %}
   {% if page.layout == 'list' %}
-    {% if include.item.description %}<tr><th scope="row">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td class="description" lang="de">{% include metadata-value.html value=include.item.description translation=english.description paragraphs=true %}</td></tr>{% endif %}
+    {% if include.item.description %}
+      <tr><th scope="row">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th>
+        <td class="description" lang="de">{% include metadata-value.html value=include.item.description translation=english.description paragraphs=true preview_url=include.item_url %}</td></tr>
+    {% endif %}
     {% include copy-fields.html item=include.item %}
   {% endif %}
 </table>

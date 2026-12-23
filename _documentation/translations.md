@@ -20,6 +20,12 @@ Use Markdown `> ` at the beginning of each quoted line in the English `text`. Us
 
 In the same translation entry, list the first few words of each corresponding original quotation under `source_blockquotes`, without the opening double quote. Each phrase must identify one quoted passage in that field. The site uses these cues only for display. The English Markdown downloads preserve the block quotes, while JSON-LD uses plain text. The build checks compare the number of blocks in the two languages on every item page.
 
+### Catalogue previews
+
+The catalogue shows the first paragraph of each description. English and German can have different paragraph breaks. **Read more** links to the full description when another paragraph or block quotation follows. Footnote numbers link directly to the notes on the item page. A footnote alone does not trigger **Read more**.
+
+MiniSearch indexes the full text in both languages, including the notes. Jekyll stores the rest of each description as plain text in `data-search-rest`, excluding review comments. The build checks compare each preview and its search text with the full description on the item page.
+
 ## Description retranslation · 23 December 2026
 
 Codex (GPT-6) translated **500 descriptions and their 481 footnotes** afresh from the German, working sequentially in 48 batches. These English texts replace every description drafted with OPUS-MT. They are AI translations awaiting human review.

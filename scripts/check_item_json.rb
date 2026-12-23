@@ -161,15 +161,15 @@ end
 review_ids = listing.scan(/id="(review-\d+)"/).flatten
 abort "Duplicate review tooltip IDs in listing" unless review_ids.uniq == review_ids
 
-def check_translations(label, html, texts, base_path)
+def check_translations(label, html, texts, base_path, preview: false)
+  count = texts.size + (preview ? 1 : 0)
   controls = html.scan(/class="translation-options"/).size
-  abort "#{label}: unexpected language controls" unless controls == (texts.empty? ? 0 : 1)
-  count = texts.size
+  abort "#{label}: unexpected language controls" unless controls == (count.zero? ? 0 : 1)
   abort "#{label}: missing translation or original" unless html.scan('class="translation" lang="en"').size == count &&
                                                          html.scan('class="original" lang="de"').size == count &&
                                                          html.scan('class="version-label">English <span class="ai-reference"').size == count &&
                                                          html.scan('class="version-label" lang="en">German · Original').size == count
-  return if texts.empty?
+  return if count.zero?
 
   # Each displayed excerpt has a matching block in the original, including
   # passages inside footnotes. Consecutive quoted lines form one block.
@@ -201,6 +201,30 @@ def check_german_paragraphs(label, section)
   prose = original.gsub(%r{<blockquote>.*?</blockquote>}m, "")
   unless original.include?("<p>") && prose.scan(%r{<p>(.*?)</p>}m).flatten.none? { |p| p.include?("\n") }
     abort "#{label}: missing paragraph break in German description"
+  end
+end
+
+def check_description_preview(pid, section, cell, base_path)
+  url = "#{base_path}/items/#{pid}/"
+  versions = /<div class="(?:translation|original)" lang="(?:en|de)"/
+  full = section.split(versions).drop(1)
+  previews = cell.to_s.split(versions).drop(1)
+  abort "#{pid}: missing bilingual preview" unless full.size == 2 && previews.size == 2
+  full.zip(previews).each do |source, preview|
+    first, _, tail = source.partition('<div class="version-text"><p>').last.partition("</p>")
+    # Compare formatted text, including review tooltips and links to the item's notes.
+    expected = first.gsub('href="#fn:', %(href="#{url}#fn:))
+    if tail.lstrip.start_with?("<p>", "<blockquote>")
+      expected << %( <a class="read-more" lang="en" href="#{url}#description">Read more</a>)
+    end
+    content = preview.partition('<div class="version-text">').last
+    paragraph = content.match(%r{\A<p(?: data-search-rest="([^"]*)")?>(.*?)</p>(?:\s*</(?:div|td)>)*\s*\z}m)
+    abort "#{pid}: incorrect catalogue preview" unless paragraph && paragraph[2] == expected
+
+    plain = tail.gsub(%r{<span id="review-\d+" role="tooltip">.*?</span>}m, "").gsub(/<[^>]+>/, "")
+    unless CGI.unescapeHTML(paragraph[1].to_s).split == CGI.unescapeHTML(plain).split
+      abort "#{pid}: incomplete search text for description"
+    end
   end
 end
 
@@ -253,13 +277,17 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   unless translated.empty? && introductions.compact.empty?
     abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>Catalogue entry</a>\s*<div class="translation-options"})
   end
-  listed_fields = ["original_title", "publisher", "description", *copy_fields.keys]
+  detail = details.fetch(pid)
+  preview = detail[%r{<td class="description".*?</td>}m]
+  other_fields = detail.sub(preview.to_s, "")
+  listed_fields = ["original_title", "publisher", *copy_fields.keys]
   listed = translated.values_at(*listed_fields)
-  check_reviews("#{pid} listing", details.fetch(pid), draft.values_at(*listed_fields), listed)
-  check_translations("#{pid} listing", details.fetch(pid), passages(listed), base_path)
+  check_reviews("#{pid} listing", other_fields, draft.values_at(*listed_fields), listed)
+  check_translations("#{pid} listing", detail, passages(listed), base_path, preview: translated["description"])
   if translated["description"]
-    check_german_paragraphs(pid, html[%r{<section aria-labelledby="description">.*?</section>}m])
-    check_german_paragraphs("#{pid} listing", details.fetch(pid)[%r{<td class="description".*?</td>}m])
+    description = html[%r{<section aria-labelledby="description">.*?</section>}m]
+    check_german_paragraphs(pid, description)
+    check_description_preview(pid, description, preview, base_path)
     versions = record.dig("mainEntity", "description")
     abort "#{pid}: missing language-tagged descriptions" unless versions.map { |v| v.fetch("@language") } == %w[de en] &&
       versions.all? { |v| !v.fetch("@value").empty? }
@@ -318,7 +346,6 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   end
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
-  detail = details.fetch(pid)
   institution = labels.dig("udk", "institution")
   inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
   sources.fetch("structured").fetch("catalogues").each do |catalogue, key|
@@ -363,9 +390,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   elsif html.match?(holding) || detail.match?(holding) || inventories.include?("<dt>#{institution}</dt>") || shelfmarks.key?(pid)
     abort "#{pid}: unexpected holding"
   end
-  visible = item.values_at("title", "description", "original_title", "publisher", *copy_fields.keys)
-  check_links("#{pid} listing", catalogue_links(visible), detail, base_path)
-  check_emphasis("#{pid} listing", visible + passages(listed), detail)
+  visible = item.values_at("title", *listed_fields)
+  check_links("#{pid} listing", catalogue_links(visible), other_fields, base_path)
+  check_emphasis("#{pid} listing", visible + passages(listed), other_fields)
   copy_fields.each do |key, label|
     row = %r{<th scope="row">#{Regexp.escape(label)}(?: <span class="ai-reference translation-tag".*?</span></span>\s*)?</th><td[^>]*>(.*?)</td>}m
     expected = item[key] ? 1 : 0

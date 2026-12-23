@@ -20,10 +20,11 @@
   // Both versions are searchable regardless of the reading preference.
   // Keep the highlighted words searchable, but exclude editorial comments.
   const field = (element, name) => [...element.querySelectorAll('.' + name)].map(cell => {
-    if (!cell.querySelector('.translation')) return cell.textContent;
+    if (!cell.querySelector('.translation, [data-search-rest]')) return cell.textContent;
     const copy = cell.cloneNode(true);
-    for (const label of copy.querySelectorAll('.version-label')) label.replaceWith(' ');
+    for (const label of copy.querySelectorAll('.version-label, .read-more')) label.replaceWith(' ');
     for (const tip of copy.querySelectorAll('[role="tooltip"]')) tip.remove();
+    for (const paragraph of copy.querySelectorAll('[data-search-rest]')) paragraph.append(' ', paragraph.dataset.searchRest);
     return copy.textContent;
   }).join(' ').trim();
   const records = [...list.children].map(element => ({

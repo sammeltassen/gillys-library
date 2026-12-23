@@ -481,6 +481,7 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.description .read-more { white-space: nowrap; }
 .metadata th, .metadata td { vertical-align: baseline; }
 /* Markdown can wrap a value in a paragraph, including inside repeated entries. */
 .metadata td p:first-child { margin-top: 0; }
@@ -613,6 +614,8 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .translation,
   :is(.item-page, .record-body):has(.translation-options [value=both]:not(:checked)) .version-label { display: none; }
   :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .original { margin-top: 0; }
+  /* When both previews continue, one link below the pair is enough. */
+  .record-body:has([value=both]:checked) .description:has(.original .read-more) .translation .read-more { display: none; }
 }
 .metadata u, .item-description u {
   text-underline-offset: .12em;

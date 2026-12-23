@@ -7,10 +7,12 @@
   const modes = ['en', 'de', 'both'];
   const share = document.querySelector('#record-url');
   const permalink = share?.value;
+  const previews = document.querySelectorAll('.description .read-more');
   function show(mode) {
     for (const group of groups) {
       group.querySelector('input[value="' + mode + '"]').checked = true;
     }
+    for (const link of previews) link.search = '?lang=' + mode;
     if (share) {
       const url = new URL(permalink);
       if (mode !== 'en' || new URLSearchParams(location.search).has('lang')) url.searchParams.set('lang', mode);
