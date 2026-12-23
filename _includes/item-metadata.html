@@ -1,0 +1,56 @@
+{% assign record = include.item %}
+<section aria-labelledby="copy-details">
+  <h2 id="copy-details">Copy and research notes</h2>
+  <table class="metadata">
+    <tr><th scope="row">Copy status</th><td>
+      {% if record.replacement_or_other_collection %}Replacement acquired after 1802 or a copy from another collection
+      {% elsif record.highlight %}Recorded as surviving
+      {% else %}Recorded as displaced or missing{% endif %}
+    </td></tr>
+    {% if record.identification_status %}
+      <tr><th scope="row">Identification</th><td>Unverified{% if record.title_source == 'Verzeichnis 1801' %}. Title from the 1801 sale catalogue.{% endif %}
+        {% if record.identification_note %}<div lang="de">{% include metadata-value.html value=record.identification_note %}</div>{% endif %}
+      </td></tr>
+    {% endif %}
+    {% if record.catalogue_basis %}
+      <tr><th scope="row">Source of entry</th><td>{{ site.data.metadata.catalogue_basis[record.catalogue_basis] }}</td></tr>
+    {% endif %}
+    {% if record.bound_with_pid %}
+      {% assign host = site.data.index | where: 'pid', record.bound_with_pid | first %}
+      <tr><th scope="row">Bound with</th><td><a href="{{ '/items/' | append: host.pid | append: '/' | relative_url }}">{{ host.format | escape }} · {% include item-title.html item=host %}</a></td></tr>
+    {% endif %}
+    {% if record.orientation %}
+      <tr><th scope="row">Orientation</th><td>{% if record.orientation_qualifier == 'possible' %}Possibly landscape{% else %}Landscape{% endif %}</td></tr>
+    {% endif %}
+    {% for field in site.data.metadata.copy_fields %}
+      {% assign key = field[0] %}
+      {% assign value = record[key] %}
+      {% if value and value != '-' %}
+        <tr><th scope="row">{{ field[1] | escape }}</th><td lang="de">
+          {% if key == 'annotations' or key == 'other_details' or key == 'remarks' %}
+            {% for entry in value %}<div>{% include metadata-value.html value=entry %}</div>{% endfor %}
+          {% else %}
+            {% include metadata-value.html value=value %}
+          {% endif %}
+        </td></tr>
+      {% endif %}
+    {% endfor %}
+  </table>
+</section>
+{% capture prices %}
+  {% for reference in record.price_references %}
+    {% assign source = reference[0] %}
+    {% assign price = reference[1] %}
+    {% if price.text %}
+      <tr><th scope="row">{{ site.data.metadata.prices[source] | escape }}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</th>
+        <td lang="de">{% include metadata-value.html value=price.text %}</td></tr>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% assign prices = prices | strip %}
+{% unless prices == empty %}
+  <section aria-labelledby="prices">
+    <h2 id="prices">Historical price references</h2>
+    <table class="metadata">{{ prices }}</table>
+  </section>
+{% endunless %}

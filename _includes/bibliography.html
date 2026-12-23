@@ -1,5 +1,5 @@
 <table class="metadata">
-  {% unless page.layout == 'item' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endunless %}
+  {% if page.layout != 'item' and include.item.author and include.item.author != '-' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endif %}
   <tr><th scope="row">Bibliographic title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
   {% if page.layout == 'list' and include.item.original_title %}
     <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}</th><td class="transcription">{% include metadata-value.html value=include.item.original_title %}</td></tr>
@@ -11,11 +11,48 @@
   {% endif %}
   {% if include.item.inventory_description_errors or include.item.inventory_description_doubts %}
     <tr><th scope="row">1801 description</th><td>{% if include.item.inventory_description_errors %}Documented error in {{ include.item.inventory_description_errors | join: ', ' | replace: '_', ' ' }}.{% endif %}{% if include.item.inventory_description_doubts %}The research questions the {{ include.item.inventory_description_doubts | join: ', ' | replace: '_', ' ' }}.{% endif %}
-      {% for remark in include.item.remarks %}{% include metadata-value.html value=remark %}{% endfor %}
+      {% unless page.layout == 'item' %}
+        {% for remark in include.item.remarks %}{% include metadata-value.html value=remark %}{% endfor %}
+      {% endunless %}
     </td></tr>
   {% endif %}
   {% if include.item.handover_title %}<tr><th scope="row">Handover title</th><td>{{ include.item.handover_title | escape }}</td></tr>{% endif %}
-  {% if include.item.publisher %}<tr><th scope="row">Imprint</th><td class="publisher">{% include metadata-value.html value=include.item.publisher %}</td></tr>{% endif %}
-  {% if include.item.udk %}<tr><th scope="row">UdK</th><td class="udk"><a href="https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,{{ include.item.udk | truncate: 7, '' | url_encode }}&amp;tab=default_tab&amp;search_scope=default_scope&amp;vid=UDK&amp;facet=domain,include,Sammlung%20Friedrich%20Gilly&amp;lang=de_DE&amp;offset=0">{{ include.item.udk | escape }}</a></td></tr>{% endif %}
+  {% if include.item.publisher and include.item.publisher != '-' %}<tr><th scope="row">Imprint</th><td class="publisher">{% include metadata-value.html value=include.item.publisher %}</td></tr>{% endif %}
+  {% if page.layout == 'item' %}
+    {% assign analysis = include.item.analysis %}
+    <tr><th scope="row">Publication year</th><td>
+      {% for period in analysis.year_ranges %}
+        <a href="{{ '/' | relative_url }}?from={{ period[0] }}&amp;to={{ period[1] }}">{{ period[0] }}{% if period[1] != period[0] %}–{{ period[1] }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
+      {% else %}<a href="{{ '/' | relative_url }}?year=undated">Undated</a>{% endfor %}
+    </td></tr>
+    <tr><th scope="row">Language</th><td>
+      {% for code in analysis.languages %}
+        <a href="{{ '/' | relative_url }}?language={{ code }}">{{ site.data.metadata.languages[code] }}</a>{% unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    </td></tr>
+    <tr><th scope="row">Subjects</th><td>
+      {% for subject in analysis.subjects %}
+        <a href="{{ '/' | relative_url }}?subject={{ subject | url_encode }}">{{ subject | escape }}</a>{% unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    </td></tr>
+    {% if analysis.contributors.size > 0 and analysis.contributors.first != include.item.author %}
+      <tr><th scope="row">Contributors</th><td>
+        {% for name in analysis.contributors %}
+          <div><a href="{{ '/' | relative_url }}?author={{ name | url_encode }}">{{ name | escape }}</a></div>
+        {% endfor %}
+      </td></tr>
+    {% endif %}
+    {% if analysis.note %}
+      <tr><th scope="row">Indexing note</th><td>
+        {{ analysis.note | escape }}
+        {% if analysis.note_source %}<a href="{{ analysis.note_source | escape }}">Source</a>{% endif %}
+      </td></tr>
+    {% endif %}
+  {% endif %}
+  {% if include.item.udk %}<tr><th scope="row">UdK shelfmark</th><td class="udk"><a href="https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,{{ include.item.udk | truncate: 7, '' | url_encode }}&amp;tab=default_tab&amp;search_scope=default_scope&amp;vid=UDK&amp;facet=domain,include,Sammlung%20Friedrich%20Gilly&amp;lang=de_DE&amp;offset=0">{{ include.item.udk | escape }}</a>
+  </td></tr>{% endif %}
+  {% if page.layout == 'item' and include.item.udk_as_written %}
+    <tr><th scope="row">Shelfmark in manuscript</th><td>{% include metadata-value.html value=include.item.udk_as_written %}</td></tr>
+  {% endif %}
   {% if page.layout != 'item' and include.item.description %}<tr><th scope="row">Description</th><td class="description">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}
 </table>

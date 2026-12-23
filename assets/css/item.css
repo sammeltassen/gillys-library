@@ -81,6 +81,8 @@
 .item-page h2[id] { scroll-margin-top: 1rem; }
 .item-page #inventories { scroll-margin-top: 4rem; }
 .item-main .metadata { margin: 0; }
+.indexing-source { display: block; margin-top: .65rem; color: var(--text-muted); }
+.item-main td[lang] > div + div { margin-top: .5rem; }
 .item-page table tr { background: transparent; }
 .item-main .metadata th, .item-main .metadata td { padding: .35rem 0; line-height: 1.5; }
 .item-main .metadata th {

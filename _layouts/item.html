@@ -16,7 +16,13 @@ layout: default
     <div>
       <p class="item-lot">{% include item-lot.html item=item %}</p>
       <h1>{% include item-title.html item=item %}</h1>
-      {% if item.author and item.author != '-' %}<p class="item-author">{{ item.author | escape }}</p>{% endif %}
+      {% if item.author and item.author != '-' %}
+        <p class="item-author">
+          {% if item.analysis.contributors.first == item.author %}
+            <a href="{{ '/' | relative_url }}?author={{ item.author | url_encode }}">{{ item.author | escape }}</a>
+          {% else %}{{ item.author | escape }}{% endif %}
+        </p>
+      {% endif %}
       <nav class="item-jumps" aria-label="Record sections">
         {% unless inventories == empty %}<a href="#inventories">Catalogues and holdings</a>{% endunless %}
         <a href="#digital-editions">Digital editions</a>
@@ -30,6 +36,7 @@ layout: default
       <section aria-labelledby="bibliography">
         <h2 id="bibliography">Bibliographic details</h2>
         {% include bibliography.html item=item %}
+        <small class="indexing-source">Years, languages, subjects and names use <a href="{{ '/about/' | relative_url }}#catalogue-fields">AI-assisted indexing</a>.</small>
       </section>
       {% if item.description %}
         <section aria-labelledby="description">
@@ -37,6 +44,7 @@ layout: default
           <div class="item-description" lang="de">{% include metadata-value.html value=item.description %}</div>
         </section>
       {% endif %}
+      {% include item-metadata.html item=item %}
       {{ inventories }}
     </div>
 

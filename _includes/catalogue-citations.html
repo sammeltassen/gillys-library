@@ -12,6 +12,9 @@
         {% if transcription %}
           <div class="transcription">{% include metadata-value.html value=transcription %}</div>
         {% endif %}
+        {% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %}
+          <div><strong>Researchers’ transcription</strong><br>{% include metadata-value.html value=include.item.catalogue_as_transcribed %}</div>
+        {% endif %}
         {% for ref in refs %}
           <div>
             {% if ref.text %}{% include metadata-value.html value=ref.text %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}

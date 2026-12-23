@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 # Run after bundle exec jekyll build. Accepts an optional build directory.
+require "cgi"
 require "csv"
 require "json"
 require "uri"
@@ -9,6 +10,7 @@ require "yaml"
 root = File.expand_path("..", __dir__)
 output = ARGV.fetch(0, File.join(root, "_site"))
 items = YAML.safe_load_file(File.join(root, "_data/index.yaml"))
+labels = YAML.safe_load_file(File.join(root, "_data/metadata.yml"))
 digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
@@ -26,6 +28,42 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
   abort "#{pid}: incorrect thumbnail" unless record["thumbnailUrl"] == html[/<meta name="thumbnail" content="([^"]+)"/, 1]
+
+  analysis = item.fetch("analysis")
+  %w[languages subjects contributors].each do |field|
+    values = analysis.fetch(field)
+    abort "#{pid}: invalid #{field}" unless values.is_a?(Array) && values.uniq == values &&
+                                            values.all? { |s| s.is_a?(String) && !s.strip.empty? }
+    abort "#{pid}: missing #{field}" if field != "contributors" && values.empty?
+  end
+  years = analysis.fetch("year_ranges")
+  years.each do |pair|
+    abort "#{pid}: invalid publication years" unless pair.size == 2 && pair.all?(Integer) && pair.first <= pair.last
+    abort "#{pid}: missing year link" unless html.include?("?from=#{pair.first}&amp;to=#{pair.last}\"")
+  end
+  abort "#{pid}: overlapping or unsorted periods" unless years.each_cons(2).all? { |a, b| a.last < b.first }
+  analysis["languages"].each do |code|
+    label = labels.fetch("languages").fetch(code)
+    abort "#{pid}: missing language" unless html.include?(%Q(?language=#{code}">#{label}</a>))
+  end
+  { "author" => "contributors", "subject" => "subjects" }.each do |param, field|
+    analysis[field].each do |value|
+      abort "#{pid}: missing #{param} link for #{value}" unless html.include?(%Q(?#{param}=#{CGI.escape(value)}"))
+    end
+  end
+  labels.fetch("copy_fields").each do |key, label|
+    next unless item[key] && item[key] != "-"
+    abort "#{pid}: missing #{key}" unless html.include?(%Q(<th scope="row">#{label}</th>))
+  end
+  item.fetch("price_references", {}).each do |source, price|
+    next unless price
+    label = labels.fetch("prices").fetch(source)
+    abort "#{pid}: missing #{source}" unless html.include?(%Q(<th scope="row">#{label}))
+  end
+  abort "#{pid}: empty table heading" if html.match?(%r{<th scope="row">\s*</th>})
+  JSON.generate(item).scan(/\[\^([^\]]+)\]:/).flatten.each do |note|
+    abort "#{pid}: missing or repeated footnote #{note}" unless html.scan(%(id="fn:#{note}")).one?
+  end
 
   copies = record.fetch("mentions", [])
   originals = editions.fetch(pid, [])
