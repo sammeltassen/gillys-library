@@ -40,7 +40,33 @@ On 22 December 2026 all 548 item pages gained a **View record as JSON-LD** link 
 
 The [WebPage](https://schema.org/WebPage) describes the catalogue entry, including its persistent identifier, displayed title, bibliographic citation and thumbnail when available. Its `mainEntity` describes the [Book](https://schema.org/Book) using the bibliographic title. The five unidentified collections of prints use the broader `CreativeWork` type. Combined or uncertain author and editor statements remain in `creditText`. Only clear individual attributions receive a separate `author`. The imprint stays intact in `publication.name`. A single unambiguous year can also appear in `datePublished`. Footnotes remain in the HTML. The export omits their markers and definitions.
 
-The 789 digital edition entries appear under `mentions`, each with its own repository and link. A related edition's publication date belongs to that edition. Each `mentions[].subjectOf[].url` points to a primary IIIF Presentation manifest.
+The 793 digital edition entries appear under `mentions`, each with its own repository and link. These include the four preparatory drawings for Folio 105. A related edition’s publication date belongs to that edition. Each `mentions[].subjectOf[].url` points to a primary IIIF Presentation manifest.
+
+### Schema.org field mapping
+
+The table counts records with each property under `mainEntity` in the 548 generated `record.json` files. It excludes properties on the enclosing `WebPage` and on digital editions in `mentions`. For the complete bibliography and [editorial analysis](catalogue-facets.md), use the [catalogue JSON or CSV downloads](#open-data-downloads).
+
+| Catalogue field | Schema.org property on `mainEntity` | Records |
+| --- | --- | ---: |
+| `title` | `name` | 548 |
+| `original_title` when distinct, complete and correct | `alternateName` | 514 |
+| `author` as credited | `creditText` | 535 |
+| `author` interpreted as one person | `author.name` | 355 |
+| `publisher` (full imprint) | `publication.name` | 542 |
+| Single year extracted from the imprint | `datePublished` | 419 |
+| `analysis.languages` (identified languages) | `inLanguage` | 538 |
+| `analysis.subjects` | `keywords` | 548 |
+| `description` | `description` | 534 |
+| `extent` | `materialExtent` | 145 |
+| `format` for numbered 1801 lots, or `udk`, or both | `identifier` | 537 |
+
+**Fields without a separate JSON-LD mapping**
+
+- **Contributors.** `analysis.contributors` groups authors, editors, translators and institutions for searching. The serializer uses the original credit to avoid assigning authorship to everyone in that list.
+- **Dates and indexing notes.** `analysis.year_ranges`, `analysis.note` and `analysis.note_source` stay in the catalogue downloads. For example, the year filter covers 1671–1677 for Folio 68 and 1765–1774 for Folio 76. Neither work has an exact `datePublished` in JSON-LD.
+- **Language exceptions.** The serializer omits `zxx` (plates without text) and `und` (undetermined) from `inLanguage`. The ten records currently lacking this property are all classified as `zxx`.
+- **Physical copies and provenance.** Binding, illustrations, orientation, ownership marks, annotations, copy status, variant shelfmarks and links to works bound together remain in the catalogue data.
+- **Research and historical evidence.** The downloads preserve research remarks, identification notes and uncertainty flags, catalogue references, historical price quotations and footnotes. An unverified identification affects the choice of `CreativeWork` as the type.
 
 ## Open data downloads
 

@@ -34,6 +34,10 @@ bundle exec ruby scripts/check_item_json.rb
 
 Edit [`_data/index.yaml`](_data/index.yaml) and [`_data/digital.yaml`](_data/digital.yaml) to update the catalogue. The shared `pid` links each digital edition to its record. Jekyll generates item pages and exports in `_site/`.
 
+Each catalogue record has an editable `analysis` block for publication years, languages, subjects and contributors. See the [indexing notes](_documentation/catalogue-facets.md) for editorial decisions and [`_data/metadata.yml`](_data/metadata.yml) for English display labels.
+
+The [Schema.org field mapping](_documentation/catalogue-index-update.md#schemaorg-field-mapping) lists which fields appear in each item’s JSON-LD and which require the full catalogue JSON or CSV download.
+
 ## Technologies
 
 Jekyll 4.4.1 and Liquid generate static HTML and Schema.org JSON-LD. Water.css and custom CSS style the site. MiniSearch powers client-side search, and Universal Viewer displays IIIF scans. Both are bundled in `assets/`, so no Node.js build is required. The catalogue and item pages remain readable without JavaScript.
