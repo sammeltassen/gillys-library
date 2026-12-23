@@ -49,7 +49,7 @@ layout: default
       {% if item.description %}
         <section aria-labelledby="description">
           <h2 id="description">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</h2>
-          <div class="item-description" lang="de">{% include metadata-value.html value=item.description translation=english.description %}</div>
+          <div class="item-description" lang="de">{% include metadata-value.html value=item.description translation=english.description paragraphs=true %}</div>
         </section>
       {% endif %}
       {% include item-metadata.html item=item %}

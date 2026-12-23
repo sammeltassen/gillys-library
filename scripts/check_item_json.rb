@@ -194,6 +194,16 @@ def check_translations(label, html, texts, base_path)
   end
 end
 
+def check_german_paragraphs(label, section)
+  original = section.to_s.partition('<div class="original" lang="de">').last.partition('<div class="footnotes"').first
+  # A soft line break would collapse to a space. Verse can have multiple
+  # lines within a single paragraph, and notes may have continuation lines.
+  prose = original.gsub(%r{<blockquote>.*?</blockquote>}m, "")
+  unless original.include?("<p>") && prose.scan(%r{<p>(.*?)</p>}m).flatten.none? { |p| p.include?("\n") }
+    abort "#{label}: missing paragraph break in German description"
+  end
+end
+
 def check_related_works(pid, groups, section, output)
   lists = section.scan(%r{<details class="related-works">(.*?)</details>}m).flatten
   expected = groups.map { |group| group.fetch("pids") - [pid] }.reject(&:empty?)
@@ -248,6 +258,8 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   check_reviews("#{pid} listing", details.fetch(pid), draft.values_at(*listed_fields), listed)
   check_translations("#{pid} listing", details.fetch(pid), passages(listed), base_path)
   if translated["description"]
+    check_german_paragraphs(pid, html[%r{<section aria-labelledby="description">.*?</section>}m])
+    check_german_paragraphs("#{pid} listing", details.fetch(pid)[%r{<td class="description".*?</td>}m])
     versions = record.dig("mainEntity", "description")
     abort "#{pid}: missing language-tagged descriptions" unless versions.map { |v| v.fetch("@language") } == %w[de en] &&
       versions.all? { |v| !v.fetch("@value").empty? }

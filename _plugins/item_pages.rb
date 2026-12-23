@@ -57,10 +57,13 @@ module GillysLibrary
            .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
     end
 
-    def catalogue_markdown(value)
+    def catalogue_markdown(value, paragraphs = false)
       # Restore only Markdown quote markers after HTML escaping, including
       # indented quotes in footnotes. Keep HTML in the quotation escaped.
       value = value.gsub(/^( {4})?&gt;(?= |$)/, '\1>')
+      # Each prose paragraph occupies one line in the original descriptions.
+      # Leave quoted verse, indented footnote continuations and blank lines alone.
+      value = value.gsub(/(?<=\S)\n(?=[^>\s])/, "\n\n") if paragraphs
       # Preserve ellipses and keep leading edition numbers out of Markdown lists.
       value.gsub("...", "&#46;&#46;&#46;").sub(/\A(\d+)\.(?=\s)/, '\1&#46;')
     end

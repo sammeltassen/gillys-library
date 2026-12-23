@@ -14,8 +14,8 @@
   {%- assign link_root = '/' | relative_url | prepend: '](' -%}
   {%- assign formatted_value = formatted_value | replace: '](/', link_root -%}
 {%- endif -%}
-{%- if include.markdown or include.translation.source_blockquotes or include.value contains '[^' or include.value contains '_' or include.value contains '](/' or include.value contains '](http' -%}
-  {%- assign formatted_value = formatted_value | catalogue_markdown | markdownify -%}
+{%- if include.markdown or include.paragraphs or include.translation.source_blockquotes or include.value contains '[^' or include.value contains '_' or include.value contains '](/' or include.value contains '](http' -%}
+  {%- assign formatted_value = formatted_value | catalogue_markdown: include.paragraphs | markdownify -%}
 {%- endif -%}
 {%- if include.reviews -%}
   {%- assign formatted_value = formatted_value | translation_reviews -%}
