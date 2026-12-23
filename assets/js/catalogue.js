@@ -14,39 +14,205 @@
   const panel = document.querySelector('#filter-panel');
   const compact = window.matchMedia('(max-width: 48rem)');
 
-  const facets = [...panel.querySelectorAll('.facet')].map(section => ({
-    section,
-    initiallyOpen: section.open,
-    name: section.querySelector('input').name,
-    mode: section.querySelector('.facet-match'),
-    selection: section.querySelector('.selection-count'),
-    container: section.querySelector('.facet-options'),
-    options: [...section.querySelectorAll('input')].map(input => ({
-      input,
-      label: input.parentElement,
-      text: input.parentElement.querySelector('span').textContent,
-      count: input.parentElement.querySelector('[data-count]')
-    }))
-  }));
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ſ/g, 's').toLowerCase();
   const field = (element, name) => element.querySelector('.' + name)?.textContent.trim() || '';
   const records = [...list.children].map(element => ({
     id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/)),
+    analysis: JSON.parse(element.dataset.analysis),
     index: Number(element.dataset.index), format: element.dataset.format,
     canvas: Number(element.dataset.canvas ?? Infinity), y: Number(element.dataset.y ?? 0),
     title: field(element, 'listing-title'), author: field(element, 'author')
   }));
+  const years = setupYears();
+  const sections = [...panel.querySelectorAll('.facet')];
+  const initiallyOpen = sections.filter(section => section.open);
+  const facets = sections.filter(section => section.dataset.name !== 'year').map(section => {
+    const name = section.dataset.name;
+    const container = section.querySelector('.facet-options');
+    const key = container.dataset.field;
+    // Namespace free-text values so a subject or a name cannot match another facet.
+    const token = value => key ? name + ':' + value : value;
+    if (key) {
+      const values = new Set();
+      for (const record of records) {
+        for (const value of record.analysis[key]) {
+          record.facets.add(token(value));
+          values.add(value);
+        }
+      }
+      // Languages have translated labels supplied by the template.
+      for (const input of container.querySelectorAll('input')) {
+        if (!values.has(input.value)) input.parentElement.remove();
+      }
+      if (!container.childElementCount) {
+        for (const value of values) {
+          const label = document.createElement('label');
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.setAttribute('form', form.id);
+          input.name = name;
+          input.value = value;
+          const text = document.createElement('span');
+          text.textContent = value;
+          const total = document.createElement('small');
+          total.dataset.count = '';
+          label.append(input, text, total);
+          container.append(label);
+        }
+      }
+    }
+    const options = [...container.querySelectorAll('input')].map(input => ({
+      input, value: token(input.value), label: input.parentElement,
+      text: input.parentElement.querySelector('span').textContent,
+      count: input.parentElement.querySelector('[data-count]')
+    }));
+    const finder = section.querySelector('.facet-search');
+    function findOptions() {
+      if (!finder) return;
+      const term = normalize(finder.value.trim());
+      for (const { input, label, text } of options) {
+        label.hidden = !input.checked && !normalize(text).includes(term);
+      }
+    }
+    finder?.addEventListener('input', findOptions);
+    return { section, name, options, container, finder, findOptions,
+      mode: section.querySelector('.facet-match'), selection: section.querySelector('.selection-count') };
+  });
+
+  function setupYears() {
+    const section = panel.querySelector('[data-name="year"]');
+    const summary = section.querySelector('.selection-count');
+    const range = section.querySelector('.year-filter');
+    const undated = section.querySelector('input[value="undated"]');
+    const slider = section.querySelector('.year-slider');
+    const track = slider.querySelector('.year-track');
+    const interval = track.querySelector('span');
+    const numbers = [...section.querySelectorAll('input[type="number"]')];
+    const handles = [...slider.querySelectorAll('input')];
+    const dates = records.flatMap(record => record.analysis.year_ranges.flat());
+    const min = Math.min(...dates);
+    const max = Math.max(...dates);
+    const span = max - min;
+    for (const record of records) {
+      record.year = record.analysis.year_ranges[0]?.[0];
+      if (record.year == null) record.facets.add('undated');
+    }
+
+    let start = min, end = max;
+    const active = () => undated.checked || start !== min || end !== max;
+    const clamp = value => Math.max(min, Math.min(max, Math.round(value)));
+    function render() {
+      range.inert = undated.checked;
+      for (const [i, year] of [start, end].entries()) {
+        numbers[i].value = handles[i].value = year;
+      }
+      track.style.setProperty('--start', 100 * (start - min) / span + '%');
+      track.style.setProperty('--end', 100 * (end - min) / span + '%');
+      track.classList.toggle('full', !active());
+      summary.textContent = undated.checked ? 'Undated' : active() ? (start === end ? start : start + '–' + end) : '';
+    }
+    undated.addEventListener('change', render);
+    function move(i, value) {
+      if (i === 0) start = Math.min(end, clamp(value));
+      else end = Math.max(start, clamp(value));
+      render();
+    }
+    for (const [i, input] of numbers.entries()) {
+      const handle = handles[i];
+      for (const control of [input, handle]) {
+        control.min = min;
+        control.max = max;
+        control.defaultValue = i === 0 ? min : max;
+      }
+      input.addEventListener('keydown', event => {
+        if (event.key === 'Enter') { event.preventDefault(); input.blur(); }
+      });
+      input.addEventListener('change', () => {
+        move(i, input.value === '' ? Number(input.defaultValue) : input.valueAsNumber);
+        scheduleUpdate();
+      });
+      // Native sliders provide keyboard and assistive technology controls.
+      handle.addEventListener('input', () => move(i, handle.valueAsNumber));
+      handle.addEventListener('change', () => scheduleUpdate());
+    }
+
+    // Capture on the whole track so the interval can be moved without resizing.
+    // Commit once on release, keeping the catalogue still during a drag.
+    let drag;
+    slider.addEventListener('pointerdown', event => {
+      if (event.button !== 0 || drag) return;
+      const { width } = track.getBoundingClientRect();
+      const { left: lo, right: hi } = interval.getBoundingClientRect();
+      const x = event.clientX;
+      const middle = active() && x > lo + 10 && x < hi - 10;
+      const side = x < (lo + hi) / 2 ? 0 : 1;
+      drag = { id: event.pointerId, x: event.clientX, start, end, width, middle, side };
+      slider.setPointerCapture(event.pointerId);
+      if (!middle) {
+        handles[side].focus({ preventScroll: true });
+        const distance = x - (side === 0 ? lo : hi);
+        if (Math.abs(distance) > 10) {
+          move(side, (side === 0 ? start : end) + distance / width * span);
+          drag.start = start;
+          drag.end = end;
+        }
+      }
+    });
+    slider.addEventListener('pointermove', event => {
+      if (event.pointerId !== drag?.id) return;
+      const delta = Math.round((event.clientX - drag.x) * span / drag.width);
+      if (drag.middle) {
+        const shift = Math.max(min - drag.start, Math.min(max - drag.end, delta));
+        start = drag.start + shift;
+        end = drag.end + shift;
+        render();
+      } else {
+        move(drag.side, (drag.side === 0 ? drag.start : drag.end) + delta);
+      }
+    });
+    slider.addEventListener('lostpointercapture', event => {
+      if (event.pointerId !== drag?.id) return;
+      drag = null;
+      scheduleUpdate();
+    });
+    return {
+      name: undated.name,
+      count: section.querySelector('[data-count]'),
+      active,
+      includes: record => undated.checked ? record.year == null :
+        record.analysis.year_ranges.some(([a, b]) => a <= end && b >= start),
+      restore(params) {
+        // Older links listed undated works under Research.
+        undated.checked = params.get(undated.name) === undated.value || params.getAll('research').includes(undated.value);
+        const read = (key, fallback) => /^\d{4}$/.test(params.get(key)) ? clamp(Number(params.get(key))) : fallback;
+        start = read('from', min);
+        end = read('to', max);
+        if (start > end) [start, end] = [end, start];
+        if (active()) section.open = true;
+        render();
+      },
+      save(params) {
+        params.delete(undated.name);
+        if (undated.checked) params.set(undated.name, undated.value);
+        params.delete('from');
+        params.delete('to');
+        if (start > min) params.set('from', start);
+        if (end < max) params.set('to', end);
+      }
+    };
+  }
   let engine;
   function search(term) {
     if (!engine) {
       engine = new MiniSearch({
-        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description'],
+        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'subjects'],
         processTerm: normalize,
         searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, bibliography: 3 }, prefix: true, combineWith: 'AND' }
       });
       engine.addAll(records.map(record => ({
-        id: record.id, title: record.title, author: record.author,
+        id: record.id, title: record.title, subjects: record.analysis.subjects.join(' '),
+        author: [record.author, ...record.analysis.contributors.filter(name => !record.author.includes(name))].join(' '),
         bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
         imprint: field(record.element, 'publisher'), lot: field(record.element, 'lot'),
         shelfmark: field(record.element, 'udk'), description: field(record.element, 'description')
@@ -89,7 +255,9 @@
       }
     }
     query.value = params.get('q') || '';
-    for (const { section, name, mode, options } of facets) {
+    years.restore(params);
+    for (const { section, name, mode, options, finder } of facets) {
+      if (finder) finder.value = '';
       const values = params.getAll(name);
       mode.value = params.get(mode.name) === 'all' ? 'all' : 'any';
       for (const { input } of options) {
@@ -110,6 +278,7 @@
       url.searchParams.delete(name);
     }
     if (term) url.searchParams.set('q', term);
+    years.save(url.searchParams);
     for (const { name, mode, options } of facets) {
       url.searchParams.delete(name);
       for (const { input } of options) {
@@ -133,6 +302,10 @@
     const ordered = [...records].sort((a, b) => {
       let difference;
       if (order === 'lot') difference = a.canvas === b.canvas ? a.y - b.y : a.canvas - b.canvas;
+      else if (order === 'year') {
+        if (a.year == null || b.year == null) return a.year == null && b.year == null ? a.index - b.index : a.year == null ? 1 : -1;
+        difference = a.year - b.year;
+      }
       else if (order === 'relevance') difference = (matches?.get(b.id) || 0) - (matches?.get(a.id) || 0);
       else if (order === 'index') difference = a.index - b.index;
       else difference = collator.compare(a[order], b[order]);
@@ -145,17 +318,19 @@
 
   function updateOptions(totals) {
     const focused = document.activeElement;
-    for (const { name, options, container } of facets) {
+    const totalFor = (name, value) => (totals.get('')?.get(value) || 0) + (totals.get(name)?.get(value) || 0);
+    years.count.textContent = totalFor(years.name, 'undated');
+    for (const { name, options, container, findOptions } of facets) {
       for (const option of options) {
-        const value = option.input.value;
-        option.total = (totals.get('')?.get(value) || 0) + (totals.get(name)?.get(value) || 0);
-        option.count.textContent = String(option.total);
+        option.total = totalFor(name, option.value);
+        if (option.count.textContent !== String(option.total)) option.count.textContent = String(option.total);
       }
       const sorted = [...options].sort((a, b) => b.total - a.total || collator.compare(a.text, b.text));
       sorted.forEach(({ label }, index) => {
         const current = container.children[index];
         if (label !== current) container.insertBefore(label, current);
       });
+      findOptions();
     }
     if (panel.contains(focused) && document.activeElement !== focused) focused.focus({ preventScroll: true });
   }
@@ -165,9 +340,9 @@
     updateSearchSort(term);
     const matches = term ? search(term) : null;
     const groups = [];
-    let selectedCount = 0;
+    let selectedCount = years.active() ? 1 : 0;
     for (const { name, mode, selection, options } of facets) {
-      const selected = options.filter(option => option.input.checked).map(option => option.input.value);
+      const selected = options.filter(option => option.input.checked).map(option => option.value);
       mode.hidden = selected.length < 2;
       if (mode.hidden) mode.value = 'any';
       if (selected.length) groups.push({ name, selected, all: mode.value === 'all' });
@@ -182,6 +357,8 @@
       const inSearch = !matches || matches.has(record.id);
       const failed = [];
       if (inSearch) {
+        // Count undated alternatives even while a narrower date range is selected.
+        if (years.active() && !years.includes(record)) failed.push(years);
         for (const group of groups) {
           const hasValue = value => record.facets.has(value);
           const matched = group.all ? group.selected.every(hasValue) : group.selected.some(hasValue);
@@ -234,12 +411,13 @@
   form.addEventListener('submit', event => event.preventDefault());
   query.addEventListener('input', () => scheduleUpdate());
   catalogue.addEventListener('change', event => {
-    if (event.target.form === form && event.target !== query) scheduleUpdate();
+    if (event.target.form === form && event.target.matches('select, input[type="checkbox"]')) scheduleUpdate();
   });
   direction.addEventListener('click', () => { descending = !descending; scheduleUpdate(); });
   form.addEventListener('reset', () => {
     sortBeforeSearch = null;
     descending = false;
+    years.restore(new URLSearchParams());
     scheduleUpdate();
   });
 
@@ -251,7 +429,7 @@
     if (location.href !== home) history.pushState(null, '', home);
     // Restore the empty URL without a second scroll to the results toolbar.
     restoreFromHistory();
-    for (const { section, initiallyOpen } of facets) section.open = initiallyOpen;
+    for (const section of sections) section.open = initiallyOpen.includes(section);
     panel.open = !compact.matches;
     panel.querySelector('.facet-groups').scrollTop = 0;
     for (const details of list.querySelectorAll('details[open]')) details.open = false;

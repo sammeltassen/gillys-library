@@ -10,6 +10,21 @@ facets:
       quarto: Quartos
       octavo: Octavos
       kleinformat: Small format
+  year:
+    label: Publication year
+    open: true
+    undated: No publication date
+  language:
+    label: Language
+    field: languages
+  subject:
+    label: Subject
+    field: subjects
+    search: Find a subject
+  author:
+    label: Authors and contributors
+    field: contributors
+    search: Find a name
   digital-editions:
     label: Digital editions
     open: true
@@ -18,6 +33,8 @@ facets:
       no-digital: Without digital editions
       iiif: With IIIF
       no-iiif: Without IIIF
+  provider:
+    label: Content provider
   inventories:
     label: Catalogues and holdings
     options:
@@ -27,8 +44,6 @@ facets:
       akademie_1854: Königliche Akademie der Künste zu Berlin (1854)
       akademie_1893: Königliche Akademie der Künste zu Berlin (1893)
       udk: Universität der Künste Berlin holdings
-  provider:
-    label: Content provider
   research:
     label: Research
     options:

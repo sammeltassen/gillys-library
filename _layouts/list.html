@@ -10,7 +10,7 @@ layout: default
       <form id="catalogue-controls" role="search" aria-label="Catalogue" autocomplete="off">
         <label class="sr-only" for="catalogue-query">Search the catalogue</label>
         <div class="search-field">
-          <input id="catalogue-query" type="search" placeholder="Search by title, author, shelfmark or lot number…" aria-controls="catalogue-list">
+          <input id="catalogue-query" type="search" placeholder="Search by title, author, subject, shelfmark or lot number…" aria-controls="catalogue-list">
         </div>
       </form>
       <aside class="catalogue-filters" aria-label="Catalogue filters">
@@ -20,13 +20,37 @@ layout: default
             {% for facet in page.facets %}
               {% assign name = facet[0] %}
               {% assign group = facet[1] %}
-              <details class="facet"{% if group.open %} open{% endif %}>
+              <details class="facet" data-name="{{ name }}"{% if group.open %} open{% endif %}>
                 <summary>{{ group.label | escape }}<span class="selection-count"></span></summary>
+                {% if name == 'year' %}
+                  <div class="year-filter">
+                    <div class="year-fields">
+                      <input type="number" inputmode="numeric" name="from" form="catalogue-controls" aria-label="From year">
+                      <span aria-hidden="true">–</span>
+                      <input type="number" inputmode="numeric" name="to" form="catalogue-controls" aria-label="To year">
+                    </div>
+                    <div class="year-slider">
+                      <div class="year-track"><span></span></div>
+                      <input type="range" aria-label="Start of period" aria-describedby="year-help" form="catalogue-controls">
+                      <input type="range" aria-label="End of period" aria-describedby="year-help" form="catalogue-controls">
+                    </div>
+                    <small id="year-help">Drag either end or move the whole period.</small>
+                  </div>
+                  <label><input form="catalogue-controls" type="checkbox" name="year" value="undated"><span>{{ group.undated | escape }}</span><small data-count></small></label>
+                {% else %}
+                {% if group.search %}
+                  <input type="search" class="facet-search" placeholder="{{ group.search }}" aria-label="{{ group.search }}" form="catalogue-controls">
+                {% endif %}
                 <select class="facet-match" form="catalogue-controls" name="{{ name }}-match" aria-label="Match selections in {{ group.label | escape }}" hidden>
                   <option value="any">Match any</option>
                   <option value="all">Match all</option>
                 </select>
-                <div class="facet-options">
+                <div class="facet-options"{% if group.field %} data-field="{{ group.field }}"{% endif %}>
+                  {% if name == 'language' %}
+                    {% for language in site.data.metadata.languages %}
+                      <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ language[0] }}"><span>{{ language[1] | escape }}</span><small data-count></small></label>
+                    {% endfor %}
+                  {% endif %}
                   {% if name == 'provider' %}
                     {% for provider in site.data.content_providers %}{% if provider[1].roles contains 'host' %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="provider-{{ provider[0] }}"><span>{{ provider[1].name | escape }}</span><small data-count></small></label>
@@ -37,6 +61,7 @@ layout: default
                     {% endfor %}
                   {% endif %}
                 </div>
+                {% endif %}
               </details>
             {% endfor %}
           </div>
@@ -51,7 +76,7 @@ layout: default
           <label for="catalogue-sort">Sort by</label>
           <select form="catalogue-controls" id="catalogue-sort">
             <option value="index">Bibliography order</option><option value="lot">1801 sale catalogue order</option>
-            <option value="title">Listing title</option><option value="author">Author</option><option value="format">Format</option><option value="relevance">Search relevance</option>
+            <option value="title">Listing title</option><option value="author">Author</option><option value="year">Publication year</option><option value="format">Format</option><option value="relevance">Search relevance</option>
           </select>
           <button form="catalogue-controls" type="button" id="sort-direction" aria-label="Sort direction: Ascending">Ascending ↑</button>
         </div>
@@ -96,6 +121,7 @@ layout: default
           {% for source in item.catalogue_references %}{% for ref in source[1] %}{% if ref.pages or ref.see_pid %}{{ source[0] }} {% break %}{% endif %}{% endfor %}{% endfor %}
         {% endcapture %}
         <li id="{{ item.pid }}" data-facets="{{ facets | strip_newlines | strip }}" data-index="{{ item.index }}" data-format="{{ item.catalogue_location.format }}"
+            data-analysis="{{ item.analysis | jsonify | escape }}"
             {% if sale %}data-canvas="{{ sale.canvas_index }}" data-y="{{ sale.xywh[1] }}"{% endif %}>
           {% include item-cover.html editions=editions %}
           <div class="listing-heading">
