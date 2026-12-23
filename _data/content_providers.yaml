@@ -248,6 +248,12 @@ sbb:
   roles:
   - host
   iiif: verified
+smb-kunstbibliothek:
+  name: Kunstbibliothek · Staatliche Museen zu Berlin
+  url: https://search.smb.museum/
+  roles:
+  - host
+  iiif: not_observed
 smithsonian-libraries:
   name: Smithsonian Libraries
   roles:

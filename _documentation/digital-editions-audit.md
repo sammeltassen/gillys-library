@@ -70,7 +70,18 @@ The `url` identifies the reader or object. `links` carry typed endpoints, `match
 | HathiTrust Digital Library | 0 | 0 | 4 |
 | Royal Academy of Arts | 0 | 0 | 1 |
 
-## Unresolved items
+## Unresolved items in the original audit
+
+**Folio 105 follow-up.** The [Kunstbibliothek search for OS 2130](https://search.smb.museum/?q=OS+2130) identifies four preparatory drawings by Gaetano Chiaveri, dated approximately 1735–1740. These are now linked under Digital editions with `match: preparatory_drawing`. The 1801 entry describes engravings, and the 2019 bibliography suggests that Gilly owned six prints by Lorenzo Zucchi. The museum’s plate numbers refer to OS 2130. The contents of Gilly’s bound set remain uncertain.
+
+| Plate in OS 2130 | Kunstbibliothek record | Subject |
+| --- | --- | --- |
+| 3 | [Hdz08679](https://id.smb.museum/object/3971895) | Front façade |
+| 4 | [Hdz08681](https://id.smb.museum/object/3971975) | Northwest elevation |
+| 5 | [Hdz08682](https://id.smb.museum/object/3971991) | Longitudinal section |
+| 7 | [Hdz08680](https://id.smb.museum/object/3971952) | Rear elevation |
+
+The museum supplies direct JPEG links. No IIIF service was identified for these four records. The previews use photographs by Dietmar Katz, Staatliche Museen zu Berlin, Kunstbibliothek, marked [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 The log contains the searches for each of these items.
 

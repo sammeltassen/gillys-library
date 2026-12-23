@@ -5221,6 +5221,46 @@
       "thumbnail": "/assets/img/editions/c3944aac820c5b05-start.webp"
     }
   },
+  "https://id.smb.museum/object/3971895": {
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "external_url": "https://id.smb.museum/digital-asset/8231037",
+      "image": "https://id.smb.museum/digital-asset/8231037",
+      "label": "Preparatory drawing for plate 3",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/d4e9a2d1849c1409-start.webp"
+    }
+  },
+  "https://id.smb.museum/object/3971952": {
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "external_url": "https://id.smb.museum/digital-asset/8231036",
+      "image": "https://id.smb.museum/digital-asset/8231036",
+      "label": "Preparatory drawing for plate 7",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2708f25419b896fa-start.webp"
+    }
+  },
+  "https://id.smb.museum/object/3971975": {
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "external_url": "https://id.smb.museum/digital-asset/8231035",
+      "image": "https://id.smb.museum/digital-asset/8231035",
+      "label": "Preparatory drawing for plate 4",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/0f3126ca28ebf230-start.webp"
+    }
+  },
+  "https://id.smb.museum/object/3971991": {
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "external_url": "https://id.smb.museum/digital-asset/8231038",
+      "image": "https://id.smb.museum/digital-asset/8231038",
+      "label": "Preparatory drawing for plate 5",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/dddbb2e403f580dc-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/00071672bsb/manifest.json": {
     "plate": {
       "canvas": "https://iiif.archive.org/iiif/00071672bsb$5/canvas",

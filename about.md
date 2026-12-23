@@ -212,7 +212,7 @@ Download the annotations as IIIF JSON or open the scanned catalogues in a viewer
 :   Title, publication date and imprint of the digitized edition. The repository’s `volume` label can identify a volume, part or copy.
 
 `match` · `note`
-:   The value `related_edition` flags a known difference from the catalogued edition. Notes explain differences, translations or incomplete coverage.
+:   The value `related_edition` flags a known difference from the catalogued edition. A `preparatory_drawing` is a study for a printed plate, as in [Folio 105]({{ '/items/folio-105/' | relative_url }}). Notes explain the relationship, translations or incomplete coverage.
 
 `status`
 :   `verified` means access was confirmed at the time of review. `catalogue_attested` means a library catalogue documents the digitization but access to the reader remains unconfirmed.

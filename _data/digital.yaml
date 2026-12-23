@@ -1813,6 +1813,58 @@
     url: https://archive.org/metadata/recueildecantiqu00unse_0
     title: Item metadata (JSON)
   match: related_edition
+- pid: folio-105
+  provider: smb-kunstbibliothek
+  url: https://id.smb.museum/object/3971895
+  status: verified
+  title: Fassade der katholischen Hofkirche in Dresden
+  date: ca. 1735–1740
+  volume: Hdz08679
+  match: preparatory_drawing
+  note: Gaetano Chiaveri’s preparatory drawing for plate 3 of OS 2130.
+  links:
+  - type: image
+    url: https://id.smb.museum/digital-asset/8231037
+    title: Full-size image (JPEG) · Dietmar Katz · Public Domain Mark 1.0
+- pid: folio-105
+  provider: smb-kunstbibliothek
+  url: https://id.smb.museum/object/3971975
+  status: verified
+  title: Aufriss der nordwestlichen Längsseite der katholischen Hofkirche in Dresden
+  date: ca. 1735–1740
+  volume: Hdz08681
+  match: preparatory_drawing
+  note: Gaetano Chiaveri’s preparatory drawing for plate 4 of OS 2130.
+  links:
+  - type: image
+    url: https://id.smb.museum/digital-asset/8231035
+    title: Full-size image (JPEG) · Dietmar Katz · Public Domain Mark 1.0
+- pid: folio-105
+  provider: smb-kunstbibliothek
+  url: https://id.smb.museum/object/3971991
+  status: verified
+  title: Längsschnitt der katholischen Hofkirche in Dresden
+  date: ca. 1735–1740
+  volume: Hdz08682
+  match: preparatory_drawing
+  note: Gaetano Chiaveri’s preparatory drawing for plate 5 of OS 2130.
+  links:
+  - type: image
+    url: https://id.smb.museum/digital-asset/8231038
+    title: Full-size image (JPEG) · Dietmar Katz · Public Domain Mark 1.0
+- pid: folio-105
+  provider: smb-kunstbibliothek
+  url: https://id.smb.museum/object/3971952
+  status: verified
+  title: Aufriss der rückwärtigen Fassade der katholischen Hofkirche in Dresden
+  date: ca. 1735–1740
+  volume: Hdz08680
+  match: preparatory_drawing
+  note: Gaetano Chiaveri’s preparatory drawing for plate 7 of OS 2130.
+  links:
+  - type: image
+    url: https://id.smb.museum/digital-asset/8231036
+    title: Full-size image (JPEG) · Dietmar Katz · Public Domain Mark 1.0
 - pid: folio-26
   provider: gallica
   url: https://gallica.bnf.fr/ark:/12148/btv1b8449081d
