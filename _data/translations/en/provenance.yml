@@ -4,3 +4,10 @@ pilot:
   source: Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019), research manuscript as transcribed for Gilly’s Library
   method: AI translation from German into British English, with contextual expansion of abbreviations in prose and compact locators in references. Titles, quotations, source identifiers and expressions of uncertainty are retained.
   log: _documentation/translations.md
+
+catalogue:
+  date: "2026-12-23"
+  model: OpenAI GPT-6 (Codex) and Helsinki-NLP OPUS-MT de–en
+  source: Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019), research manuscript as transcribed for Gilly’s Library
+  method: AI drafts in British English. A local German–English model assisted with descriptions. Editorial rules and targeted corrections were applied to prose, terminology and references. Historical transcriptions are retained with translated commentary and notes.
+  log: _documentation/translations.md
