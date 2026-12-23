@@ -1,4 +1,4 @@
-{% assign collection = site.data.catalogues[page.catalogue] -%}
+{% assign collection = site.data.catalogues[page.catalogue] | default: site.data.price_sources[page.catalogue] -%}
 {% assign entries = site.data.catalogue_targets[page.catalogue] -%}
 {% assign first_annotation = true -%}
 {
@@ -12,6 +12,13 @@
         "id": {{ page.url | absolute_url | append: '#' | append: entry[0] | append: '-' | append: forloop.index | jsonify }},
         "type": "Annotation",
         "motivation": "linking",
+        {% if passage.locator %}
+        "label": { "en": [ {{ collection.label | append: ', ' | append: passage.locator | jsonify }} ] },
+        "metadata": [
+          { "label": { "en": ["Price verification"] }, "value": { "en": [{{ passage.status | capitalize | jsonify }}] } }{% if passage.note %},
+          { "label": { "en": ["Note"] }, "value": { "en": [{{ passage.note | jsonify }}] } }{% endif %}
+        ],
+        {% endif %}
         {% if passage.role %}"label": { "en": [ {% case passage.role %}{% when 'disputed' %}"Reported page, work absent"{% when 'shared_reference' %}"Shared catalogue reference"{% when 'located_elsewhere' %}"Entry on page {{ passage.page }}, cited as {{ passage.cited_page }}"{% else %}"Catalogue cross-reference"{% endcase %} ] },{% endif %}
         "body": { "id": {{ '/items/' | append: entry[0] | append: '/' | absolute_url | jsonify }}, "type": "Text", "format": "text/html" },
         "target": {

@@ -1,0 +1,5 @@
+---
+layout: null
+catalogue: rostisch_1786
+---
+{% include annotation-page.json %}

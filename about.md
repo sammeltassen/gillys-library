@@ -71,6 +71,18 @@ Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen
 - <a class="manifest" href="https://digital.zlb.de/viewer/image/34431674/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1893.manifest }}"><em>Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin</em> (1893)</a>
 - [View the *Sammlung Friedrich Gilly* of the Berlin University of the Arts in which 180 original works have survived.](https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=lsr32%2Cexact%2CSammlung%20Friedrich%20Gilly%2CAND&search_scope=default_scope&vid=UDK&mode=advanced)
 
+### Historical price sources
+{: #historical-prices}
+
+These booksellers’ and art dealers’ catalogues give asking prices. They do not establish what Gilly paid. A quotation can refer to a different edition, a single instalment or a particular paper stock. Some prices were published after his death. The [price annotations](#price-annotations) link catalogue records to individual passages.
+
+<ul>
+  {% for entry in site.data.price_sources %}
+    {% assign source = entry[1] %}
+    <li><a class="manifest" href="{{ source.url | escape }}" data-viewer="{% include viewer-url.html manifest=source.manifest %}">{{ source.label | escape }} · <em>{{ source.title | escape }}</em></a> · {{ source.provider | escape }}</li>
+  {% endfor %}
+</ul>
+
 ## Secondary literature
 - {% include gilly-bibliography-source.html %}
 - [Friedrich Gilly (1994) *Essays on Architecture, 1796-1799,* Santa Monica, CA: Getty Center for the History of Art and the Humanities.](http://www.getty.edu/publications/virtuallibrary/0892362812.html) With an introduction by Fritz Neumeyer and a facsimile of the 1801 sale catalogue.
@@ -205,6 +217,25 @@ Download the annotations as IIIF JSON or open the scanned catalogues in a viewer
         <strong>{{ catalogue.label | escape }}</strong> ·
         <a href="{{ '/annotations/' | append: source[0] | append: '.json' | relative_url }}" aria-label="Annotations for {{ catalogue.label | escape }}">Annotations</a> ·
         {% include external-viewers.html resource=catalogue.manifest label=catalogue.label %}
+      </li>
+    {% endif %}
+  {% endfor %}
+</ul>
+
+<strong id="price-annotations">Historical price sources</strong>
+
+The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_sources.yaml) identify the copies used. The [verification log]({{ site.repository_url }}/blob/main/_documentation/price-verification.csv) compares each quotation with the amount visible in the scan. The [review notes]({{ site.repository_url }}/blob/main/_documentation/price-sources.md) explain the results, including possible matches and discrepancies. Each annotation links a passage to an item.
+
+<ul>
+  {% for entry in site.data.price_sources %}
+    {% assign source = entry[1] %}
+    {% assign key = entry[0] %}
+    {% if site.data.catalogue_targets[key] %}
+      <li>
+        <strong>{{ source.label | escape }}</strong> ·
+        <a href="{{ '/annotations/' | append: entry[0] | append: '.json' | relative_url }}" aria-label="Annotations for {{ source.label | escape }}">Annotations</a> ·
+        <a href="{{ source.manifest | escape }}">Manifest</a> ·
+        {% include external-viewers.html resource=source.manifest label=source.label %}
       </li>
     {% endif %}
   {% endfor %}
