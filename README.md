@@ -36,6 +36,8 @@ Edit [`_data/index.yaml`](_data/index.yaml) and [`_data/digital.yaml`](_data/dig
 
 Each catalogue record has an editable `analysis` block for publication years, languages, subjects and contributors. See the [indexing notes](_documentation/catalogue-facets.md) for editorial decisions and [`_data/metadata.yml`](_data/metadata.yml) for English display labels.
 
+The [bibliography](_data/sources.yml) supplies the citations and abbreviation expansions on item pages. Use a Markdown link such as `[Kruft 1986](/sources/#kruft-1986)` to reference an entry. See the [linking notes and review log](_documentation/sources.md) before adding or changing matches.
+
 The [historical price sources](_data/price_sources.yaml) identify the scans used to check quotations from Heinsius and Rost. See the [review notes](_documentation/price-sources.md) and [verification log](_documentation/price-verification.csv) for the evidence and how to maintain the IIIF passages.
 
 The [Schema.org field mapping](_documentation/catalogue-index-update.md#schemaorg-field-mapping) lists which fields appear in each item’s JSON-LD and which require the full catalogue JSON or CSV download.
