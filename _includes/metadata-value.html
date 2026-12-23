@@ -4,8 +4,7 @@
   {%- assign formatted_value = formatted_value | replace: '](/', link_root -%}
 {%- endif -%}
 {%- if include.markdown or include.value contains '[^' or include.value contains '_' or include.value contains '](/' -%}
-  {%- comment -%}Protect transcribed quotation marks and ellipses from smart punctuation.{%- endcomment -%}
-  {%- assign formatted_value = formatted_value | replace: '...', '&#46;&#46;&#46;' | markdownify -%}
+  {%- assign formatted_value = formatted_value | catalogue_punctuation | markdownify -%}
 {%- endif -%}
 {%- comment -%}Allow only plain underline tags from the manuscript transcription.{%- endcomment -%}
 {{- formatted_value | replace: '&lt;u&gt;', '<u>' | replace: '&lt;/u&gt;', '</u>' -}}

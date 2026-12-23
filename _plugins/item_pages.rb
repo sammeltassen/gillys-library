@@ -45,12 +45,20 @@ module GillysLibrary
   module CatalogueFilters
     extend self
 
+    # A shelfmark can contain an editorial insertion such as [ab 1804].
+    LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((/[^)\n]+)\)}
+
     # Keep cross-reference labels, omitting links, footnotes and emphasis in plain text.
     # Match Markdown underscores at word boundaries, leaving URL components intact.
     def catalogue_plain_text(value)
       value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
-           .gsub(%r{\[([^\[\]\n]+)\]\(/[^)\n]+\)}, '\1')
+           .gsub(LINK, '\1')
            .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
+    end
+
+    # Preserve ellipses and keep leading edition numbers out of Markdown lists.
+    def catalogue_punctuation(value)
+      value.gsub("...", "&#46;&#46;&#46;").sub(/\A(\d+)\.(?=\s)/, '\1&#46;')
     end
 
     def catalogue_excerpt(text, limit)

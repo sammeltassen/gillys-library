@@ -1,0 +1,6 @@
+{%- assign source_id = site.data.sources.structured[include.group][include.key] -%}
+{%- if source_id -%}
+  <a href="{{ '/sources/' | relative_url }}#{{ source_id }}">{{ include.label | escape }}</a>
+{%- else -%}
+  {{ include.label | escape }}
+{%- endif -%}

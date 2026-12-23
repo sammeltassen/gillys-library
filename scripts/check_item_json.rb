@@ -19,8 +19,43 @@ listing = File.read(File.join(output, "index.html"))
 details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
 shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^"]+)"/).to_h
 copy_fields = labels.fetch("copy_fields")
+sources = YAML.safe_load_file(File.join(root, "_data/sources.yml"))
+catalogues = YAML.safe_load_file(File.join(root, "_data/catalogues.yml"))
+bibliography = File.read(File.join(output, "sources/index.html"))
+source_ids = %w[literature archives repositories abbreviations].flat_map { |group| sources.fetch(group).keys }
+abort "Duplicate source keys" unless source_ids.uniq == source_ids
+source_ids.each do |key|
+  abort "Missing or duplicate bibliography anchor #{key}" unless bibliography.scan(%(id="#{key}")).one?
+end
+sources.fetch("structured").each_value do |mapping|
+  mapping.each_value { |key| sources.fetch("literature").fetch(key) }
+end
+abort "Tooltips must not be indexed in the listing" if listing.include?('class="source-reference"')
 
-CATALOGUE_LINK = %r{\[([^\[\]\n]+)\]\((/[^)\n]+)\)}
+CATALOGUE_LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((/[^)\n]+)\)}
+
+# Check every item tooltip, then recover the simple links used in the listing.
+def check_source_links(pid, html, base_path, sources)
+  ids = []
+  simple = html.gsub(%r{<span class="source-reference"><a href="([^"]+)" aria-describedby="([^"]+)">([^<]+)</a><span id="\2" role="tooltip" lang="de">([^<]+)</span></span>}) do
+    href, id, label, tip = Regexp.last_match.captures
+    key = href.delete_prefix("#{base_path}/sources/#")
+    entry = sources.dig("archives", key)
+    if entry
+      expected = [entry["title"], sources.fetch("repositories").fetch(entry["repository"])["name"], entry["shelfmark"]]
+    else
+      expected = [sources.dig("literature", key, "citation") || sources.dig("abbreviations", key, "expansion") ||
+                  sources.dig("repositories", key, "name")]
+    end
+    text = CGI.unescapeHTML(tip)
+    abort "#{pid}: invalid source tooltip #{href}" unless expected.first && expected.compact.all? { |s| text.include?(s) }
+    ids << id
+    %(<a href="#{href}">#{label}</a>)
+  end
+  abort "#{pid}: duplicate tooltip ID" unless ids.uniq == ids
+  abort "#{pid}: missing tooltip" unless ids.size == html.scan(%(href="#{base_path}/sources/#)).size
+  simple
+end
 
 def catalogue_links(value)
   case value
@@ -71,6 +106,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   record = JSON.parse(File.read(File.join(directory, "record.json")))
   embedded = html.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
   abort "#{pid}: expected one matching JSON-LD block" unless embedded.one? && JSON.parse(embedded.first) == record
+  base_path = URI(record.fetch("url")).path.delete_suffix("/items/#{pid}/")
+  html = check_source_links(pid, html, base_path, sources)
+  abort "#{pid}: source markup in JSON-LD" if embedded.first.include?("/sources/#")
   abort "#{pid}: incorrect identifier" unless record["identifier"] == pid
   title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
   abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == title
@@ -92,8 +130,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     end
   end
   url = record.fetch("url")
-  base_path = URI(url).path.delete_suffix("/items/#{pid}/")
-  check_links(pid, catalogue_links(item), html, base_path)
+  check_links(pid, catalogue_links([item, texts]), html, base_path)
   abort "#{pid}: unrendered links in page metadata" if html.partition("</head>").first.match?(CATALOGUE_LINK)
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
@@ -126,6 +163,12 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   detail = details.fetch(pid)
   institution = labels.dig("udk", "institution")
   inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
+  sources.fetch("structured").fetch("catalogues").each do |catalogue, key|
+    next unless item.dig("catalogue_references", catalogue)
+
+    label = catalogues.fetch(catalogue).fetch("label")
+    check_links("#{pid} catalogue", [[label, "/sources/##{key}"]], inventories, base_path)
+  end
   holding = %r{<th scope="row">Holding</th><td>(.*?)</td>}m
   replacement = !!item["replacement_or_other_collection"]
   status = if replacement
@@ -178,7 +221,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
                                                             html.include?('href="#prices"') == !prices.empty?
   prices.each_key do |source|
     label = labels.fetch("prices").fetch(source)
-    abort "#{pid}: missing #{source}" unless price_section.include?("<dt>#{label}") &&
+    key = sources.dig("structured", "prices", source)
+    heading = key ? %(<a href="#{base_path}/sources/##{key}">#{label}</a>) : label
+    abort "#{pid}: missing #{source}" unless price_section.include?("<dt>#{heading}") &&
                                              price_section.scan(%(data-citation="#{source}")).one?
   end
   abort "#{pid}: empty table heading" if html.match?(%r{<th scope="row">\s*</th>})
@@ -230,8 +275,10 @@ entries.each do |entry|
 end
 
 base_path = id.path.delete_suffix("/iiif/collection.json")
+abort "Missing bibliography link" unless about.include?(%(href="#{base_path}/sources/"))
+puts "Verified #{source_ids.size} bibliography anchors and item tooltips."
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
-catalogue_links(items).each do |text, path|
+catalogue_links([items, collections]).each do |text, path|
   target = URI(path)
   if target.path == "/"
     filters = CGI.parse(target.query)
@@ -245,6 +292,8 @@ catalogue_links(items).each do |text, path|
     if target.fragment && (!listing.include?(%(id="#{target.fragment}")) || matches.none? { |item| item["pid"] == target.fragment })
       abort "#{text}: missing catalogue entry #{target.fragment} in filtered results"
     end
+  elsif target.path == "/sources/"
+    abort "#{text}: missing bibliography destination" unless source_ids.include?(target.fragment)
   else
     page = File.join(output, target.path, "index.html")
     abort "#{text}: missing destination #{path}" unless File.file?(page) && (!target.fragment || File.read(page).include?(%(id="#{target.fragment}")))
@@ -331,13 +380,13 @@ end
 
 items.each do |item|
   pid = item.fetch("pid")
-  sources = item.fetch("price_references", {}).compact.slice(*price_keys)
-  expected = sources.keys.map { |key| price_groups.fetch(key, key) }.uniq
+  item_prices = item.fetch("price_references", {}).compact.slice(*price_keys)
+  expected = item_prices.keys.map { |key| price_groups.fetch(key, key) }.uniq
   abort "#{pid}: incorrect price facets" unless (tokens.fetch(pid).split & price_keys).sort == expected.sort
-  next if sources.empty?
+  next if item_prices.empty?
 
   html = File.read(File.join(output, "items", pid, "index.html"))
-  sources.each do |key, value|
+  item_prices.each do |key, value|
     review = by_citation.delete([pid, key])
     # The scan review records the transcription before editorial links were added.
     transcription = value["text"].gsub(CATALOGUE_LINK, '\1').strip

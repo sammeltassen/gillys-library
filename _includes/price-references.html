@@ -3,7 +3,8 @@
     {% assign citation = reference[0] %}
     {% assign price = reference[1] %}
     {% unless price.text %}{% continue %}{% endunless %}
-    <dt>{{ site.data.metadata.prices[citation] | escape }}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</dt>
+    {% assign price_label = site.data.metadata.prices[citation] %}
+    <dt>{% include source-label.html group="prices" key=citation label=price_label %}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</dt>
     <dd data-citation="{{ citation | escape }}">
       <div lang="de">{% include metadata-value.html value=price.text %}</div>
       {% assign review_note = site.data.price_sources[citation].unlocated[include.item.pid] %}

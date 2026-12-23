@@ -21,7 +21,7 @@
     {% assign transcription = nil %}
     {% if key == 'gilly_1801' %}{% assign transcription = include.item.original_title %}{% endif %}
     {% if transcription or refs or targets %}
-      <dt>{{ catalogue.label }}</dt>
+      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}</dt>
       <dd>
         {% if transcription %}
           <div class="transcription">

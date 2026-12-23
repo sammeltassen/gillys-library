@@ -31,7 +31,12 @@
       </nav>
     </header>
     <main{% if page.layout == 'article' %} class="reading-page"{% endif %}>
-      {{ content }}
+      {% if page.layout == 'item' %}
+        {{ content | source_tooltips }}
+        <script defer src="{{ '/assets/js/source-tooltips.js' | relative_url }}"></script>
+      {% else %}
+        {{ content }}
+      {% endif %}
     </main>
     <dialog id="manifest-viewer" aria-label="Universal Viewer">
       <button type="button" aria-label="Close viewer" autofocus>×</button>

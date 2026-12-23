@@ -99,6 +99,52 @@
 .item-description { font-size: 1.05rem; line-height: 1.65; }
 .item-page .footnotes { margin-top: 1rem; font-size: .9rem; }
 .item-page .footnotes ol { padding-left: 1.6rem; }
+.item-main { position: relative; }
+.source-reference { padding-block: .2em; }
+.source-reference > a {
+  color: inherit;
+  text-decoration: underline dotted var(--text-muted);
+  text-underline-offset: .18em;
+}
+.source-reference > a:is(:hover, :focus-visible) { color: var(--links); text-decoration-style: solid; }
+.source-reference [role="tooltip"] {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  margin-top: 1.55rem;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(31rem, 100%);
+  max-height: 48vh;
+  overflow: auto;
+  padding: .65rem .85rem;
+  border: 1px solid var(--border);
+  background: var(--background-body);
+  box-shadow: 0 .25rem 1rem #0002;
+  color: var(--text-main);
+  font-size: .95rem;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  user-select: text;
+}
+.source-reference:is(:hover, :focus-within, .leaving):not(.dismissed) [role="tooltip"] { display: block; }
+.source-reference [role="tooltip"][style] { margin-top: 0; }
+@supports (anchor-scope: --reference) {
+  .source-reference { anchor-name: --reference; anchor-scope: --reference; }
+  .source-reference [role="tooltip"]:not([style]) {
+    position-anchor: --reference;
+    top: anchor(bottom);
+    left: clamp(0px, anchor(left), 100% - min(31rem, 100%));
+    margin: 0;
+    position-try-fallbacks: flip-block;
+  }
+}
+@media print {
+  .source-reference [role="tooltip"] { display: none !important; }
+}
 .item-collection h3 { margin: 0 0 .75rem; font-size: 1.18rem; font-weight: 500; }
 .item-collection ul { padding-left: 1.4rem; }
 .item-page :is(.inventory-records, .related-works) {
