@@ -11,6 +11,7 @@ body {
   padding: 0 clamp(1rem, 3.5vw, 3rem) var(--page-bottom-space);
   font-family: "Bodoni Moda", Georgia, "Times New Roman", serif;
 }
+sup[role="doc-noteref"] { line-height: 0; }
 [hidden] { display: none !important; }
 .sr-only {
   position: absolute;
@@ -477,7 +478,6 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 /* Markdown can wrap a value in a paragraph, including inside repeated entries. */
 .metadata td p:first-child { margin-top: 0; }
 .metadata td p:last-child, .metadata .footnotes ol { margin-bottom: 0; }
-.metadata sup { line-height: 0; }
 .ai-tag {
   display: inline-block;
   vertical-align: .1em;
