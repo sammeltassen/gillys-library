@@ -481,6 +481,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.record-body .metadata th {
+  width: 12rem;
+  font-size: .94rem;
+  text-wrap: balance;
+}
 .description .read-more { white-space: nowrap; }
 .metadata th, .metadata td { vertical-align: baseline; }
 /* Markdown can wrap a value in a paragraph, including inside repeated entries. */
@@ -754,6 +759,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 @media (scripting: none) {
   .catalogue-layout { display: block; }
   .catalogue-tools { display: none; }
+}
+@media (max-width: 36rem) {
+  .record-body .metadata tr { display: block; margin: .75rem 0; }
+  .record-body .metadata th, .record-body .metadata td { display: block; width: auto; padding: 0; }
+  .record-body .metadata th { margin-bottom: .12rem; }
 }
 @media (max-width: 32rem) {
   .reading-text .portrait { float: none; width: 13rem; margin: 1rem auto; }
