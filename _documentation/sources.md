@@ -101,6 +101,22 @@ The first six categories account for 1,291 Markdown links in 418 catalogue recor
 | `linked` | 8 | The explicit reference identifies a target, but a detail disagrees. Seven notes have the archival date conflict above. Octavo 148 cites Philipp 1997-2, p. 234, outside the article’s pp. 173–80. |
 | `unlisted` | 89 | Left unlinked. These 35 distinct short forms, including Lammert 1964, ALZ, ADB and NDB, have no entry in the supplied lists. This is a list of candidates encountered during matching, not an exhaustive bibliography of every work mentioned in the prose. |
 
+## Web addresses in footnotes
+
+The [web address log](source-urls.csv) covers all 34 external links in 33 description footnotes across 32 items. The first pass turned these addresses into Markdown links with short labels. The subsequent check on 23 December 2026 updated 15 destinations and kept 19. The original URLs, including query strings and fragments, are in `original_url`. The access dates in the notes refer to the original addresses. The two structured URLs for a UdK holding and an analysis note are outside this check.
+
+I requested each URL, followed redirects and compared the landing page or document with the citation. The `original_http` and `checked_http` columns record responses before and after the review. `original_landing` records the final address after a redirect. A successful response can still lead to a home page, login notice or unrelated search results. The regular site build checks the rendered labels and destinations in item pages and catalogue details without contacting external sites.
+
+| Verification | Kept | Updated | Result |
+| --- | ---: | ---: | --- |
+| `verified` | 17 | 8 | The page or PDF contains the cited material. |
+| `identifier` | 0 | 6 | Five Oxford biographies match the original article numbers and Crossref metadata. Wikidata supplies the [Britannica identifier](https://www.wikidata.org/wiki/Q701319#P1417). Automated requests to the publishers encountered access challenges. |
+| `database` | 0 | 1 | In Octavo 18 the old proxy address for Meyer lacked a record ID. The replacement explicitly links to the [WBIS search](https://www.degruyterbrill.com/de/database/wbis/start). The database may require institutional access. |
+| `challenge` | 1 | 0 | Octavo 84’s AKL search still forwards the Bylaert query. The publisher’s access challenge prevented verification of its results. |
+| `no_match` | 1 | 0 | The ZVAB search in Octavo Anhang 34–38 returns no exact result. I found no archived copy of the offer for Leysser’s letter. |
+
+The findings also flag differences in the source metadata. For example, the [Atzel entry](https://www.oberschwaben-portal.de/beitraege-detailansicht/atzel-seltener-azel-johann-jakob.html) gives 1816 as the year of death, the [Unzer article](https://www.deutsche-biographie.de/gnd117311235.html#adbcontent) belongs to ADB volume 39, and [Jeffares’s updated PDF](https://www.pastellists.com/Misc/Treatises.pdf#page=33) places the Günther extract on later pages. I retained the original readings.
+
 ## Maintaining links
 
 Keep `literature` in alphabetical order by short label, ignoring case, accents, spaces and punctuation. Printed entries keep their `pages`. Later entries use `origin: editorial` and an `evidence` URL, with an optional English `note`. This displays an AI tag beside the label and identifies the addition in German in item tooltips. Record the evidence in the review log, link only the original wording, leave locators outside the link and add each occurrence to the link log.

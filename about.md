@@ -159,6 +159,8 @@ References to other works use Markdown links such as `[Octavo 78](/items/octavo-
 
 Links such as `[Kruft 1986](/sources/#kruft-1986)` point to entries in the [source data]({{ site.repository_url }}/blob/main/_data/sources.yml). The fragment after `#` is the entry’s key. On item pages, hover over a linked reference or focus it with the keyboard to read its full text. Follow the link to see it in the bibliography.
 
+Some websites cited in the footnotes have moved. The [web address log]({{ site.repository_url }}/blob/main/_documentation/source-urls.csv) lists the original addresses, current links and access limitations. The dates in the notes record when the researchers consulted the original addresses.
+
 `pid` · `index`
 :   The record’s persistent identifier and its position in bibliography order.
 
