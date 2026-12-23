@@ -1,0 +1,316 @@
+# Translations of _data/index.yaml. See _documentation/translations.md.
+folio-5-6:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 75716dd11ac3d9c3e4aa2c38eb95ed5f217cbc5488e746a2ba337e58ddcfcdbd
+    text: |-
+      Vol. 1, London: T. Spilsbury and W. Haskell, 1769
+      Vol. 2, London: W. Bulmer and Co., 1797
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 02f5e1b5b921e338d79460a344f298e8061b80a438fed0453d78a9aa2b979bde
+    text: |-
+      These two volumes, published many years apart, grew out of the authors’ expedition to Greece and Asia Minor in 1764–66. It was the first expedition financed by the Society of Dilettanti. The name of this private society carried a different meaning from the one it has today. Its founders in 1734 were members of the English aristocracy who had already made the customary Grand Tour, usually to Italy. The Society drew up instructions for the expedition and even set the rates of pay.
+
+      Chandler (1738–1810), a doctor of divinity with antiquarian interests and a member of the University of Oxford, was responsible for the research and for writing the texts. Revett (1720–1804), a painter and architect, made the architectural drawings. He and James Stuart (1713–88) later attracted attention with a three-volume work on ancient Athens, “Antiquities of Athens” ([Folio 1–3](/items/folio-1-3/)), based on a journey made a good ten years earlier.[^folio-5-6-3] In a sense, “Ionian Antiquities” was the natural sequel to “Antiquities of Athens”. Pars (1742–82), also a painter, made all the other drawings. In the mid-1770s Chandler published two further volumes on the findings of the expedition. Friedrich Gilly did not own these volumes,[^folio-5-6-4] though his father had them in German translation.[^folio-5-6-5] The travellers visited Epidaurus, Corinth, Delphi, Miletus, Priene, Mycenae and Olympia, among other places.
+
+      The interest in the ancient architecture of Greece and Asia Minor should be understood in the context of a mid-eighteenth-century debate over whether Rome or Greece deserved credit for inventing the classical language of architecture. Scholars refer to this controversy as the “Griechenstreit”. Previously, no distinction in merit had been drawn between Greek and Roman architecture. Both works on Ionian antiquities were based on measurements and drawings made on site. Most of the principal sites were published here for the first time, and the two works helped shape the Greek Revival.[^folio-5-6-6] The draughtsman Joseph Windham (1739–1810) also contributed to the second volume.
+
+      [^folio-5-6-3]: James Stuart and Nicholas Revett, The Antiquities of Athens, vol. 1 (London, 1762), vol. 2 (London, 1787), vol. 3 (London, 1794). These volumes also belonged to Gilly’s collection ([Folio 1–3](/items/folio-1-3/)) but were moved off site.
+
+      [^folio-5-6-4]: “Travels in Asia Minor”, Dublin 1775, and “Travels in Greece”, Oxford 1776.
+
+      [^folio-5-6-5]: [Philipp 2000](/sources/#philipp-2000), p. 231, nos. 230 and 231.
+
+      [^folio-5-6-6]: [Dobai 1975](/sources/#dobai-1974-84), pp. 489–91.
+  extent:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: f384781cf331b39d81df12474a58a8d8f73dbdbe53a990416a250f8123bee383
+    text: |-
+      Vol. 1, 53 pages plus pp. i–iv [“To the Reader”] and unnumbered pages [dedication, “Members of the Society”, “Contents of this volume”].
+
+      Vol. 2, 43 pages plus pp. i–xiv [“To the reader”] and unnumbered pages [“Dilettanti Society”, “Contents of the two volumes”].
+  illustrations:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: d2e7363bfef9568d741824977e7ab0b08049aa699934a4314aa91e2bc7c81960
+    text: |-
+      Volume 1 contains vignettes, several unnumbered illustrations and 33 plates. Volume 2 contains a title-page vignette, vignettes, several unnumbered illustrations and 59 plates.
+  binding:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: f88ce23ca3584e7042d063397286ee66c1f7dbba3410fbf3de012b11cc13c4f7
+    text: Volume 2 probably retains its original binding.
+  ownership:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 651b35b0e8db67ec57e78e4eae9ef875b440c085480d4418435d6159ad46817d
+    text: |-
+      Volume 1 has a label numbered 550 on the spine. Former shelfmark B 550 fol.
+
+      On the spine of volume 2 are the remains of a black shelfmark label from the library of the Bauakademie or the Ober-Bau-Deputation, and a label numbered 550. Former shelfmark B 550 fol.
+  annotations:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 209a89e966a2e66ce1ad7b67b68acc51b7ebba8df235e4479ea265dc15b13fd6
+      text: |-
+        Inside the cover of volume 1, “Hierin drei und Vierzig Kupfer” [This volume contains forty-three engravings].
+
+        Volume 2 reads “1erster Theil V. E. 63. 3ter Theil V. E. 48.” [First part V. E. 63. Third part V. E. 48.]
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 198d8d16e10b20105a746459493126c412517ba015e74ef72fac0a9daf12b61d
+      text: |-
+        Volume 2 was missing at the handover because Aloys Hirt had borrowed it.[^folio-5-6-1]
+
+        [^folio-5-6-1]: [GStA PK, I. HA, Rep. 76 alt Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, IV Kuratorium der Bauakademie, Nr. 53](/sources/#gsta-i-76-alt-iv-53), fol. 31v.
+  other_details:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: e9508cfab1d19bb53e8f9ad8550cbd6be5411d6600b2754e833e529d128c7dd3
+      text: |-
+        According to a letter dated 24 January 1810, the Oberbaudepartement bought a folio volume of this work from the Realschulbuchhandlung that year. The entry reads “1. Fol. Band Jonia Antiquities in halb. Ergz.-Band mit goldenen Verzierungen 1 Reichstaler 12 Cent.” [One folio volume of Jonia Antiquities, in a “halb. Ergz.” binding with gold ornamentation, 1 Reichstaler 12 Cent.][^folio-5-6-2]
+
+        [^folio-5-6-2]: [GStA PK, I. HA, Rep. 93D Technische Oberbaudeputation, Nr. 947](/sources/#gsta-i-93-d-947), fol. 1.
+  price_references:
+    rostisch_1786:
+      origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 6703979650bd8b6b2ef5d35d65e3e6e7768204a40c9972670facd796a8e3662b
+      text: 10–15 thalers
+
+folio-43:
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: acd41129d3c63c971a1de79714d4ad69eb81b94a5df119b5d0e08b79c1a34a17
+    text: |-
+      Probably one volume of the series “Antichità di Ercolano”, published by the Academia Ercolanesi from 1757 onwards. The series is known under several titles (see also Kilian, [Folio 59–62](/items/folio-59-62/)). Without a year of publication, the volume cannot be identified precisely.
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 5a5875ebce80825280266fb1fec2194b69fdaf278cbabba4ca3d6931efcc2e40
+      text: The title is conjectural. It is unclear whether the work was moved elsewhere or lost.
+  catalogue_references:
+    akademie_1854:
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: eb10bd26c66fa33e37d33069625c70a9a1cb7f646329b863ecd2a69ca6c5ed25
+        text: |-
+          p. 122, listed as “Le pitture antiche d'Ercolano e contorni incise, con qualche spiegazione. Vol. 1–8. 5 Vol. Bronzi. 8. Lucerne e candelabri. Fol. Napoli 1757–92. [Die alten Malereien zu Herculanum”
+    akademie_1893:
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: 10bde282e2456bc1ed71051f4aac452ccc11c65199b8e827d1e21a1877737eb0
+        text: |-
+          p. 367, listed as “Antichità di Ercolano. 8 Bde. Napoli 1757–1792. Fol.”
+
+quarto-70:
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: fbb6f56cfe3802c5ccbb7f77b1461879dd5a90a7eccef484790cb8df5f7ef904
+    text: |-
+      Uhlich (1743–94) was a theologian and historian. From 1785 he was a professor at the University of Lemberg (Lviv, Ukraine).[^quarto-70-1]
+
+      [^quarto-70-1]: The work received a detailed review in the [Allgemeine Literatur-Zeitung](/sources/#alz), vol. 3, no. 206 (July 1793), cols. 125–28.
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 73c2503738d112b0b2c0b9265de0a231f9b453616f90ed05a38055778dd5ee1f
+      text: It is unclear whether the work was moved elsewhere or lost.
+  price_references:
+    heinsius_1793:
+      origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 7835277ce70190dce1e0f8ecd26bc0061101f2cf474f392079ddec6a3b6e1448
+      text: 18 groschen for an edition published in Vienna in 1792
+
+octavo-26:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 35e886c98bb4ee14e854dc44b8b59081b0b68968d145ff91429deb67a29a469e
+    text: |-
+      Vol. 1, no. 1 [of 2 vols. in 2 issues each], Magdeburg: G. Ch. Keil, 1800 [1799]
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: a8056bc8458743ff46331bb43f10976a1baeef230f53bf97b07be09b822839e0
+    text: |-
+      Breysig (1766–1830/31) was an architect, scene painter, draughtsman and inventor of the panorama.[^octavo-26-1] He served an apprenticeship as a house painter in Bonn, worked for a relative, the scene painter Johann Kaspar Benedikt Beckenkamp (1747–1828), and took lessons in woodcutting and engraving in 1785/86. He also worked as a scenery painter for a travelling theatre company. He spent time in Prague in 1791 and Rome in 1792. In 1796 he became commissioner of works at the court of the Prince of Anhalt-Bernburg. He fitted out the stages in Bernburg, Ballenstedt and Magdeburg. At the suggestion of Karl Wilhelm von Erdmannsdorff, the architect who had built the theatre in Magdeburg, the King of Prussia appointed Breysig professor at the newly founded provincial school in Magdeburg in 1798. The “Journal des Luxus und der Moden” describes him as the inventor of the panorama.[^octavo-26-2] In the spring of 1800 he worked from drawings to paint a panorama of Rome for Tielke, a painter and copper engraver in Berlin. It was the first panorama in Germany. In 1803 Breysig took up a professorship at the new provincial art school in Danzig, where he was director at the time of his death.[^octavo-26-3]
+
+      The publication of 1799 was the first issue[^octavo-26-4] of the edition that appeared in two small volumes in 1800–01. Each volume was divided into two issues. Curiously, the first issue of the first volume, listed in the 1801 catalogue, had already appeared in 1799, a year before the stated date of 1800. The Berlin University of the Arts Library holds the first issue of the second volume, published in 1801. The second issue of the second volume could not be traced.
+
+      [^octavo-26-1]: For biographical details on Breysig, see Ingeborg Krengel-Strudthoff and Bärbel Rudin, In Blauer Ferne. Von der Kulissenbühne zum Königsberger panoramischen Theater. Schriften zur Bühnenreform von Johann Adam Breysig (1766–1831), Wiesbaden, 1993, p. 17.
+
+      [^octavo-26-2]: December 1899, pp. 642–49.
+
+      [^octavo-26-3]: On Johann Adam Breysig, see Renate Hagedorn, [mbl.ub.ovgu.de](https://mbl.ub.ovgu.de/Biografien/0377.htm) (accessed 15 September 2013).
+
+      [^octavo-26-4]: Adam Breysig, Skizzen Gedanken, Entwürfe, Umrisse, die bildende Künste betreffend. Erstes Heft. Mit einer Kupfertafel. Bey Gelegenheit einer öffentlichen Ausstellung mehrerer Kunstversuche und Kunstwerke auf der Magdeburgischen Königl. Provinzial-Kunst-Schule, und der Austheilung einer Prämie für die von den Schülern gelieferte beste perspektivische Zeichnung. [Von A. Breysig, Prof. d. f. K. erstem Lehrer an dieser Kunstschule, und National-Theatermahler], Magdeburg 1799.
+  other_details:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 134a5e420db7ccdbf9c9c5cd9779e1b80bf60a435ba400834e7a21d92203a979
+      text: |-
+        The Berlin University of the Arts Library holds an 1801 edition (SRK 0417) with 168 pages of text and 8 illustrations on 8 plates numbered VI–XIII. This may be the copy mentioned in the 1848 catalogue of the Ober-Bau-Deputation and the [Academy catalogue of 1893](/sources/#akademie-kat-1893). According to the title page, the 1801 volume was divided into two issues. This copy contains only the first.
+  catalogue_references:
+    akademie_1893:
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: 1eb797a0f84e96735120bfb8cfaf39cfde2a2cb378e7e69a7726ee629037e7aa
+        text: p. 16 [1801 volume]
+    obd_1825:
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: 8c01b4c76012b20abec0ba82002eff60692779fe7f7702015816fcdf997998e9
+        text: |-
+          p. 53, “II. Schöne Künste und Wissenschaften. C. Bildende Künste. Nr. 3 Breysig. Skizzen, Gedanken, Entwürfe, die bildende Künste betreffend. Magdeburg 1799”
+    obd_1848:
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: 87393a3f7bb757e2ac53f941175416fdc7a588d3b86b76385d9d419c08fa1df8
+        text: |-
+          p. 65, “II. Schöne Künste. I. Im Allgemeinen. Zeichenlehre. Breysig, A., Skizzen, Gedanken, Entwürfe, Umrisse, die bildenden Künste betreffend. Magdeburg. 1799. In 8. 1. Heft”
+      - origin: ai
+        batch: pilot
+        review_status: unreviewed
+        source_hash: ac0b434daa8c4c0cdaee1641ab48322f41f5d08443fc7ed39747fd8d0e38074a
+        text: |-
+          p. 66, II. Fine arts. I. General works. Instruction in drawing. “Breysig, A., Skizzen, Gedanken, Entwürfe, Umrisse, Versuche, Studien, die bildenden Künste betreffend. Band 1. 2. Heft 1. Magdeburg. 1800. 1801. In 8”
+
+octavo-168:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 5aa3f039f8b4f005588c2f35b353717745d8c2b2d77357bf95dce0acc8387451
+    text: |-
+      [3rd ed.], Amsterdam: Petrus Mortier, 1739[^octavo-168-1]
+
+      [^octavo-168-1]: Various online public access catalogues list editions from 1733 and 1738. These may have been the first and second editions. So far, the 1739 edition has been traced only to Leiden University Library.
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 26899eac80e766391699068406dfd7edbc060a098fe0029b16e70aff1bb4eacf
+    text: |-
+      The book explores the ancient past of present-day Nijmegen, once the capital of the Batavians, a West Germanic tribe who settled at the mouth of the Rhine in the first century before Christ. Little is known about Arkstée (1700–82).
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 717de8c55633f486a102e6e1b1ab229006490ff0d9675ffdca5f6fc7bc399a72
+      text: The first edition appeared in 1733. It is unclear whether the work was moved elsewhere or lost.
+
+folio-53:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 03dcbb4242f305d03178b952029f86dd71da11bbdd4f596e39dd1fb6fe53b6b4
+    text: |-
+      4 vols., Paris: Martin, 1650
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: a4e5e652ec4fc99b13cfad4fcddf721369c2cad57f5b8d29ad250df8cd598f38
+    text: |-
+      This French translation by the art theorist Fréart de Chambray (1606–76) was the first edition of Palladio published outside Italy. Fréart championed a form of classicism opposed to the High Baroque. His fellow Frenchman Charles Errard the Younger (c. 1606–89) helped with the translation. In 1666 Errard became director of the Académie de France in Rome and ten years later “Principe” of the city’s Accademia di San Luca.
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: c554ceff7e64b4374deab8a3e723b1375b8f61f9b428276a41c2295999ad1b80
+      text: Moved elsewhere.
+
+folio-52:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 77c40383b82d4646aeb0ee23f64c9d6834401eb40ce6f28bd26bddd8af7a20b2
+    text: |-
+      4 books in 2 vols., London, 1716–20 or La Haye [The Hague]: Pierre Gosse, 1726
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: fc047988a8ca2509e2f4597b317ba98c406a341eefe7d98eb0441bf326be0839
+    text: |-
+      This is a French edition of “The Architecture of A. Palladio, In Four Books” (London, 1716–20), the first complete English translation of the “Quattro Libri”. There are several French translations of Leoni’s edition. The 1801 catalogue gives no year of publication, so it remains unclear which edition Friedrich Gilly owned. If it was the London edition, which also appeared in French, one detail is worth noting. The first volume bears the date 1715, although it only appeared in 1716. This was allegedly intended to give the impression that it appeared at the same time as “Vitruvius Britannicus” by Colen Campbell (1676–1729).[^folio-52-2] The Hague edition of 1726 originally sold for the considerable sum of 60 livres.
+
+      Leoni (1686–1746), a native of Venice, left Italy at an early age. By 1713 he was living in England, where he sought to join the circle of Lord Burlington (1695–1753) and William Kent (1685–1748). Nicholas Dubois (c. 1665–1735) assisted Leoni with this edition of Palladio. In the preface to the English edition, Dubois criticises earlier editions of Palladio.[^folio-52-3] An Italian edition appeared at the same time as the English one. The entry in the 1801 catalogue gives no indication of whether Gilly’s copy was complete.
+
+      [^folio-52-2]: [Kruft 1986](/sources/#kruft-1986), p. 270.
+
+      [^folio-52-3]: On Leoni’s edition of Palladio, see [Dobai 1974](/sources/#dobai-1974-84), pp. 287–90, especially p. 288.
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 73c2503738d112b0b2c0b9265de0a231f9b453616f90ed05a38055778dd5ee1f
+      text: It is unclear whether the work was moved elsewhere or lost.
+  price_references:
+    preis:
+      origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 38a7d273f0d3bd48ef0735ed21972028336273bd2860395014409be536afd07d
+      text: |-
+        60 livres for the 1726 edition[^folio-52-1]
+
+        [^folio-52-1]: According to [Häberle 1994](/sources/#haeberle-1994), p. 46, n. 29.
+
+folio-48-49:
+  publisher:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: aba91b68d62f7820b8565c8b978bf0a2195eb8237f10c9cd761417196af5e84d
+    text: |-
+      2 vols., London: self-published, 1738 or [place unknown], 1742
+  description:
+    origin: ai
+    batch: pilot
+    review_status: unreviewed
+    source_hash: 3101de24f275aa6f99e0db45580bb0bb0e9a7950b962d30ea80969f9352ee74b
+    text: |-
+      Isaac Ware (born shortly after 1700, died 1766) produced what is still the standard English edition of Palladio,[^folio-48-49-1] even though his own engravings after Palladio’s woodcuts show the images in reverse.
+
+      [^folio-48-49-1]: [Kruft 1986](/sources/#kruft-1986), p. 271.
+  remarks:
+    - origin: ai
+      batch: pilot
+      review_status: unreviewed
+      source_hash: 73c2503738d112b0b2c0b9265de0a231f9b453616f90ed05a38055778dd5ee1f
+      text: It is unclear whether the work was moved elsewhere or lost.

@@ -1,0 +1,6 @@
+pilot:
+  date: "2026-12-23"
+  model: OpenAI GPT-6 (Codex)
+  source: Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019), research manuscript as transcribed for Gilly’s Library
+  method: AI translation from German into British English, with contextual expansion of abbreviations in prose and compact locators in references. Titles, quotations, source identifiers and expressions of uncertainty are retained.
+  log: _documentation/translations.md
