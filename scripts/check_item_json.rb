@@ -30,6 +30,9 @@ details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record
 shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^"]+)"/).to_h
 copy_fields = labels.fetch("copy_fields")
 sources = YAML.safe_load_file(File.join(root, "_data/sources.yml"))
+english = JSON.parse(File.read(File.join(output, "data/translations-en.json")))
+abort "Translation downloads differ" unless english == YAML.safe_load_file(File.join(output, "data/translations-en.yml"))
+abort "Incomplete English glossary" unless english.dig("glossary", "abbreviations").keys.sort == sources.fetch("abbreviations").keys.sort
 catalogues = YAML.safe_load_file(File.join(root, "_data/catalogues.yml"))
 bibliography = File.read(File.join(output, "sources/index.html"))
 source_ids = %w[literature archives repositories abbreviations].flat_map { |group| sources.fetch(group).keys }
@@ -58,7 +61,15 @@ end
 sources.fetch("structured").each_value do |mapping|
   mapping.each_value { |key| sources.fetch("literature").fetch(key) }
 end
-abort "Tooltips must not be indexed in the listing" if listing.include?('class="source-reference"')
+abort "Source tooltips must not be indexed in the listing" if listing.include?('class="source-reference"')
+
+def check_ai_tags(label, html)
+  ids = html.scan(%r{<a class="ai-tag" href="[^"]*/about/#(?:translations|use-of-ai)" aria-label="AI[^"]+" aria-describedby="(ai-tip-\d+)">AI</a><span id="\1" role="tooltip">[^<]+</span>}).flatten
+  abort "#{label}: missing AI tooltip or duplicate ID" unless ids.uniq == ids && ids.size == html.scan('class="ai-tag"').size
+end
+
+check_ai_tags("sources", bibliography)
+check_ai_tags("listing", listing)
 
 CATALOGUE_LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\(((?:/|https?://)[^)\n]+)\)}
 
@@ -116,6 +127,38 @@ def check_emphasis(label, values, html)
   abort "#{label}: incorrect source emphasis" unless expected.tally == rendered.tally
 end
 
+def passages(value)
+  case value
+  when Hash then value.key?("source_hash") ? [value.fetch("text")] : passages(value.values)
+  when Array then value.flat_map { |entry| passages(entry) }
+  else []
+  end
+end
+
+def check_translations(label, html, texts, base_path)
+  controls = html.scan(/class="translation-options"/).size
+  abort "#{label}: unexpected language controls" unless controls == (texts.empty? ? 0 : 1)
+  count = texts.size
+  abort "#{label}: missing translation or original" unless html.scan('class="translation" lang="en"').size == count &&
+                                                         html.scan('class="original" lang="de"').size == count &&
+                                                         html.scan('class="version-label">English <span class="ai-reference"').size == count &&
+                                                         html.scan('class="version-label" lang="en">German · Original').size == count
+  return if texts.empty?
+
+  headings = html.scan('class="ai-reference translation-tag"').size
+  abort "#{label}: missing heading tags" unless headings.positive? &&
+    html.scan(%(href="#{base_path}/about/#translations")).size == count + headings
+  abort "#{label}: glossary link in English text" if texts.any? { |text| text.include?("/sources/#abbr-") }
+  abort "#{label}: misplaced English footnote definition" if texts.any? { |text| text.match?(/[^\n]\[\^[^\]]+\]:/) }
+  check_links(label, catalogue_links(texts), html, base_path)
+  texts.join("\n").scan(/\[\^([^\]]+)\]:/).flatten.each do |note|
+    %w[fn fnref].each do |prefix|
+      id = "#{prefix}:en-#{note}"
+      abort "#{label}: broken footnote #{id}" unless html.scan(%(id="#{id}")).one? && html.include?(%(href="##{id}"))
+    end
+  end
+end
+
 def check_related_works(pid, groups, section, output)
   lists = section.scan(%r{<details class="related-works">(.*?)</details>}m).flatten
   expected = groups.map { |group| group.fetch("pids") - [pid] }.reject(&:empty?)
@@ -138,6 +181,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   pid = item.fetch("pid")
   directory = File.join(output, "items", pid)
   html = File.read(File.join(directory, "index.html"))
+  check_ai_tags(pid, html)
   record = JSON.parse(File.read(File.join(directory, "record.json")))
   embedded = html.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
   abort "#{pid}: expected one matching JSON-LD block" unless embedded.one? && JSON.parse(embedded.first) == record
@@ -148,8 +192,28 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
   abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == title
   groups = collections.select { |group| group.fetch("pids").include?(pid) }
+  translated = english.fetch("items").fetch(pid, {})
+  if translated["original_title"]
+    # Only the notes attached to the 1801 transcription are translated.
+    transcription = item.fetch("original_title").split(/^\[\^.+?\]:/, 2).first.rstrip
+    english_title = translated.dig("original_title", "text").split(/^\[\^.+?\]:/, 2).first.rstrip
+    abort "#{pid}: changed 1801 transcription" unless english_title == transcription
+  end
+  introductions = groups.map { |group| english.dig("collections", group.fetch("id")) }
+  check_translations(pid, html, passages([translated, introductions]), base_path)
+  unless translated.empty? && introductions.compact.empty?
+    abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>Catalogue entry</a>\s*<div class="translation-options"})
+  end
+  listed = translated.values_at("original_title", "publisher", "description", *copy_fields.keys)
+  check_translations("#{pid} listing", details.fetch(pid), passages(listed), base_path)
+  if translated["description"]
+    versions = record.dig("mainEntity", "description")
+    abort "#{pid}: missing language-tagged descriptions" unless versions.map { |v| v.fetch("@language") } == %w[de en] &&
+      versions.all? { |v| !v.fetch("@value").empty? }
+  end
   texts = groups.map { |group| group.fetch("text") }
-  check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations") + texts, html.partition("<aside").first)
+  check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations") + texts +
+                      passages([translated, introductions]), html.partition("<aside").first)
   section = html[%r{<section class="item-collection".*?</section>}m]
   abort "#{pid}: incorrect collection section" unless groups.empty? == section.nil? && html.include?('href="#collection"') == !groups.empty?
   if section
@@ -231,7 +295,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       abort "#{pid}: missing manuscript shelfmark" unless inventories.include?("Shelfmark in manuscript #{item['udk_as_written']}")
     end
     if analysis["udk_note"]
-      abort "#{pid}: missing shelfmark review" unless inventories.include?('title="AI-assisted shelfmark review"') &&
+      abort "#{pid}: missing shelfmark review" unless inventories.include?('aria-label="AI-assisted shelfmark review"') &&
         CGI.unescapeHTML(inventories).include?(analysis["udk_note"])
     end
     forms = item.values_at("udk", "udk_as_written").compact.join(" ")
@@ -247,13 +311,15 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   end
   visible = item.values_at("title", "description", "original_title", "publisher", *copy_fields.keys)
   check_links("#{pid} listing", catalogue_links(visible), detail, base_path)
-  check_emphasis("#{pid} listing", visible, detail)
+  check_emphasis("#{pid} listing", visible + passages(listed), detail)
   copy_fields.each do |key, label|
-    row = %r{<th scope="row">#{Regexp.escape(label)}</th><td[^>]*>(.*?)</td>}m
+    row = %r{<th scope="row">#{Regexp.escape(label)}(?: <span class="ai-reference translation-tag".*?</span></span>\s*)?</th><td[^>]*>(.*?)</td>}m
     expected = item[key] ? 1 : 0
     values = html.scan(row).flatten
     abort "#{pid}: missing, duplicate or empty #{key}" unless values.size == expected && values.none? { |s| s.strip.empty? }
-    abort "#{pid}: inconsistent #{key} in listing" unless detail.scan(row).flatten == values
+    # Tooltip IDs are unique to each page.
+    abort "#{pid}: inconsistent #{key} in listing" unless detail.scan(row).flatten.map { |s| s.gsub(/ai-tip-\d+/, "") } ==
+      values.map { |s| s.gsub(/ai-tip-\d+/, "") }
   end
   prices = item.fetch("price_references", {}).compact
   price_section = html[%r{<details class="inventory-records price-references">.*?</details>}m]
@@ -274,11 +340,11 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   copies = record.fetch("mentions", [])
   originals = editions.fetch(pid, [])
   ["Publication year", "Place of publication", "Language", "Subjects"].each do |field|
-    abort "#{pid}: missing AI label for #{field}" unless html.include?(%(<th scope="row">#{field} <a class="ai-tag"))
+    abort "#{pid}: missing AI label for #{field}" unless html.include?(%(<th scope="row">#{field} <span class="ai-reference"))
   end
-  abort "#{pid}: incorrect edition label" unless html.include?('title="AI-assisted edition matching"') == !originals.empty?
+  abort "#{pid}: incorrect edition label" unless html.include?('aria-label="AI-assisted edition matching"') == !originals.empty?
   if originals.any? { |edition| edition["note"] || edition["match"] }
-    abort "#{pid}: missing AI label for edition review" unless html.include?('title="AI-assisted edition review"')
+    abort "#{pid}: missing AI label for edition review" unless html.include?('aria-label="AI-assisted edition review"')
   end
   abort "#{pid}: edition links differ" unless copies.map { |e| e["url"] } == originals.map { |e| e["url"] }
   imprints = html.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
@@ -451,7 +517,7 @@ price_sources.each do |key, source|
       abort "#{pid}: missing #{key} clipping" unless File.size?(File.join(output, image)) &&
                                                    row_html&.include?(%(src="#{base_path}#{image}")) && row_html.include?(viewer)
       if target["note"]
-        abort "#{pid}: unmarked price assessment" unless row_html.include?('title="AI-assisted price review"') &&
+        abort "#{pid}: unmarked price assessment" unless row_html.include?('aria-label="AI-assisted price review"') &&
                                                         row_html.include?(CGI.escapeHTML(target["note"]))
       end
       annotation = annotations.delete("#{page["id"]}##{pid}-#{i + 1}")
@@ -484,7 +550,7 @@ items.each do |item|
       note = price_sources.dig(key, "unlocated", pid)
       row_html = html[%r{<dd data-citation="#{key}">.*?</dd>}m]
       abort "#{pid}: missing review note" unless note && review.first["status"] == "unlocated" &&
-                                               row_html.include?('title="AI-assisted price review"') && row_html.include?(CGI.escapeHTML(note))
+                                               row_html.include?('aria-label="AI-assisted price review"') && row_html.include?(CGI.escapeHTML(note))
     end
   end
 end
@@ -492,6 +558,11 @@ abort "Unexpected price reviews" unless by_citation.empty?
 puts "Verified #{reviews.size} price references and #{passages.values.sum(&:size)} IIIF annotations."
 
 downloads = about.scan(/<a\b[^>]*\bdownload\b[^>]*>/).filter_map { |tag| tag[/href="([^"]+)"/, 1] }
+abort "Missing translation explanation" unless about.include?('id="translations"')
+%w[json yml].each do |format|
+  abort "Missing translation download" unless downloads.include?("#{base_path}/data/translations-en.#{format}")
+end
+puts "Verified English translations. Items: #{english.fetch('items').size}. Collections: #{english.fetch('collections').size}."
 { "catalogue" => items, "digital-editions" => digital }.each do |name, source|
   %w[json csv].each do |extension|
     path = "#{base_path}/data/#{name}.#{extension}"

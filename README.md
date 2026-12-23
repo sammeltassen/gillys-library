@@ -38,6 +38,8 @@ Each catalogue record has an editable `analysis` block for publication years and
 
 The [bibliography](_data/sources.yml) supplies the citations and abbreviation expansions on item pages. Use a Markdown link such as `[Kruft 1986](/sources/#kruft-1986)` to reference an entry. See the [linking notes and review log](_documentation/sources.md) before adding or changing matches.
 
+The [English translation log](_documentation/translations.md) keeps AI translations, their review status and an editorial glossary in [`_data/translations/en/`](_data/translations/en/). The log explains how to add a translation and check whether it still matches the German source.
+
 The [historical price sources](_data/price_sources.yaml) identify the scans used to check quotations from Heinsius and Rost. See the [review notes](_documentation/price-sources.md) and [verification log](_documentation/price-verification.csv) for the evidence and how to maintain the IIIF passages.
 
 The [Schema.org field mapping](_documentation/catalogue-index-update.md#schemaorg-field-mapping) lists which fields appear in each item’s JSON-LD and which require the full catalogue JSON or CSV download.
