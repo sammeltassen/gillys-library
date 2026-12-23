@@ -17,7 +17,14 @@
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ſ/g, 's').toLowerCase();
-  const field = (element, name) => element.querySelector('.' + name)?.textContent.trim() || '';
+  // Both versions are searchable regardless of the reading preference.
+  // Index the prose without the translation badges and language controls.
+  const field = (element, name) => [...element.querySelectorAll('.' + name)].map(cell => {
+    if (!cell.querySelector('.translation')) return cell.textContent;
+    const copy = cell.cloneNode(true);
+    for (const label of copy.querySelectorAll('.version-label')) label.replaceWith(' ');
+    return copy.textContent;
+  }).join(' ').trim();
   const records = [...list.children].map(element => ({
     id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/)),
     analysis: JSON.parse(element.dataset.analysis),
@@ -217,7 +224,7 @@
   function search(term) {
     if (!engine) {
       engine = new MiniSearch({
-        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'subjects'],
+        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'copyNotes', 'subjects'],
         processTerm: normalize,
         searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, bibliography: 3 }, prefix: true, combineWith: 'AND' }
       });
@@ -228,7 +235,8 @@
         bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
         lot: field(record.element, 'lot'),
-        shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description')
+        shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description'),
+        copyNotes: field(record.element, 'copy-field')
       })));
     }
     return new Map(engine.search(term).map(hit => [hit.id, hit.score]));

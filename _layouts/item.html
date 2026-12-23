@@ -2,7 +2,9 @@
 layout: default
 ---
 {% assign item = page.item %}
+{% assign english = site.data.english.items[item.pid] %}
 {% assign collections = site.data.collections | where_exp: "entry", "entry.pids contains item.pid" %}
+{% assign translated_collections = collections | where_exp: "entry", "site.data.english.collections[entry.id] != nil" %}
 {% capture prices %}{% include price-references.html item=item %}{% endcapture %}
 {% assign prices = prices | strip %}
 {% capture inventories %}{% include catalogue-citations.html item=item %}{% endcapture %}
@@ -11,6 +13,7 @@ layout: default
 <article class="item-page">
   <nav class="item-toolbar" aria-label="Catalogue navigation">
     <a href="{{ '/' | relative_url }}#{{ item.pid }}">Catalogue entry</a>
+    {% if english or translated_collections.size > 0 %}{% include translation-options.html pid=item.pid %}{% endif %}
     <span class="item-position">{{ page.position }} of {{ site.data.index.size }}</span>
   </nav>
 
@@ -45,8 +48,8 @@ layout: default
       </section>
       {% if item.description %}
         <section aria-labelledby="description">
-          <h2 id="description">Description</h2>
-          <div class="item-description" lang="de">{% include metadata-value.html value=item.description %}</div>
+          <h2 id="description">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</h2>
+          <div class="item-description" lang="de">{% include metadata-value.html value=item.description translation=english.description %}</div>
         </section>
       {% endif %}
       {% include item-metadata.html item=item %}

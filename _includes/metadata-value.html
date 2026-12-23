@@ -1,3 +1,14 @@
+{%- if include.translation -%}
+  {%- comment -%}Keep original footnote URLs stable. Prefix the English references and definitions together.{%- endcomment -%}
+  {%- assign translated_text = include.translation.text | replace: '[^', '[^en-' -%}
+  <div class="translation" lang="en" data-review="{{ include.translation.review_status }}">
+    <div class="version-label">English {% include ai-tag.html context="translation" %}</div>
+    <div class="version-text">{% include metadata-value.html value=translated_text markdown=true %}</div>
+  </div>
+  <div class="original" lang="de">
+    <div class="version-label" lang="en">German · Original</div>
+    <div class="version-text">
+{%- endif -%}
 {%- assign formatted_value = include.value | escape -%}
 {%- if include.value contains '](/' -%}
   {%- assign link_root = '/' | relative_url | prepend: '](' -%}
@@ -8,3 +19,4 @@
 {%- endif -%}
 {%- comment -%}Allow only plain underline tags from the manuscript transcription.{%- endcomment -%}
 {{- formatted_value | replace: '&lt;u&gt;', '<u>' | replace: '&lt;/u&gt;', '</u>' -}}
+{%- if include.translation -%}</div></div>{%- endif -%}

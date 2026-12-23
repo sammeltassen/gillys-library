@@ -1,1 +1,10 @@
-<a class="ai-tag" href="{{ '/about/' | relative_url }}#use-of-ai" title="AI-assisted {{ include.context | escape }}" aria-label="AI-assisted {{ include.context | escape }}. Learn how AI is used in this catalogue">AI</a>
+{%- capture tip_id -%}ai-tip-{% increment ai_tip_index %}{%- endcapture -%}
+{%- assign help = site.data.metadata.ai_tooltips[include.context] -%}
+{%- if include.context == 'translation' -%}
+  {%- assign anchor = 'translations' -%}
+  {%- assign ai_label = 'AI translation' -%}
+{%- else -%}
+  {%- assign anchor = 'use-of-ai' -%}
+  {%- assign ai_label = include.context | prepend: 'AI-assisted ' -%}
+{%- endif -%}
+<span class="ai-reference{% if include.heading %} translation-tag{% endif %}" lang="en"><a class="ai-tag" href="{{ '/about/' | relative_url }}#{{ anchor }}" aria-label="{{ ai_label | escape }}" aria-describedby="{{ tip_id }}">AI</a><span id="{{ tip_id }}" role="tooltip">{{ help | escape }}</span></span>

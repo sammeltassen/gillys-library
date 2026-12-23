@@ -4,11 +4,12 @@
     {% assign price = reference[1] %}
     {% unless price.text %}{% continue %}{% endunless %}
     {% assign price_label = site.data.metadata.prices[citation] %}
-    <dt>{% include source-label.html group="prices" key=citation label=price_label %}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</dt>
+    {% assign translated_price = english.price_references[citation] %}
+    <dt>{% include source-label.html group="prices" key=citation label=price_label %}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}{% if translated_price %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</dt>
     <dd data-citation="{{ citation | escape }}">
-      <div lang="de">{% include metadata-value.html value=price.text %}</div>
+      <div lang="de">{% include metadata-value.html value=price.text translation=translated_price %}</div>
       {% assign review_note = site.data.price_sources[citation].unlocated[include.item.pid] %}
-      {% if review_note %}<div>{% include ai-tag.html context="price review" %} {{ review_note | escape }}</div>{% endif %}
+      {% if review_note %}<div>{{ review_note | escape }} {% include ai-tag.html context="price review" %}</div>{% endif %}
       {% comment %}Undated or differently dated citations can point to more than one scanned edition.{% endcomment %}
       {% for source in site.data.price_sources %}
         {% assign key = source[0] %}
@@ -16,7 +17,7 @@
         {% for target in site.data.catalogue_targets[key][include.item.pid] %}
           {% assign cited_as = target.citation | default: key %}
           {% if cited_as == citation %}
-            {% if target.note %}<div>{% include ai-tag.html context="price review" %} {{ target.note | escape }}</div>{% endif %}
+            {% if target.note %}<div>{{ target.note | escape }} {% include ai-tag.html context="price review" %}</div>{% endif %}
             {% include passage-preview.html manifest=catalogue.manifest target=target label=catalogue.label %}
           {% endif %}
         {% endfor %}

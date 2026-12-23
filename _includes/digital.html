@@ -31,7 +31,7 @@
           {% if edition.status == 'catalogue_attested' %}<em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em>{% endif %}
         {% endcapture %}
         {% assign assessment = assessment | strip %}
-        {% unless assessment == empty %}<p>{% include ai-tag.html context="edition review" %} {{ assessment }}</p>{% endunless %}
+        {% unless assessment == empty %}<p>{{ assessment }} {% include ai-tag.html context="edition review" %}</p>{% endunless %}
         {% if edition.also_at %}
           {% assign counterpart = include.editions | where: 'url', edition.also_at | first %}
           {% assign counterpart_name = site.data.content_providers[counterpart.provider].name %}

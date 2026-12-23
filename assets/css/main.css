@@ -485,6 +485,49 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 /* Markdown can wrap a value in a paragraph, including inside repeated entries. */
 .metadata td p:first-child { margin-top: 0; }
 .metadata td p:last-child, .metadata .footnotes ol { margin-bottom: 0; }
+.source-list { position: relative; }
+.ai-reference { padding-block: .2em; }
+:is(.source-reference, .ai-reference) [role="tooltip"] {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  margin-top: 1.55rem;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(31rem, 100%);
+  max-height: 48vh;
+  overflow: auto;
+  padding: .65rem .85rem;
+  border: 1px solid var(--border);
+  background: var(--background-body);
+  box-shadow: 0 .25rem 1rem #0002;
+  color: var(--text-main);
+  font-size: .95rem;
+  letter-spacing: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  user-select: text;
+}
+:is(.source-reference, .ai-reference):is(:hover, :focus-within, .leaving):not(.dismissed) [role="tooltip"] { display: block; }
+:is(.source-reference, .ai-reference) [role="tooltip"][style] { margin-top: 0; }
+@supports (anchor-scope: --reference) {
+  :is(.source-reference, .ai-reference) { anchor-name: --reference; anchor-scope: --reference; }
+  :is(.source-reference, .ai-reference) [role="tooltip"]:not([style]) {
+    position-anchor: --reference;
+    top: anchor(bottom);
+    left: clamp(0px, anchor(left), 100% - min(31rem, 100%));
+    margin: 0;
+    position-try-fallbacks: flip-block;
+  }
+}
+@media print {
+  :is(.source-reference, .ai-reference) [role="tooltip"] { display: none !important; }
+}
 .ai-tag {
   display: inline-block;
   vertical-align: .1em;
@@ -500,6 +543,35 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   color: var(--links);
   border-color: currentColor;
   text-decoration: none;
+}
+/* The radio group works locally even without JavaScript. Older browsers
+   without :has() show both texts, with their respective labels. */
+.translation-options {
+  display: none;
+  align-items: baseline;
+  gap: 1.15rem;
+  font-size: .94rem;
+  color: var(--text-muted);
+}
+.translation-options label { position: relative; margin: 0; cursor: pointer; }
+.translation-options input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.translation-options span { display: inline-block; padding: .2rem 0; border-bottom: 1px solid transparent; }
+.translation-options label:hover span,
+.translation-options input:checked + span { color: var(--text-bright); border-color: currentColor; }
+.translation-options input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 3px; }
+.record-body .translation-options { margin-bottom: .85rem; }
+.version-label { margin-bottom: .4rem; font-size: .88rem; color: var(--text-muted); }
+.version-text > :first-child { margin-top: 0; }
+.version-text > :last-child { margin-bottom: 0; }
+.translation + .original { margin-top: .9rem; }
+.translation-tag { display: none; }
+@supports selector(:has(*)) {
+  .translation-options { display: flex; }
+  :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .translation-tag { display: inline; }
+  :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .original,
+  :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .translation,
+  :is(.item-page, .record-body):has(.translation-options [value=both]:not(:checked)) .version-label { display: none; }
+  :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .original { margin-top: 0; }
 }
 .metadata u, .item-description u {
   text-underline-offset: .12em;

@@ -1,3 +1,22 @@
+ai_tooltips:
+  translation: AI translated this passage from the German research manuscript. Select German to read the original or Both to compare the texts.
+  year indexing: AI interpreted dates in the imprint and research notes for the publication year filter. Dates can be uncertain or refer to alternative editions.
+  place indexing: AI matched places in the imprint and notes to standard names for the catalogue filters.
+  language indexing: AI identified the language of the historical work from the edition, title and research notes. This can be uncertain for unidentified works.
+  subject indexing: AI assigned English subject terms based on the title and research notes.
+  contributor indexing: AI identified individual contributors in the bibliographic credits for searching and filtering.
+  indexing: AI prepared this note to explain an indexing decision or uncertainty.
+  title assessment: AI compared the 1801 entry with the bibliography to identify missing, incomplete or incorrect titles.
+  reading of the 1801 scan: AI helped read the original sale catalogue scan. The researchers’ transcription is also available on the item page.
+  catalogue identification: AI helped identify this record in a historical catalogue scan. Check the linked passage to verify the match.
+  catalogue review: AI compared the reference in the bibliography with the scanned catalogue and noted how the entry appears there.
+  shelfmark review: AI compared the researchers’ shelfmark with the library record. Follow the shelfmark link to check the holding.
+  price review: AI checked the price reference against the available scans. The note records a difference or an uncertain reading.
+  edition matching: AI helped identify digitized copies and related editions. A scan can differ from the edition Gilly owned.
+  edition review: AI helped assess this digital copy, its availability and how closely it matches the catalogue entry.
+  bibliographic additions: AI helped identify sources cited in the research notes but missing from the printed bibliography.
+  addition to the online bibliography: AI helped identify this source after publication. Follow the supporting evidence to check the match.
+
 languages:
   de: German
   en: English

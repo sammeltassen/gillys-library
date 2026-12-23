@@ -8,8 +8,8 @@
       {% else %}Recorded as displaced or missing{% endif %}
     </td></tr>
     {% if record.identification_status %}
-      <tr><th scope="row">Identification</th><td>Unverified{% if record.title_source == 'Verzeichnis 1801' %}. Title from the 1801 sale catalogue.{% endif %}
-        {% if record.identification_note %}<div lang="de">{% include metadata-value.html value=record.identification_note %}</div>{% endif %}
+      <tr><th scope="row">Identification{% if english.identification_note %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td>Unverified{% if record.title_source == 'Verzeichnis 1801' %}. Title from the 1801 sale catalogue.{% endif %}
+        {% if record.identification_note %}<div lang="de">{% include metadata-value.html value=record.identification_note translation=english.identification_note %}</div>{% endif %}
       </td></tr>
     {% endif %}
     {% if record.catalogue_basis %}
