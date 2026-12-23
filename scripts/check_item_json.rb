@@ -37,7 +37,7 @@ english = JSON.parse(File.read(File.join(output, "data/translations-en.json")))
 drafts = YAML.safe_load_file(File.join(root, "_data/translations/en/items.yml"))
 draft_intros = YAML.safe_load_file(File.join(root, "_data/translations/en/collections.yml"))
 abort "Translation downloads differ" unless english == YAML.safe_load_file(File.join(output, "data/translations-en.yml"))
-abort "Review markup in translation exports" if english.to_json.match?(/\{==|\{>>|marked_text/)
+abort "Display markup in translation exports" if english.to_json.match?(/\{==|\{>>|marked_text|source_blockquotes/)
 abort "Incomplete English glossary" unless english.dig("glossary", "abbreviations").keys.sort == sources.fetch("abbreviations").keys.sort
 catalogues = YAML.safe_load_file(File.join(root, "_data/catalogues.yml"))
 bibliography = File.read(File.join(output, "sources/index.html"))
@@ -171,6 +171,15 @@ def check_translations(label, html, texts, base_path)
                                                          html.scan('class="version-label" lang="en">German · Original').size == count
   return if texts.empty?
 
+  # Each displayed excerpt has a matching block in the original, including
+  # passages inside footnotes. Consecutive quoted lines form one block.
+  quotes = texts.sum { |text| text.scan(/(?:\A|\n\n)(?:    )?> /).size }
+  versions = html.split(/<div class="(?:translation|original)" lang="(?:en|de)"/).drop(1)
+  totals = versions.each_slice(2).map { |pair| pair.map { |part| part.scan("<blockquote>").size } }
+  unless totals.all? { |en, de| en == de } && totals.sum(&:first) == quotes
+    abort "#{label}: missing or unpaired block quotation"
+  end
+
   headings = html.scan('class="ai-reference translation-tag"').size
   abort "#{label}: missing heading tags" unless headings.positive? &&
     html.scan(%(href="#{base_path}/about/#translations")).size == count + headings
@@ -242,6 +251,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     versions = record.dig("mainEntity", "description")
     abort "#{pid}: missing language-tagged descriptions" unless versions.map { |v| v.fetch("@language") } == %w[de en] &&
       versions.all? { |v| !v.fetch("@value").empty? }
+    abort "#{pid}: Markdown quote marker in JSON-LD" if versions.last.fetch("@value").match?(/(?:\A|\s)> /)
   end
   texts = groups.map { |group| group.fetch("text") }
   check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations") + texts +

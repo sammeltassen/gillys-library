@@ -38,7 +38,7 @@ module GillysLibrary
       case value
       when Array then value.map { |child| without_marks(child) }
       when Hash
-        return value.except("marked_text") if value.key?("text")
+        return value.except("marked_text", "source_blockquotes") if value.key?("text")
 
         value.transform_values { |child| without_marks(child) }
       end
@@ -128,6 +128,36 @@ module GillysLibrary
   end
 
   module TranslationReviews
+    # Select only quotations identified by the editor. Long titles and catalogue
+    # entries also use double quotes. The manuscript and its checksum stay intact.
+    def source_blockquotes(text, openings)
+      Array(openings).reduce(text) do |value, opening|
+        start = %("#{opening})
+        unless value.scan(start).one?
+          raise Jekyll::Errors::FatalException, "Ambiguous or missing quotation: #{opening}"
+        end
+
+        # Keep the locator and footnote calls with the quotation. A locator
+        # can itself contain a Markdown link. A clipped note may end mid-quote.
+        match = value.match(/(\()?"(#{Regexp.escape(opening)}[^"]*)(?:"|\z)/)
+        before = match.pre_match.rstrip
+        body = match[1].to_s + match[2]
+        after = match.post_match
+        body << after.slice!(/\A\)?(?: \((?:[^()\n]|\([^()\n]*\))*\))?\.?(?:\[\^[^\]]+\])*/)
+        # Subsequent blocks in a Markdown footnote need four spaces.
+        indent = before.lines.last.to_s.match?(/\A\[\^[^\]]+\]:/) ? "    " : ""
+        if !indent.empty? && after.start_with?(",")
+          body << after.slice!(/\A[^\n]+/)
+        end
+        # Spaced dashes separate sections of the handwritten coinage note.
+        block = body.split(/(?<=\.|\.\)) - /).map do |part|
+          part.lines.map { |line| "#{indent}> #{line}" }.join
+        end.join(" -\n#{indent}>\n")
+        tail = after.start_with?("\n\n") ? after.lstrip : indent + after.lstrip
+        [before, block, tail.rstrip].reject(&:empty?).join("\n\n")
+      end
+    end
+
     # Apply the wrapper after escaping and formatting the translated Markdown.
     def translation_reviews(html)
       notes = @context.registers[:site].data.fetch("translation_notes")

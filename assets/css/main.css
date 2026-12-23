@@ -591,6 +591,19 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .version-label { margin-bottom: .4rem; font-size: .88rem; color: var(--text-muted); }
 .version-text > :first-child { margin-top: 0; }
 .version-text > :last-child { margin-bottom: 0; }
+.version-text blockquote {
+  margin: 1em 0;
+  padding: .15em 0 .15em clamp(.75em, 2vw, 1.25em);
+  border-left: .18em solid var(--border);
+  font-style: normal;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.version-text blockquote > p {
+  margin: 0;
+  white-space: pre-line;
+}
+.version-text blockquote > p + p { margin-top: .8em; }
 .translation + .original { margin-top: .9rem; }
 .translation-tag { display: none; }
 @supports selector(:has(*)) {

@@ -1,5 +1,23 @@
 # English translations
 
+## Quoted passages · 23 December 2026
+
+The [quotation log](quotation-translations.csv) records the opening words of the passages revisited across 85 records. The edits cover 79 descriptions, 12 annotation fields and one research remark. Codex translated the quotations directly, using the wording supplied in the bibliography. The German manuscript data and their checksums remain unchanged. The English texts await human review.
+
+The 63 longer extracts now appear as block quotations in both languages on item pages. Shorter excerpts read inline. Where the first translation paraphrased a passage and then repeated it in German, the English now gives the translated quotation with a shorter introduction. Titles and historical catalogue entries remain useful for identification in their original form.
+
+- [Octavo 93](http://localhost:4000/items/octavo-93/?lang=both#description) includes the complete coinage note, its underlined heading and both footnote calls. Check the comparison with Greek coins and the sentence about modern coinage against the manuscript slip.
+- [Octavo 33–34](http://localhost:4000/items/octavo-33-34/?lang=both#description) includes Schiller’s assessment of Ramdohr in footnote 3. [Octavo 217–218](http://localhost:4000/items/octavo-217-218/?lang=both#copy-details) includes two extracts from Herodotus in the copy notes. Square brackets mark gaps and editorial additions.
+- [Anhang Klein Format 30](http://localhost:4000/items/klein-format-anhang-30/?lang=both#description) preserves the eight lines of Goethe’s parody. The English prioritises the sense over the rhyme. [Octavo 119](http://localhost:4000/items/octavo-119/?lang=both#description) follows the German rendering of Sallust. The original view includes the Latin for comparison.
+
+Ten new normal-priority questions bring the catalogue to 42 high-priority and 169 normal-priority questions. The facets count 60 and 136 records respectively, with 15 in both groups and 181 in either. The counts in the earlier logs describe those batches at the time.
+
+### Editing quotations
+
+Use Markdown `> ` at the beginning of each quoted line in the English `text`. Use a line containing only `>` for a paragraph break within a quotation. Inside a footnote, indent the quotation and any continuation by four spaces. Place footnote calls and page references with the passage they document.
+
+In the same translation entry, list the first few words of each corresponding original quotation under `source_blockquotes`, without the opening double quote. Each phrase must identify one quoted passage in that field. The site uses these cues only for display. The English Markdown downloads preserve the block quotes, while JSON-LD uses plain text. The build checks compare the number of blocks in the two languages on every item page.
+
 ## Description retranslation · 23 December 2026
 
 Codex (GPT-6) translated **500 descriptions and their 481 footnotes** afresh from the German, working sequentially in 48 batches. These English texts replace every description drafted with OPUS-MT. They are AI translations awaiting human review.
@@ -141,11 +159,11 @@ Changed the language label to **German**. In English mode the short **AI** tag f
 The catalogue uses a house style informed by the [University of Chicago’s notes and bibliography examples](https://www.chicagomanualofstyle.org/turabian/turabian-notes-and-bibliography-citation-quick-guide.html). We keep explicit locator labels, including *p.* and *pp.*, to distinguish pages from catalogue numbers, columns, leaves and notes. The bibliography’s existing short author–year labels continue to link to full citations.
 
 - Use the singular for one locator and the plural for ranges or lists. Examples include *vol. 3, no. 206 (July 1793), cols. 125–28*, *p. 231, nos. 230 and 231*, *pp. 287–90*, *fol. 31v* and *p. 46, n. 29*. Capitalise an abbreviation at the start of an imprint. Use an en dash in a range.
-- Use full words in running prose. The [glossary](../_data/translations/en/glossary.yml) records the citation abbreviations under `reference_forms`. Keep source titles, archival identifiers and literal quotations intact.
+- Use full words in running prose. The [glossary](../_data/translations/en/glossary.yml) records the citation abbreviations under `reference_forms`. Keep source titles, archival identifiers and transcribed catalogue entries intact.
 
 ## Editorial practice
 
-- Use British English. Keep expressions of probability, reservations, historical prices, shelfmarks, references, dates and number ranges. Preserve the wording of titles and quoted sources. Translate surrounding commentary and give a gloss for inscriptions where possible.
+- Use British English. Keep expressions of probability, reservations, historical prices, shelfmarks, references, dates and number ranges. Preserve the wording of titles and catalogue entries. Translate quoted prose, including substantive handwritten notes, and retain indications of missing or uncertain text.
 - Expand ordinary abbreviations in context. The [English glossary](../_data/translations/en/glossary.yml) covers all 67 abbreviation keys and adds recurring terms. It guides translators. Translation choices are saved in the English data. No automatic substitution runs on the manuscript at build time. For example, *Blatt* may mean a leaf or a sheet, and *verm.* in an edition statement can mean *vermehrt*.
 - Keep Markdown links to publications, archives, other works and external sources. Omit links to the German abbreviation list in English, including on expanded names such as Ober-Bau-Deputation and Berlin University of the Arts. The German links remain intact.
 - Preserve the original Markdown footnote labels in the translation file. Rendering prefixes the English labels with `en-` so both versions have independent notes and backlinks, and existing German anchors keep working.

@@ -9,12 +9,12 @@ catalogue:
   date: "2026-12-23"
   model: OpenAI GPT-6 (Codex) and Helsinki-NLP OPUS-MT de–en
   source: Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019), research manuscript as transcribed for Gilly’s Library
-  method: The original catalogue batch used OPUS-MT to draft 500 descriptions. The direct batch has replaced all 500. The 26 descriptions still assigned to this batch and the collection introductions were translated directly from German by Codex. Repeated notes and references use consistent English forms. Historical transcriptions are retained with translated commentary and notes.
+  method: The original catalogue batch used OPUS-MT to draft 500 descriptions. The direct batch has replaced all 500. The 26 descriptions still assigned to this batch and the collection introductions were translated directly from German by Codex. Repeated notes and references use consistent English forms. Codex subsequently translated quoted prose in annotations and research notes. Historical catalogue entries retain their original wording.
   log: _documentation/translations.md
 
 direct:
   date: "2026-12-23"
   model: OpenAI GPT-6 (Codex)
   source: Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019), research manuscript as transcribed for Gilly’s Library
-  method: Translated afresh from German into British English in batches, including the notes. Replaces the earlier OPUS-MT drafts. Historical quotations, source links and original qualifications are retained. The translations await human review.
+  method: Translated afresh from German into British English in batches, including the notes. Replaces the earlier OPUS-MT drafts. Codex also translated historical passages quoted in the descriptions and footnotes. Source links and original qualifications are retained. The translations await human review.
   log: _documentation/description-retranslation.csv

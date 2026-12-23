@@ -52,12 +52,16 @@ module GillysLibrary
     # Match Markdown underscores at word boundaries, leaving URL components intact.
     def catalogue_plain_text(value)
       value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
+           .gsub(/^> ?/, "")
            .gsub(LINK, '\1')
            .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
     end
 
-    # Preserve ellipses and keep leading edition numbers out of Markdown lists.
-    def catalogue_punctuation(value)
+    def catalogue_markdown(value)
+      # Restore only Markdown quote markers after HTML escaping, including
+      # indented quotes in footnotes. Keep HTML in the quotation escaped.
+      value = value.gsub(/^( {4})?&gt;(?= |$)/, '\1>')
+      # Preserve ellipses and keep leading edition numbers out of Markdown lists.
       value.gsub("...", "&#46;&#46;&#46;").sub(/\A(\d+)\.(?=\s)/, '\1&#46;')
     end
 

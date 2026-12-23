@@ -308,7 +308,7 @@ The **Translation reviews** filter lists records with specific questions about t
 
 The English drafts cover the descriptions and notes throughout the catalogue, including the shared introductions to [Palladio]({{ '/items/folio-53/' | relative_url }}#collection), [Piranesi]({{ '/items/folio-32/' | relative_url }}#collection), [Vitruvius]({{ '/items/folio-36/' | relative_url }}#collection) and [Winckelmann]({{ '/items/quarto-23/' | relative_url }}#collection). Some records have notes but no separate description in the manuscript.
 
-The English text expands abbreviations in prose and uses short forms such as *vol.*, *no.*, *p.* and *pp.* in references. Titles, inscriptions, quoted catalogue entries and archival identifiers retain their original wording. Check the German before citing a passage, especially where a date, attribution or reading is uncertain.
+The English text expands abbreviations in prose and uses short forms such as *vol.*, *no.*, *p.* and *pp.* in references. Longer quotations, including letters and handwritten notes, appear as indented passages. Select **Both** to compare a translation with the wording in the bibliography. Titles, signatures, catalogue entries and archival identifiers generally retain their original wording. Check the original before citing a passage, especially where a date, attribution or reading is uncertain.
 
 The [translation downloads](#open-data) identify records by `pid` and introductions by collection ID. Each passage records its origin, review status, translation batch and a checksum of the source text. In the JSON-LD of translated records, English and German descriptions carry language tags. The book’s own language is recorded separately.
 </section>
