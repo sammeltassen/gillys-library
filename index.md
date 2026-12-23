@@ -44,6 +44,10 @@ facets:
       akademie_1854: Königliche Akademie der Künste zu Berlin (1854)
       akademie_1893: Königliche Akademie der Künste zu Berlin (1893)
       udk: Universität der Künste Berlin holdings
+    prices:
+      heinsius_1793: [heinsius_1793, heinsius_undated]
+      heinsius_1812: [heinsius_1812, heinsius_1813]
+      rostisch_1786: [rostisch_1786]
   research:
     label: Research
     options:

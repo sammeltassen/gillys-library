@@ -61,6 +61,15 @@ layout: default
                     {% endfor %}
                   {% endif %}
                 </div>
+                {% if group.prices %}
+                  <small id="price-options">Historical price references</small>
+                  <div class="facet-options" role="group" aria-labelledby="price-options">
+                    {% for group_entry in group.prices %}
+                      {% assign key = group_entry[0] %}
+                      <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ key }}" data-citations="{{ group_entry[1] | join: ' ' }}"><span>{{ site.data.metadata.prices[key] | escape }}</span><small data-count></small></label>
+                    {% endfor %}
+                  </div>
+                {% endif %}
                 {% endif %}
               </details>
             {% endfor %}
@@ -118,6 +127,11 @@ layout: default
           {% for edition in identified %}provider-{{ edition.provider }} {% endfor %}
           {% if item.inventory_description_errors %}source-error{% endif %} {% if item.inventory_description_doubts %}source-doubt{% endif %}
           {% if sale %}gilly_1801{% endif %}
+          {% for group_entry in page.facets.inventories.prices %}
+            {% for source in group_entry[1] %}
+              {% if item.price_references[source].text %}{{ group_entry[0] }} {% break %}{% endif %}
+            {% endfor %}
+          {% endfor %}
           {% for source in item.catalogue_references %}{% for ref in source[1] %}{% if ref.pages or ref.see_pid %}{{ source[0] }} {% break %}{% endif %}{% endfor %}{% endfor %}
         {% endcapture %}
         <li id="{{ item.pid }}" data-facets="{{ facets | strip_newlines | strip }}" data-index="{{ item.index }}" data-format="{{ item.catalogue_location.format }}"

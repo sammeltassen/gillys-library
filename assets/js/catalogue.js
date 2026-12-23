@@ -62,7 +62,7 @@
         }
       }
     }
-    const options = [...container.querySelectorAll('input')].map(input => ({
+    const options = [...section.querySelectorAll('.facet-options input')].map(input => ({
       input, value: token(input.value), label: input.parentElement,
       text: input.parentElement.querySelector('span').textContent,
       count: input.parentElement.querySelector('[data-count]')
@@ -76,7 +76,10 @@
       }
     }
     finder?.addEventListener('input', findOptions);
-    return { section, name, options, container, finder, findOptions,
+    const lists = [...section.querySelectorAll('.facet-options')].map(list => ({
+      list, choices: options.filter(option => option.label.parentElement === list)
+    }));
+    return { section, name, options, lists, finder, findOptions,
       mode: section.querySelector('.facet-match'), selection: section.querySelector('.selection-count') };
   });
 
@@ -261,7 +264,9 @@
       const values = params.getAll(name);
       mode.value = params.get(mode.name) === 'all' ? 'all' : 'any';
       for (const { input } of options) {
-        input.checked = values.includes(input.value);
+        // Older links may select a citation now grouped under another year.
+        const accepted = input.dataset.citations?.split(' ') ?? [input.value];
+        input.checked = accepted.some(value => values.includes(value));
         if (input.checked) section.open = true;
       }
     }
@@ -320,16 +325,18 @@
     const focused = document.activeElement;
     const totalFor = (name, value) => (totals.get('')?.get(value) || 0) + (totals.get(name)?.get(value) || 0);
     years.count.textContent = totalFor(years.name, 'undated');
-    for (const { name, options, container, findOptions } of facets) {
+    for (const { name, options, lists, findOptions } of facets) {
       for (const option of options) {
         option.total = totalFor(name, option.value);
         if (option.count.textContent !== String(option.total)) option.count.textContent = String(option.total);
       }
-      const sorted = [...options].sort((a, b) => b.total - a.total || collator.compare(a.text, b.text));
-      sorted.forEach(({ label }, index) => {
-        const current = container.children[index];
-        if (label !== current) container.insertBefore(label, current);
-      });
+      for (const { list, choices } of lists) {
+        choices.sort((a, b) => b.total - a.total || collator.compare(a.text, b.text));
+        choices.forEach(({ label }, index) => {
+          const current = list.children[index];
+          if (label !== current) list.insertBefore(label, current);
+        });
+      }
       findOptions();
     }
     if (panel.contains(focused) && document.activeElement !== focused) focused.focus({ preventScroll: true });
