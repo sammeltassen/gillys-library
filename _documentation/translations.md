@@ -1,11 +1,40 @@
 # English translations
 
-## Catalogue · 23 December 2026
+## Description retranslation · 23 December 2026
+
+Codex (GPT-6) translated **500 descriptions and their 481 footnotes** afresh from the German, working sequentially in 48 batches. These English texts replace every description drafted with OPUS-MT. They are AI translations awaiting human review.
+
+The [description log](description-retranslation.csv) has one row per record, in batch order. Each row gives the PID, the German source checksum, the footnote count, the number of questions at each priority and a link to compare the two languages locally. The numbered groups run from shorter entries to longer essays. All belong to the `direct` batch in [translation provenance](../_data/translations/en/provenance.yml).
+
+### Scope and editorial decisions
+
+- The original `catalogue` batch grouped several translation methods together. The [first translation log](#translation-and-checks) identifies 26 descriptions already translated directly. These cover the 24 works in the Piranesi, Vitruvius and Winckelmann groups, Folio 1–3 and Folio 10. Those descriptions, the eight pilot descriptions and all four shared introductions remain unchanged. Fourteen records have no German description. Other fields and the German data were left intact.
+- Translated the prose and explanatory notes using the [English reference style](#english-references) below. Retained literal titles, inscriptions, quoted entries, shelfmarks and qualifications. Where a quotation needs explanation, the English gloss is separate from the quoted wording. Where the bibliography proposes a correction to a historical catalogue, the transcription and the proposed correction remain distinct.
+- Reassessed the earlier 168 questions on these descriptions. Removed prompts based on the earlier model’s confidence or sentence length. The 121 current CriticMarkup comments identify specific readings, attributions, dates or translation choices to check. All 14 previously high-priority passages still have comments. Three now have normal priority, covering the title of a Prussian office in Octavo 19–24, a periodical title in Octavo 99 and a quotation boundary in Folio 59–62.
+- Checked the 500 source hashes, all footnote labels and references, and all 530 links to records, sources and external resources. Checked dates against the German and restored the omitted life dates of engraver Georg Conrad Bodenehr in [Folio 93](http://localhost:4000/items/folio-93/?lang=both#description). Verified that the remaining English fields match the previous data. These checks do not establish the historical accuracy of the manuscript.
+- Built the site with Jekyll and ran `scripts/check_item_json.rb` successfully. Matched each row in the new log to its rendered description, English footnote anchors, tooltip questions and clean JSON translation. Counted the review priorities on all 548 generated item pages.
+
+### Review after retranslation
+
+The first two columns of figures cover the 500 new descriptions alone. The catalogue filters also include other fields and shared introductions. A question on a shared introduction counts once but appears on each member record.
+
+| Priority | New questions | New descriptions with a question | All questions | Records in the catalogue filter |
+| --- | ---: | ---: | ---: | ---: |
+| [High](http://localhost:4000/?translation-reviews=high) | 23 | 23 | 39 | 60 |
+| [Normal](http://localhost:4000/?translation-reviews=normal) | 98 | 91 | 159 | 135 |
+| [Either](http://localhost:4000/?translation-reviews=high&translation-reviews=normal) | 121 | 111 | 198 | 180 |
+| [Both](http://localhost:4000/?translation-reviews=high&translation-reviews=normal&translation-reviews-match=all) | | 3 | | 15 |
+
+Examples to compare in **Both** mode include the unnamed collaborator in [Octavo 78](http://localhost:4000/items/octavo-78/?lang=both#description), the identification of the engraver in [Folio 19](http://localhost:4000/items/folio-19/?lang=both#description), the conflicting dates for Sulzer’s edition in [Octavo 37–40](http://localhost:4000/items/octavo-37-40/?lang=both#description) and the historical imprints in note 10 of [Octavo 91c](http://localhost:4000/items/octavo-91c/?lang=both#description).
+
+The [earlier work log](translation-log.csv) and [original review queue](translation-review.csv) document the first drafts. Use the comments in the English YAML for current questions and the [editing instructions](#editing-a-review) to resolve them.
+
+## Initial catalogue translation · 23 December 2026
 
 All 548 catalogue records have English text. All 534 descriptions and four shared introductions have translations. The 14 records without a description have translations of their available notes. The original catalogue and collection data are unchanged. **Every English passage still awaits human review.**
 
 - The [work log](translation-log.csv) has one row per record and introduction. It gives the batch, translated field paths, number of footnotes, number of review flags and a local comparison link. Numeric path components start at zero. Each passage in [items.yml](../_data/translations/en/items.yml) and [collections.yml](../_data/translations/en/collections.yml) also records its own source checksum.
-- The [review queue](translation-review.csv) lists 248 checks across 179 records and introductions in the new batch. Start with the 33 high-priority checks. Each row gives the ID, field, reason and a German excerpt. Repeated IDs can refer to different passages. The [pilot notes](#work-log-and-review-queue) below cover the earlier batch separately.
+- The [original review queue](translation-review.csv) listed 248 checks across 179 records and introductions, including 33 high-priority checks. Each row gives the ID, field, reason and a German excerpt. Repeated IDs can refer to different passages. The [pilot notes](#work-log-and-review-queue) below cover the earlier batch separately.
 - A flag can indicate an uncertain reading in the manuscript, a translation choice or a passage selected for a second reading. The queue is a starting point for review. Unflagged text still needs checking.
 
 ### Inline reviews · 23 December 2026
