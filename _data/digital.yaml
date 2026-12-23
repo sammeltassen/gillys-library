@@ -5998,6 +5998,24 @@
   - type: metadata
     url: https://archive.org/metadata/bub_gb_CZby_8XatlYC
     title: Item metadata (JSON)
+- pid: quarto-52
+  provider: udk
+  url: https://opus4.kobv.de/opus4-udk/frontdoor/index/index/docId/920
+  status: verified
+  title: Über den Raub der Cassandra auf einem alten Gefäße von gebrannter Erde
+  date: 1794
+  imprint: 'Weimar: Industrie-Comptoir, 1794'
+  note: The title page bears the library’s shelfmark RK 0045. The university published the scan in 2015.
+  links:
+  - type: pdf
+    url: https://opus4.kobv.de/opus4-udk/files/920/RK+0045.pdf
+    title: Full scan (PDF)
+  - type: metadata
+    url: https://opus4.kobv.de/opus4-udk/citationExport/index/download/docId/920/output/ris
+    title: Catalogue metadata (RIS)
+  - type: metadata
+    url: https://opus4.kobv.de/opus4-udk/citationExport/index/download/docId/920/output/bibtex
+    title: Catalogue metadata (BibTeX)
 - pid: octavo-anhang-132
   provider: ia
   url: https://archive.org/details/bub_gb_fME6AAAAcAAJ

@@ -11050,6 +11050,21 @@
       "thumbnail": "/assets/img/editions/787b3d8428c89e62-start.webp"
     }
   },
+  "https://opus4.kobv.de/opus4-udk/frontdoor/index/index/docId/920": {
+    "plate": {
+      "external_url": "https://opus4.kobv.de/opus4-udk/files/920/RK+0045.pdf#page=88",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/9dd95aa030693c88-plate.webp"
+    },
+    "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+    "start_page": {
+      "external_url": "https://opus4.kobv.de/opus4-udk/files/920/RK+0045.pdf#page=1",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/9dd95aa030693c88-start.webp"
+    }
+  },
   "https://polona.pl/item-view/41135140-e862-4ff1-b296-9b485f22cd85": {
     "plate": {
       "external_url": "https://polona.pl/iiif/3/6bc3ea20-2c81-4c82-ac70-14cbcdcc4c07/full/1200,/0/default.jpg",
