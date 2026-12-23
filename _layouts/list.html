@@ -55,6 +55,10 @@ layout: default
                     {% for provider in site.data.content_providers %}{% if provider[1].roles contains 'host' %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="provider-{{ provider[0] }}"><span>{{ provider[1].name | escape }}</span><small data-count></small></label>
                     {% endif %}{% endfor %}
+                  {% elsif name == 'collection' %}
+                    {% for group_text in site.data.collections %}
+                      <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ group_text.id | escape }}"><span>{{ group_text.title | escape }}</span><small data-count></small></label>
+                    {% endfor %}
                   {% else %}
                     {% for option in group.options %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ option[0] }}"><span>{{ option[1] | escape }}</span><small data-count></small></label>
@@ -120,6 +124,7 @@ layout: default
         {% assign sale = site.data.catalogue_targets.gilly_1801[item.pid] | first %}
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
         {% capture facets %}{{ item.catalogue_location.format }}
+          {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
           {% if item.udk %}udk{% endif %} {% if item.highlight %}highlight{% endif %}
           {% if item.identification_status %}unverified{% endif %}
           {% if item.inventory_title_missing %}missing{% endif %} {% if item.inventory_title_partial %}partial{% endif %} {% if item.inventory_title_incorrect %}incorrect{% endif %}

@@ -14,6 +14,10 @@ facets:
     label: Publication year
     open: true
     undated: No publication date
+  author:
+    label: Authors and contributors
+    field: contributors
+    search: Find a name
   language:
     label: Language
     field: languages
@@ -21,10 +25,8 @@ facets:
     label: Subject
     field: subjects
     search: Find a subject
-  author:
-    label: Authors and contributors
-    field: contributors
-    search: Find a name
+  collection:
+    label: Collections
   digital-editions:
     label: Digital editions
     open: true
