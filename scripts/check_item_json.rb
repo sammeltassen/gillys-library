@@ -10,6 +10,7 @@ require "yaml"
 root = File.expand_path("..", __dir__)
 output = ARGV.fetch(0, File.join(root, "_site"))
 items = YAML.safe_load_file(File.join(root, "_data/index.yaml"))
+collections = YAML.safe_load_file(File.join(root, "_data/collections.yml"))
 labels = YAML.safe_load_file(File.join(root, "_data/metadata.yml"))
 digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
@@ -23,6 +24,24 @@ def check_emphasis(label, values, html)
   abort "#{label}: incorrect source emphasis" unless expected.tally == rendered.tally
 end
 
+def check_related_works(pid, groups, section, output)
+  lists = section.scan(%r{<details class="related-works">(.*?)</details>}m).flatten
+  expected = groups.map { |group| group.fetch("pids") - [pid] }.reject(&:empty?)
+  abort "#{pid}: missing or expanded related works" unless lists.size == expected.size
+  lists.zip(expected).each do |list, members|
+    links = list.scan(%r{<a href="[^"]*/items/([^/]+)/">(.*?)</a>}m)
+    abort "#{pid}: incorrect related works" unless links.map(&:first) == members
+    links.each do |other, link|
+      thumbnail = JSON.parse(File.read(File.join(output, "items", other, "record.json")))["thumbnailUrl"]
+      if thumbnail
+        abort "#{pid}: incorrect cover for #{other}" unless link.include?(%(src="#{URI(thumbnail).path}")) && link.include?('loading="lazy"')
+      else
+        abort "#{pid}: missing fallback cover for #{other}" unless link.include?('class="empty-cover"')
+      end
+    end
+  end
+end
+
 items.sort_by { |item| item.fetch("index") }.each do |item|
   pid = item.fetch("pid")
   directory = File.join(output, "items", pid)
@@ -33,7 +52,23 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect identifier" unless record["identifier"] == pid
   title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
   abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == title
-  check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations"), html.partition("<aside").first)
+  groups = collections.select { |group| group.fetch("pids").include?(pid) }
+  texts = groups.map { |group| group.fetch("text") }
+  check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations") + texts, html.partition("<aside").first)
+  section = html[%r{<section class="item-collection".*?</section>}m]
+  abort "#{pid}: incorrect collection section" unless groups.empty? == section.nil? && html.include?('href="#collection"') == !groups.empty?
+  if section
+    check_related_works(pid, groups, section, output)
+    groups.each do |group|
+      link = %(?collection=#{group.fetch("id")}">#{CGI.escapeHTML(group.fetch("title"))}</a>)
+      abort "#{pid}: missing collection link" unless section.include?(link)
+      text = group.fetch("text")
+      abort "#{pid}: missing introduction" unless CGI.unescapeHTML(section).include?(text[0, 40])
+      text.scan(/\[\^([^\]]+)\]:/).flatten.each do |note|
+        abort "#{pid}: incorrect collection note #{note}" unless html.scan(%(id="fn:#{note}")).one? && section.include?(%(href="#fn:#{note}"))
+      end
+    end
+  end
   url = record.fetch("url")
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
@@ -128,6 +163,17 @@ price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
 by_citation = reviews.group_by { |row| [row["pid"], row["citation"]] }
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
+collection_ids = collections.map { |group| group.fetch("id") }
+abort "Duplicate collection identifiers" unless collection_ids.uniq == collection_ids
+collections.each do |group|
+  key = group.fetch("id")
+  option = %(name="collection" value="#{key}"><span>#{CGI.escapeHTML(group.fetch("title"))}</span>)
+  abort "Missing collection facet for #{key}" unless listing.scan(option).one?
+  members = tokens.select { |_, values| values.split.include?(key) }.keys
+  abort "Incorrect collection members for #{key}" unless members.any? && members.sort == group.fetch("pids").sort
+end
+puts "Verified #{collections.size} collections covering #{collections.flat_map { |group| group.fetch("pids") }.uniq.size} records."
+
 price_keys = labels.fetch("prices").keys.grep(/\A(?:heinsius_|rostisch_)/)
 price_groups = { "heinsius_1813" => "heinsius_1812", "heinsius_undated" => "heinsius_1793" }
 price_keys.each do |key|
