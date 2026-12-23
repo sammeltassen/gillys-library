@@ -1351,6 +1351,17 @@
       "thumbnail": "/assets/img/editions/768843458fe7f7fb-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10468489/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10468489/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10468489_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/93aa74817231b2e6-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10468501/manifest": {
     "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
     "start_page": {
@@ -1549,6 +1560,17 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/0460d7120de98910-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10584754/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10584754/canvas/7",
+      "canvas_index": 6,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10584754_00007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/da45412fee1bf450-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10586415/manifest": {
@@ -2127,6 +2149,25 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/e915e06181fd64d5-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/manifest": {
+    "plate": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/canvas/75",
+      "canvas_index": 74,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11223632_00075/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2e379768c926922d-plate.webp"
+    },
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11223632_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2e379768c926922d-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11232912/manifest": {
@@ -3005,6 +3046,15 @@
       "thumbnail": "/assets/img/editions/1a39c620e37eab1c-start.webp"
     }
   },
+  "https://books.google.com/books?id=2Oe_mZT5SvQC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=2Oe_mZT5SvQC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=2Oe_mZT5SvQC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/8c1e6e2fe5af5c37-start.webp"
+    }
+  },
   "https://books.google.com/books?id=2ZFlAAAAcAAJ": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=2ZFlAAAAcAAJ&printsec=frontcover",
@@ -3012,6 +3062,15 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/61bc9b634d6e529d-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=4LV_uF55it0C": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=4LV_uF55it0C&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=4LV_uF55it0C&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/d95fe7e4d079e5a1-start.webp"
     }
   },
   "https://books.google.com/books?id=4TcImYHeed0C": {
@@ -3048,6 +3107,33 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/81ab831448e285df-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=7atgAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=7atgAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=7atgAAAAcAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/216ec97f7e7ae8b0-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=7hytZpV8vg4C": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=7hytZpV8vg4C&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=7hytZpV8vg4C&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/f6c30d19eb863207-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=8mmfTzyavLEC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=8mmfTzyavLEC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=8mmfTzyavLEC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/ff10baed54ed8646-start.webp"
     }
   },
   "https://books.google.com/books?id=8qtQLhrUOyAC": {
@@ -3140,6 +3226,15 @@
       "thumbnail": "/assets/img/editions/f59ea2ca286c4663-start.webp"
     }
   },
+  "https://books.google.com/books?id=M1IVAAAAQAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=M1IVAAAAQAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=M1IVAAAAQAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/bcbb379e7cc1a21c-start.webp"
+    }
+  },
   "https://books.google.com/books?id=N08e31p9qUoC": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=N08e31p9qUoC&printsec=frontcover",
@@ -3165,6 +3260,15 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/ba39ac27a4b0ce18-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=TaGnRjjHK3MC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=TaGnRjjHK3MC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=TaGnRjjHK3MC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/57708358ef8a527c-start.webp"
     }
   },
   "https://books.google.com/books?id=YuNkAAAAcAAJ": {
@@ -3194,6 +3298,15 @@
       "thumbnail": "/assets/img/editions/7c2166b92c79483e-start.webp"
     }
   },
+  "https://books.google.com/books?id=_XQkRulriWMC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=_XQkRulriWMC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=_XQkRulriWMC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/031ad14f7bbba237-start.webp"
+    }
+  },
   "https://books.google.com/books?id=a7AyRxDKdu0C": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=a7AyRxDKdu0C&printsec=frontcover",
@@ -3201,6 +3314,15 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/7f4ce1bb49215129-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=bsJmAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=bsJmAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=bsJmAAAAcAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/a4ca776be6348c06-start.webp"
     }
   },
   "https://books.google.com/books?id=cRw7IbSb8Z8C": {
@@ -3257,6 +3379,15 @@
       "thumbnail": "/assets/img/editions/fa820b809689c9fc-start.webp"
     }
   },
+  "https://books.google.com/books?id=gQv_1a8FjuYC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=gQv_1a8FjuYC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=gQv_1a8FjuYC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/edbbde56b2d36de1-start.webp"
+    }
+  },
   "https://books.google.com/books?id=g_2H_cDNeSMC": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=g_2H_cDNeSMC&printsec=frontcover",
@@ -3264,6 +3395,15 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/cf79ec516742f2e8-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=jdJiAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=jdJiAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=jdJiAAAAcAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/148d6b06198cb294-start.webp"
     }
   },
   "https://books.google.com/books?id=jsm-xPwP_6gC": {
@@ -3300,6 +3440,14 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/e49eb098c9106e6c-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=mI1CAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=mI1CAAAAcAAJ&pg=PR1",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/fe4ea5c59b982649-start.webp"
     }
   },
   "https://books.google.com/books?id=n4c85PflLBcC": {
@@ -3347,6 +3495,48 @@
       "thumbnail": "/assets/img/editions/57883612c53901d2-start.webp"
     }
   },
+  "https://books.google.com/books?id=p322UgOrFLEC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=p322UgOrFLEC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=p322UgOrFLEC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/d50650b47ffc6b74-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=q3Qv6H-Hm3sC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=q3Qv6H-Hm3sC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=q3Qv6H-Hm3sC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/a1580afd9c793ceb-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=qPFPAAAAcAAJ": {
+    "plate": {
+      "external_url": "https://books.google.com/books?id=qPFPAAAAcAAJ&pg=PA11",
+      "label": "Niche from the Louvre peristyle",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/dd78e37b3a2c7604-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=qPFPAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=qPFPAAAAcAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/dd78e37b3a2c7604-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=qxhnAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=qxhnAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=qxhnAAAAcAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/44cfde047520c545-start.webp"
+    }
+  },
   "https://books.google.com/books?id=r7j11KZmO3sC": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=r7j11KZmO3sC&printsec=frontcover",
@@ -3356,6 +3546,24 @@
       "thumbnail": "/assets/img/editions/21b1b631368fe20a-start.webp"
     }
   },
+  "https://books.google.com/books?id=rH35KOAAzhQC": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=rH35KOAAzhQC&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=rH35KOAAzhQC&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/47d099f53d59d9fd-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=rnhYAAAAcAAJ": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=rnhYAAAAcAAJ&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=rnhYAAAAcAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/de25c104cda2a5a8-start.webp"
+    }
+  },
   "https://books.google.com/books?id=x8FmAAAAcAAJ": {
     "start_page": {
       "external_url": "https://books.google.com/books?id=x8FmAAAAcAAJ&printsec=frontcover",
@@ -3363,6 +3571,15 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/cf01a39dab025f0d-start.webp"
+    }
+  },
+  "https://books.google.com/books?id=xlnfcR0MAz8C": {
+    "start_page": {
+      "external_url": "https://books.google.com/books?id=xlnfcR0MAz8C&printsec=frontcover",
+      "image": "https://books.google.com/books/content?id=xlnfcR0MAz8C&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "label": "Series title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6ae02732e77a09db-start.webp"
     }
   },
   "https://books.google.com/books?id=zBoUAAAAQAAJ": {
@@ -3390,6 +3607,22 @@
       "label": "Opening title",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/b86cf0260e7fed34-start.webp"
+    }
+  },
+  "https://cnum.cnam.fr/pgi/redir.php?ident=8LA18_7&onglet=a": {
+    "plate": {
+      "external_url": "https://cnum.cnam.fr/pgi/fpage.php?8LA18_7/85/100/86/0085/0086",
+      "image": "https://cnum.cnam.fr/GIFS/8LA18_7/0085.P.1.1728.1039.gif",
+      "label": "Plate 1",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/9c6be46986c428f1-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://cnum.cnam.fr/pgi/fpage.php?8LA18_7/1/100/86/0085/0086",
+      "image": "https://cnum.cnam.fr/GIFS/8LA18_7/0001.V.0.624.1040.gif",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/9c6be46986c428f1-start.webp"
     }
   },
   "https://collections.thulb.uni-jena.de/api/iiif/presentation/v2/HisBest_derivate_00019440/manifest": {
@@ -6481,6 +6714,24 @@
       "thumbnail": "/assets/img/editions/2245c8aada56909f-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/1798-gauthey.-dome-du-pantheon-francois/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/1798-gauthey.-dome-du-pantheon-francois$130/canvas",
+      "canvas_index": 130,
+      "image": "https://iiif.archive.org/image/iiif/3/1798-gauthey.-dome-du-pantheon-francois%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_jp2.zip%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_jp2%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_0130.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/e3417a36405620e6-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/1798-gauthey.-dome-du-pantheon-francois$0/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.archive.org/image/iiif/3/1798-gauthey.-dome-du-pantheon-francois%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_jp2.zip%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_jp2%2F1798%20Gauthey.%20Dome%20du%20Panth%C3%A9on%20Fran%C3%A7ois_0000.jp2/full/384,/0/default.jpg",
+      "label": "Half-title",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/e3417a36405620e6-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/A250303/manifest.json": {
     "plate": {
       "canvas": "https://iiif.archive.org/iiif/A250303$234/canvas",
@@ -6498,6 +6749,44 @@
       "label": "Title page",
       "method": "scan metadata",
       "thumbnail": "/assets/img/editions/3837ac8e73cbc6af-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/A252282/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/A252282$391/canvas",
+      "canvas_index": 391,
+      "image": "https://iiif.archive.org/image/iiif/3/A252282%2FA252282_jp2.zip%2FA252282_jp2%2FA252282_0391.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6e641bb2a0cab2a3-plate.webp"
+    },
+    "rights": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/A252282$6/canvas",
+      "canvas_index": 6,
+      "image": "https://iiif.archive.org/image/iiif/3/A252282%2FA252282_jp2.zip%2FA252282_jp2%2FA252282_0006.jp2/full/384,/0/default.jpg",
+      "label": "Series title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6e641bb2a0cab2a3-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/A252283/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/A252283$267/canvas",
+      "canvas_index": 267,
+      "image": "https://iiif.archive.org/image/iiif/3/A252283%2FA252283_jp2.zip%2FA252283_jp2%2FA252283_0267.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/4d2fafeae2775a78-plate.webp"
+    },
+    "rights": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/A252283$6/canvas",
+      "canvas_index": 6,
+      "image": "https://iiif.archive.org/image/iiif/3/A252283%2FA252283_jp2.zip%2FA252283_jp2%2FA252283_0006.jp2/full/384,/0/default.jpg",
+      "label": "Series title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/4d2fafeae2775a78-start.webp"
     }
   },
   "https://iiif.archive.org/iiif/3/BIUSante_00645/manifest.json": {
@@ -6796,6 +7085,24 @@
       "thumbnail": "/assets/img/editions/5834674d26256290-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790$117/canvas",
+      "canvas_index": 117,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_jp2.zip%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_jp2%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_0117.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/634026402f7d0cf0-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790$0/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_jp2.zip%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_jp2%2Fbim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790_0000.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/634026402f7d0cf0-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/bim_eighteenth-century_an-essay-on-the-comparat_beatson-robert_1798/manifest.json": {
     "start_page": {
       "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_an-essay-on-the-comparat_beatson-robert_1798$0/canvas",
@@ -6814,6 +7121,42 @@
       "label": "Title page",
       "method": "scan metadata",
       "thumbnail": "/assets/img/editions/94c74e0e35726127-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780$132/canvas",
+      "canvas_index": 132,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_jp2.zip%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_jp2%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_0132.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/be5cb9b611bc5f4e-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780$0/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_jp2.zip%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_jp2%2Fbim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780_0000.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/be5cb9b611bc5f4e-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/bim_eighteenth-century_communications-to-the-bo_1797_1/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_communications-to-the-bo_1797_1$572/canvas",
+      "canvas_index": 572,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_communications-to-the-bo_1797_1%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_jp2.zip%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_jp2%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_0572.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/90c66c0904ff0584-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_communications-to-the-bo_1797_1$568/canvas",
+      "canvas_index": 568,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_communications-to-the-bo_1797_1%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_jp2.zip%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_jp2%2Fbim_eighteenth-century_communications-to-the-bo_1797_1_0568.jp2/full/384,/0/default.jpg",
+      "label": "Opening of Holland’s text",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/90c66c0904ff0584-start.webp"
     }
   },
   "https://iiif.archive.org/iiif/3/bim_eighteenth-century_eutropii-historiae-roman_eutropius_1783/manifest.json": {
@@ -7410,6 +7753,17 @@
       "thumbnail": "/assets/img/editions/469545349581385d-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/bub_gb_a61lLpcooa8C/manifest.json": {
+    "rights": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/bub_gb_a61lLpcooa8C$4/canvas",
+      "canvas_index": 4,
+      "image": "https://iiif.archive.org/image/iiif/3/bub_gb_a61lLpcooa8C%2Fbub_gb_a61lLpcooa8C_jp2.zip%2Fbub_gb_a61lLpcooa8C_jp2%2Fbub_gb_a61lLpcooa8C_0004.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/fab5d00f11367e6a-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/bub_gb_boNnnXLx1G0C/manifest.json": {
     "rights": "http://creativecommons.org/publicdomain/mark/1.0/",
     "start_page": {
@@ -7737,6 +8091,24 @@
       "label": "Title page",
       "method": "scan metadata",
       "thumbnail": "/assets/img/editions/fac35d2518e1d584-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/dissertationsurl00gaut/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/dissertationsurl00gaut$134/canvas",
+      "canvas_index": 134,
+      "image": "https://iiif.archive.org/image/iiif/3/dissertationsurl00gaut%2Fdissertationsurl00gaut_jp2.zip%2Fdissertationsurl00gaut_jp2%2Fdissertationsurl00gaut_0135.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/72d16daca2f9fcdb-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/dissertationsurl00gaut$4/canvas",
+      "canvas_index": 4,
+      "image": "https://iiif.archive.org/image/iiif/3/dissertationsurl00gaut%2Fdissertationsurl00gaut_jp2.zip%2Fdissertationsurl00gaut_jp2%2Fdissertationsurl00gaut_0005.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/72d16daca2f9fcdb-start.webp"
     }
   },
   "https://iiif.archive.org/iiif/3/dlibra.bibliotekaelblaska.pl.219034_300.56299345/manifest.json": {
@@ -8591,6 +8963,24 @@
       "thumbnail": "/assets/img/editions/89ee9446efd105b2-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/gri_33125011208309/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/gri_33125011208309$3/canvas",
+      "canvas_index": 3,
+      "image": "https://iiif.archive.org/image/iiif/3/gri_33125011208309%2Fgri_33125011208309_jp2.zip%2Fgri_33125011208309_jp2%2Fgri_33125011208309_0003.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/560f7427e3cc040e-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/gri_33125011208309$8/canvas",
+      "canvas_index": 8,
+      "image": "https://iiif.archive.org/image/iiif/3/gri_33125011208309%2Fgri_33125011208309_jp2.zip%2Fgri_33125011208309_jp2%2Fgri_33125011208309_0008.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/560f7427e3cc040e-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/gri_33125012602732/manifest.json": {
     "plate": {
       "canvas": "https://iiif.archive.org/iiif/gri_33125012602732$10/canvas",
@@ -8673,6 +9063,24 @@
       "thumbnail": "/assets/img/editions/5a65656cc2f44646-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/gri_eglisesdesst00silv/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/gri_eglisesdesst00silv$22/canvas",
+      "canvas_index": 22,
+      "image": "https://iiif.archive.org/image/iiif/3/gri_eglisesdesst00silv%2Fgri_eglisesdesst00silv_jp2.zip%2Fgri_eglisesdesst00silv_jp2%2Fgri_eglisesdesst00silv_0022.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/44eba52283b625f7-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/gri_eglisesdesst00silv$8/canvas",
+      "canvas_index": 8,
+      "image": "https://iiif.archive.org/image/iiif/3/gri_eglisesdesst00silv%2Fgri_eglisesdesst00silv_jp2.zip%2Fgri_eglisesdesst00silv_jp2%2Fgri_eglisesdesst00silv_0008.jp2/full/384,/0/default.jpg",
+      "label": "Engraved title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/44eba52283b625f7-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/histoiredesempe08unkngoog/manifest.json": {
     "start_page": {
       "canvas": "https://iiif.archive.org/iiif/histoiredesempe08unkngoog$7/canvas",
@@ -8692,6 +9100,16 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/d4e67578064908d9-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/in.ernet.dli.2015.109575/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/in.ernet.dli.2015.109575$5/canvas",
+      "canvas_index": 5,
+      "image": "https://iiif.archive.org/image/iiif/3/in.ernet.dli.2015.109575%2F2015.109575.A-Treatise-On-Theatres_jp2.zip%2F2015.109575.A-Treatise-On-Theatres_jp2%2F2015.109575.A-Treatise-On-Theatres_0005.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7ea7ff82f8613f40-start.webp"
     }
   },
   "https://iiif.archive.org/iiif/3/ioannisbaptista00pira/manifest.json": {
@@ -8820,6 +9238,24 @@
       "label": "Title page",
       "method": "scan metadata",
       "thumbnail": "/assets/img/editions/4f626ccf95436bb1-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/oeuvresdarchitec00scam/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/oeuvresdarchitec00scam$391/canvas",
+      "canvas_index": 391,
+      "image": "https://iiif.archive.org/image/iiif/3/oeuvresdarchitec00scam%2Foeuvresdarchitec00scam_jp2.zip%2Foeuvresdarchitec00scam_jp2%2Foeuvresdarchitec00scam_0392.jp2/full/384,/0/default.jpg",
+      "label": "Plate",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/17d3c0cef430b9e0-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/oeuvresdarchitec00scam$6/canvas",
+      "canvas_index": 6,
+      "image": "https://iiif.archive.org/image/iiif/3/oeuvresdarchitec00scam%2Foeuvresdarchitec00scam_jp2.zip%2Foeuvresdarchitec00scam_jp2%2Foeuvresdarchitec00scam_0007.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/17d3c0cef430b9e0-start.webp"
     }
   },
   "https://iiif.archive.org/iiif/3/orbisantiquimonu00ober/manifest.json": {
@@ -9132,6 +9568,16 @@
       "thumbnail": "/assets/img/editions/88bff44d68aa1440-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/uvresdrammatiqu01moisgoog/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/uvresdrammatiqu01moisgoog$8/canvas",
+      "canvas_index": 8,
+      "image": "https://iiif.archive.org/image/iiif/3/uvresdrammatiqu01moisgoog%2Fuvresdrammatiqu01moisgoog_tif.zip%2Fuvresdrammatiqu01moisgoog_tif%2Fuvresdrammatiqu01moisgoog_0009.tif/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7aa8c9ecd234eb64-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/veuesdeversaille00swid/manifest.json": {
     "plate": {
       "canvas": "https://iiif.archive.org/iiif/veuesdeversaille00swid$180/canvas",
@@ -9177,6 +9623,166 @@
       "label": "Title page",
       "method": "scan metadata",
       "thumbnail": "/assets/img/editions/4bd73da80be0ec18-start.webp"
+    }
+  },
+  "https://iiif.archive.org/iiif/3/vuesgeneralessur00pomm/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/vuesgeneralessur00pomm$2/canvas",
+      "canvas_index": 2,
+      "image": "https://iiif.archive.org/image/iiif/3/vuesgeneralessur00pomm%2Fvuesgeneralessur00pomm_jp2.zip%2Fvuesgeneralessur00pomm_jp2%2Fvuesgeneralessur00pomm_0003.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/ad07e330bb130996-start.webp"
+    }
+  },
+  "https://iiif.micr.io/BOawI/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/BOawI/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/BOawI/full/384,/0/default.jpg",
+      "label": "Mannenkop met gesloten ogen (RP-P-1985-297)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/ff778fe4f9eee2a1-start.webp"
+    }
+  },
+  "https://iiif.micr.io/HPQsY/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/HPQsY/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/HPQsY/full/384,/0/default.jpg",
+      "label": "Twee helmen (RP-P-1985-285)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/32c4eebfb73886cd-start.webp"
+    }
+  },
+  "https://iiif.micr.io/HTFRt/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/HTFRt/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/HTFRt/full/384,/0/default.jpg",
+      "label": "Twee helmen (RP-P-1985-286)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6d5537112503e8e5-start.webp"
+    }
+  },
+  "https://iiif.micr.io/Jktcc/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/Jktcc/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/Jktcc/full/384,/0/default.jpg",
+      "label": "Vier helmen met dier en mannen (RP-P-2005-131)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/bc6b6783d17c0380-start.webp"
+    }
+  },
+  "https://iiif.micr.io/KMkiW/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/KMkiW/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/KMkiW/full/384,/0/default.jpg",
+      "label": "Mascaron met mannenkop (RP-P-1985-303)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/926a524487dc27c0-start.webp"
+    }
+  },
+  "https://iiif.micr.io/LxEQa/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/LxEQa/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/LxEQa/full/384,/0/default.jpg",
+      "label": "Oude en jonge gestorven krijger (RP-P-2005-129)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/72f35342cb06137c-start.webp"
+    }
+  },
+  "https://iiif.micr.io/MpOFH/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/MpOFH/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/MpOFH/full/384,/0/default.jpg",
+      "label": "Medusa en gestorven krijger (RP-P-2005-123)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/8346b565d8f30ff9-start.webp"
+    }
+  },
+  "https://iiif.micr.io/SBNac/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/SBNac/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/SBNac/full/384,/0/default.jpg",
+      "label": "Mascaron met Medusakop (RP-P-1985-309)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2598ddabc1456bdf-start.webp"
+    }
+  },
+  "https://iiif.micr.io/WUydX/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/WUydX/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/WUydX/full/384,/0/default.jpg",
+      "label": "Vier helmen met leeuw en draken (RP-P-2005-133)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/26ca79f26798a70f-start.webp"
+    }
+  },
+  "https://iiif.micr.io/XNUjc/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/XNUjc/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/XNUjc/full/384,/0/default.jpg",
+      "label": "Mascaron met mannenkop (RP-P-1985-306)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7d56e679870aeb02-start.webp"
+    }
+  },
+  "https://iiif.micr.io/aHWwr/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/aHWwr/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/aHWwr/full/384,/0/default.jpg",
+      "label": "Mannenkop met gesloten ogen (RP-P-1985-295)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/64a00bce613031e1-start.webp"
+    }
+  },
+  "https://iiif.micr.io/ajUWF/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/ajUWF/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/ajUWF/full/384,/0/default.jpg",
+      "label": "Twee helmen met engel en sfinx (RP-P-2005-147)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/5787c7e40f15eb65-start.webp"
+    }
+  },
+  "https://iiif.micr.io/ezSPr/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/ezSPr/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/ezSPr/full/384,/0/default.jpg",
+      "label": "Mascaron met mannenkop (RP-P-1985-302)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/5a4aca147de2d481-start.webp"
+    }
+  },
+  "https://iiif.micr.io/gIbzn/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/gIbzn/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/gIbzn/full/384,/0/default.jpg",
+      "label": "Twee helmen (RP-P-1985-287)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/46219483a2f2afb4-start.webp"
+    }
+  },
+  "https://iiif.micr.io/jQApx/manifest.json": {
+    "start_page": {
+      "canvas": "https://iiif.micr.io/jQApx/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.micr.io/jQApx/full/384,/0/default.jpg",
+      "label": "Twee helmen (RP-P-1985-288)",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/5474fa994fe01a64-start.webp"
     }
   },
   "https://iiif.slub-dresden.de/iiif/2/275353516/manifest.json": {
@@ -10198,6 +10804,86 @@
       "label": "Title page",
       "method": "range label",
       "thumbnail": "/assets/img/editions/a9e7ecabcd22210f-start.webp"
+    }
+  },
+  "https://musenalm.de/almanach/15/": {
+    "plate": {
+      "external_url": "https://musenalm.de/api/files/contents/d7i1js3e93b64zd/alm_15_52027_7vtpf81eg9.jpg",
+      "image": "https://musenalm.de/api/files/contents/d7i1js3e93b64zd/alm_15_52027_7vtpf81eg9.jpg",
+      "label": "Landscape engraving",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/79123e7edebd6fc0-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://musenalm.de/api/files/contents/phqovj0ck0c5bs7/alm_15_52018_jfbil23x17.jpg",
+      "image": "https://musenalm.de/api/files/contents/phqovj0ck0c5bs7/alm_15_52018_jfbil23x17.jpg",
+      "label": "Engraved title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/79123e7edebd6fc0-start.webp"
+    }
+  },
+  "https://musenalm.de/almanach/2489/": {
+    "plate": {
+      "external_url": "https://musenalm.de/api/files/contents/fdg58eh47zucn7t/alm_2489_79009_ae8x85h6hn.jpg",
+      "image": "https://musenalm.de/api/files/contents/fdg58eh47zucn7t/alm_2489_79009_ae8x85h6hn.jpg",
+      "label": "Boat in Cochinchina",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7e8192c2b8d7a2ca-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://musenalm.de/api/files/contents/ircdwetoa08xdaw/alm_2489_79003_14mo766yph.jpg",
+      "image": "https://musenalm.de/api/files/contents/ircdwetoa08xdaw/alm_2489_79003_14mo766yph.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7e8192c2b8d7a2ca-start.webp"
+    }
+  },
+  "https://musenalm.de/almanach/3614/": {
+    "plate": {
+      "external_url": "https://musenalm.de/api/files/contents/jzh489lluqh2v4h/alm_3641_75192_hkztdp9sk5.jpg",
+      "image": "https://musenalm.de/api/files/contents/jzh489lluqh2v4h/alm_3641_75192_hkztdp9sk5.jpg",
+      "label": "Printed music",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/8c5b2ded47fc0c2d-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://musenalm.de/api/files/contents/nk6hmke7gyi524d/alm_3641_75186_n5w95k265e.jpg",
+      "image": "https://musenalm.de/api/files/contents/nk6hmke7gyi524d/alm_3641_75186_n5w95k265e.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/8c5b2ded47fc0c2d-start.webp"
+    }
+  },
+  "https://musenalm.de/almanach/827/": {
+    "plate": {
+      "external_url": "https://musenalm.de/api/files/contents/nscqw1igpg0txgz/alm_827_70385_njwff6qw97.jpg",
+      "image": "https://musenalm.de/api/files/contents/nscqw1igpg0txgz/alm_827_70385_njwff6qw97.jpg",
+      "label": "Portrait of Philippine Charlotte",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6faf6064af2e4c9a-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://musenalm.de/api/files/contents/wi5mhyrkw013lqq/alm_827_70386_23ihhqedns.jpg",
+      "image": "https://musenalm.de/api/files/contents/wi5mhyrkw013lqq/alm_827_70386_23ihhqedns.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/6faf6064af2e4c9a-start.webp"
+    }
+  },
+  "https://musenalm.de/almanach/828/": {
+    "plate": {
+      "external_url": "https://musenalm.de/api/files/contents/pyc5u2g8lawd20z/alm_828_72323_gm5whe73up.jpg",
+      "image": "https://musenalm.de/api/files/contents/pyc5u2g8lawd20z/alm_828_72323_gm5whe73up.jpg",
+      "label": "Portrait of Anna Amalia",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/51a645b4d8c0299d-plate.webp"
+    },
+    "start_page": {
+      "external_url": "https://musenalm.de/api/files/contents/05ok0maano5q3xb/alm_828_72324_d1jeos7cvc.jpg",
+      "image": "https://musenalm.de/api/files/contents/05ok0maano5q3xb/alm_828_72324_d1jeos7cvc.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/51a645b4d8c0299d-start.webp"
     }
   },
   "https://openapi.bnf.fr/presentation/iiif/gallica/1.0.0/presentation/v3/ark:/12148/bd6t53938750c/manifest.json": {
@@ -11349,6 +12035,16 @@
       "thumbnail": "/assets/img/editions/251f2694b2de28ad-start.webp"
     }
   },
+  "https://www.e-rara.ch/i3f/v20/7685644/manifest": {
+    "start_page": {
+      "canvas": "https://www.e-rara.ch/i3f/v20/7685644/canvas/7684497",
+      "canvas_index": 4,
+      "image": "https://www.e-rara.ch/i3f/v20/7684497/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/fc993b8208b0914b-start.webp"
+    }
+  },
   "https://www.e-rara.ch/i3f/v20/8290415/manifest": {
     "start_page": {
       "canvas": "https://www.e-rara.ch/i3f/v20/8290415/canvas/8290424",
@@ -11376,6 +12072,69 @@
       "label": "Digitized artwork",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/ee1c19d95105a36e-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814976": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885833.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885833.jpg",
+      "label": "Venice · Piazza San Marco facing San Geminiano",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/c81cd31768b40005-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814987": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885834.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885834.jpg",
+      "label": "Venice · The Rialto Bridge",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/44192b2b66b5c4bc-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814988": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885835.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885835.jpg",
+      "label": "Venice · The market square at San Giacomo di Rialto",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/5a65b6958227792e-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814989": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885836.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885836.jpg",
+      "label": "Venice · Night procession at San Pietro di Castello",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/52a3272ab0c86ae3-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814990": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885837.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885837.jpg",
+      "label": "Venice · San Giacomo di Rialto and the Palazzo dei Dieci",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/c60c66f2f5fafe25-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814991": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885838.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885838.jpg",
+      "label": "Venice · Santi Giovanni e Paolo",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/f129f74cacfcf63b-start.webp"
+    }
+  },
+  "https://www.metmuseum.org/art/collection/search/814992": {
+    "start_page": {
+      "external_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885839.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885839.jpg",
+      "label": "Venice · Piazza San Marco facing the Basilica and Campanile",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/d14f3b68c6dcb791-start.webp"
     }
   },
   "https://www.rijksmuseum.nl/nl/collectie/RP-P-2016-345": {

@@ -277,7 +277,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 :   Title, publication date and imprint of the digitized edition. The repository’s `volume` label can identify a volume, part or copy.
 
 `match` · `note`
-:   The value `related_edition` flags a known difference from the catalogued edition. A `preparatory_drawing` is a study for a printed plate, as in [Folio 105]({{ '/items/folio-105/' | relative_url }}). Notes explain the relationship, translations or incomplete coverage.
+:   The value `related_edition` flags a known difference from the catalogued edition. A `partial` match identifies a selection of pages, individual prints or volumes from an incomplete set, as in [Folio 115]({{ '/items/folio-115/' | relative_url }}). A `preparatory_drawing` is a study for a printed plate, as in [Folio 105]({{ '/items/folio-105/' | relative_url }}). Notes explain the relationship and the coverage of each link.
 
 `status`
 :   `verified` means access was confirmed at the time of review. `catalogue_attested` means a library catalogue documents the digitization but access to the reader remains unconfirmed.

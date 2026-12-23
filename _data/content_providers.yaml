@@ -37,6 +37,12 @@ central-library-of-geography-and-environmental-protection-institute-of-geography
   name: Central Library of Geography and Environmental Protection. Institute of Geography and Spatial Organization PAS
   roles:
   - contributor
+cnum:
+  name: Conservatoire national des arts et métiers · Cnum
+  url: https://cnum.cnam.fr
+  roles:
+  - host
+  iiif: not_observed
 cologne:
   name: University of Cologne
   roles:
@@ -177,6 +183,12 @@ mpg:
   roles:
   - host
   iiif: verified
+musenalm:
+  name: Musenalm · Theodor Springmann Stiftung
+  url: https://musenalm.de
+  roles:
+  - host
+  iiif: not_observed
 naples:
   name: National Library of Naples
   roles:
@@ -235,7 +247,7 @@ rijksmuseum:
   url: https://www.rijksmuseum.nl
   roles:
   - host
-  iiif: image_only
+  iiif: verified
 royal-academy:
   name: Royal Academy of Arts
   url: https://www.royalacademy.org.uk

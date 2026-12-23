@@ -10691,3 +10691,910 @@
   - type: metadata
     url: https://archive.org/metadata/gri_33125008467892
     title: Item metadata (JSON)
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814976
+  status: verified
+  title: Venice · Piazza San Marco facing San Geminiano
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(1)). The series expanded over time. The selection here does not establish which impressions Gilly owned.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814976
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885833.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814987
+  status: verified
+  title: Venice · The Rialto Bridge
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(2)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814987
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885834.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814988
+  status: verified
+  title: Venice · The market square at San Giacomo di Rialto
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(3)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814988
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885835.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814989
+  status: verified
+  title: Venice · Night procession at San Pietro di Castello
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(4)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814989
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885836.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814990
+  status: verified
+  title: Venice · San Giacomo di Rialto and the Palazzo dei Dieci
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(5)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814990
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885837.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814991
+  status: verified
+  title: Venice · Santi Giovanni e Paolo
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(6)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814991
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885838.jpg
+    title: Full-size print
+- pid: folio-115
+  provider: met
+  url: https://www.metmuseum.org/art/collection/search/814992
+  status: verified
+  title: Venice · Piazza San Marco facing the Basilica and Campanile
+  date: 1763
+  match: partial
+  note: Individual etching by Brustolon, published by Furlanetto (The Met, 60.611.29(7)). One view from the expanded series.
+  links:
+  - type: metadata
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/814992
+    title: Museum object metadata (JSON)
+  - type: image
+    url: https://images.metmuseum.org/CRDImages/dp/original/DP885839.jpg
+    title: Full-size print
+- pid: folio-100
+  provider: ia
+  url: https://archive.org/details/gri_33125011208309
+  status: verified
+  title: Beschreibung der Statüe zu Pferde … König Friderichs des Fünften
+  date: 1774
+  contributor: getty
+  note: The Copenhagen printing has Danish, French and German title pages. Scan 9 shows the German title.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/gri_33125011208309/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/gri_33125011208309
+    title: Item metadata (JSON)
+- pid: octavo-229
+  provider: google
+  url: https://books.google.com/books?id=M1IVAAAAQAAJ
+  status: verified
+  title: Catalogue des livres de la bibliothèque de feu le citoyen Blondel
+  date: 1796
+  note: Paris, Bleuet aîné, an IV. The title gives the address and the starting date of the sale, 1 Vendémiaire an V.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/M1IVAAAAQAAJ
+    title: Volume metadata (Atom XML)
+- pid: klein-format-anhang-11
+  provider: google
+  url: https://books.google.com/books?id=gQv_1a8FjuYC
+  status: verified
+  title: Le culte des Théophilantropes, ou adorateurs de Dieu et amis des hommes
+  date: 1797
+  match: related_edition
+  note: Basel, J. Decker, second edition, 1797. The bibliography gives An VI [1796].
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/gQv_1a8FjuYC
+    title: Volume metadata (Atom XML)
+- pid: klein-format-anhang-18
+  provider: google
+  url: https://books.google.com/books?id=bsJmAAAAcAAJ
+  status: verified
+  title: Cl. Claudianus ex optimorum codicum fide
+  date: 1628
+  note: The engraved title gives Amsterdam, Joannes Janssonius, 1628.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/bsJmAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: octavo-51
+  provider: cnum
+  url: https://cnum.cnam.fr/pgi/redir.php?ident=8LA18_7&onglet=a
+  status: verified
+  title: Architecture périodique, ou notice des travaux et approvisionnemens
+  date: 1792
+  note: Paris, Bureau de l’École d’architecture rurale. Includes the engraved plates.
+  links:
+  - type: page
+    url: https://cnum.cnam.fr/pgi/fpage.php?8LA18_7/1/100/86/0085/0086
+    title: Title page
+  - type: page
+    url: https://cnum.cnam.fr/pgi/fpage.php?8LA18_7/85/100/86/0085/0086
+    title: First plate
+  - type: page
+    url: https://cnum.cnam.fr/pgi/fpage.php?8LA18_7/86/100/86/0085/0086
+    title: Second plate
+- pid: octavo-51
+  provider: google
+  url: https://books.google.com/books?id=rnhYAAAAcAAJ
+  status: verified
+  title: Architecture périodique, ou notice des travaux et approvisionnemens
+  date: 1792
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/rnhYAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: octavo-51
+  provider: google
+  url: https://books.google.com/books?id=7atgAAAAcAAJ
+  status: verified
+  title: Architecture périodique, ou notice des travaux et approvisionnemens
+  date: 1792
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/7atgAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: quarto-10
+  provider: ia
+  url: https://archive.org/details/dissertationsurl00gaut
+  status: verified
+  title: Dissertation sur les dégradations survenues aux piliers du dôme du Panthéon françois
+  date: An VI [1797/98]
+  contributor: getty
+  note: The title page gives Paris, Perronneau, an VI. Internet Archive dates this copy to 1797 and the bibliography to 1798.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/dissertationsurl00gaut/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/dissertationsurl00gaut
+    title: Item metadata (JSON)
+- pid: quarto-10
+  provider: ia
+  url: https://archive.org/details/1798-gauthey.-dome-du-pantheon-francois
+  status: verified
+  title: Dissertation sur les dégradations du Panthéon françois
+  date: 1798
+  note: This version starts with the half-title and reproduces the plates in black and white.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/1798-gauthey.-dome-du-pantheon-francois/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/1798-gauthey.-dome-du-pantheon-francois
+    title: Item metadata (JSON)
+- pid: octavo-anhang-21-22
+  provider: google
+  url: https://books.google.com/books?id=rH35KOAAzhQC
+  status: verified
+  title: Voyage historique d’Italie, tome premier
+  date: 1729
+  match: partial
+  note: Volume 1 of 2, The Hague, M. G. de Merville. No scan of volume 2 was confirmed in this review.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/rH35KOAAzhQC
+    title: Volume metadata (Atom XML)
+- pid: octavo-anhang-74
+  provider: erara
+  url: https://www.e-rara.ch/zuz/content/titleinfo/7685644
+  status: verified
+  title: Litterarische Chronik, zweyter Band
+  date: 1786
+  note: This is the second volume, the one specified in the 1801 catalogue.
+  links:
+  - type: iiif
+    url: https://www.e-rara.ch/i3f/v20/7685644/manifest
+    title: IIIF manifest
+  - type: mets
+    url: https://www.e-rara.ch/oai?verb=GetRecord&metadataPrefix=mets&identifier=7685644
+    title: Volume metadata (METS)
+- pid: octavo-anhang-74
+  provider: google
+  url: https://books.google.com/books?id=jdJiAAAAcAAJ
+  status: verified
+  title: Litterarische Chronik, zweyter Band
+  date: 1786
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/jdJiAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: octavo-anhang-74
+  provider: google
+  url: https://books.google.com/books?id=TaGnRjjHK3MC
+  status: verified
+  title: Litterarische Chronik, zweyter Band
+  date: 1786
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/TaGnRjjHK3MC
+    title: Volume metadata (Atom XML)
+- pid: folio-75
+  provider: ia
+  url: https://archive.org/details/gri_eglisesdesst00silv
+  status: verified
+  title: Les églises des stations de Rome
+  date: '[1640s]'
+  contributor: getty
+  match: partial
+  note: The engraved title and ten views cover the Roman churches. The sale catalogue also lists Lyon and Grenoble.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/gri_eglisesdesst00silv/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/gri_eglisesdesst00silv
+    title: Item metadata (JSON)
+- pid: quarto-63
+  provider: ia
+  url: https://archive.org/details/bim_eighteenth-century_communications-to-the-bo_1797_1
+  status: verified
+  title: Pisé, or the art of building strong and durable walls
+  date: 1797
+  note: Holland’s text opens on scan 569 in the appendix on cottages to volume 1 of Communications to the Board of Agriculture.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/bim_eighteenth-century_communications-to-the-bo_1797_1/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/bim_eighteenth-century_communications-to-the-bo_1797_1
+    title: Item metadata (JSON)
+  - type: page
+    url: https://archive.org/details/bim_eighteenth-century_communications-to-the-bo_1797_1/page/n568/mode/1up
+    title: Read Holland’s contribution on Internet Archive
+- pid: octavo-226-228
+  provider: ia
+  url: https://archive.org/details/A252283
+  status: verified
+  title: Bibliothèque portative d’architecture élémentaire. Seconde partie, l’architecture de Palladio
+  date: 1764
+  contributor: biblioteca-de-la-universidad-de-sevilla
+  match: partial
+  note: Part 2 of the three parts Gilly probably owned. The series title appears on scan 7.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/A252283/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/A252283
+    title: Item metadata (JSON)
+- pid: octavo-226-228
+  provider: ia
+  url: https://archive.org/details/A252282
+  status: verified
+  title: Bibliothèque portative d’architecture élémentaire. Troisième partie, les œuvres d’architecture de Scamozzi
+  date: 1764
+  contributor: biblioteca-de-la-universidad-de-sevilla
+  match: partial
+  note: Part 3 of the series. The series title appears on scan 7.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/A252282/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/A252282
+    title: Item metadata (JSON)
+- pid: octavo-226-228
+  provider: ia
+  url: https://archive.org/details/oeuvresdarchitec00scam
+  status: verified
+  title: Œuvres d’architecture de Vincent Scamozzi
+  date: 1764
+  contributor: getty
+  match: partial
+  note: A second copy of part 3, identified in the publisher’s approval on p. xxxj.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/oeuvresdarchitec00scam/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/oeuvresdarchitec00scam
+    title: Item metadata (JSON)
+- pid: klein-format-anhang-14
+  provider: musenalm
+  url: https://musenalm.de/almanach/3614/
+  status: verified
+  title: Schlesiens Bardenopfer für 1786
+  date: 1786
+  match: partial
+  note: Selected scans include Kausch’s title page and printed music.
+  links:
+  - type: image
+    url: https://musenalm.de/api/files/contents/nk6hmke7gyi524d/alm_3641_75186_n5w95k265e.jpg
+    title: Title page
+  - type: image
+    url: https://musenalm.de/api/files/contents/jzh489lluqh2v4h/alm_3641_75192_hkztdp9sk5.jpg
+    title: Printed music
+- pid: octavo-9-11
+  provider: google
+  url: https://books.google.com/books?id=q3Qv6H-Hm3sC
+  status: verified
+  title: Grundsätze der bürgerlichen Baukunst in drey Theilen, Teil 1
+  date: 1784
+  note: Leipzig, Schwickert. The first volume bears the general title.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/q3Qv6H-Hm3sC
+    title: Volume metadata (Atom XML)
+- pid: octavo-9-11
+  provider: google
+  url: https://books.google.com/books?id=p322UgOrFLEC
+  status: verified
+  title: Grundsätze der bürgerlichen Baukunst, zweyter Theil
+  date: 1785
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/p322UgOrFLEC
+    title: Volume metadata (Atom XML)
+- pid: octavo-9-11
+  provider: google
+  url: https://books.google.com/books?id=8mmfTzyavLEC
+  status: verified
+  title: Grundsätze der bürgerlichen Baukunst, dritter und letzter Theil
+  date: 1786
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/8mmfTzyavLEC
+    title: Volume metadata (Atom XML)
+- pid: octavo-anhang-137
+  provider: ia
+  url: https://archive.org/details/uvresdrammatiqu01moisgoog
+  status: verified
+  title: Œuvres drammatiques de M. de Moissy, nouvelle édition, tome II
+  date: 1773
+  contributor: oxford-university
+  note: The Berlin title page identifies the second volume, the one recorded in Gilly’s library.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/uvresdrammatiqu01moisgoog/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/uvresdrammatiqu01moisgoog
+    title: Item metadata (JSON)
+- pid: octavo-anhang-128
+  provider: mdz
+  url: https://www.digitale-sammlungen.de/en/view/bsb10584754
+  status: verified
+  title: Vom Unterschiede des Akkusativs und Dativs oder des mich und mir
+  date: 1792
+  note: The title page identifies the third, corrected edition published by Arnold Wever in Berlin.
+  links:
+  - type: iiif
+    url: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10584754/manifest
+    title: IIIF manifest
+  - type: metadata
+    url: https://opacplus.bsb-muenchen.de/title/BV004733752?format=marc
+    title: Bavarian State Library catalogue (MARCXML)
+- pid: quarto-anhang-10
+  provider: google
+  url: https://books.google.com/books?id=4LV_uF55it0C
+  status: verified
+  title: Romanorum principum et eorum quorum maxima in Italia imperia fuerunt libri IIII
+  date: 1558
+  note: The Basel title page names Heinrich Petri and also lists De comitiis imperatoriis.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/4LV_uF55it0C
+    title: Volume metadata (Atom XML)
+- pid: quarto-anhang-11
+  provider: ia
+  url: https://archive.org/details/bub_gb_a61lLpcooa8C
+  status: verified
+  title: Reipublicae Romanae commentariorum libri tres
+  date: 1597
+  contributor: national-central-library-of-rome
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/bub_gb_a61lLpcooa8C/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/bub_gb_a61lLpcooa8C
+    title: Item metadata (JSON)
+- pid: octavo-anhang-15
+  provider: ia
+  url: https://archive.org/details/vuesgeneralessur00pomm
+  status: verified
+  title: Vues générales sur l’Italie, Malte, etc. etc.
+  date: An V [1796]
+  contributor: the-newberry-library
+  note: The title page gives Vendémiaire, an V (September–October 1796).
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/vuesgeneralessur00pomm/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/vuesgeneralessur00pomm
+    title: Item metadata (JSON)
+- pid: octavo-anhang-148-153
+  provider: google
+  url: https://books.google.com/books?id=mI1CAAAAcAAJ
+  status: verified
+  title: Lettres sur Dresde à Madame ***
+  date: 1800
+  note: The title page gives Berlin, 1800, De l’imprimerie de G. Hayn. The work was sold by Henri Frölich.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/mI1CAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/en/collection/object/Mannenkop-met-gesloten-ogen--575e2a654954e03e38c2875053b91236
+  status: verified
+  title: Zeughaus, Berlin · Mannenkop met gesloten ogen (RP-P-1985-295)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter. The museum dates these prints to 1759. The bibliography tentatively dates Gilly’s set to around 1770.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/aHWwr/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245912
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Mannenkop-met-gesloten-ogen--8ecbc8cd8a8010aca7dfc1807f899809
+  status: verified
+  title: Zeughaus, Berlin · Mannenkop met gesloten ogen (RP-P-1985-297)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/BOawI/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245914
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Mascaron-met-mannenkop--4b0928ecbf937b79db5e0fea80b4ec8b
+  status: verified
+  title: Zeughaus, Berlin · Mascaron met mannenkop (RP-P-1985-302)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/ezSPr/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245919
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/en/collection/object/Mascaron-met-mannenkop--23356ef59e9dcc9f47f6ce20e49fb220
+  status: verified
+  title: Zeughaus, Berlin · Mascaron met mannenkop (RP-P-1985-303)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/KMkiW/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245920
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Mascaron-met-mannenkop--ff2d49ab9192543daec0af1b328ec011
+  status: verified
+  title: Zeughaus, Berlin · Mascaron met mannenkop (RP-P-1985-306)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/XNUjc/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245923
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Mascaron-met-Medusakop--f6c097e81a0a6813f178440bfa0816db
+  status: verified
+  title: Zeughaus, Berlin · Mascaron met Medusakop (RP-P-1985-309)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/SBNac/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245926
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Twee-helmen--9b5b11731c10e396a4caa184cb86ccfe
+  status: verified
+  title: Zeughaus, Berlin · Twee helmen (RP-P-1985-285)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/HPQsY/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245902
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Twee-helmen--2f09a359e49c1c5f8b4a4e2345f15462
+  status: verified
+  title: Zeughaus, Berlin · Twee helmen (RP-P-1985-286)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/HTFRt/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245903
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Twee-helmen--b1decb9a23cb1e30af278388c5257061
+  status: verified
+  title: Zeughaus, Berlin · Twee helmen (RP-P-1985-287)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/gIbzn/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245904
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Twee-helmen--e76d73b833375a4583a92e91a47ba63d
+  status: verified
+  title: Zeughaus, Berlin · Twee helmen (RP-P-1985-288)
+  date: 1759
+  match: partial
+  note: Individual etching from Rode’s series after Schlüter.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/jQApx/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200245905
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Oude-en-jonge-gestorven-krijger--b644c75e68a757a7a83acf3e31dc96ca
+  status: verified
+  title: Zeughaus, Berlin · Oude en jonge gestorven krijger (RP-P-2005-129)
+  date: 1759
+  match: partial
+  note: Composite sheet after Schlüter. The museum suggests a possible connection to Rode’s Larven. Its inclusion in Gilly’s set is uncertain.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/LxEQa/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200472090
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Medusa-en-gestorven-krijger--f1e4e4b9511602f47d22b3ea5b6fa2d6
+  status: verified
+  title: Zeughaus, Berlin · Medusa en gestorven krijger (RP-P-2005-123)
+  date: 1759
+  match: partial
+  note: Composite sheet after Schlüter. The museum suggests a possible connection to Rode’s Larven. Its inclusion in Gilly’s set is uncertain.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/MpOFH/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200472087
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Twee-helmen-met-engel-en-sfinx--a04b653698202e6d441b461dfe456332
+  status: verified
+  title: Zeughaus, Berlin · Twee helmen met engel en sfinx (RP-P-2005-147)
+  date: 1759
+  match: partial
+  note: Composite sheet after Schlüter. The museum suggests a possible connection to Rode’s Larven. Its inclusion in Gilly’s set is uncertain.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/ajUWF/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200472097
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Vier-helmen-met-dier-en-mannen--2cfbd6a8c47ddae9a635978873bf0519
+  status: verified
+  title: Zeughaus, Berlin · Vier helmen met dier en mannen (RP-P-2005-131)
+  date: 1759
+  match: partial
+  note: Composite sheet after Schlüter. The museum suggests a possible connection to Rode’s Larven. Its inclusion in Gilly’s set is uncertain.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/Jktcc/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200472098
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: folio-101
+  provider: rijksmuseum
+  url: https://www.rijksmuseum.nl/nl/collectie/object/Vier-helmen-met-leeuw-en-draken--592f21a66e92b2ca83e86babf8a9242c
+  status: verified
+  title: Zeughaus, Berlin · Vier helmen met leeuw en draken (RP-P-2005-133)
+  date: 1759
+  match: partial
+  note: Composite sheet after Schlüter. The museum suggests a possible connection to Rode’s Larven. Its inclusion in Gilly’s set is uncertain.
+  links:
+  - type: iiif
+    url: https://iiif.micr.io/WUydX/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://id.rijksmuseum.nl/200472099
+    title: Rijksmuseum object record (Linked Art JSON-LD)
+- pid: quarto-57
+  provider: ia
+  url: https://archive.org/details/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790
+  status: verified
+  title: A treatise on theatres
+  date: 1790
+  note: The title page names George Saunders and the Architectural Library of I. and J. Taylor in London.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/bim_eighteenth-century_a-treatise-on-theatres-_saunders-george_1790
+    title: Item metadata (JSON)
+- pid: quarto-57
+  provider: ia
+  url: https://archive.org/details/in.ernet.dli.2015.109575
+  status: verified
+  title: A treatise on theatres
+  date: 1790
+  note: Digital Library of India scan. For the plates see the other Internet Archive copy.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/in.ernet.dli.2015.109575/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/in.ernet.dli.2015.109575
+    title: Item metadata (JSON)
+- pid: octavo-219
+  provider: google
+  url: https://books.google.com/books?id=xlnfcR0MAz8C
+  status: verified
+  title: Reise nach Griechenland. Aus dem Französischen in einem Auszuge übersetzt
+  date: 1789
+  note: This abridgement appears in Bibliothek der neuesten Reisebeschreibungen, volume 12, section 1. The series title gives Frankfurt and Leipzig, Weigel and Schneider, 1789. The bibliography gives Nuremberg for the same publisher and year.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/xlnfcR0MAz8C
+    title: Volume metadata (Atom XML)
+- pid: octavo-219
+  provider: google
+  url: https://books.google.com/books?id=qxhnAAAAcAAJ
+  status: verified
+  title: Savarys Reise nach Griechenland und Bemerkungen über die Türken
+  date: 1789
+  match: related_edition
+  note: Leipzig, G. J. Göschen. The bibliography discusses this longer title alongside the Weigel and Schneider version.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/qxhnAAAAcAAJ
+    title: Volume metadata (Atom XML)
+- pid: klein-format-anhang-30
+  provider: musenalm
+  url: https://musenalm.de/almanach/15/
+  status: verified
+  title: Calender der Musen und Grazien für das Jahr 1796
+  date: 1796
+  match: partial
+  note: Selected scans include the engraved title, cover and illustrations.
+  links:
+  - type: image
+    url: https://musenalm.de/api/files/contents/phqovj0ck0c5bs7/alm_15_52018_jfbil23x17.jpg
+    title: Engraved title page
+  - type: image
+    url: https://musenalm.de/api/files/contents/d7i1js3e93b64zd/alm_15_52027_7vtpf81eg9.jpg
+    title: Landscape engraving
+- pid: klein-format-anhang-36
+  provider: musenalm
+  url: https://musenalm.de/almanach/2489/
+  status: verified
+  title: Historisches Taschenbuch für das Jahr 1798. Des Grafen Macartney Gesandtschaftsreise nach China
+  date: 1798
+  match: partial
+  note: Selected pages and plates from the first part, the part recorded for Gilly.
+  links:
+  - type: image
+    url: https://musenalm.de/api/files/contents/ircdwetoa08xdaw/alm_2489_79003_14mo766yph.jpg
+    title: Title page
+  - type: image
+    url: https://musenalm.de/api/files/contents/fdg58eh47zucn7t/alm_2489_79009_ae8x85h6hn.jpg
+    title: Boat in Cochinchina
+- pid: octavo-anhang-2
+  provider: google
+  url: https://books.google.com/books?id=_XQkRulriWMC
+  status: verified
+  title: Anfangsgründe der griechischen Sprache
+  date: 1788
+  match: related_edition
+  note: Second edition, Leipzig, 1788. The catalogue specifies the third edition of 1790.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/_XQkRulriWMC
+    title: Volume metadata (Atom XML)
+- pid: octavo-anhang-2
+  provider: google
+  url: https://books.google.com/books?id=7hytZpV8vg4C
+  status: verified
+  title: Anfangsgründe der griechischen Sprache
+  date: 1796
+  match: related_edition
+  note: Fourth edition, Leipzig, Johann Ambrosius Barth, 1796. Gilly’s was the third edition of 1790.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/7hytZpV8vg4C
+    title: Volume metadata (Atom XML)
+- pid: folio-41
+  provider: ia
+  url: https://archive.org/details/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780
+  status: verified
+  title: Commentaires sur Vitruve, éclaircis par des figures
+  date: 1780
+  note: The London title page names W. Newton and P. Elmsly and gives the year as MDCCLXXX.
+  links:
+  - type: iiif
+    url: https://iiif.archive.org/iiif/3/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780/manifest.json
+    title: IIIF manifest
+  - type: metadata
+    url: https://archive.org/metadata/bim_eighteenth-century_commentaires-sur-vitruve_newton-william-archite_1780
+    title: Item metadata (JSON)
+- pid: octavo-210
+  provider: mdz
+  url: https://www.digitale-sammlungen.de/en/view/bsb10468489
+  status: verified
+  title: Neueste Reisen durch Schottland und Ireland
+  date: 1784
+  links:
+  - type: iiif
+    url: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10468489/manifest
+    title: IIIF manifest
+  - type: metadata
+    url: https://opacplus.bsb-muenchen.de/title/BV001722732?format=marc
+    title: Bavarian State Library catalogue (MARCXML)
+- pid: folio-121
+  provider: mdz
+  url: https://www.digitale-sammlungen.de/en/view/bsb11223632
+  status: verified
+  title: Anweisung zu Schlosserarbeiten, mit Zeichnungen. Erster Theil
+  date: '[1801]'
+  match: related_edition
+  note: The Bavarian State Library dates this first part to 1801. Its title page gives Augsburg and the author’s own imprint. The bibliography cites Lotter, 1795.
+  links:
+  - type: iiif
+    url: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/manifest
+    title: IIIF manifest
+  - type: metadata
+    url: https://opacplus.bsb-muenchen.de/title/BV011089744?format=marc
+    title: Bavarian State Library catalogue (MARCXML)
+- pid: klein-format-anhang-34
+  provider: musenalm
+  url: https://musenalm.de/almanach/827/
+  status: verified
+  title: Almanac historique & généalogique pour l’année 1792
+  date: 1792
+  match: partial
+  note: Selected scans of the French issue include the engraved title and the portrait of Philippine Charlotte described in the bibliography.
+  links:
+  - type: image
+    url: https://musenalm.de/api/files/contents/wi5mhyrkw013lqq/alm_827_70386_23ihhqedns.jpg
+    title: Title page
+  - type: image
+    url: https://musenalm.de/api/files/contents/nscqw1igpg0txgz/alm_827_70385_njwff6qw97.jpg
+    title: Portrait of Philippine Charlotte
+- pid: klein-format-anhang-35
+  provider: musenalm
+  url: https://musenalm.de/almanach/828/
+  status: verified
+  title: Historisch Genealogischer Calender auf das Jahr 1793
+  date: 1793
+  match: related_edition
+  note: Selected scans from the German issue, including the portrait of Anna Amalia described for Gilly’s French issue.
+  links:
+  - type: image
+    url: https://musenalm.de/api/files/contents/05ok0maano5q3xb/alm_828_72324_d1jeos7cvc.jpg
+    title: Title page
+  - type: image
+    url: https://musenalm.de/api/files/contents/pyc5u2g8lawd20z/alm_828_72323_gm5whe73up.jpg
+    title: Portrait of Anna Amalia
+- pid: klein-format-5-7
+  provider: google
+  url: https://books.google.com/books?id=2Oe_mZT5SvQC
+  status: verified
+  title: Le voyageur à Paris, tableau pittoresque et moral de cette capitale
+  date: 1800
+  match: related_edition
+  note: All three volumes in one scan. This second edition (Paris, veuve Devaux, an VIII) has the same pagination as the 1797 set in the bibliography, 176, 180 and 248 pages.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/2Oe_mZT5SvQC
+    title: Volume metadata (Atom XML)
+  - type: page
+    url: https://books.google.com/books?id=2Oe_mZT5SvQC&pg=RA1-PA3
+    title: Volume 2 title page
+  - type: page
+    url: https://books.google.com/books?id=2Oe_mZT5SvQC&pg=RA2-PA3
+    title: Volume 3 title page
+- pid: quarto-13
+  provider: google
+  url: https://books.google.com/books?id=qPFPAAAAcAAJ
+  status: verified
+  title: Études d’architecture, première suite
+  date: 1755
+  note: The engraved title identifies Pierre Patte’s first suite. The plates include a niche from the Louvre peristyle.
+  links:
+  - type: metadata
+    url: https://books.google.com/books/feeds/volumes/qPFPAAAAcAAJ
+    title: Volume metadata (Atom XML)
+  - type: page
+    url: https://books.google.com/books?id=qPFPAAAAcAAJ&pg=PA11
+    title: Louvre peristyle engraving
