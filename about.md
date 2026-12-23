@@ -69,7 +69,11 @@ Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen
 - <a class="manifest" href="https://www.e-rara.ch/content/titleinfo/22802993" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.obd_1848.manifest }}"><em>Verzeichniss der in der Bibliothek der königl. Ober-Baudeputation vorhandenen Werke</em> (1848)</a>
 - <a class="manifest" href="https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1854.manifest }}"><em>Verzeichniss der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin</em> (1854)</a>
 - <a class="manifest" href="https://digital.zlb.de/viewer/image/34431674/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1893.manifest }}"><em>Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin</em> (1893)</a>
-- [View the *Sammlung Friedrich Gilly* of the Berlin University of the Arts in which 180 original works have survived.](https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=lsr32%2Cexact%2CSammlung%20Friedrich%20Gilly%2CAND&search_scope=default_scope&vid=UDK&mode=advanced)
+- [*Sammlung Friedrich Gilly* at the Universität der Künste Berlin](https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=lsr32%2Cexact%2CSammlung%20Friedrich%20Gilly%2CAND&search_scope=default_scope&vid=UDK&mode=advanced)
+
+{% assign udk_holdings = site.data.index | where_exp: 'item', 'item.udk' %}
+{% assign replacements = udk_holdings | where: 'replacement_or_other_collection', true %}
+The bibliography identifies [surviving copies for {{ udk_holdings.size | minus: replacements.size }} entries]({{ '/' | relative_url }}?research=surviving) at the Universität der Künste Berlin. For [{{ replacements.size }} further entries]({{ '/' | relative_url }}?research=replacement), it lists replacements or copies from other collections. The [holdings filter]({{ '/' | relative_url }}?inventories=udk) includes all {{ udk_holdings.size }} entries.
 
 ### Historical price sources
 {: #historical-prices}
@@ -189,11 +193,11 @@ References to other works use Markdown links such as `[Octavo 78](/items/octavo-
 `description` · `index_cross_reference`
 :   Research commentary with Markdown footnotes and cross-references from the alphabetical bibliography.
 
-`highlight` · `replacement_or_other_collection`
-:   Black headings in the research manuscript (`true`) indicate surviving copies and grey headings (`false`) indicate displaced or missing copies. The second flag marks a replacement acquired after 1802 or a copy from another collection.
+`replacement_or_other_collection`
+:   The researchers marked [replacements or copies from other collections]({{ '/' | relative_url }}?research=replacement) with an asterisk. Their foreword explains that replacements were acquired after 1802. Starred entries have this field set to `true`.
 
-`udk` · `udk_as_written`
-:   The shelfmark at the Universität der Künste Berlin and any variant form in the manuscript.
+`udk` · `udk_as_written` · `udk_url` · `analysis.udk_note`
+:   The current shelfmark at the Universität der Künste Berlin, the manuscript reading where it differs, a direct catalogue link when available and an optional explanatory note. Search accepts both shelfmark forms. In [Octavo 26]({{ '/items/octavo-26/' | relative_url }}#inventories), the library holds a later issue of the work. The [Surviving copies]({{ '/' | relative_url }}?research=surviving) filter selects entries with a shelfmark and no asterisk. These correspond to the black headings in the manuscript. Grey headings indicate displaced or missing originals.
 
 `extent` · `illustrations` · `binding` · `orientation` · `orientation_qualifier`
 :   Pagination or collation, illustrations and binding. A landscape format can be qualified as `possible`.
@@ -272,7 +276,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 :   The edition’s homepage or reader, a corresponding scan at another site and a thumbnail URL, where available.
 
 `links`
-:   Additional resources, each with a `type`, `title` and `url`. For example, `iiif` identifies a Presentation manifest and `iiif_image` an image service. A link can have its own `status` or a `role` of `alternate`.
+:   Additional resources, each with a `type`, `title` and `url`. For example, `iiif` identifies a Presentation manifest, `iiif_image` an image service and `pdf` a downloadable scan. A link can have its own `status` or a `role` of `alternate`.
 </details>
 
 ### How this project uses AI
