@@ -54,6 +54,8 @@ facets:
     label: Research
     options:
       highlight: Highlighted
+      annotations: With inscriptions or annotations
+      illustrations: With illustration details
       unverified: Unverified work
       missing: Missing 1801 title
       partial: Partial 1801 title

@@ -126,6 +126,8 @@ layout: default
         {% capture facets %}{{ item.catalogue_location.format }}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
           {% if item.udk %}udk{% endif %} {% if item.highlight %}highlight{% endif %}
+          {% if item.annotations.size > 0 %}annotations{% endif %}
+          {% if item.illustrations.size > 0 and item.illustrations != '-' %}illustrations{% endif %}
           {% if item.identification_status %}unverified{% endif %}
           {% if item.inventory_title_missing %}missing{% endif %} {% if item.inventory_title_partial %}partial{% endif %} {% if item.inventory_title_incorrect %}incorrect{% endif %}
           {% if identified.size > 0 %}digital{% else %}no-digital{% endif %} {% if has_iiif %}iiif{% else %}no-iiif{% endif %}

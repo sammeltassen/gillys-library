@@ -32,11 +32,17 @@ The codes use ISO 639 two-letter forms where available, with `grc` for Ancient G
 - Records 109, 424 and 544–548 have empty date lists. All seven appear with an unrestricted period. **Publication year → No publication date** (`?year=undated`) shows only undated works. Clearing it restores the previous period.
 - The dates of records 448 and 506 follow the imprints in the bibliography. The notes flag the discrepancies with [STCN 333970810](https://data.cerl.org/stcn/333970810) and [STCN 100531393](https://data.cerl.org/stcn/100531393) for later review.
 
+## Copy details in Research
+
+The two Research options use the bibliography’s dedicated copy fields. **With inscriptions or annotations** (`?research=annotations`) matches 103 records with one or more entries in `annotations`. **With illustration details** (`?research=illustrations`) matches 126 records with descriptions in `illustrations`. **Match any** returns 140 records and **Match all** returns 89.
+
+The 21 records with just a dash in `illustrations` display “No details given in the bibliography”. They do not count towards the illustration filter. A missing value or dash gives no basis for concluding that the book lacked illustrations. Mentions in titles, image previews and IIIF annotations do not affect either filter.
+
 ## Display and verification
 
 The year, language, subject and contributor links on an item page open the corresponding catalogue filter. Query parameters are `from`, `to`, `language`, `subject` and `author`. The two text filters within the longer lists narrow the available choices. The main search includes subjects and contributor names. Without JavaScript, the static list, item metadata, notes and data downloads remain readable.
 
-The item pages now include copy status, physical details, provenance, annotations, research remarks, source and identification details, host volumes, variant shelfmarks and transcriptions, cross-references and historical price references where available. English labels accompany the original wording. Of 209 records with populated price references, two have only an unpriced citation. Empty source entries and explicit dashes are omitted. The structured currency breakdowns, source typography markers and internal reference keys remain in the catalogue downloads.
+Catalogue **Details** and **Copy and research notes** on item pages share the same rows for orientation, extent, illustrations, binding, ownership, annotations, remarks, other details and bibliography cross-references. English labels accompany the original wording. Item pages also give copy status, source and identification details, host volumes, variant transcriptions, catalogue entries and historical prices where available. Of 209 records with populated price references, two have only an unpriced citation. The site omits empty catalogue and price citations. The structured currency breakdowns and internal reference keys remain in the catalogue downloads.
 
 JSON and CSV carry the full analysis. Item JSON-LD uses `keywords` for subjects and `inLanguage` for identified languages. It keeps the existing conservative publication and authorship rules. The facet index is never used to turn an editor into an author or a possible date into an exact publication date.
 

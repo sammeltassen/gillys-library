@@ -201,6 +201,8 @@ References to other works use Markdown links such as `[Octavo 78](/items/octavo-
 `ownership` · `annotations` · `remarks` · `other_details`
 :   Ownership marks and earlier shelfmarks, inscriptions, the researchers’ remarks and other details of the copy.
 
+The Research filters for [inscriptions or annotations]({{ '/' | relative_url }}?research=annotations) and [illustration details]({{ '/' | relative_url }}?research=illustrations) use the corresponding fields in the bibliography. A dash in the illustration field means no details were given. The book may still contain illustrations.
+
 `catalogue_references`
 :   Citations grouped by library catalogue and year. Each citation can include page numbers (`pages`), the original wording (`text`) and cross-references.
 
