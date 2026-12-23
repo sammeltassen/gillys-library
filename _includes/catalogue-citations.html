@@ -22,7 +22,10 @@
           <div>
             {% if ref.text %}{% include metadata-value.html value=ref.text %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}
             {% if ref.source == 'scan_review' %}<small>{% include ai-tag.html context="catalogue identification" %} Identified in the catalogue scan.</small>{% endif %}
-            {% if ref.see_pid %} · <a href="{{ '/items/' | append: ref.see_pid | append: '/' | relative_url }}">See linked record</a>{% endif %}
+            {% if ref.see_pid %}
+              {% assign target_path = '/items/' | append: ref.see_pid | append: '/' %}
+              {% unless ref.text contains target_path %} · <a href="{{ target_path | relative_url }}">See linked record</a>{% endunless %}
+            {% endif %}
           </div>
         {% endfor %}
         {% for target in targets %}

@@ -45,10 +45,11 @@ module GillysLibrary
   module CatalogueFilters
     extend self
 
-    # Omit notes and inline emphasis from plain-text labels and metadata.
+    # Keep cross-reference labels, omitting links, footnotes and emphasis in plain text.
     # Match Markdown underscores at word boundaries, leaving URL components intact.
     def catalogue_plain_text(value)
       value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
+           .gsub(%r{\[([^\[\]\n]+)\]\(/[^)\n]+\)}, '\1')
            .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
     end
 
