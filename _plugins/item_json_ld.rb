@@ -20,6 +20,13 @@ module GillysLibrary
         "thumbnailUrl" => thumbnail,
         "mainEntity" => catalogue_work(item, url)
       }.compact
+      translation = @context.registers[:site].data.dig("english", "items", item["pid"], "description", "text")
+      if translation
+        data["mainEntity"]["description"] = [
+          { "@language" => "de", "@value" => data["mainEntity"].fetch("description") },
+          { "@language" => "en", "@value" => plain_text(translation) }
+        ]
+      end
       data["mentions"] = editions unless editions.empty?
 
       # The same JSON is also embedded in HTML. A transcribed </script> must stay text.

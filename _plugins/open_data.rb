@@ -2,12 +2,16 @@
 
 require "csv"
 require "json"
+require "yaml"
 
 module GillysLibrary
   class OpenData < Jekyll::Generator
     def generate(site)
       export(site, "catalogue", site.data.fetch("index"), %w[pid index author title original_title format publisher udk])
       export(site, "digital-editions", site.data.fetch("digital"), %w[pid provider title date volume url status match])
+      english = site.data.fetch("english")
+      write_page(site, "translations-en.json", JSON.pretty_generate(english) + "\n")
+      write_page(site, "translations-en.yml", YAML.dump(english))
     end
 
     private
