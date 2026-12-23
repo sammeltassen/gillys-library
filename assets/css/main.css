@@ -475,7 +475,10 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   border-color: currentColor;
   text-decoration: none;
 }
-.description { font-style: italic; }
+.metadata u, .item-description u {
+  text-underline-offset: .12em;
+  text-decoration-skip-ink: none;
+}
 .edition-list {
   margin: 0;
   padding: 0;

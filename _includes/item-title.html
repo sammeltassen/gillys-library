@@ -1,5 +1,5 @@
 {%- if include.item.inventory_title_missing or include.item.inventory_title_incorrect or include.item.inventory_title_partial -%}
-  {%- assign supplied = include.item.title | strip -%}
+  {%- assign supplied = include.item.title | catalogue_plain_text | strip -%}
   {%- assign first = supplied | slice: 0 -%}{%- assign last = supplied | slice: -1 -%}
   {%- if first == '[' and last == ']' -%}{{ supplied | escape }}{%- else -%}[{{ supplied | escape }}]{%- endif -%}
-{%- else -%}{{ include.item.original_title | without_footnotes | strip | escape }}{%- endif -%}
+{%- else -%}{{ include.item.original_title | catalogue_plain_text | strip | escape }}{%- endif -%}

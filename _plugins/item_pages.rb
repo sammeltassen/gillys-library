@@ -43,9 +43,13 @@ module GillysLibrary
   end
 
   module CatalogueFilters
-    # Catalogue notes follow the transcription as Markdown footnote definitions.
-    def without_footnotes(value)
+    extend self
+
+    # Omit notes and inline emphasis from plain-text labels and metadata.
+    # Match Markdown underscores at word boundaries, leaving URL components intact.
+    def catalogue_plain_text(value)
       value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
+           .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
     end
 
     def catalogue_excerpt(text, limit)

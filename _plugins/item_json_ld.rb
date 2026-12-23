@@ -29,7 +29,7 @@ module GillysLibrary
     private
 
     def plain_text(value)
-      text = without_footnotes(value).split.join(" ")
+      text = catalogue_plain_text(value).split.join(" ")
       text unless text.empty? || text == "-"
     end
 

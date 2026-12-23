@@ -47,7 +47,7 @@ module GillysLibrary
 
     def label(item, edition, link, count, index, providers)
       provider = providers.fetch(edition.fetch("provider")).fetch("name")
-      title = edition["title"] || item.fetch("title")
+      title = edition["title"] || CatalogueFilters.catalogue_plain_text(item.fetch("title"))
       volume = edition["volume"]
       detail = link["title"].to_s.sub(/\AIIIF manifest(?: \(Presentation \d+\))?(?: · )?/i, "")
       if detail.match?(/\A(?:volume|band)\b/i)

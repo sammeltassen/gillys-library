@@ -3,9 +3,9 @@
 {%- capture summary -%}
   {{- byline | strip_html -}}
   {%- if include.item.publisher and include.item.publisher != '-' %}
-    · {{ include.item.publisher | without_footnotes | strip | escape }}
+    · {{ include.item.publisher | catalogue_plain_text | strip | escape }}
   {%- endif %}
-  · {{ include.item.description | default: include.item.title | without_footnotes | escape }}
+  · {{ include.item.description | default: include.item.title | catalogue_plain_text | escape }}
 {%- endcapture -%}
 {%- assign summary = summary | catalogue_excerpt: 32 -%}
 <title>{{ heading }} · {{ site.title | escape }}</title>
@@ -13,7 +13,7 @@
     <link rel="alternate" type="application/json" title="Schema.org JSON-LD" href="{{ page.json_path | absolute_url | escape }}">
     <script type="application/ld+json">{{ json_ld }}</script>
     <meta name="description" content="{{ summary }}">
-    <meta name="DC.title" content="{{ include.item.title | normalize_whitespace | escape }}">
+    <meta name="DC.title" content="{{ include.item.title | catalogue_plain_text | normalize_whitespace | escape }}">
     {%- if include.item.author and include.item.author != '-' %}
     <meta name="author" content="{{ include.item.author | escape }}">
     <meta name="DC.creator" content="{{ include.item.author | escape }}">

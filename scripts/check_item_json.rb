@@ -15,6 +15,14 @@ digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
 
+def check_emphasis(label, values, html)
+  expected = values.flatten.compact.join("\n").scan(%r{\b_([^_\n]+)_\b|<u>([^<]+)</u>}).map do |italic, underline|
+    italic ? ["em", italic] : ["u", underline]
+  end
+  rendered = html.scan(%r{<(em|u)>(.*?)</\1>}m).map { |tag, text| [tag, CGI.unescapeHTML(text)] }
+  abort "#{label}: incorrect source emphasis" unless expected.tally == rendered.tally
+end
+
 items.sort_by { |item| item.fetch("index") }.each do |item|
   pid = item.fetch("pid")
   directory = File.join(output, "items", pid)
@@ -23,7 +31,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   embedded = html.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
   abort "#{pid}: expected one matching JSON-LD block" unless embedded.one? && JSON.parse(embedded.first) == record
   abort "#{pid}: incorrect identifier" unless record["identifier"] == pid
-  abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == item.fetch("title").split.join(" ")
+  title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
+  abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == title
+  check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations"), html.partition("<aside").first)
   url = record.fetch("url")
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
@@ -112,6 +122,7 @@ end
 base_path = id.path.delete_suffix("/iiif/collection.json")
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
 listing = File.read(File.join(output, "index.html"))
+check_emphasis("Catalogue", items.map { |item| item.values_at("title", "description") }, listing)
 abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_path}/about/#use-of-ai"))
 price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)

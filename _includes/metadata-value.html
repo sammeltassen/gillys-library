@@ -1,6 +1,7 @@
-{%- if include.value contains '[^' -%}
+{%- assign formatted_value = include.value | escape -%}
+{%- if include.value contains '[^' or include.value contains '_' -%}
   {%- comment -%}Protect transcribed quotation marks and ellipses from smart punctuation.{%- endcomment -%}
-  {{- include.value | escape | replace: '...', '&#46;&#46;&#46;' | markdownify -}}
-{%- else -%}
-  {{- include.value | escape -}}
+  {%- assign formatted_value = formatted_value | replace: '...', '&#46;&#46;&#46;' | markdownify -%}
 {%- endif -%}
+{%- comment -%}Allow only plain underline tags from the manuscript transcription.{%- endcomment -%}
+{{- formatted_value | replace: '&lt;u&gt;', '<u>' | replace: '&lt;/u&gt;', '</u>' -}}
