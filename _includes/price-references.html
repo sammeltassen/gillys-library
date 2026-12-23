@@ -1,0 +1,32 @@
+{% capture price_rows %}
+  {% for reference in include.item.price_references %}
+    {% assign citation = reference[0] %}
+    {% assign price = reference[1] %}
+    {% unless price.text %}{% continue %}{% endunless %}
+    <dt>{{ site.data.metadata.prices[citation] | escape }}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</dt>
+    <dd data-citation="{{ citation | escape }}">
+      <div lang="de">{% include metadata-value.html value=price.text %}</div>
+      {% assign review_note = site.data.price_sources[citation].unlocated[include.item.pid] %}
+      {% if review_note %}<div>{% include ai-tag.html context="price review" %} {{ review_note | escape }}</div>{% endif %}
+      {% comment %}Undated or differently dated citations can point to more than one scanned edition.{% endcomment %}
+      {% for source in site.data.price_sources %}
+        {% assign key = source[0] %}
+        {% assign catalogue = source[1] %}
+        {% for target in site.data.catalogue_targets[key][include.item.pid] %}
+          {% assign cited_as = target.citation | default: key %}
+          {% if cited_as == citation %}
+            {% if target.note %}<div>{% include ai-tag.html context="price review" %} {{ target.note | escape }}</div>{% endif %}
+            {% include passage-preview.html manifest=catalogue.manifest target=target label=catalogue.label %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    </dd>
+  {% endfor %}
+{% endcapture %}
+{% assign price_rows = price_rows | strip %}
+{% unless price_rows == empty %}
+  <details class="inventory-records price-references">
+    <summary><h2>Historical price references</h2></summary>
+    <div id="prices"><dl id="price-sources">{{ price_rows }}</dl></div>
+  </details>
+{% endunless %}

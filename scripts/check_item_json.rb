@@ -57,10 +57,14 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     next unless item[key] && item[key] != "-"
     abort "#{pid}: missing #{key}" unless html.include?(%Q(<th scope="row">#{label}</th>))
   end
-  item.fetch("price_references", {}).each do |source, price|
-    next unless price
+  prices = item.fetch("price_references", {}).compact
+  price_section = html[%r{<details class="inventory-records price-references">.*?</details>}m]
+  abort "#{pid}: missing or unexpected price section" unless prices.empty? == price_section.nil? &&
+                                                            html.include?('href="#prices"') == !prices.empty?
+  prices.each_key do |source|
     label = labels.fetch("prices").fetch(source)
-    abort "#{pid}: missing #{source}" unless html.include?(%Q(<th scope="row">#{label}))
+    abort "#{pid}: missing #{source}" unless price_section.include?("<dt>#{label}") &&
+                                             price_section.scan(%(data-citation="#{source}")).one?
   end
   abort "#{pid}: empty table heading" if html.match?(%r{<th scope="row">\s*</th>})
   JSON.generate(item).scan(/\[\^([^\]]+)\]:/).flatten.each do |note|
@@ -106,6 +110,87 @@ entries.each do |entry|
 end
 
 base_path = id.path.delete_suffix("/iiif/collection.json")
+abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
+listing = File.read(File.join(output, "index.html"))
+abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_path}/about/#use-of-ai"))
+price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
+reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
+by_citation = reviews.group_by { |row| [row["pid"], row["citation"]] }
+tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
+price_keys = labels.fetch("prices").keys.grep(/\A(?:heinsius_|rostisch_)/)
+price_groups = { "heinsius_1813" => "heinsius_1812", "heinsius_undated" => "heinsius_1793" }
+price_keys.each do |key|
+  visible = listing.include?(%(name="inventories" value="#{key}"))
+  abort "Incorrect price filter for #{key}" unless visible == !price_groups.key?(key)
+end
+
+passages = Hash.new { |hash, key| hash[key] = [] }
+price_sources.each do |key, source|
+  manifest = source.fetch("manifest")
+  abort "Missing catalogue link for #{key}" unless about.include?(%(href="#{source.fetch("url")}")) &&
+                                                 about.include?("manifest=#{CGI.escape(manifest)}")
+  path = File.join(root, "_data/catalogue_targets", "#{key}.json")
+  next unless File.exist?(path)
+
+  json_path = "/annotations/#{key}.json"
+  page = JSON.parse(File.read(File.join(output, json_path)))
+  abort "Missing AnnotationPage for #{key}" unless page["type"] == "AnnotationPage" &&
+                                                 URI(page.fetch("id")).path == base_path + json_path &&
+                                                 about.include?(%(href="#{base_path}#{json_path}"))
+  annotations = page.fetch("items").to_h { |annotation| [annotation.fetch("id"), annotation] }
+  abort "Duplicate annotations for #{key}" unless annotations.size == page["items"].size
+  JSON.parse(File.read(path)).each do |pid, targets|
+    html = File.read(File.join(output, "items", pid, "index.html"))
+    targets.each_with_index do |target, i|
+      citation = target.fetch("citation", key)
+      passages[[pid, citation]] << "#{key} #{target.fetch("locator")}"
+      row = by_citation.fetch([pid, citation]).first
+      abort "#{pid}: inconsistent verification" unless target.fetch("status") == row["status"]
+      image = target.fetch("image")
+      region = target.fetch("viewer_xywh", target.fetch("xywh")).join(",")
+      viewer = "manifest=#{CGI.escape(manifest)}&amp;cv=#{target.fetch("canvas_index")}&amp;xywh=#{region}"
+      row_html = html[%r{<dd data-citation="#{citation}">.*?</dd>}m]
+      abort "#{pid}: missing #{key} clipping" unless File.size?(File.join(output, image)) &&
+                                                   row_html&.include?(%(src="#{base_path}#{image}")) && row_html.include?(viewer)
+      if target["note"]
+        abort "#{pid}: unmarked price assessment" unless row_html.include?('title="AI-assisted price review"') &&
+                                                        row_html.include?(CGI.escapeHTML(target["note"]))
+      end
+      annotation = annotations.delete("#{page["id"]}##{pid}-#{i + 1}")
+      abort "#{pid}: incorrect #{key} annotation" unless annotation &&
+        URI(annotation.dig("body", "id")).path == "#{base_path}/items/#{pid}/" &&
+        annotation.dig("target", "source", "id") == target.fetch("canvas") &&
+        annotation.dig("target", "source", "partOf", 0, "id") == manifest &&
+        annotation.dig("target", "selector", "value") == "xywh=#{target["xywh"].join(",")}"
+    end
+  end
+  abort "Unexpected annotations in #{key}" unless annotations.empty?
+end
+
+items.each do |item|
+  pid = item.fetch("pid")
+  sources = item.fetch("price_references", {}).compact.slice(*price_keys)
+  expected = sources.keys.map { |key| price_groups.fetch(key, key) }.uniq
+  abort "#{pid}: incorrect price facets" unless (tokens.fetch(pid).split & price_keys).sort == expected.sort
+  next if sources.empty?
+
+  html = File.read(File.join(output, "items", pid, "index.html"))
+  sources.each do |key, value|
+    review = by_citation.delete([pid, key])
+    abort "#{pid}: missing or stale #{key} review" unless review&.one? && review.first["cited_text"] == value["text"].strip
+    locations = passages[[pid, key]]
+    abort "#{pid}: incorrect #{key} locators" unless locations.sort == review.first["passages"].to_s.split(" | ").sort
+    if locations.empty?
+      note = price_sources.dig(key, "unlocated", pid)
+      row_html = html[%r{<dd data-citation="#{key}">.*?</dd>}m]
+      abort "#{pid}: missing review note" unless note && review.first["status"] == "unlocated" &&
+                                               row_html.include?('title="AI-assisted price review"') && row_html.include?(CGI.escapeHTML(note))
+    end
+  end
+end
+abort "Unexpected price reviews" unless by_citation.empty?
+puts "Verified #{reviews.size} price references and #{passages.values.sum(&:size)} IIIF annotations."
+
 downloads = about.scan(/<a\b[^>]*\bdownload\b[^>]*>/).filter_map { |tag| tag[/href="([^"]+)"/, 1] }
 { "catalogue" => items, "digital-editions" => digital }.each do |name, source|
   %w[json csv].each do |extension|

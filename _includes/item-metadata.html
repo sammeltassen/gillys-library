@@ -37,20 +37,3 @@
     {% endfor %}
   </table>
 </section>
-{% capture prices %}
-  {% for reference in record.price_references %}
-    {% assign source = reference[0] %}
-    {% assign price = reference[1] %}
-    {% if price.text %}
-      <tr><th scope="row">{{ site.data.metadata.prices[source] | escape }}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}</th>
-        <td lang="de">{% include metadata-value.html value=price.text %}</td></tr>
-    {% endif %}
-  {% endfor %}
-{% endcapture %}
-{% assign prices = prices | strip %}
-{% unless prices == empty %}
-  <section aria-labelledby="prices">
-    <h2 id="prices">Historical price references</h2>
-    <table class="metadata">{{ prices }}</table>
-  </section>
-{% endunless %}

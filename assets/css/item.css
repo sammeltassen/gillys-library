@@ -79,7 +79,9 @@
   border-top: 1px solid var(--border);
 }
 .item-page h2[id] { scroll-margin-top: 1rem; }
-.item-page #inventories { scroll-margin-top: 4rem; }
+.item-page #inventories,
+.item-page #prices,
+.item-page #price-sources { scroll-margin-top: 4rem; }
 .item-main .metadata { margin: 0; }
 .item-main td[lang] > div + div { margin-top: .5rem; }
 .item-page table tr { background: transparent; }

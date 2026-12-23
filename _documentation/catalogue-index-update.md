@@ -8,7 +8,7 @@ The catalogue and item pages use the title page or other selected opening scan a
 
 In the catalogue list, **Details** shows the bibliographic metadata, including the **1801 sale catalogue** transcription when available. The only images in the results are the main thumbnails, which use native lazy loading. The full item page contains the catalogue scans, later references and digital editions.
 
-The [About page](../about.md) brings together the portrait, Barry Bergdoll’s illustrated introduction, historical catalogues, secondary literature, credits and four IIIF annotation exports. Kramdown generates the table of contents from the section headings. It stays alongside the text on desktop and appears above it on mobile. The former `/introduction.html` link redirects to `/about/#introduction`.
+The [About page](../about.md) brings together the portrait, Barry Bergdoll’s illustrated introduction, historical catalogues, secondary literature, credits and seven IIIF annotation exports. Kramdown generates the table of contents from the section headings. It stays alongside the text on desktop and appears above it on mobile. The former `/introduction.html` link redirects to `/about/#introduction`.
 
 The site describes the catalogue as a digital reconstruction. The **Catalogues and holdings** filter and item section retain the existing `inventories` query parameter and `#inventories` fragment. The About page keeps its `#library-catalogues` link. Barry Bergdoll’s published introduction retains his original terminology.
 
@@ -21,6 +21,8 @@ Edit [`_config.yml`](../_config.yml) to change the title, URL, language, website
 Each catalogue title opens a static page at `/items/<pid>/`. Opening **Details** in the results list reveals a **View item page** link. On the item page, **Catalogues and holdings** starts collapsed and the link beneath the title opens the section. **Digital editions** remains visible. Catalogue cross-references and IIIF annotations link directly to the individual pages. Earlier links of the form `/#<pid>` continue to reach the entry in the list.
 
 On individual pages the main column contains the bibliography, description, footnotes and inventory passages. The narrower right column lists digital editions and offers a permanent link to copy. On small screens the columns stack, with links beneath the title to jump to each section.
+
+The collapsed **Historical price references** section groups quotations with their [scan evidence and assessments](price-sources.md). The AI tag links to **Open data → How this project uses AI**. It marks the search index fields, readings that differ from the researchers’ transcription, price and catalogue assessments, and the matching and review of digital editions. Original quotations, bibliographic descriptions and repository images retain their own attribution.
 
 Each item’s canonical URL matches its permanent link. Open Graph and Twitter cards use the displayed title and a short description drawn from the lot, author, imprint and research text. Where the research text is absent, the bibliographic title supplies the excerpt. Markdown footnotes stay in the page body. Dublin Core tags preserve the full bibliographic title, the creator when known, the record URL and the bibliographic source.
 
