@@ -12,9 +12,6 @@
   {% endif %}
   {% if include.item.inventory_description_errors or include.item.inventory_description_doubts %}
     <tr><th scope="row">1801 description</th><td>{% if include.item.inventory_description_errors %}Documented error in {{ include.item.inventory_description_errors | join: ', ' | replace: '_', ' ' }}.{% endif %}{% if include.item.inventory_description_doubts %}The research questions the {{ include.item.inventory_description_doubts | join: ', ' | replace: '_', ' ' }}.{% endif %}
-      {% unless page.layout == 'item' %}
-        {% for remark in include.item.remarks %}{% include metadata-value.html value=remark %}{% endfor %}
-      {% endunless %}
     </td></tr>
   {% endif %}
   {% if include.item.handover_title %}<tr><th scope="row">Handover title</th><td>{{ include.item.handover_title | escape }}</td></tr>{% endif %}
@@ -52,8 +49,11 @@
   {% endif %}
   {% if include.item.udk %}<tr><th scope="row">UdK shelfmark</th><td class="udk"><a href="https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,{{ include.item.udk | truncate: 7, '' | url_encode }}&amp;tab=default_tab&amp;search_scope=default_scope&amp;vid=UDK&amp;facet=domain,include,Sammlung%20Friedrich%20Gilly&amp;lang=de_DE&amp;offset=0">{{ include.item.udk | escape }}</a>
   </td></tr>{% endif %}
-  {% if page.layout == 'item' and include.item.udk_as_written %}
+  {% if include.item.udk_as_written %}
     <tr><th scope="row">Shelfmark in manuscript</th><td>{% include metadata-value.html value=include.item.udk_as_written %}</td></tr>
   {% endif %}
-  {% if page.layout != 'item' and include.item.description %}<tr><th scope="row">Description</th><td class="description">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}
+  {% if page.layout == 'list' %}
+    {% if include.item.description %}<tr><th scope="row">Description</th><td class="description" lang="de">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}
+    {% include copy-fields.html item=include.item %}
+  {% endif %}
 </table>

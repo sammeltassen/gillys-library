@@ -1,0 +1,17 @@
+{%- if include.item.orientation -%}
+  <tr><th scope="row">Orientation</th><td>{% if include.item.orientation_qualifier == 'possible' %}Possibly landscape{% else %}Landscape{% endif %}</td></tr>
+{%- endif -%}
+{%- for field in site.data.metadata.copy_fields -%}
+  {%- assign key = field[0] -%}
+  {%- assign value = include.item[key] -%}
+  {%- if value == nil or value == empty -%}{% continue %}{%- endif -%}
+  <tr><th scope="row">{{ field[1] | escape }}</th><td lang="de">
+    {%- if value == '-' -%}
+      <span lang="en">No details given in the bibliography</span>
+    {%- elsif key == 'annotations' or key == 'other_details' or key == 'remarks' -%}
+      {% for entry in value %}<div>{% include metadata-value.html value=entry %}</div>{% endfor %}
+    {%- else -%}
+      {% include metadata-value.html value=value %}
+    {%- endif -%}
+  </td></tr>
+{%- endfor -%}

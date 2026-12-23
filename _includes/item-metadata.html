@@ -17,23 +17,13 @@
     {% endif %}
     {% if record.bound_with_pid %}
       {% assign host = site.data.index | where: 'pid', record.bound_with_pid | first %}
-      <tr><th scope="row">Bound with</th><td><a href="{{ '/items/' | append: host.pid | append: '/' | relative_url }}">{{ host.format | escape }} · {% include item-title.html item=host %}</a></td></tr>
+      <tr><th scope="row">Bound with</th><td>
+        <a href="{{ '/items/' | append: host.pid | append: '/' | relative_url }}">{{ host.format | escape }} · {% include item-title.html item=host %}</a>
+        {% unless record.catalogue_location.lots or record.format == host.format %}
+          <div lang="de">{% include metadata-value.html value=record.format %}</div>
+        {% endunless %}
+      </td></tr>
     {% endif %}
-    {% if record.orientation %}
-      <tr><th scope="row">Orientation</th><td>{% if record.orientation_qualifier == 'possible' %}Possibly landscape{% else %}Landscape{% endif %}</td></tr>
-    {% endif %}
-    {% for field in site.data.metadata.copy_fields %}
-      {% assign key = field[0] %}
-      {% assign value = record[key] %}
-      {% if value and value != '-' %}
-        <tr><th scope="row">{{ field[1] | escape }}</th><td lang="de">
-          {% if key == 'annotations' or key == 'other_details' or key == 'remarks' %}
-            {% for entry in value %}<div>{% include metadata-value.html value=entry %}</div>{% endfor %}
-          {% else %}
-            {% include metadata-value.html value=value %}
-          {% endif %}
-        </td></tr>
-      {% endif %}
-    {% endfor %}
+    {% include copy-fields.html item=record %}
   </table>
 </section>

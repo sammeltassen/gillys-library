@@ -15,6 +15,9 @@ labels = YAML.safe_load_file(File.join(root, "_data/metadata.yml"))
 digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
+listing = File.read(File.join(output, "index.html"))
+details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
+copy_fields = labels.fetch("copy_fields")
 
 CATALOGUE_LINK = %r{\[([^\[\]\n]+)\]\((/[^)\n]+)\)}
 
@@ -119,9 +122,16 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   end
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
-  labels.fetch("copy_fields").each do |key, label|
-    next unless item[key] && item[key] != "-"
-    abort "#{pid}: missing #{key}" unless html.include?(%Q(<th scope="row">#{label}</th>))
+  detail = details.fetch(pid)
+  visible = item.values_at("title", "description", "original_title", "publisher", *copy_fields.keys)
+  check_links("#{pid} listing", catalogue_links(visible), detail, base_path)
+  check_emphasis("#{pid} listing", visible, detail)
+  copy_fields.each do |key, label|
+    row = %r{<th scope="row">#{Regexp.escape(label)}</th><td[^>]*>(.*?)</td>}m
+    expected = item[key] ? 1 : 0
+    values = html.scan(row).flatten
+    abort "#{pid}: missing, duplicate or empty #{key}" unless values.size == expected && values.none? { |s| s.strip.empty? }
+    abort "#{pid}: inconsistent #{key} in listing" unless detail.scan(row).flatten == values
   end
   prices = item.fetch("price_references", {}).compact
   price_section = html[%r{<details class="inventory-records price-references">.*?</details>}m]
@@ -182,13 +192,6 @@ end
 
 base_path = id.path.delete_suffix("/iiif/collection.json")
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
-listing = File.read(File.join(output, "index.html"))
-listing_links = items.flat_map do |item|
-  visible = item.values_at("title", "description", "original_title", "publisher")
-  visible << item["remarks"] if item["inventory_description_errors"] || item["inventory_description_doubts"]
-  catalogue_links(visible)
-end
-check_links("Catalogue", listing_links, listing, base_path)
 catalogue_links(items).each do |text, path|
   target = URI(path)
   if target.path == "/"
@@ -208,7 +211,6 @@ catalogue_links(items).each do |text, path|
     abort "#{text}: missing destination #{path}" unless File.file?(page) && (!target.fragment || File.read(page).include?(%(id="#{target.fragment}")))
   end
 end
-check_emphasis("Catalogue", items.map { |item| item.values_at("title", "description") }, listing)
 abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_path}/about/#use-of-ai"))
 price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
