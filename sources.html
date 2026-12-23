@@ -19,16 +19,24 @@ permalink: /sources/
   </ul>
 </nav>
 <article class="reading-text source-list">
-  <p>The short citations and abbreviations used in the catalogue come from the reference lists on pp. 563–573 of the following book. Page numbers below refer to those lists.</p>
-  <p>{% include gilly-bibliography-source.html %} {% include ai-tag.html context="transcription and citation matching" %}</p>
+  <p>Page numbers beside entries refer to the printed lists on pp. 563–573 of the following book.</p>
+  <p>{% include gilly-bibliography-source.html %}</p>
 
   <h2 id="literature">Literature</h2>
+  <p>The {% include ai-tag.html context="bibliographic additions" %} tag marks references added to the online bibliography after publication. Each addition links to supporting evidence. The <a href="{{ site.repository_url }}/blob/main/_documentation/sources.md">research log</a> explains how we identified the references and where uncertainties remain.</p>
   <dl lang="de">
     {% for pair in sources.literature %}
       {% assign entry = pair[1] %}
       <div id="{{ pair[0] }}">
-        <dt>{{ entry.label | escape }} <small lang="en">{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small></dt>
-        <dd>{{ entry.citation | escape }}</dd>
+        <dt>{{ entry.label | escape }}
+          {% if entry.origin == "editorial" %}
+            <span lang="en">{% include ai-tag.html context="addition to the online bibliography" %}</span>
+          {% else %}
+            <small lang="en">{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small>
+          {% endif %}
+        </dt>
+        <dd>{{ entry.citation | escape }}{% if entry.origin == "editorial" %} <small lang="en"><a href="{{ entry.evidence | escape }}" aria-label="Evidence for {{ entry.label | escape }}">Evidence</a></small>{% endif %}</dd>
+        {% if entry.note %}<dd lang="en"><small>{{ entry.note | escape }}</small></dd>{% endif %}
       </div>
     {% endfor %}
   </dl>

@@ -2,6 +2,7 @@
 # (1772–1800), Berlin, Gebr. Mann, 2019, pp. 563–573.
 # AI-assisted transcription from 202612231015.pdf. See _documentation/sources.md.
 # Keys are stable link targets. Pages refer to the printed book.
+# Later additions have origin "editorial" and an evidence link in place of pages.
 ---
 headings:
   literature: "Verzeichnis abgekürzter Literatur"
@@ -19,6 +20,11 @@ structured:
     rostisch_1786: rostisch-1786
 
 literature:
+  adb:
+    label: "ADB"
+    citation: "Allgemeine Deutsche Biographie (ADB), 56 Bde., 1875–1912. Digitale Ausgabe in der Deutschen Biographie."
+    origin: "editorial"
+    evidence: "https://www.deutsche-biographie.de/ueber?language=de"
   akademie-kat-1854:
     label: "Akademie-Kat. 1854"
     citation: "Caspar, Joseph: Verzeichnis der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin, Berlin 1854"
@@ -31,6 +37,23 @@ literature:
     label: "AKL"
     citation: "Allgemeines Künstlerlexikon, Die Bildenden Künstler aller Zeiten und Völker, hg. von Beyer, Andreas/Savoy, Bénédicte/Tegethoff, Wolf, bisher erschienen 96 Bde. und 9 Registerbände, Leipzig Berlin 1992ff."
     pages: [563]
+  akl-online:
+    label: "AKL Online"
+    citation: "Allgemeines Künstlerlexikon (AKL) – Internationale Künstlerdatenbank – Online. De Gruyter."
+    origin: "editorial"
+    evidence: "https://dbis.ur.de/ZIKG/resources/4999"
+    note: "Octavo 84 cites the online database. The printed list describes the book edition."
+  alz:
+    label: "ALZ"
+    citation: "Allgemeine Literatur-Zeitung (ALZ), Jena 1785–1803, Halle 1804–1849, mit dem Intelligenzblatt der Allgemeinen Literatur-Zeitung."
+    origin: "editorial"
+    evidence: "https://www.gestern-romantik-heute.uni-jena.de/netzwerk/aufbau-eines-volltext-korpus-der-allgemeinen-literatur-zeitung"
+  bda:
+    label: "BDA"
+    citation: "Deutsches Biographisches Archiv (DBA) im World Biographical Information System (WBIS)."
+    origin: "editorial"
+    evidence: "https://dbis.ur.de/BSB/resources/4844"
+    note: "Octavo 18 uses “BDA” for the archive usually abbreviated “DBA”."
   bibliothek-1820:
     label: "Bibliothek 1820"
     citation: "Bibliothek. Adreß-Kalender für die Königl. Haupt- und Residenz-Städte Berlin und Potsdam auf das Jahr 1820. Mit Genehmigung Seiner Durchlaucht des Königl. Staatskanzlers Herrn Fürsten von Hardenberg, Berlin 1820"
@@ -39,14 +62,46 @@ literature:
     label: "Biesler 2005"
     citation: "Biesler, Jörg: BauKunstKritik, Deutsche Architekturtheorie im 18. Jahrhundert, Berlin 2005"
     pages: [563]
+  bisky-2000:
+    label: "Bisky 2000"
+    citation: "Bisky, Jens: Poesie der Baukunst. Architekturästhetik von Winckelmann bis Boisserée, Weimar 2000."
+    origin: "editorial"
+    evidence: "https://link.springer.com/book/10.1007/978-3-476-01498-6"
   bolle-schuetze-2004:
     label: "Bollé/Schütze 2004"
     citation: "Bollé, Michael/Schütze, Karl-Robert (Hgg.): Heinrich Gentz, 1766–1811, Reise nach Rom und Sizilien, 1790-1795, Aufzeichnungen und Skizzen eines Berliner Architekten, Berlin 2004"
     pages: [563]
+  boettiger-1795:
+    label: "Böttiger 1795"
+    citation: "Böttiger, Carl August: Ueber Verzierung gymnastischer Uebungsplätze durch Kunstwerke im antiken Geschmacke, Weimar, Industrie-Comptoir, 1795."
+    origin: "editorial"
+    evidence: "https://gdz.sub.uni-goettingen.de/de/id/PPN386079390"
   buttlar-1982:
     label: "Buttlar 1982"
     citation: "Buttlar, Adrian von: Der englische Landsitz, 1715–1760, Symbol eines liberalen Weltentwurfs, Mittenwald 1982 (Studia Iconologica, hg. von Hermann Bauer u. Friedrich Piel, Bd. 4)"
     pages: [563]
+  cillessen-2000:
+    label: "Cilleßen 2000"
+    citation: "Cilleßen, Wolfgang: Exotismus und Kommerz. Bäder- und Vergnügungswesen im Paris des späten 18. Jahrhunderts, Frankfurt am Main u. a., Peter Lang, 2000."
+    origin: "editorial"
+    evidence: "https://sehepunkte.de/2002/01/druckfassung/3524.html"
+  dalberg-1792:
+    label: "Dalberg 1792"
+    citation: "Dalberg, Carl von: Versuch einiger Beyträge über die Baukunst, Erfurt 1792."
+    origin: "editorial"
+    evidence: "https://gdz.sub.uni-goettingen.de/de/id/PPN389927252"
+  daprile-2005:
+    label: "D'Aprile 2005"
+    citation: "D’Aprile, Iwan: „Das Alltägliche individualisieren“. Karl Philipp Moritz’ urbanes Ästhetikprogramm, in: Ute Tintemann und Christof Wingertszahn (Hg.): Karl Philipp Moritz in Berlin 1789–1793, Hannover-Laatzen 2005, S. 141–157."
+    origin: "editorial"
+    evidence: "https://refubium.fu-berlin.de/bitstream/handle/fub188/44450/Zeiten_der_Allt%C3%A4glichkeit.pdf?isAllowed=y&save=y&sequence=1#page=108"
+    note: "The page range follows Octavo 80, note 2. A second reference ends at p. 158."
+  decultot-2011:
+    label: "Décultot 2011"
+    citation: "Décultot, Elisabeth: Johann Georg Sulzers ›System der schönen Künste‹, in: Frank Grunert und Gideon Stiening (Hg.): Johann Georg Sulzer (1720–1779). Aufklärung zwischen Christian Wolff und David Hume, Berlin 2011, S. 211–225."
+    origin: "editorial"
+    evidence: "https://schriftkultur.uni-halle.de/files/2020/12/Publikationsliste.Decultot.Stand-02.01.2021.pdf#page=10"
+    note: "The author lists pp. 211–225, as in Octavo 48. The publisher’s record ends at p. 226."
   der-archaeologe-1983:
     label: "Der Archäologe 1983"
     citation: "Kat. Der Archäologe, Graphische Bildnisse aus dem Porträtarchiv Diepenbroick, hg. vom Westfälischen Landesmuseum für Kunst- und Kulturgeschichte, Münster 1983"
@@ -83,22 +138,50 @@ literature:
     label: "Eytelwein 1799"
     citation: "Eytelwein, Johann Albrecht: Nachricht von der Errichtung der Königlichen Bauakademie zu Berlin, in: Sammlung von Aufsätzen und Nachrichten, Jg. 1799, Bd. 2, S. 28–40"
     pages: [564]
+  fabian-1983:
+    label: "Fabian 1983"
+    citation: "Fabian, Bernhard (Hg.): Friedrich Nicolai 1733–1811. Essays zum 250. Geburtstag, Berlin 1983. Darin Marie-Luise Spieckermann: Das Verzeichnis der Schriften Friedrich Nicolais 1752–1811, S. 257–304."
+    origin: "editorial"
+    evidence: "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2018/01/Jahresbericht-1984_1985.pdf#page=71"
+    note: "Fabian edited the volume. Marie-Luise Spieckermann compiled the bibliography cited here."
   focillon-1918:
     label: "Focillon 1918"
     citation: "Focillon, Henri: Giovanni-Battista Piranesi, Essai de catalogue raisonné de son Œuvre, Paris 1918"
     pages: [564]
+  freyh-1978:
+    label: "Freyh 1978"
+    citation: "Freyh, Antje: Karl Theodor von Dalberg. Ein Beitrag zum Verhältnis von politischer Theorie und Regierungspraxis in der Endphase des Aufgeklärten Absolutismus, Frankfurt am Main, Bern und Las Vegas 1978."
+    origin: "editorial"
+    evidence: "https://stadtarchiv-aschaffenburg.de/wp-content/uploads/2018/06/11-3_137-232_Inhalt1.pdf#page=5"
+    note: "The catalogue note reads “Verständnis” in the subtitle. The Stadtarchiv Aschaffenburg reference gives “Verhältnis”."
   fuehr-teut-2008:
     label: "Führ/Teut 2008"
     citation: "David Gilly – Erneuerer der Baukunst. Zugleich Begleitbuch zur Ausstellung in Zusammenarbeit mit Gerd Biegel Braunschweigisches Landesmuseum, hg. v. Eduard Führ u. Anna Teut, Münster/New York/München/Berlin 2008"
     pages: [564]
+  grunert-stiening-2011:
+    label: "Grunert/Stiening 2011"
+    citation: "Grunert, Frank und Gideon Stiening (Hg.): Johann Georg Sulzer (1720–1779). Aufklärung zwischen Christian Wolff und David Hume, Berlin, Akademie Verlag, 2011."
+    origin: "editorial"
+    evidence: "https://www.degruyterbrill.com/document/doi/10.1524/9783050057125.toc/html"
   haeberle-1994:
     label: "Häberle 1994"
     citation: "Häberle, Michael: Pariser Architektur zwischen 1750 und 1800. Die Entstehung des Elementarismus, Diss. Albert-Ludwigs-Universität zu Freiburg i. Br., Freiburg 1994"
     pages: [564]
+  haeberle-1995:
+    label: "Häberle 1995"
+    citation: "Häberle, Michael: Pariser Architektur zwischen 1750 und 1800. Die Entstehung des Elementarismus, Tübingen, Wasmuth, 1995."
+    origin: "editorial"
+    evidence: "https://ediss.sub.uni-hamburg.de/bitstream/ediss/3930/2/Dissertationsschrift.pdf#page=157"
+    note: "The printed bibliography lists the 1994 Freiburg dissertation. Folios 4 and 7 cite the 1995 book."
   handbuch-1800-1801:
     label: "Handbuch 1800, 1801"
     citation: "Handbuch über den Königlich Preußischen Hof und Staat für das Jahr 1800, 1801, Berlin 1800, 1801"
     pages: [564]
+  harris-1970:
+    label: "Harris 1970"
+    citation: "Harris, John: Sir William Chambers, Knight of the Polar Star, London, A. Zwemmer, 1970."
+    origin: "editorial"
+    evidence: "https://openlibrary.org/books/OL4810263M/Sir_William_Chambers_Knight_of_the_Polar_Star"
   heinsius-1793:
     label: "Heinsius 1793"
     citation: "Heinsius, Wilhelm: Allgemeines Bücher-Lexikon oder alphabetisches Verzeichniß der in Deutschland und den angrenzenden Ländern gedruckten Bücher, nebst beygesetzten Verlegern und Preisen, 4 Bde., Leipzig 1793 [mit handschriftlichen Annotationen der Zeit]"
@@ -123,6 +206,11 @@ literature:
     label: "Justi 1956, I–III"
     citation: "Justi, Carl: Winckelmann und seine Zeitgenossen, 3 Bde., 5. Aufl. Köln 1956 [1. Aufl. 1866]"
     pages: [564]
+  kamm-kyburz-1983:
+    label: "Kamm-Kyburz 1983"
+    citation: "Kamm-Kyburz, Christine: Der Architekt Ottavio Bertotti Scamozzi, 1719–1790. Ein Beitrag zum Palladianismus im Veneto, Bern, Benteli, 1983."
+    origin: "editorial"
+    evidence: "https://katalog.bibliothek.kit.edu/bib/52257"
   kat-architekt-und-ingenieur:
     label: "Kat. Architekt und Ingenieur"
     citation: "Katalog Architekt und Ingenieur, Baumeister in Krieg und Frieden (Herzog August Bibliothek Wolfenbüttel) Wolfenbüttel 1984"
@@ -135,6 +223,17 @@ literature:
     label: "Kat. Piranesi 1976"
     citation: "Académie de France à Rome (Hg.): Kat. Piranèse et les Français, 1740 – 1790 (Rom, Villa Medici; Dijon, Palais des États de Bourgogne; Paris Hôtel de Sully, Mai/November 1976), Rom 1976"
     pages: [564]
+  kat-rom-2010:
+    label: "Kat. Rom 2010"
+    citation: "Bösel, Richard und Lydia Salviucci Insolera (Hg.): Mirabili disinganni. Andrea Pozzo (Trento 1642 – Vienna 1709), pittore e architetto gesuita. Ausstellungskatalog, Istituto nazionale per la grafica, Rom, Artemide, 2010."
+    origin: "editorial"
+    evidence: "https://catalogue.bnf.fr/ark%3A/12148/cb421834143"
+  kearsley-1791:
+    label: "Kearsley 1791"
+    citation: "Kearsleys’ Stranger’s Guide, or Companion through London and Westminster, and the Country Round, London, C. and G. Kearsley, [1791]."
+    origin: "editorial"
+    evidence: "https://journals.openedition.org/viatica/pdf/278#page=23"
+    note: "Viatica supplies the date in brackets. The plan in the Lewis Walpole Library copy shows new buildings to 1791."
   kirchner-1996:
     label: "Kirchner 1996"
     citation: "Kirchner, Thomas: Die Gründung der Akademie der Künste und mechanischen Wissenschaften, in: Kat. “Die Kunst hat nie ein Mensch allein besessen”. 1696–1996 Dreihundert Jahre Akademie der Künste, Hochschule der Künste, hg. v. der Akademie der Künste und der Hochschule der Künste, Berlin 1996, S. 25–29"
@@ -147,10 +246,20 @@ literature:
     label: "Kruft 1986"
     citation: "Kruft, Hanno-Walter: Geschichte der Architekturtheorie, Von der Antike bis zur Gegenwart, ²München 1986"
     pages: [565]
+  lammert-1964:
+    label: "Lammert 1964"
+    citation: "Lammert, Marlies: David Gilly. Ein Baumeister des deutschen Klassizismus, Berlin, Akademie-Verlag, 1964."
+    origin: "editorial"
+    evidence: "https://api.pageplace.de/preview/DT0400.9783112712290_A49166643/preview-9783112712290_A49166643.pdf#page=3"
   lthk:
     label: "LThK"
     citation: "Lexikon für Theologie und Kirche, hg. von Josef Höfer und Karl Rahner, 14 Bde., ²Freiburg 1986"
     pages: [565]
+  luke-1987:
+    label: "Luke 1987"
+    citation: "Luke, Yvonne: The Politics of Participation: Quatremère de Quincy and the Theory and Practice of ‘Concours publiques’ in Revolutionary France 1791–1795, in: Oxford Art Journal 10 (1987), H. 1, S. 15–43."
+    origin: "editorial"
+    evidence: "https://academic.oup.com/oaj/article-abstract/10/1/15/1600337"
   lutz-1991:
     label: "Lutz 1991"
     citation: "Lutz, Thomas: Die Wiederentdeckung der Tempel von Paestum, Ihre Wirkung auf die Architektur und Architekturtheorie besonders in Deutschland, Bamberg 1991"
@@ -159,6 +268,20 @@ literature:
     label: "Mallgrave 2006/2008"
     citation: "Mallgrave, Harry Francis (Hg.): Architectural Theory, Bd. 1: An Anthology from Vitruvius to 1870, Bd. 2: An Anthology from 1871–2005, Malden/Oxford/Carlton 2006–2008"
     pages: [565]
+  mertens-1993:
+    label: "Mertens 1993"
+    citation: "Mertens, Dieter: Johann Hermann Riedesels Betrachtungen zur alten Baukunst in Sizilien. Akzidenzen. Flugblätter der Winckelmann-Gesellschaft, 7, Stendal 1993."
+    origin: "editorial"
+    evidence: "https://www.winckelmann-gesellschaft.com/buchladen/dieter-mertens-johann-hermann-riedesels-betrachtungen-zur-alten-baukunst-in-sizilien/"
+  mohr-de-perez-2001:
+    label: "Mohr de Pérez 2001"
+    citation: "Mohr de Pérez, Rita: Die Anfänge der staatlichen Denkmalpflege in Preußen. Ermittlung und Erhaltung alterthümlicher Merkwürdigkeiten, Worms 2001 (Forschungen und Beiträge zur Denkmalpflege im Land Brandenburg, hg. v. Brandenburgischen Landesamt für Denkmalpflege und Archäologischem Landesmuseum, Prof. Dr. Detlef Karg, Bd. 4)"
+    pages: [565]
+  moritz-1791:
+    label: "Moritz 1791"
+    citation: "Moritz, Karl Philipp: Götterlehre oder mythologische Dichtungen der Alten, Berlin, Johann Friedrich Unger, 1791."
+    origin: "editorial"
+    evidence: "https://www.digitale-sammlungen.de/en/view/bsb11252313"
   mueller-1896:
     label: "Müller 1896"
     citation: "Müller, Hans: Die Königliche Akademie der Künste in Berlin 1696–1896, München 1896"
@@ -167,14 +290,30 @@ literature:
     label: "Müller/Posner 1934"
     citation: "Müller, Ernst/Posner, Ernst: Über die Bestände des Geheimen Staatsarchivs zu Berlin-Dahlem I. Hauptabteilung, Leipzig 1934"
     pages: [565]
-  mohr-de-perez-2001:
-    label: "Mohr de Pérez 2001"
-    citation: "Mohr de Pérez, Rita: Die Anfänge der staatlichen Denkmalpflege in Preußen. Ermittlung und Erhaltung alterthümlicher Merkwürdigkeiten, Worms 2001 (Forschungen und Beiträge zur Denkmalpflege im Land Brandenburg, hg. v. Brandenburgischen Landesamt für Denkmalpflege und Archäologischem Landesmuseum, Prof. Dr. Detlef Karg, Bd. 4)"
-    pages: [565]
+  muenter-2005:
+    label: "Münter 2005"
+    citation: "Münter, Ulrike: Gebannter Bilderrausch. Bild und Text in Karl Philipp Moritz’ Götterlehre, in: Ute Tintemann und Christof Wingertszahn (Hg.): Karl Philipp Moritz in Berlin 1789–1793, Hannover-Laatzen 2005, S. 39–56."
+    origin: "editorial"
+    evidence: "https://contemporaneity.pitt.edu/ojs/contemporaneity/article/view/73"
   naredi-rainer-1994:
     label: "Naredi-Rainer 1994"
     citation: "Naredi-Rainer, Paul von: Salomos Tempel und das Abendland, Monumentale Folgen historischer Irrtümer, Köln 1994"
     pages: [565]
+  ndb:
+    label: "NDB"
+    citation: "Neue Deutsche Biographie (NDB), 28 Bde., 1953–2024. Digitale Ausgabe in der Deutschen Biographie."
+    origin: "editorial"
+    evidence: "https://www.deutsche-biographie.de/ueber?language=de"
+  nehring-2011:
+    label: "Nehring 2011"
+    citation: "Nehring, Wolfgang: Wackenroder, in: Claudia Stockinger und Stefan Scherer (Hg.): Ludwig Tieck. Leben – Werk – Wirkung, Berlin und Boston 2011, S. 36–49, hier S. 42–49 zu den Herzensergießungen und Phantasien über die Kunst."
+    origin: "editorial"
+    evidence: "https://api.pageplace.de/preview/DT0400.9783110217476_A18573977/preview-9783110217476_A18573977.pdf#page=60"
+  nekrolog-1792:
+    label: "Nekrolog 1792"
+    citation: "Schlichtegroll, Friedrich (Hg.): Nekrolog auf das Jahr 1791. Zweytes Jahr, Bd. 1, Gotha 1792, S. 294–305 (Heinecken)."
+    origin: "editorial"
+    evidence: "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/78/44/2019667844/2019667844.pdf#page=180"
   neumeyer-1997:
     label: "Neumeyer 1997"
     citation: "Neumeyer, Fritz (Hg.): Friedrich Gilly, Essays zur Architektur, 1796–1799, Berlin 1997 (Erstausgabe Santa Monica 1994)"
@@ -203,10 +342,26 @@ literature:
     label: "Philipp 2000"
     citation: "Philipp, Klaus Jan (Hg.): David Gillys Bibliothek, Reprint des Auktionskataloges von 1808, Berlin 2000"
     pages: [566]
+  platz-horster-2005:
+    label: "Platz-Horster 2005"
+    citation: "Platz-Horster, Gertrud: Die Götterlehre des Karl Philipp Moritz als Vorlage für die Gemmen des Prinzen Poniatowski, in: Ute Tintemann und Christof Wingertszahn (Hg.): Karl Philipp Moritz in Berlin 1789–1793, Hannover-Laatzen 2005, S. 57–74."
+    origin: "editorial"
+    evidence: "https://norwichuni.repository.guildhe.ac.uk/id/eprint/17234/2/Pointon_Rubens_bibliog.pdf#page=12"
   pollak-schudt-1930:
     label: "Pollak/Schudt 1930"
     citation: "Le guide de Roma, Materialien zu einer Geschichte der römischen Topographie, Unter Benüzung des handschriftlichen Nachlasses von Oskar Pollak, hg. von Ludwig Schudt, Wien/Augsburg 1930 (Republished in 1971 by Gregg International Publishers Limited, Westmead, Farnborough, Hants., England)"
     pages: [566]
+  rau-2003:
+    label: "Rau 2003"
+    citation: "Rau, Petra: Friedrich Wilhelm Doell (1750–1816). Leben und Werk, Cluj-Napoca 2003."
+    origin: "editorial"
+    evidence: "https://api.pageplace.de/preview/DT0400.9783835386129_A64332737/preview-9783835386129_A64332737.pdf#page=41"
+  rehm-1938:
+    label: "Rehm 1938"
+    citation: "Rehm, Walther: Johann Hermann von Riedesel. Freund Winckelmanns, Mentor Goethes, Diplomat Friedrichs des Großen, in: Imprimatur. Ein Jahrbuch für Bücherfreunde 8 (1938), S. 71–101."
+    origin: "editorial"
+    evidence: "https://www.deutsche-biographie.de/gnd118884441.html?language=de"
+    note: "The catalogue note spells Rehm’s first name “Walter”."
   riedel-1798:
     label: "Riedel 1798"
     citation: "Riedel, Heinrich August: Nachricht wegen Fortsetzung der allgemeinen Betrachtungen über die Baukunst, in: Sammlung nützlicher Aufsätze, Jg. 1798, Tl. 1, S. 107–16"
@@ -219,6 +374,16 @@ literature:
     label: "Robson-Scott 1953"
     citation: "Robson-Scott, William Douglas: German Travellers in England, 1400 – 1800, Oxford 1953"
     pages: [566]
+  rode-1788:
+    label: "Rode 1788"
+    citation: "Rode, August: Beschreibung des Fürstlichen Anhalt-Dessauischen Landhauses und Englischen Gartens zu Wörlitz, Dessau und Leipzig 1788."
+    origin: "editorial"
+    evidence: "https://de.wikisource.org/wiki/August_von_Rode"
+  roettgen-2003:
+    label: "Roettgen 2003"
+    citation: "Roettgen, Steffi: Anton Raphael Mengs 1728–1779. Leben und Wirken, München, Hirmer, 2003."
+    origin: "editorial"
+    evidence: "https://www.perlentaucher.de/buch/steffi-roettgen/anton-raphael-mengs-1728-1779.html"
   rostisch-1786:
     label: "Rostisch 1786"
     citation: "Anzeige aller Kunstwerke der Rostischen Kunsthandlung zu Leipzig, Erste Abtheilung, Leipzig 1786"
@@ -243,14 +408,34 @@ literature:
     label: "Schütte 1986"
     citation: "Schütte, Ulrich: Ordnung und Verzierung, Untersuchungen zur deutschsprachigen Architekturtheorie des 18. Jahrhunderts, Braunschweig/Wiesbaden 1986"
     pages: [566]
+  seiler-2007:
+    label: "Seiler 2007"
+    citation: "Seiler, Michael: Kurze Geschichte und Würdigung von Ermenonville, in: Die Gärten von Ermenonville. Mitteilungen der Pückler Gesellschaft, N. F., H. 22 (2007), S. 31–36."
+    origin: "editorial"
+    evidence: "https://www.pueckler-gesellschaft.de/mitteilungshefte.html"
+  spies-1994:
+    label: "Spies 1994"
+    citation: "Spies, Hans-Bernd (Hg.): Carl von Dalberg (1744–1817). Beiträge zu einer Biographie. Veröffentlichungen des Geschichts- und Kunstvereins Aschaffenburg, Bd. 40, Aschaffenburg 1994."
+    origin: "editorial"
+    evidence: "https://www.geschichtsverein-aschaffenburg.de/publikationen/schriftenreihe-band-40-1994/"
   stark-1880:
     label: "Stark 1880"
     citation: "Stark, Carl Bernhard: Systematik und Geschichte der Archäologie der Kunst, Leipzig 1880"
     pages: [566]
+  steck-1943:
+    label: "Steck 1943"
+    citation: "Lambert, Johann Heinrich: Schriften zur Perspektive, hg. und eingeleitet von Max Steck, Berlin 1943."
+    origin: "editorial"
+    evidence: "https://www.bibliothek-oechslin.ch/einfachesuche.php?Suche=%28DE-588%29117224626"
   stockhorst-2013:
     label: "Stockhorst 2013"
     citation: "Stockhorst, Stefanie (Hg.): Friedrich Nicolai im Kontext der kritischen Kultur der Aufklärung, Göttingen 2013 (Schriften des Frühneuzeitzentrums Potsdam 2)"
     pages: [566]
+  stockinger-scherer-2011:
+    label: "Stockinger/Scherer 2011"
+    citation: "Stockinger, Claudia und Stefan Scherer (Hg.): Ludwig Tieck. Leben – Werk – Wirkung, Berlin und Boston, De Gruyter, 2011."
+    origin: "editorial"
+    evidence: "https://www.degruyterbrill.com/document/doi/10.1515/9783110217476.V/html"
   stoll-1960:
     label: "Stoll 1960"
     citation: "Stoll, Heinrich Alexander: Winckelmann, seine Verleger und seine Drucker, Berlin 1960 (Jahresgabe der Winckelmann-Gesellschaft Stendal 1960)"
@@ -283,13 +468,18 @@ literature:
     label: "Strecke 2007-6"
     citation: "Strecke, Reinhart: Bauschüler in Berlin. Zwischen Wissenschaft und Baustelle, in: Neue Baukunst, Berlin um 1800, hg. von Elke Blauert, Ausst.-Kat. Staatliche Mussen zu Berlin, Kunstbibliothek, Berlin 2007, S. 37–47"
     pages: [567]
-  teut-nedeljkov-1979:
-    label: "Teut-Nedeljkov 1979"
-    citation: "Teut, Anna/Nedeljkov, Georgije: Zwischen Revolution und Reform: in Preußen entsteht das erste deutschprachige Polytechnikum / Präliminarien zur Entstehungsgeschichte, in: 100 Jahre Technische Universität Berlin 1879–1979, hg. im Auftrage des Präsidenten der Technischen Universität Berlin von Karl Schwarz, Ausst.-Kat. Berlin 1979, S. 58–80"
-    pages: [567]
+  stuebel-1912:
+    label: "Stübel 1912"
+    citation: "Stübel, Moritz: Christian Ludwig von Hagedorn. Ein Diplomat und Sammler des 18. Jahrhunderts, Leipzig 1912."
+    origin: "editorial"
+    evidence: "https://www.archiv.sachsen.de/archiv/bestand.jsp?bestandid=12829&oid=12.02&syg_id=151826"
   sulzer-i-iv:
     label: "Sulzer I-IV"
     citation: "Sulzer, Johann George: Allgemeine Theorie der Schönen Künste in einzeln, nach alphabetischer Ordnung der Kunstwörter auf einander folgenden, Artikeln abgehandelt, 4 Bde. u. Register-Bd., Leipzig 1792–99"
+    pages: [567]
+  teut-nedeljkov-1979:
+    label: "Teut-Nedeljkov 1979"
+    citation: "Teut, Anna/Nedeljkov, Georgije: Zwischen Revolution und Reform: in Preußen entsteht das erste deutschprachige Polytechnikum / Präliminarien zur Entstehungsgeschichte, in: 100 Jahre Technische Universität Berlin 1879–1979, hg. im Auftrage des Präsidenten der Technischen Universität Berlin von Karl Schwarz, Ausst.-Kat. Berlin 1979, S. 58–80"
     pages: [567]
   thieme-becker:
     label: "Thieme/Becker"
@@ -299,6 +489,12 @@ literature:
     label: "Tintemann/Wingertszahn 2005"
     citation: "Tintemann, Ute/Wingertszahn Christoph: Karl Philipp Moritz in Berlin 1789–1793, Hannover-Laatzen 2005 (Berliner Klassik. Eine Großstadtkultur um 1800. Studien und Dokumente, hg. v. der Berlin-Brandenburgischen Akademie der Wissenschaften, betreut von Conrad Wiedemann, Bd. 4)."
     pages: [567]
+  trauzettel-1996:
+    label: "Trauzettel 1996"
+    citation: "Trauzettel, Ludwig: William Chambers und die Gartenkunst, in: Thomas Weiss (Hg.): Sir William Chambers und der englisch-chinesische Garten in Europa, Ostfildern-Ruit, Hatje, 1997, S. 13–19."
+    origin: "editorial"
+    evidence: "https://www.bgbm.org/de/neuerwerbungen-seit-2001/neuerwerbungen-november-2015"
+    note: "The short citation and note give 1996. Library records date the symposium volume to 1997. The essay title and pages follow Octavo 91c, note 1."
   walle-1899:
     label: "Wallé 1899"
     citation: "Wallé, Peter: Aus der Geschichte der Technischen Hochschule in Berlin, in: Centralblatt der Bauverwaltung, Jg. 19 (1899), Nr. 27, S. 157–160, Nr. 33, S. 236–238"

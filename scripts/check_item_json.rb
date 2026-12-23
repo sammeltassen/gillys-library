@@ -27,6 +27,24 @@ abort "Duplicate source keys" unless source_ids.uniq == source_ids
 source_ids.each do |key|
   abort "Missing or duplicate bibliography anchor #{key}" unless bibliography.scan(%(id="#{key}")).one?
 end
+literature = sources.fetch("literature")
+ordered_keys = literature.sort_by do |_, entry|
+  entry.fetch("label").downcase(:fold).unicode_normalize(:nfd).gsub(/[^a-z0-9]/, "")
+end.map(&:first)
+rendered_keys = bibliography.scan(%r{<div id="([^"]+)">}).flatten.select { |key| literature.key?(key) }
+abort "Literature must form one alphabetical list" unless rendered_keys == ordered_keys
+literature.each do |key, entry|
+  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  added = entry["origin"] == "editorial"
+  abort "#{key}: incorrect AI tag" unless row.include?('class="ai-tag"') == added
+  if added
+    evidence = entry.fetch("evidence")
+    abort "#{key}: invalid evidence" unless URI(evidence).is_a?(URI::HTTPS) &&
+                                           row.include?(%(href="#{CGI.escapeHTML(evidence)}")) && !entry.key?("pages")
+  else
+    abort "#{key}: missing printed page" unless row.include?(entry.fetch("pages").join("–"))
+  end
+end
 sources.fetch("structured").each_value do |mapping|
   mapping.each_value { |key| sources.fetch("literature").fetch(key) }
 end
@@ -48,6 +66,8 @@ def check_source_links(pid, html, base_path, sources)
                   sources.dig("repositories", key, "name")]
     end
     text = CGI.unescapeHTML(tip)
+    added = sources.dig("literature", key, "origin") == "editorial"
+    abort "#{pid}: incorrect attribution for #{key}" unless text.start_with?("Redaktionelle Ergänzung (KI)") == added
     abort "#{pid}: invalid source tooltip #{href}" unless expected.first && expected.compact.all? { |s| text.include?(s) }
     ids << id
     %(<a href="#{href}">#{label}</a>)

@@ -23,7 +23,8 @@ module GillysLibrary
 
     def source_description(sources, key)
       if (entry = sources.dig("literature", key))
-        entry.fetch("citation")
+        citation = entry.fetch("citation")
+        entry["origin"] == "editorial" ? "Redaktionelle Ergänzung (KI) — #{citation}" : citation
       elsif (entry = sources.dig("archives", key))
         repository = sources.fetch("repositories").fetch(entry.fetch("repository"))
         [entry.fetch("title"), repository.fetch("name"), entry["shelfmark"]].compact.join(" — ")

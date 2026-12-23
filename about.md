@@ -289,7 +289,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 
 The **AI** tag marks additions made with AI assistance. These include publication dates used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
 
-AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | relative_url }}) from the printed lists and link citations to them. The links are editorial. The wording of the catalogue notes is unchanged.
+AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | relative_url }}) and link citations to the printed lists. In the alphabetical literature list, an **AI** tag marks references added later to identify works cited in the notes. Each addition links to supporting evidence. The [research log]({{ site.repository_url }}/blob/main/_documentation/sources.md) documents the matches and remaining uncertainties. The wording of the catalogue notes is unchanged.
 
 For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
 </section>
