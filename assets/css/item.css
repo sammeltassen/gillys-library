@@ -79,6 +79,7 @@
   border-top: 1px solid var(--border);
 }
 .item-page h2[id] { scroll-margin-top: 1rem; }
+.item-page #copy-details,
 .item-page #inventories,
 .item-page #prices,
 .item-page #price-sources { scroll-margin-top: 4rem; }
@@ -130,7 +131,7 @@
   object-fit: contain;
 }
 .related-works .item-lot { display: block; margin-bottom: .15rem; }
-.item-page .inventory-records dl { margin: 1rem 0 0; }
+.item-page .inventory-records :is(dl, .metadata) { margin: 1rem 0 0; }
 .item-page .inventory-records dt { margin-top: 1.3rem; }
 .item-page .inventory-clipping img { max-width: 100%; }
 .share-link { display: flex; gap: .4rem; }

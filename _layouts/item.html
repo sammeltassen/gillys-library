@@ -27,6 +27,7 @@ layout: default
         </p>
       {% endif %}
       <nav class="item-jumps" aria-label="Record sections">
+        <a href="#copy-details">Copy and research notes</a>
         {% if collections.size > 0 %}<a href="#collection">Collection{% if collections.size > 1 %}s{% endif %}</a>{% endif %}
         {% unless prices == empty %}<a href="#prices">Historical price references</a>{% endunless %}
         {% unless inventories == empty %}<a href="#inventories">Catalogues and holdings</a>{% endunless %}
