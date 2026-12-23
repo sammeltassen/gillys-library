@@ -88,11 +88,13 @@ body {
   grid-area: 1 / 2;
   position: sticky;
   top: 1.5rem;
+  padding-top: .5rem;
   padding-left: clamp(1.3rem, 2.5vw, 2.25rem);
   border-left: 1px solid var(--border);
 }
-.reading-sidebar h2 { font-size: 1.25rem; }
+.reading-sidebar h2 { margin-bottom: 1rem; font-size: 1.25rem; }
 .reading-sidebar ul { margin: 0; padding: 0; list-style: none; }
+.reading-sidebar ul ul { padding-top: .5rem; padding-inline-start: 1.25rem; }
 .reading-page li + li { margin-top: .45rem; }
 /* Give Universal Viewer the available viewport below the close button. */
 html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
@@ -570,10 +572,9 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
     border: 0;
     border-bottom: 1px solid var(--border);
     margin-bottom: 1.5rem;
-    padding: 0 0 1.25rem;
+    padding-left: 0;
+    padding-bottom: 1.25rem;
   }
-  .reading-sidebar ul { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; }
-  .reading-sidebar li + li { margin-top: 0; }
   .catalogue-layout {
     --search-height: 4rem;
     --sticky-height: 9.75rem;
