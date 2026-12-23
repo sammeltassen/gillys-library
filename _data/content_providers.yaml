@@ -240,7 +240,10 @@ new-york-public-library:
 onb:
   name: Österreichische Nationalbibliothek
   roles:
+  - host
   - contributor
+  url: https://www.onb.ac.at
+  iiif: verified
 oxford-university:
   name: Oxford University
   roles:

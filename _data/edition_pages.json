@@ -621,6 +621,17 @@
       "thumbnail": "/assets/img/editions/8eec1c1ac13bd182-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10100732/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10100732/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10100732_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/dbe3372754a67fba-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10134626/manifest": {
     "plate": {
       "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10134626/canvas/87",
@@ -952,6 +963,17 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/81f062b8f1dbee41-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10257034/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10257034/canvas/7",
+      "canvas_index": 6,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10257034_00007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/942899d350ac41ba-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10257237/manifest": {
@@ -1406,6 +1428,17 @@
       "thumbnail": "/assets/img/editions/cc334f9c3f3c2560-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10469975/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10469975/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10469975_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/b9afe3424725426f-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10477270/manifest": {
     "plate": {
       "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10477270/canvas/81",
@@ -1805,6 +1838,25 @@
       "thumbnail": "/assets/img/editions/af460ce9aeebeeac-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10871472/manifest": {
+    "plate": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10871472/canvas/35",
+      "canvas_index": 34,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10871472_00035/full/384,/0/default.jpg",
+      "label": "Niche from the Louvre peristyle",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/eab787ee62716378-plate.webp"
+    },
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10871472/canvas/1",
+      "canvas_index": 0,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10871472_00001/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/eab787ee62716378-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10871482/manifest": {
     "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
     "start_page": {
@@ -1915,6 +1967,25 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/87e05d3c9ecd498a-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10981985/manifest": {
+    "plate": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10981985/canvas/201",
+      "canvas_index": 200,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10981985_00201/full/384,/0/default.jpg",
+      "label": "Corinthian capital in book III",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/f4e2474a94c05911-plate.webp"
+    },
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10981985/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10981985_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/f4e2474a94c05911-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11020575/manifest": {
@@ -2151,6 +2222,17 @@
       "thumbnail": "/assets/img/editions/e915e06181fd64d5-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11217627/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11217627/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11217627_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/3502e4c082264ce5-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/manifest": {
     "plate": {
       "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11223632/canvas/75",
@@ -2294,6 +2376,17 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/acb845c540e1d0fb-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11265596/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11265596/canvas/3",
+      "canvas_index": 2,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11265596_00003/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/aff3c2e5cd76a472-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11277762/manifest": {
@@ -2493,6 +2586,17 @@
       "thumbnail": "/assets/img/editions/94b9f0d98d9816ef-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11711999/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11711999/canvas/7",
+      "canvas_index": 6,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11711999_00007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/a158524fe01b3b1d-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11712895/manifest": {
     "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
     "start_page": {
@@ -2545,6 +2649,17 @@
       "thumbnail": "/assets/img/editions/96943797acf768c3-start.webp"
     }
   },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11762173/manifest": {
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11762173/canvas/3",
+      "canvas_index": 2,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11762173_00003/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/b6d9ec23b828c96a-start.webp"
+    }
+  },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11911655/manifest": {
     "plate": {
       "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11911655/canvas/147",
@@ -2573,6 +2688,25 @@
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/9f3f1afec0290614-start.webp"
+    }
+  },
+  "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11913245/manifest": {
+    "plate": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11913245/canvas/7",
+      "canvas_index": 6,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11913245_00007/full/384,/0/default.jpg",
+      "label": "Plan and view of Laurens",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/0c08cb8ec05d55aa-plate.webp"
+    },
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11913245/canvas/5",
+      "canvas_index": 4,
+      "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11913245_00005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/0c08cb8ec05d55aa-start.webp"
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11913306/manifest": {
@@ -9783,6 +9917,184 @@
       "label": "Twee helmen (RP-P-1985-288)",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/5474fa994fe01a64-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z148208606/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z148208606/canvas/page1",
+      "canvas_index": 0,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z148208606/00000001/full/384,/0/default.jpg",
+      "label": "Series title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/3f116c6b3dfd6b69-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z157062409/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157062409/canvas/page5",
+      "canvas_index": 4,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z157062409/00000005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/c91d7363a308f757-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z157062501/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z157062501/canvas/page7",
+      "canvas_index": 6,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z157062501/00000007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/57a250cf0a7e1d15-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z170141201/manifest": {
+    "plate": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z170141201/canvas/page232",
+      "canvas_index": 231,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z170141201/00000232/full/384,/0/default.jpg",
+      "label": "Map of Sicily",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/69a968472ccc425b-plate.webp"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z170141201/canvas/page7",
+      "canvas_index": 6,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z170141201/00000007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/69a968472ccc425b-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z170141304/manifest": {
+    "plate": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z170141304/canvas/page37",
+      "canvas_index": 36,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z170141304/00000037/full/384,/0/default.jpg",
+      "label": "Temple ruins in Sicily",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/43e79b8dc626c588-plate.webp"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z170141304/canvas/page7",
+      "canvas_index": 6,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z170141304/00000007/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/43e79b8dc626c588-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z180932307/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z180932307/canvas/page3",
+      "canvas_index": 2,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z180932307/00000003/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/ead344c1cad755b1-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z184098107/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z184098107/canvas/page3",
+      "canvas_index": 2,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z184098107/00000003/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/4e208532e5d27328-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z202628607/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z202628607/canvas/page5",
+      "canvas_index": 4,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z202628607/00000005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/229b28007d49517b-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z202799207/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z202799207/canvas/page5",
+      "canvas_index": 4,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z202799207/00000005/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/7a28bbb00c7072dc-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z203265609/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z203265609/canvas/page1",
+      "canvas_index": 0,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z203265609/00000001/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/8a1d7b780cf15bc0-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z203265701/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z203265701/canvas/page1",
+      "canvas_index": 0,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z203265701/00000001/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/96d99144c78e6cce-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z221566904/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z221566904/canvas/page1",
+      "canvas_index": 0,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z221566904/00000001/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/05a8f03dc6abb8d1-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z221567003/manifest": {
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z221567003/canvas/page1",
+      "canvas_index": 0,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z221567003/00000001/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/b3490588a9645299-start.webp"
+    }
+  },
+  "https://iiif.onb.ac.at/presentation/ABO/Z222105003/manifest": {
+    "plate": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z222105003/canvas/page12",
+      "canvas_index": 11,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z222105003/00000012/full/384,/0/default.jpg",
+      "label": "Map of the Greek islands",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2fb37bd30690f4c8-plate.webp"
+    },
+    "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "start_page": {
+      "canvas": "https://iiif.onb.ac.at/presentation/ABO/Z222105003/canvas/page8",
+      "canvas_index": 7,
+      "image": "https://iiif.onb.ac.at/images/ABO/Z222105003/00000008/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/2fb37bd30690f4c8-start.webp"
     }
   },
   "https://iiif.slub-dresden.de/iiif/2/275353516/manifest.json": {

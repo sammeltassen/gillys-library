@@ -32,7 +32,11 @@
         {% endcapture %}
         {% assign assessment = assessment | strip %}
         {% unless assessment == empty %}<p>{% include ai-tag.html context="edition review" %} {{ assessment }}</p>{% endunless %}
-        {% if edition.also_at %}<p>Corresponding <a href="{{ edition.also_at | escape }}">Bavarian State Library scan</a></p>{% endif %}
+        {% if edition.also_at %}
+          {% assign counterpart = include.editions | where: 'url', edition.also_at | first %}
+          {% assign counterpart_name = site.data.content_providers[counterpart.provider].name %}
+          <p>Corresponding scan at <a href="{{ edition.also_at | escape }}">{{ counterpart_name | default: 'another repository' | escape }}</a></p>
+        {% endif %}
         {% if edition.links.size > 0 or edition.thumb %}
           <details class="edition-sources">
             <summary>Source links</summary>

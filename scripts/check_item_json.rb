@@ -290,6 +290,12 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     elsif copy.key?("contributor")
       abort "#{pid}: unexpected contributing library"
     end
+    if edition["also_at"]
+      counterpart = originals.find { |entry| entry["url"] == edition["also_at"] }
+      abort "#{pid}: missing corresponding scan" unless counterpart
+      host = providers.fetch(counterpart["provider"]).fetch("name")
+      abort "#{pid}: incorrect corresponding host" unless html.include?(%(<a href="#{CGI.escapeHTML(edition["also_at"])}">#{CGI.escapeHTML(host)}</a>))
+    end
     if edition["thumb"] && !html.include?(%(href="#{CGI.escapeHTML(edition["thumb"])}"))
       abort "#{pid}: missing source thumbnail"
     end
