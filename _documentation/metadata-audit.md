@@ -8,7 +8,22 @@ The comparison text is María Ocón Fernández’s local `source_data/Maria Ocon
 
 Locators use **Word paragraph.line**. Both numbers start at 1. Count the body paragraphs in `word/document.xml` and the lines separated by Word manual breaks within each paragraph, including empty lines. For example, `9.7–8` means lines 7 and 8 of paragraph 9. Searching the manuscript for the author, title, catalogue quotation or wording given below also locates the passage. Note numbers refer to `word/endnotes.xml`.
 
-The saved Pandoc export retains the copy and provenance fields visible in Word. The completed intermediate YAML already omits them. The saved file of unverified titles corroborates the five appendix lots. The four general essays on Palladio, Piranesi, Vitruv and Winckelmann describe groups of works. The five endnotes attached to those essays (420–423 and 545) fall outside the item records. The manuscript supplies no item commentary for nine of the original records.
+The saved Pandoc export retains the copy and provenance fields visible in Word. The completed intermediate YAML already omits them. The saved file of unverified titles corroborates the five appendix lots. The manuscript supplies no item commentary for nine of the original records.
+
+## Collection introductions
+
+The four introductions and their five endnotes are transcribed in [collections.yml](../_data/collections.yml). Each `title` comes from the italic heading in the manuscript. The `text` field uses Markdown paragraphs, lists and footnotes. The `pids` list follows the order of the entries under that heading. The website uses the same list for the Collections facet and the links between works on the item pages.
+
+| Heading | Word paragraph and lines | Word endnotes | Bibliography indices | Records |
+| --- | --- | --- | --- | ---: |
+| Palladio | 310.1–11 | — | 360–362 | 3 |
+| Piranesi | 323.1–3 | 420–423 | 379–383 | 5 |
+| Vitruv | 422.1–15 | 545 | 501–511 | 11 |
+| Winckelmann, Johann Joachim | 434.1–2 | — | 528–535 | 8 |
+
+Palladio follows Klein Format Anhang 23. Its group begins with Folio 53 and covers the three editions of the *Quattro Libri*. Works about Palladio filed elsewhere retain their own entries. The transcription preserves the source readings “–Villen” and “snd” (310.6 and 310.11). Winckelmann includes Quarto 99, identified by title and the handover record (434.90–96). The appendix heading “Nicht verifizierte Titel” and its qualification (443.1 and 444.1) are already represented by the identification fields on records 544–548.
+
+The collection footnote labels use the collection `id` and a local sequence, so they can coexist with the item’s own notes. The five collection notes are counted separately from the 598 item notes.
 
 ## How to read the fields
 

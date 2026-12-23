@@ -1,0 +1,89 @@
+# Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys (2019).
+# Group introductions in manuscript order. See _documentation/metadata-audit.md for Word locations.
+
+- id: palladio
+  title: Palladio
+  pids:
+    - folio-53
+    - folio-52
+    - folio-48-49
+  text: |-
+    Die "Quattro Libri dell'Architettura" des Andrea Palladio (eigentlich: Andrea di Pietro della Gondola, 1508–80) erschienen erstmals in Venedig 1570 bei Dominico de'Franceschi, zunächst in zwei Folgen ("I due primi libri dell'architettura" und "I due libri dell'antichità"). Sie gehören neben Vitruv und Serlio zu den meist benutzten Architekturtraktaten überhaupt und erlebten zahllose Übersetzungen und Nachauflagen. Der selten angeführte Untertitel lautet: "Ne' quali, dopo un breve trattato de' cinque ordini, & di quelli avertimenti, che sono piu necessarij nel fabricare; si tratta delle case private delle Vie, de i Ponti, delle Piazze, de i Xisti, et de'Tempij".
+
+    Die vier Bücher behandeln im Einzelnen:
+
+    - Bd. 1 – Materialkunde, allgemeine Bestimmungen für den öffentlichen wie den privaten Bau, sowie die fünf klassischen Säulenordnungen.
+    - Bd. 2 –Villen und Paläste (nicht zuletzt seine eigenen), das antike griechische und römische Haus nebst Atrien und Saaltypen.
+    - Bd. 3 – Straßen, Brücken, Plätze und Basiliken.
+    - Bd. 4 – Antike Tempel
+
+    Es darf als gesichert gelten, dass Palladio sich methodisch an Vitruv orientierte und vermutlich ebenfalls seinen Traktat auf zehn Bücher auszudehnen plante. Was die eigenen Bauten betrifft, so zeigen die Holzschnitte der Quattro Libri idealisierte Darstellungen, in denen das tatsächlich Realisierte ausgeblendet bleibt. Der Erfolg dieser Bücher liegt wohl in erster Linie darin begründet, dass das Typisierende und nicht das Stilistische überwiegt, so dass sich in der Architektur eine als "Palladianismus" bezeichnete Richtung bis in die Moderne feststellen lässt, mit einem Schwerpunkt im England des 18. Jahrhunderts.
+
+    Eine Erstausgabe der "Quattro libri" besaß Friedrich Gilly nicht. Die Originalausgabe umfasst etwas mehr als 300 S. Text, die Holzschnitte sind nicht durchnummeriert. Bei den diversen Neuausgaben schwankt der Textumfang auf Grund der unterschiedlichen Kommentare erheblich. Im Folgenden snd die Ausgaben chronologisch, nicht alphabetisch aufgeführt.
+
+- id: piranesi
+  title: Piranesi
+  pids:
+    - folio-32
+    - folio-35
+    - folio-34
+    - folio-54
+    - folio-33
+  text: |-
+    Der aus Venedig stammende, aber weitestgehend in Rom lebende Giovanni Battista Piranesi (1720–78) ist der herausragende Radierer des 18. Jahrhunderts in Italien. Als Architekt war er kaum tätig. 1757 wurde er in die Londoner "Society of Antiquaries" aufgenommen, 1761 in die "Accademia di San Luca" in Rom. Er vertrat einen extremen Standpunkt einer Überlegenheit der römischen Antike gegenüber der griechischen. Seine Veduten zu den modernen und antiken Bauten Roms fehlten in keiner Sammlung. Ihren Reiz bezogen sie nicht aus einer Detailtreue, sondern aus den ungewöhnlichen Perspektiven und phantasievollen Zutaten. Dies hat zu Charakterisierungen geführt, wie "kreative Archäologie"[^piranesi-1] oder "architekturtheoretischer Libertinismus".[^piranesi-2] Man vermutet in dieser Haltung einen Einfluss des italienischen Philosophen Giambattista Vico (1668–1743), der als Begründer der modernen Geschichtsphilosophie gilt, "die den freien Gebrauch des Willens und menschliche Willkür zum Gesetz erhebt".[^piranesi-3]
+
+    Die Angaben im Verzeichnis von 1801 sind recht vage und entbehren meist der Datierung. Angegeben sind in diesen Fällen die Erstausgaben, ohne dass dies nachweisbar wäre. Es ist auch denkbar, dass es sich um unvollständige Exemplare gehandelt hat und die Bände privat gebunden wurden, zumal auffällt, dass sich in der gesonderten Auflistung der Kupferstiche im Verzeichnis von 1801 nur zwei einzelne Blätter zu Piranesi befinden (Nr.1 u. 56). Auf Grund dieser schwierigen Erkenntnislage wird auf Angaben zum Textumfang und Illustrationen verzichtet. Im Einzelnen wird auf die Spezialliteratur verwiesen.[^piranesi-4]
+
+    [^piranesi-1]: Höper 1999, S. 12.
+
+    [^piranesi-2]: Kruft 1986, S. 224.
+
+    [^piranesi-3]: Ebenda.
+
+    [^piranesi-4]: Insbesondere Höper, Corinna: Giovanni Battista Piranesi, Die poetische Wahrheit, Radierungen, Ostfildern-Ruit 1999.
+
+- id: vitruv
+  title: Vitruv
+  pids:
+    - folio-36
+    - octavo-7
+    - quarto-7
+    - folio-37
+    - folio-38
+    - octavo-8
+    - folio-39
+    - octavo-6
+    - folio-40
+    - folio-41
+    - quarto-4-5
+  text: |-
+    Die zehn Bücher über die Architektur ("de architectura libri decem") von Vitruv (1. Jh. v. Chr.) sind der einzige überlieferte Architekturtraktat aus der Antike.[^vitruv-1] Vitruv diente als Ingenieur unter Caesar und Augustus, letzterem ist das Buch gewidmet. Augustus' Schwester hatte Vitruv zu einem finanziellen Polster verholfen. Über seine Person sind wir weitestgehend nur durch seinen Traktat unterrichtet, nach eigenen Angaben hat er eine Basilika in Fano gebaut, die aber nie gefunden wurde. Das Original des Textes ist nicht erhalten, die frühesten der etwa 55 bekannten Abschriften stammen aus karolingischer Zeit. Dass das Original Zeichnungen beinhaltete, ist dem Text zu entnehmen, bekannt sind diese jedoch nicht. Die "Zehn Bücher" sind streng genommen nur Kapitel. Sie enthalten:
+
+    - Buch 1 – Architektenausbildung, ästhetische Grundbegriffe, Teilgebiete der Architektur, öffentliche und private Bauten
+    - Buch 2 – Entstehungsgeschichte der Baukunst, Baumaterialien
+    - Buch 3 – Tempelbauten
+    - Buch 4 – Tempeltypologie, Säulenordnungen, Proportionsregeln
+    - Buch 5 – Kommunalbauten und Theater
+    - Buch 6 – Privatbauten
+    - Buch 7 – Anwendung von Baumaterial, Wandmalerei, Farbenlehre
+    - Buch 8 – Wasserbau
+    - Buch 9 – Uhrenbau
+    - Buch 10 – Maschinenbau, Mechanik
+
+    Die Handschrift ist im Mittelalter durchaus gelesen worden, jedoch in erster Linie aus philologischem Interesse. Als eine mittelalterliche Handschrift, die der "Antikenjäger" Poggio Bracciolini angeblich 1414 in Monte Cassino "entdeckt" hatte, in die Kreise der italienischen Humanisten geriet, behielt zunächst das philologische Interesse noch die Oberhand. Die erste gedruckte Ausgabe erschien erst 1484, die erste illustrierte, wenn auch mit nur wenigen Holzschnitten, 1497. Die Vitruv-Ausgaben sind chronologisch aufgelistet.
+
+    [^vitruv-1]: Die weiteren Namensbestandteile Marcus und Pollio sind nicht gesichert.
+
+- id: winckelmann
+  title: Winckelmann, Johann Joachim
+  pids:
+    - quarto-23
+    - quarto-22
+    - quarto-31
+    - quarto-66-68
+    - octavo-193-194
+    - quarto-21
+    - quarto-99
+    - folio-64-65
+  text: |-
+    Der Philologe, Bibliothekar, Gemmograph und Numismatiker Winckelmann (1717–68) lebte seit 1755 in Rom, wurde Bibliothekar an der vatikanischen Bibliothek und 1763 Präsident der Altertümer in Rom. 1761 war er in die "Accademia di San Luca" in Rom und die "Society of Antiquaries" in London aufgenommen worden. Er gilt als "Vater der Kunstgeschichte" und Begründer der klassischen Archäologie. Auf der Grundlage von schriftlichen Quellen und der Heranziehung von Gemmen und Münzen entwickelte er stilistische Kriterien zur Erstellung einer Chronologie der antiken Kunst, als deren Ausgangspunkt er die griechische ansah.

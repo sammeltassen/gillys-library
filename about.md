@@ -116,6 +116,8 @@ Use the [persistent identifier (`pid`)](#record-identifiers) to match digital ed
 
 Browse the [source data on GitHub]({{ site.repository_url }}/tree/main/_data), including the YAML files for [catalogue records]({{ site.repository_url }}/blob/main/_data/index.yaml) and [digital editions]({{ site.repository_url }}/blob/main/_data/digital.yaml).
 
+The [collection introductions]({{ site.repository_url }}/blob/main/_data/collections.yml) preserve the texts that introduce groups of works in the research manuscript. Each entry contains the original heading, the German text with Markdown footnotes and a list of record identifiers (`pids`) in manuscript order.
+
 The [International Image Interoperability Framework (IIIF)](https://iiif.io/) is a set of open standards that let you view and compare digitized books from different libraries in a single viewer.
 
 {% assign collection_path = '/iiif/collection.json' | relative_url -%}
