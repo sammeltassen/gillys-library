@@ -46,7 +46,7 @@ module GillysLibrary
     extend self
 
     # A shelfmark can contain an editorial insertion such as [ab 1804].
-    LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((/[^)\n]+)\)}
+    LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\(((?:/|https?://)[^)\n]+)\)}
 
     # Keep cross-reference labels, omitting links, footnotes and emphasis in plain text.
     # Match Markdown underscores at word boundaries, leaving URL components intact.

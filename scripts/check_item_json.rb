@@ -50,7 +50,7 @@ sources.fetch("structured").each_value do |mapping|
 end
 abort "Tooltips must not be indexed in the listing" if listing.include?('class="source-reference"')
 
-CATALOGUE_LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\((/[^)\n]+)\)}
+CATALOGUE_LINK = %r{\[((?:[^\[\]\n]|\[[^\[\]\n]*\])+)\]\(((?:/|https?://)[^)\n]+)\)}
 
 # Check every item tooltip, then recover the simple links used in the listing.
 def check_source_links(pid, html, base_path, sources)
@@ -93,7 +93,7 @@ def check_links(label, expected, html, base_path)
     [CGI.unescapeHTML(text), CGI.unescapeHTML(href)]
   end.tally
   expected.tally.each do |(text, path), count|
-    href = base_path + path
+    href = path.start_with?("/") ? base_path + path : path
     abort "#{label}: missing cross-reference #{text} to #{href}" unless rendered.fetch([text, href], 0) >= count
   end
 end
@@ -305,6 +305,8 @@ puts "Verified #{source_ids.size} bibliography anchors and item tooltips."
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
 catalogue_links([items, collections]).each do |text, path|
   target = URI(path)
+  next if target.is_a?(URI::HTTP) && target.host
+
   if target.path == "/"
     filters = CGI.parse(target.query)
     author = filters.fetch("author").first

@@ -3,7 +3,7 @@
   {%- assign link_root = '/' | relative_url | prepend: '](' -%}
   {%- assign formatted_value = formatted_value | replace: '](/', link_root -%}
 {%- endif -%}
-{%- if include.markdown or include.value contains '[^' or include.value contains '_' or include.value contains '](/' -%}
+{%- if include.markdown or include.value contains '[^' or include.value contains '_' or include.value contains '](/' or include.value contains '](http' -%}
   {%- assign formatted_value = formatted_value | catalogue_punctuation | markdownify -%}
 {%- endif -%}
 {%- comment -%}Allow only plain underline tags from the manuscript transcription.{%- endcomment -%}
