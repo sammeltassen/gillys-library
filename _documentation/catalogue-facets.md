@@ -11,6 +11,7 @@ Each of the 548 records in [the catalogue](../_data/index.yaml) has a separate `
 | `contributors` | 522 | 493 distinct names, including people and corporate bodies. 96 entries have several contributors. |
 | `year_ranges` | 541 | 484 single years, 50 continuous spans and 7 records with separate dates or periods |
 | `note` | 30 | Short explanations of uncertain dates, edition choices and language assignments, with an optional `note_source` link |
+| `udk_note` | 2 | [Shelfmark reviews for Octavo 26 and Quarto 94–95](udk-holdings.md#octavo-26). The holdings filter counts each record with a `udk` value once. Search includes the manuscript form as well. |
 
 ## Editorial decisions
 
@@ -34,7 +35,11 @@ The codes use ISO 639 two-letter forms where available, with `grc` for Ancient G
 
 ## Copy details in Research
 
-The two Research options use the bibliography’s dedicated copy fields. **With inscriptions or annotations** (`?research=annotations`) matches 103 records with one or more entries in `annotations`. **With illustration details** (`?research=illustrations`) matches 126 records with descriptions in `illustrations`. **Match any** returns 140 records and **Match all** returns 89.
+**Surviving copies** (`?research=surviving`) selects the 141 records with a `udk` shelfmark and no `replacement_or_other_collection` flag. These match the black headings in the manuscript. Older links using `?research=highlight` select the same records.
+
+**Replacements or copies from other collections** (`?research=replacement`) selects all 11 entries with the asterisk defined in the foreword (5.1). All 11 have shelfmarks, including the later issue at Octavo 26. Filtering by `?inventories=udk&research=replacement` returns the same 11 records. The two copy status options together return 152 records with **Match any** and none with **Match all**.
+
+**With inscriptions or annotations** (`?research=annotations`) matches 103 records with one or more entries in `annotations`. **With illustration details** (`?research=illustrations`) matches 126 records with descriptions in `illustrations`. **Match any** returns 140 records and **Match all** returns 89.
 
 The 21 records with just a dash in `illustrations` display “No details given in the bibliography”. They do not count towards the illustration filter. A missing value or dash gives no basis for concluding that the book lacked illustrations. Mentions in titles, image previews and IIIF annotations do not affect either filter.
 

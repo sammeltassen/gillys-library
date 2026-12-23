@@ -94,7 +94,7 @@ The listing uses the 1801 wording from `original_title` for complete titles. Squ
 
 Eleven entries have partial wording, including ditto marks and two explicitly untitled collections of prints. Four titles or attributions are erroneous. The full record retains the 1801 transcription beside the bibliography. For example, the Homer entry at Anhang Quarto 3–4 preserves the printed continuation marks and records the expanded research transcription separately. When the bibliography itself gives only a provisional description, its wording remains provisional in brackets.
 
-The data distinguishes title problems from errors elsewhere in an entry. Research identifies errors in 17 inventory descriptions and raises doubts about five more. For example, a wrong place of publication can coexist with a usable original title. Five bibliographical identifications carry the research designation *nicht verifiziert*. The highlight facet follows the black headings in the supplied Word source.
+The data distinguishes title problems from errors elsewhere in an entry. Research identifies errors in 17 inventory descriptions and raises doubts about five more. For example, a wrong place of publication can coexist with a usable original title. Five bibliographical identifications carry the research designation *nicht verifiziert*. The [copy status filters](catalogue-facets.md#copy-details-in-research) follow the black headings and asterisks in the supplied Word source.
 
 ## Inventory scans
 
@@ -180,7 +180,7 @@ Entering a search term switches to **Search relevance**, with the most relevant 
 
 The query string preserves the search, filters, matching choices and sort order. A shared search such as `?q=Berlin` uses relevance unless the URL specifies a sort, such as `?q=Berlin&sort=title`. On Back and Forward navigation, the catalogue restores selections by value because the order of the checkboxes changes with the counts. For example, opening a record from `?format=folio` and going back should still show **Folios** checked and 113 results.
 
-**Catalogues and holdings** combines the 1801 sale catalogue, citations in the four later catalogues and holdings identified by a Universität der Künste Berlin shelfmark. **Digital editions** includes availability and IIIF access. An unconfirmed historical reader alone does not count as an identified digital edition. **With IIIF** includes both Presentation manifests and page-image services. **Research** groups highlights, unverified works and issues with titles and descriptions in the 1801 inventory.
+**Catalogues and holdings** combines the 1801 sale catalogue, citations in the four later catalogues and holdings identified by a Universität der Künste Berlin shelfmark. **Digital editions** includes availability and IIIF access. An unconfirmed historical reader alone does not count as an identified digital edition. **With IIIF** includes both Presentation manifests and page-image services. **Research** groups copy status, annotations, illustration details, unverified works and issues with titles and descriptions in the 1801 inventory.
 
 Each selected group narrows the search. Selecting two or more values in any one group reveals its matching control. **Match any** accepts at least one selected value and **Match all** requires every selected value. Reducing the selection to fewer than two hides the control and restores **Match any**. Each item has a single format, so choosing **Match all** for different formats returns no records.
 

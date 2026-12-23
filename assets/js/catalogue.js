@@ -262,6 +262,7 @@
     for (const { section, name, mode, options, finder } of facets) {
       if (finder) finder.value = '';
       const values = params.getAll(name);
+      if (name === 'research' && values.includes('highlight')) values.push('surviving');
       mode.value = params.get(mode.name) === 'all' ? 'all' : 'any';
       for (const { input } of options) {
         // Older links may select a citation now grouped under another year.

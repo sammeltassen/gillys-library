@@ -125,7 +125,8 @@ layout: default
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
         {% capture facets %}{{ item.catalogue_location.format }}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
-          {% if item.udk %}udk{% endif %} {% if item.highlight %}highlight{% endif %}
+          {% if item.udk %}udk{% endif %}
+          {% if item.replacement_or_other_collection %}replacement{% elsif item.udk %}surviving{% endif %}
           {% if item.annotations.size > 0 %}annotations{% endif %}
           {% if item.illustrations.size > 0 and item.illustrations != '-' %}illustrations{% endif %}
           {% if item.identification_status %}unverified{% endif %}

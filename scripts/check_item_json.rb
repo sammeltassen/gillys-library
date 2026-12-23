@@ -255,12 +255,18 @@ price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
 by_citation = reviews.group_by { |row| [row["pid"], row["citation"]] }
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
-%w[annotations illustrations].each do |key|
+%w[surviving replacement annotations illustrations].each do |key|
   abort "Missing Research option for #{key}" unless listing.scan(%(name="research" value="#{key}")).one?
-  expected = items.select { |item| Array(item[key]).any? { |value| !["", "-"].include?(value.strip) } }
+  expected = items.select do |item|
+    case key
+    when "surviving" then item["udk"] && !item["replacement_or_other_collection"]
+    when "replacement" then item["replacement_or_other_collection"]
+    else Array(item[key]).any? { |value| !["", "-"].include?(value.strip) }
+    end
+  end
   actual = tokens.select { |_, values| values.split.include?(key) }.keys
   abort "Incorrect Research filter for #{key}" unless actual.sort == expected.map { |item| item["pid"] }.sort
-  puts "Verified #{actual.size} records with #{key}."
+  puts "Verified #{actual.size} records for research=#{key}."
 end
 collection_ids = collections.map { |group| group.fetch("id") }
 abort "Duplicate collection identifiers" unless collection_ids.uniq == collection_ids

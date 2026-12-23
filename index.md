@@ -53,7 +53,8 @@ facets:
   research:
     label: Research
     options:
-      highlight: Highlighted
+      surviving: Surviving copies
+      replacement: Replacements or copies from other collections
       annotations: With inscriptions or annotations
       illustrations: With illustration details
       unverified: Unverified work

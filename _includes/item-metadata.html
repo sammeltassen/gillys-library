@@ -4,7 +4,7 @@
   <table class="metadata" id="copy-details" aria-labelledby="copy-heading">
     <tr><th scope="row">Copy status</th><td>
       {% if record.replacement_or_other_collection %}Replacement acquired after 1802 or a copy from another collection
-      {% elsif record.highlight %}Recorded as surviving
+      {% elsif record.udk %}Recorded as surviving
       {% else %}Recorded as displaced or missing{% endif %}
     </td></tr>
     {% if record.identification_status %}
