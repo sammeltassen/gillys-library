@@ -10,14 +10,19 @@ facets:
       quarto: Quartos
       octavo: Octavos
       kleinformat: Small format
-  year:
-    label: Publication year
-    open: true
-    undated: No publication date
   author:
     label: Authors and contributors
     field: contributors
     search: Find a name
+  year:
+    label: Publication year
+    open: true
+    undated: No publication date
+  place:
+    label: Place of publication
+    field: publication_places
+    search: Find a place
+    missing: No place recorded
   language:
     label: Language
     field: languages

@@ -65,6 +65,7 @@ The table counts records with each property under `mainEntity` in the 548 genera
 **Fields without a separate JSON-LD mapping**
 
 - **Contributors.** `analysis.contributors` groups authors, editors, translators and institutions for searching. The serializer uses the original credit to avoid assigning authorship to everyone in that list.
+- **Places of publication.** The catalogue downloads include `analysis.publication_places`. The list can cover alternative editions, so JSON-LD keeps the full imprint in `publication.name` without asserting a location for the publication event.
 - **Dates and indexing notes.** `analysis.year_ranges`, `analysis.note` and `analysis.note_source` stay in the catalogue downloads. For example, the year filter covers 1671–1677 for Folio 68 and 1765–1774 for Folio 76. Neither work has an exact `datePublished` in JSON-LD.
 - **Language exceptions.** The serializer omits `zxx` (plates without text) and `und` (undetermined) from `inLanguage`. The ten records currently lacking this property are all classified as `zxx`.
 - **Physical copies and provenance.** Binding, illustrations, orientation, ownership marks, annotations, copy status, variant shelfmarks and links to works bound together remain in the catalogue data. The UdK identifier includes a direct record URL and a shelfmark note where available, so readers can distinguish a related issue such as Octavo 26.

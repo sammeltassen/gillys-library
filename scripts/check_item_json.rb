@@ -16,6 +16,15 @@ digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
 listing = File.read(File.join(output, "index.html"))
+facets = listing.scan(/<details class="facet" data-name="([^"]+)"/).flatten
+abort "Incorrect catalogue facet order" unless facets.first(7) == %w[format author year place language subject collection]
+place_facet = listing[%r{<details class="facet" data-name="place".*?</details>}m]
+abort "Missing place finder" unless place_facet.include?('class="facet-search"') &&
+                                   place_facet.include?('data-field="publication_places"') && place_facet.include?('data-missing="No place recorded"')
+variants = JSON.parse(CGI.unescapeHTML(place_facet[/data-variants="([^"]+)"/, 1]))
+places = items.flat_map { |item| item.dig("analysis", "publication_places") }.uniq
+abort "Invalid place variants" unless variants == labels.fetch("place_variants") && (variants.keys - places).empty?
+listing_analysis = listing.scan(/<li id="([^"]+)"[^>]*data-analysis="([^"]+)"/).to_h
 details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
 shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^"]+)"/).to_h
 copy_fields = labels.fetch("copy_fields")
@@ -162,11 +171,12 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect thumbnail" unless record["thumbnailUrl"] == html[/<meta name="thumbnail" content="([^"]+)"/, 1]
 
   analysis = item.fetch("analysis")
-  %w[languages subjects contributors].each do |field|
+  abort "#{pid}: incorrect catalogue analysis" unless JSON.parse(CGI.unescapeHTML(listing_analysis.fetch(pid))) == analysis
+  %w[languages subjects contributors publication_places].each do |field|
     values = analysis.fetch(field)
     abort "#{pid}: invalid #{field}" unless values.is_a?(Array) && values.uniq == values &&
                                             values.all? { |s| s.is_a?(String) && !s.strip.empty? }
-    abort "#{pid}: missing #{field}" if field != "contributors" && values.empty?
+    abort "#{pid}: missing #{field}" if %w[languages subjects].include?(field) && values.empty?
   end
   years = analysis.fetch("year_ranges")
   years.each do |pair|
@@ -178,6 +188,10 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     label = labels.fetch("languages").fetch(code)
     abort "#{pid}: missing language" unless html.include?(%Q(?language=#{code}">#{label}</a>))
   end
+  place_links = html.scan(%r{href="#{Regexp.escape(base_path)}/\?place=([^"]+)">([^<]+)</a>})
+  expected_places = analysis["publication_places"].map { |place| [CGI.escape(place), CGI.escapeHTML(place)] }
+  expected_places = [["unknown", "No place recorded"]] if expected_places.empty?
+  abort "#{pid}: incorrect publication place links" unless place_links == expected_places
   { "author" => "contributors", "subject" => "subjects" }.each do |param, field|
     analysis[field].each do |value|
       abort "#{pid}: missing #{param} link for #{value}" unless html.include?(%Q(?#{param}=#{CGI.escape(value)}"))
@@ -258,7 +272,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
 
   copies = record.fetch("mentions", [])
   originals = editions.fetch(pid, [])
-  ["Publication year", "Language", "Subjects"].each do |field|
+  ["Publication year", "Place of publication", "Language", "Subjects"].each do |field|
     abort "#{pid}: missing AI label for #{field}" unless html.include?(%(<th scope="row">#{field} <a class="ai-tag"))
   end
   abort "#{pid}: incorrect edition label" unless html.include?('title="AI-assisted edition matching"') == !originals.empty?

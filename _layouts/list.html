@@ -10,7 +10,7 @@ layout: default
       <form id="catalogue-controls" role="search" aria-label="Catalogue" autocomplete="off">
         <label class="sr-only" for="catalogue-query">Search the catalogue</label>
         <div class="search-field">
-          <input id="catalogue-query" type="search" placeholder="Search by title, author, subject, shelfmark or lot number…" aria-controls="catalogue-list">
+          <input id="catalogue-query" type="search" placeholder="Search by title, author, place, subject, shelfmark or lot number…" aria-controls="catalogue-list">
         </div>
       </form>
       <aside class="catalogue-filters" aria-label="Catalogue filters">
@@ -45,7 +45,9 @@ layout: default
                   <option value="any">Match any</option>
                   <option value="all">Match all</option>
                 </select>
-                <div class="facet-options"{% if group.field %} data-field="{{ group.field }}"{% endif %}>
+                <div class="facet-options"{% if group.field %} data-field="{{ group.field }}"{% endif %}
+                  {% if group.missing %}data-missing="{{ group.missing | escape }}"{% endif %}
+                  {% if name == 'place' %}data-variants="{{ site.data.metadata.place_variants | jsonify | escape }}"{% endif %}>
                   {% if name == 'language' %}
                     {% for language in site.data.metadata.languages %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ language[0] }}"><span>{{ language[1] | escape }}</span><small data-count></small></label>

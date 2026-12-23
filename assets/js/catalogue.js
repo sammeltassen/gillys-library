@@ -32,14 +32,20 @@
     const name = section.dataset.name;
     const container = section.querySelector('.facet-options');
     const key = container.dataset.field;
-    // Namespace free-text values so a subject or a name cannot match another facet.
+    const variants = JSON.parse(container.dataset.variants || '{}');
+    // Keep names, publication places and subjects with identical labels distinct.
     const token = value => key ? name + ':' + value : value;
     if (key) {
-      const values = new Set();
+      const values = new Map();
       for (const record of records) {
-        for (const value of record.analysis[key]) {
+        const entries = record.analysis[key];
+        if (!entries.length && container.dataset.missing) {
+          record.facets.add(token('unknown'));
+          values.set('unknown', container.dataset.missing);
+        }
+        for (const value of entries) {
           record.facets.add(token(value));
-          values.add(value);
+          values.set(value, value);
         }
       }
       // Languages have translated labels supplied by the template.
@@ -47,7 +53,7 @@
         if (!values.has(input.value)) input.parentElement.remove();
       }
       if (!container.childElementCount) {
-        for (const value of values) {
+        for (const [value, caption] of values) {
           const label = document.createElement('label');
           const input = document.createElement('input');
           input.type = 'checkbox';
@@ -55,7 +61,7 @@
           input.name = name;
           input.value = value;
           const text = document.createElement('span');
-          text.textContent = value;
+          text.textContent = caption;
           const total = document.createElement('small');
           total.dataset.count = '';
           label.append(input, text, total);
@@ -63,17 +69,18 @@
         }
       }
     }
-    const options = [...section.querySelectorAll('.facet-options input')].map(input => ({
-      input, value: token(input.value), label: input.parentElement,
-      text: input.parentElement.querySelector('span').textContent,
-      count: input.parentElement.querySelector('[data-count]')
-    }));
+    const options = [...section.querySelectorAll('.facet-options input')].map(input => {
+      const label = input.parentElement;
+      const text = label.querySelector('span').textContent;
+      const terms = [text, ...(variants[input.value] || [])].map(normalize);
+      return { input, value: token(input.value), label, text, terms, count: label.querySelector('[data-count]') };
+    });
     const finder = section.querySelector('.facet-search');
     function findOptions() {
       if (!finder) return;
       const term = normalize(finder.value.trim());
-      for (const { input, label, text } of options) {
-        label.hidden = !input.checked && !normalize(text).includes(term);
+      for (const { input, label, terms } of options) {
+        label.hidden = !input.checked && !terms.some(value => value.includes(term));
       }
     }
     finder?.addEventListener('input', findOptions);
@@ -214,11 +221,13 @@
         processTerm: normalize,
         searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, bibliography: 3 }, prefix: true, combineWith: 'AND' }
       });
+      const withHeadings = (text, headings) => [text, ...headings.filter(value => !text.includes(value))].join(' ');
       engine.addAll(records.map(record => ({
         id: record.id, title: record.title, subjects: record.analysis.subjects.join(' '),
-        author: [record.author, ...record.analysis.contributors.filter(name => !record.author.includes(name))].join(' '),
+        author: withHeadings(record.author, record.analysis.contributors),
         bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
-        imprint: field(record.element, 'publisher'), lot: field(record.element, 'lot'),
+        imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
+        lot: field(record.element, 'lot'),
         shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description')
       })));
     }

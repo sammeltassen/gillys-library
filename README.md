@@ -34,7 +34,7 @@ bundle exec ruby scripts/check_item_json.rb
 
 Edit [`_data/index.yaml`](_data/index.yaml) and [`_data/digital.yaml`](_data/digital.yaml) to update the catalogue. The shared `pid` links each digital edition to its record. Jekyll generates item pages and exports in `_site/`.
 
-Each catalogue record has an editable `analysis` block for publication years, languages, subjects and contributors. See the [indexing notes](_documentation/catalogue-facets.md) for editorial decisions and [`_data/metadata.yml`](_data/metadata.yml) for English display labels.
+Each catalogue record has an editable `analysis` block for publication years and places, languages, subjects and contributors. See the [indexing notes](_documentation/catalogue-facets.md) for editorial decisions and [`_data/metadata.yml`](_data/metadata.yml) for English display labels and variant place names.
 
 The [bibliography](_data/sources.yml) supplies the citations and abbreviation expansions on item pages. Use a Markdown link such as `[Kruft 1986](/sources/#kruft-1986)` to reference an entry. See the [linking notes and review log](_documentation/sources.md) before adding or changing matches.
 

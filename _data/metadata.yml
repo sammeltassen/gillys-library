@@ -9,6 +9,43 @@ languages:
   und: Undetermined
   zxx: Plates without text
 
+# Alternate imprint spellings accepted by the place finder.
+place_variants:
+  Amsterdam: [Amstelodami]
+  Ansbach: [Anspach]
+  Antwerp: [Antverpiæ, Antwerpen]
+  Arnhem: [Aernhem, Arnheim]
+  Augsburg: [Augspurg]
+  Basel: [Basle]
+  Brunswick: [Braunschweig]
+  Brussels: [Brüssel]
+  Cologne: [Köln]
+  Copenhagen: [Kopenhagen]
+  Florence: [Florentiae, Florenz]
+  Frankfurt am Main: [Frankfurt a. M., Francofurti]
+  Frankfurt an der Oder: [Frankfurt a. d. Oder]
+  Geneva: [Genf]
+  Gießen: [Giessen]
+  Halle an der Saale: [Halle a. d. Saale, Halae, Halae Magdeburgicae]
+  Hanau: [Hanoviae]
+  Hanover: [Hannover]
+  Helmstedt: [Helmestadii, Helmstädt]
+  Kassel: [Cassel]
+  Leiden: [Leyden, Lugduni Batavorum]
+  Leipzig: [Leipsic, Lipsiae]
+  Naples: [Neapel]
+  Nuremberg: [Nürnberg, Norimbergœ]
+  Oxford: [Oxonii]
+  Paris: [Parisiis]
+  Prague: [Prag]
+  Stettin: [Alt-Stettin]
+  Strasbourg: [Straßburg, Strassburg, Argentoratum, Argentorati]
+  The Hague: [La Haye, Den Haag, Haia]
+  Utrecht: [Trajecti ad Rhenum]
+  Venice: [Venedig, Vinegia]
+  Vienna: [Wien]
+  Wittenberg: [Vitembergae Saxonum]
+
 udk:
   institution: Universität der Künste Berlin
   search_url: https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search

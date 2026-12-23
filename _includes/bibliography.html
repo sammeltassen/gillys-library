@@ -23,6 +23,11 @@
         <a href="{{ '/' | relative_url }}?from={{ period[0] }}&amp;to={{ period[1] }}">{{ period[0] }}{% if period[1] != period[0] %}–{{ period[1] }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
       {% else %}<a href="{{ '/' | relative_url }}?year=undated">Undated</a>{% endfor %}
     </td></tr>
+    <tr><th scope="row">Place of publication {% include ai-tag.html context="indexing" %}</th><td>
+      {% for place in analysis.publication_places %}
+        <a href="{{ '/' | relative_url }}?place={{ place | url_encode }}">{{ place | escape }}</a>{% unless forloop.last %}, {% endunless %}
+      {% else %}<a href="{{ '/' | relative_url }}?place=unknown">No place recorded</a>{% endfor %}
+    </td></tr>
     <tr><th scope="row">Language {% include ai-tag.html context="indexing" %}</th><td>
       {% for code in analysis.languages %}
         <a href="{{ '/' | relative_url }}?language={{ code }}">{{ site.data.metadata.languages[code] }}</a>{% unless forloop.last %}, {% endunless %}

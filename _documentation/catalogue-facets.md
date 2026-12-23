@@ -10,7 +10,8 @@ Each of the 548 records in [the catalogue](../_data/index.yaml) has a separate `
 | `subjects` | 548 | One or more English tags, drawn from 96 distinct terms |
 | `contributors` | 522 | 493 distinct names, including people and corporate bodies. 96 entries have several contributors. |
 | `year_ranges` | 541 | 484 single years, 50 continuous spans and 7 records with separate dates or periods |
-| `note` | 30 | Short explanations of uncertain dates, edition choices and language assignments, with an optional `note_source` link |
+| `publication_places` | 538 | 91 distinct places. 500 records list one place, 35 list two and 3 list three. |
+| `note` | 35 | Short explanations of dates, places, edition choices and language assignments, with an optional `note_source` link |
 | `udk_note` | 2 | [Shelfmark reviews for Octavo 26 and Quarto 94–95](udk-holdings.md#octavo-26). The holdings filter counts each record with a `udk` value once. Search includes the manuscript form as well. |
 
 ## Editorial decisions
@@ -33,6 +34,15 @@ The codes use ISO 639 two-letter forms where available, with `grc` for Ancient G
 - Records 109, 424 and 544–548 have empty date lists. All seven appear with an unrestricted period. **Publication year → No publication date** (`?year=undated`) shows only undated works. Clearing it restores the previous period.
 - The dates of records 448 and 506 follow the imprints in the bibliography. The notes flag the discrepancies with [STCN 333970810](https://data.cerl.org/stcn/333970810) and [STCN 100531393](https://data.cerl.org/stcn/100531393) for later review.
 
+**Places of publication.** Use the places named or supplied in the bibliography’s `publisher` field, in imprint order. Keep the original text intact. A bookseller’s address, a place mentioned in the title or the location of a digitized copy is insufficient by itself. For instance, record 40 lists London as the place of publication and mentions booksellers in Edinburgh and Bath. Records 224 and 225 follow the bibliography’s correction of the 1801 entry to Altona.
+
+- Use a single heading for spelling variants, with familiar English forms such as Rome, Venice and The Hague. Retain historical names such as Danzig and Königsberg. Add alternative spellings to `place_variants` in [the label table](../_data/metadata.yml) so readers can find the heading by typing a form such as *La Haye* or *Den Haag*.
+- Keep Frankfurt am Main and Frankfurt an der Oder distinct. The former includes [*Francofurti*](https://rbms.info/lpn/f/) and the [Frankfurt and Leipzig imprint](https://opus.k10plus.de/frontdoor/deliver/index/docId/431/file/K10plus_Alte_Drucke.pdf#page=26). Keep Hamburg and Altona separate as they appear together in records 6 and 8.
+- Record 89 gives [*Halae Magdeburgicae*](https://iiif.slub-dresden.de/iiif/2/339715952/manifest.json), a [Latin name for Halle an der Saale](https://rbms.info/lpn/h/). Record 141 follows the [Nordhausen catalogue’s identification of Hanau](https://nordhausen-wiki.de/images/7/73/Historische_Bibliothek_Nordhausen_Peter_Kuhlbrodt.pdf#page=67) for the 1611 Wechel edition. Record 342 follows the [title page](https://dbc.wroc.pl/Content/4104/PDF/004258.pdf#page=5) in listing Breslau, Hirschberg and Lissa.
+- Count a place once per record, even when it occurs in multiple volumes. A record can match several places through a joint imprint or alternative editions. For record 361 the choices are London and The Hague. Record 362 gives London for one edition and no place for the other. Year and place filters apply to the whole record, so a match need not identify a particular edition.
+- The heading describes the imprint and can be uncertain. See the notes on the [Pierre Marteau imprint](https://catalogue.bnf.fr/ark:/12148/cb122297814.public) at record 378 and the tentative Amsterdam identification at record 385, where the [BnF places the 1609 edition in Leiden](https://catalogue.bnf.fr/ark:/12148/cb38691330c).
+- Records 109, 222, 336, 384, 424 and 544–548 have empty lists. **Place of publication → No place recorded** (`?place=unknown`) selects them. This includes the unpublished manuscript at record 384.
+
 ## Copy details in Research
 
 **Surviving copies** (`?research=surviving`) selects the 141 records with a `udk` shelfmark and no `replacement_or_other_collection` flag. These match the black headings in the manuscript. Older links using `?research=highlight` select the same records.
@@ -45,7 +55,7 @@ The 21 records with just a dash in `illustrations` display “No details given i
 
 ## Display and verification
 
-The year, language, subject and contributor links on an item page open the corresponding catalogue filter. Query parameters are `from`, `to`, `language`, `subject` and `author`. The two text filters within the longer lists narrow the available choices. The main search includes subjects and contributor names. Without JavaScript, the static list, item metadata, notes and data downloads remain readable.
+The contributor, year, place, language and subject links on an item page open the corresponding catalogue filter. Query parameters are `author`, `from`, `to`, `place`, `language` and `subject`. Searching within the contributor, place or subject list narrows the available choices. The main search includes the original imprint, normalized place and contributor names, and subjects. Without JavaScript, the static list, item metadata, notes and data downloads remain readable.
 
 Catalogue **Details** and **Copy and research notes** on item pages share the same rows for orientation, extent, illustrations, binding, ownership, annotations, remarks, other details and bibliography cross-references. English labels accompany the original wording. Item pages also give copy status, source and identification details, host volumes, variant transcriptions, catalogue entries and historical prices where available. Of 209 records with populated price references, two have only an unpriced citation. The site omits empty catalogue and price citations. The structured currency breakdowns and internal reference keys remain in the catalogue downloads.
 

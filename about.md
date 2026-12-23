@@ -179,6 +179,9 @@ Some websites cited in the footnotes have moved. The [web address log]({{ site.r
 `analysis.year_ranges` · `analysis.note` · `analysis.note_source`
 :   Inclusive pairs of publication years from the imprint, research notes or cited scholarship. A single year appears twice in a pair. Separate pairs can represent individual volumes or alternative dates. A range search includes any overlapping pair. Undated works have an empty list and appear when the full period is selected. An optional note explains difficult cases and can link to its source.
 
+`analysis.publication_places`
+:   Places named or supplied in the bibliographic imprint. The filter groups variant spellings under one name, so searching for *La Haye* or *Den Haag* in the place list finds [The Hague]({{ '/' | relative_url }}?place=The+Hague). A record can list several places, including those of alternative editions. An empty list means [no place was recorded]({{ '/' | relative_url }}?place=unknown).
+
 `original_title` · `catalogue_as_transcribed`
 :   The wording of the 1801 entry and, where it differs, the researchers’ transcription.
 
@@ -289,7 +292,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 ### How this project uses AI
 {: #use-of-ai}
 
-The **AI** tag marks additions made with AI assistance. These include publication dates used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
+The **AI** tag marks additions made with AI assistance. These include publication dates and places used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
 
 AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | relative_url }}) and link citations to the printed lists. In the alphabetical literature list, an **AI** tag marks references added later to identify works cited in the notes. Each addition links to supporting evidence. The [research log]({{ site.repository_url }}/blob/main/_documentation/sources.md) documents the matches and remaining uncertainties. The wording of the catalogue notes is unchanged.
 

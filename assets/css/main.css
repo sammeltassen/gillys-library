@@ -291,7 +291,14 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   font-variant-numeric: tabular-nums;
 }
 .facet .facet-search { margin-bottom: .45rem; }
-.facet-search ~ .facet-options { max-height: min(17rem, 27dvh); overflow-y: auto; scrollbar-width: thin; }
+.facet-search ~ .facet-options {
+  max-height: min(17rem, 27dvh);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  /* Leave room for native checkbox borders and focus rings inside the scrolling list. */
+  margin-inline-start: -.25rem;
+  padding-inline-start: .25rem;
+}
 .year-filter { padding: .1rem 0 .45rem; }
 .year-filter[inert] { opacity: .5; }
 .year-fields {
