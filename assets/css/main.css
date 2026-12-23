@@ -459,6 +459,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.metadata th, .metadata td { vertical-align: baseline; }
+/* Markdown can wrap a value in a paragraph, including inside repeated entries. */
+.metadata td p:first-child { margin-top: 0; }
+.metadata td p:last-child, .metadata .footnotes ol { margin-bottom: 0; }
+.metadata sup { line-height: 0; }
 .ai-tag {
   display: inline-block;
   vertical-align: .1em;
