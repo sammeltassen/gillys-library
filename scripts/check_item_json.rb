@@ -147,7 +147,12 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     abort "#{pid}: missing AI label for edition review" unless html.include?('title="AI-assisted edition review"')
   end
   abort "#{pid}: edition links differ" unless copies.map { |e| e["url"] } == originals.map { |e| e["url"] }
+  imprints = html.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
+  abort "#{pid}: incorrect digital edition imprints" unless imprints == originals.filter_map { |e| e["imprint"] }
   copies.zip(originals).each do |copy, edition|
+    if edition["thumb"] && !html.include?(%(href="#{CGI.escapeHTML(edition["thumb"])}"))
+      abort "#{pid}: missing source thumbnail"
+    end
     expected = Array(edition["links"]).filter_map do |link|
       next unless edition["status"] == "verified" && link["type"] == "iiif"
       link["url"] unless link["status"] == "unconfirmed" || link["role"] == "alternate"

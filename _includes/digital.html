@@ -11,13 +11,17 @@
         {% if edition.title or edition.date or edition.volume %}
           <p>
             {{ edition.title | escape }}
-            {% if edition.date %} ({{ edition.date | escape }}){% endif %}
+            {% if edition.date %}
+              {% assign edition_year = edition.date | append: '' %}
+              {% unless edition.imprint contains edition_year %}({{ edition_year | escape }}){% endunless %}
+            {% endif %}
             {% if edition.volume %}
               {% assign designation = edition.volume | append: '' %}
               · <span title="Repository volume, part or copy designation">{% if designation.size == 1 and '0123456789' contains designation %}Volume {% endif %}{{ designation | escape }}</span>
             {% endif %}
           </p>
         {% endif %}
+        {% if edition.imprint %}<p class="edition-imprint">{{ edition.imprint | escape }}</p>{% endif %}
         <a class="edition-homepage" href="{{ edition.url | escape }}">Edition homepage<span class="sr-only"> at {{ provider.name | escape }}</span></a>
         {% capture assessment %}
           {% if edition.match == 'related_edition' %}<em>Related edition.</em>{% endif %}
@@ -29,15 +33,19 @@
         {% assign assessment = assessment | strip %}
         {% unless assessment == empty %}<p>{% include ai-tag.html context="edition review" %} {{ assessment }}</p>{% endunless %}
         {% if edition.also_at %}<p>Corresponding <a href="{{ edition.also_at | escape }}">Bavarian State Library scan</a></p>{% endif %}
-        {% if edition.links and edition.links.size > 0 %}
+        {% if edition.links.size > 0 or edition.thumb %}
           <details class="edition-sources">
             <summary>Source links</summary>
+            {% if edition.status == 'verified' %}<p>Access confirmed at the time of review.</p>{% endif %}
             <ul>
               {% for link in edition.links %}
                 <li><a href="{{ link.url | escape }}">{{ link.title | escape }}</a>{% if link.status == 'unconfirmed' %} <em>(access unconfirmed)</em>{% endif %}</li>
               {% endfor %}
+              {% if edition.thumb %}<li><a href="{{ edition.thumb | escape }}">Source thumbnail</a></li>{% endif %}
             </ul>
           </details>
+        {% elsif edition.status == 'verified' %}
+          <small>Access confirmed at the time of review.</small>
         {% endif %}
       </li>
     {% endfor %}
