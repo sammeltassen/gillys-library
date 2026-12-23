@@ -17,6 +17,7 @@ editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
 listing = File.read(File.join(output, "index.html"))
 details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
+shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^"]+)"/).to_h
 copy_fields = labels.fetch("copy_fields")
 
 CATALOGUE_LINK = %r{\[([^\[\]\n]+)\]\((/[^)\n]+)\)}
@@ -123,6 +124,44 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   detail = details.fetch(pid)
+  institution = labels.dig("udk", "institution")
+  inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
+  holding = %r{<th scope="row">Holding</th><td>(.*?)</td>}m
+  replacement = !!item["replacement_or_other_collection"]
+  status = if replacement
+             "Replacement acquired after 1802 or a copy from another collection"
+           elsif item["udk"]
+             "Recorded as surviving"
+           else
+             "Recorded as displaced or missing"
+           end
+  abort "#{pid}: incorrect copy status" unless html[%r{<th scope="row">Copy status</th><td>(.*?)</td>}m, 1]&.strip == status
+  if item["udk"]
+    base = CGI.escape(item["udk"].split("-").first).gsub("+", "%20")
+    lookup = item["udk_url"] || "%22#{base}%22,AND"
+    abort "#{pid}: missing holding" unless inventories.include?("<dt>#{institution}</dt>") &&
+      inventories.include?(CGI.escapeHTML(lookup)) && inventories.include?(%(>#{item["udk"]}</a>))
+    identifier = record.dig("mainEntity", "identifier").find { |id| id["propertyID"] == institution }
+    abort "#{pid}: incorrect shelfmark in JSON-LD" unless identifier && identifier["value"] == item["udk"] &&
+      identifier["url"] == item["udk_url"] && identifier["description"] == analysis["udk_note"]
+    if item["udk_as_written"]
+      abort "#{pid}: missing manuscript shelfmark" unless inventories.include?("Shelfmark in manuscript #{item['udk_as_written']}")
+    end
+    if analysis["udk_note"]
+      abort "#{pid}: missing shelfmark review" unless inventories.include?('title="AI-assisted shelfmark review"') &&
+        CGI.unescapeHTML(inventories).include?(analysis["udk_note"])
+    end
+    forms = item.values_at("udk", "udk_as_written").compact.join(" ")
+    abort "#{pid}: incorrect searchable shelfmarks" unless shelfmarks[pid] == forms
+    [[html, ""], [detail, "#{base_path}/items/#{pid}/"]].each do |source, prefix|
+      note = source[holding, 1].to_s
+      abort "#{pid}: missing holding link" unless note.include?(%(href="#{prefix}#inventories">#{institution}</a>))
+      abort "#{pid}: incorrect holding note" unless note.include?("surviving") == !replacement &&
+        note.include?("replacement") == replacement
+    end
+  elsif html.match?(holding) || detail.match?(holding) || inventories.include?("<dt>#{institution}</dt>") || shelfmarks.key?(pid)
+    abort "#{pid}: unexpected holding"
+  end
   visible = item.values_at("title", "description", "original_title", "publisher", *copy_fields.keys)
   check_links("#{pid} listing", catalogue_links(visible), detail, base_path)
   check_emphasis("#{pid} listing", visible, detail)

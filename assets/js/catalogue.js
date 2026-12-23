@@ -218,7 +218,7 @@
         author: [record.author, ...record.analysis.contributors.filter(name => !record.author.includes(name))].join(' '),
         bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
         imprint: field(record.element, 'publisher'), lot: field(record.element, 'lot'),
-        shelfmark: field(record.element, 'udk'), description: field(record.element, 'description')
+        shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description')
       })));
     }
     return new Map(engine.search(term).map(hit => [hit.id, hit.score]));

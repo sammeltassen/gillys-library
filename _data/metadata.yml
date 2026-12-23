@@ -9,6 +9,10 @@ languages:
   und: Undetermined
   zxx: Plates without text
 
+udk:
+  institution: Universität der Künste Berlin
+  search_url: https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search
+
 prices:
   heinsius_1793: Heinsius (1793)
   heinsius_1812: Heinsius (1812)

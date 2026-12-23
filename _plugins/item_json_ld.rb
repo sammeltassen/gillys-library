@@ -70,7 +70,10 @@ module GillysLibrary
         identifiers << { "@type" => "PropertyValue", "propertyID" => "Gilly sale catalogue (1801)", "value" => item["format"] }
       end
       if item["udk"]
-        identifiers << { "@type" => "PropertyValue", "propertyID" => "Universität der Künste Berlin", "value" => item["udk"] }
+        identifiers << {
+          "@type" => "PropertyValue", "propertyID" => "Universität der Künste Berlin", "value" => item["udk"],
+          "url" => item["udk_url"], "description" => item.dig("analysis", "udk_note")
+        }.compact
       end
       work["identifier"] = identifiers unless identifiers.empty?
       work

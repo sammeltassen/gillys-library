@@ -2409,6 +2409,10 @@
     year_ranges: [[1799, 1800]]
     contributors: ["Breysig, Johann Adam"]
     note: "The imprint gives 1800 and supplies 1799 in brackets."
+    udk_note: "The library holds volume 2, issue 1 (1801), under RK 0417. Gilly’s sale catalogue lists volume 1, issue 1 (1799)."
+  udk: "RK 0417"
+  udk_as_written: "SRK 0417"
+  udk_url: "https://udk-berlin.hosted.exlibrisgroup.com/permalink/f/1b2jonm/UDK_ALMA_DS21543924380002884"
   description: |
     Breysig (1766-1830/31) war Architekt, Theatermaler, Zeichner und Erfinder des Panoramas.[^octavo-26-1] Er absolvierte in Bonn eine Lehre als Anstreicher, arbeitete bei einem Verwandten, dem Theatermaler Johann Kaspar Benedikt Beckenkamp (1747-1828), und nahm 1785/86 Unterricht im Formschneiden und Gravieren. Er trat auch bei einer reisenden Theatergesellschaft als Dekorationsmaler ins Engagement. 1791 hielt er sich in Prag und 1792 in Rom auf. 1796 wurde er Baukommisarius am Hof des Fürsten von Anhalt-Bernburg. Er richtete die Bühnen in Bernburg, Ballenstedt und Magdeburg ein. Auf Veranlassung des Architekten Karl Wilhelm von Erdmannsdorff, der das Magdeburger Theater erbaut hatte, wurde er 1798 vom preußischen König zum Professor an der neugegründeten Magdeburger Provinzialschule ernannt. Im "Journal des Luxus und der Moden" wird er als Erfinder des Panoramas bezeichnet.[^octavo-26-2] Im Frühjahr 1800 malte er das Panorama von Rom nach Zeichnungen für den Maler und Kupferstecher Tielke zu Berlin, das erste in Deutschland überhaupt. Im Jahre 1803 kam er als Professor an die neu errichtete Provinzial-Kunstschule zu Danzig, wo er als deren Direktor starb.[^octavo-26-3]
     Bei der 1799 publizierten Veröffentlichung handelt es sich um das erste Heft[^octavo-26-4] der 1800-01 in zwei Bändchen erschienenen Auflage. Beide Bändchen sind in zwei Hefte gegliedert. Eine Besonderheit bildet die Tatsache, dass das erste Heft von erstem Bändchen, das im Verzeichnis von 1801 aufgeführt wird, nicht 1800, sondern bereits 1799 veröffentlicht wurde. In der UdK-Bibliothek befindet sich das erste Heft vom zweiten Bändchen, dass 1801 erschien. Das zweite Heft des zweiten Bändchens konnte nicht nachgewiesen werden.
@@ -6763,7 +6767,9 @@
     subjects: [Construction, Agriculture, Handbooks]
     year_ranges: [[1797, 1798]]
     contributors: ["Gilly, David"]
-  udk: "RK 0454-1, 2, 3"
+    udk_note: "The library lists the 1797 and 1798 parts of David Gilly’s Handbuch under RK 0409. The third part appeared in 1811. RK 0454 belongs to Friedrich Meinert’s Die schöne Landbaukunst."
+  udk: "RK 0409-1, 2"
+  udk_as_written: "RK 0454-1, 2, 3"
   description: |
     In diesem für die Folgezeit grundlegenden Werk von D. Gilly sind erstmals die Errungenschaften der regionalen, insbesondere der preußischen Baukultur zusammengefasst und auf den neuesten Stand gebracht, die sich nicht auf herrschaftliche Repräsentationsarchitektur bezogen, sondern unmittelbar nützliche Architektur zum Gegenstand hatten.[^quarto-94-95-1] Bauaufgaben wie Ställe und Scheunen, Remisen, Häuser für das Gesinde, Dachkonstruktionen und dergleichen findet man ansonsten in der gängigen Traktatliteratur der Zeit selten. Insofern spielt auch die übliche Nomenklatur klassischer Provenienz eine untergeordnete Rolle, statt von Schönheit der Gebäude ist von "gefälligem Aussehen" die Rede, das allerdings immer noch Proportionsregeln folgt. Auch größere Zusammenhänge, wie Bauökonomie, kostensparende Konstruktionen und Baumaterialen und nicht zuletzt die Feuersicherheit werden umfänglich abgehandelt. Dabei stehen Dauerhaftigkeit und Konstruktion im Mittelpunkt, wie sie für ihn vor allem in der deutschen Fachliteratur zum Thema als vorbildlich erscheint. Dass D. Gilly für die "Landbaukunst" auf einen enormen Fundus an Fachliteratur zurückgreifen konnte, zeigt der Bestand seiner eigenen Bibliothek, wohl einer der größten Privatbibliotheken der Zeit in Deutschland.[^quarto-94-95-2]
     Vélinpapier ist ein glattes, aber ebenfalls handgeschöpftes Papier, im Gegensatz zum leicht gerippten Büttenpapier. Seine Erfindung (1780) wird dem französischen Buchdrucker und Verleger François Ambroise Didot (1730-1804) zugeschrieben, dessen Verlagsprodukte als vorbildlich galten.

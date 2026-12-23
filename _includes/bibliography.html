@@ -47,10 +47,17 @@
       </td></tr>
     {% endif %}
   {% endif %}
-  {% if include.item.udk %}<tr><th scope="row">UdK shelfmark</th><td class="udk"><a href="https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,{{ include.item.udk | truncate: 7, '' | url_encode }}&amp;tab=default_tab&amp;search_scope=default_scope&amp;vid=UDK&amp;facet=domain,include,Sammlung%20Friedrich%20Gilly&amp;lang=de_DE&amp;offset=0">{{ include.item.udk | escape }}</a>
-  </td></tr>{% endif %}
-  {% if include.item.udk_as_written %}
-    <tr><th scope="row">Shelfmark in manuscript</th><td>{% include metadata-value.html value=include.item.udk_as_written %}</td></tr>
+  {% if include.item.udk %}
+    {% capture institution %}<a href="{{ include.item_url }}#inventories">{{ site.data.metadata.udk.institution }}</a>{% endcapture %}
+    <tr><th scope="row">Holding</th><td>
+      {% if include.item.replacement_or_other_collection %}
+        The bibliography identifies the copy at {{ institution }} as a replacement or a copy from another collection.
+      {% elsif include.item.bound_with_pid %}
+        The bibliography lists this work in a surviving volume at {{ institution }}.
+      {% else %}
+        The bibliography records this copy as surviving at {{ institution }}.
+      {% endif %}
+    </td></tr>
   {% endif %}
   {% if page.layout == 'list' %}
     {% if include.item.description %}<tr><th scope="row">Description</th><td class="description" lang="de">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}

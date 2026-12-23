@@ -1,4 +1,18 @@
 {% capture inventory_rows %}
+  {% if include.item.udk %}
+    {% assign shelfmark = include.item.udk | split: '-' | first | url_encode | replace: '+', '%20' %}
+    {% capture lookup %}{{ site.data.metadata.udk.search_url }}?query=any,contains,%22{{ shelfmark }}%22,AND&tab=default_tab&search_scope=default_scope&vid=UDK&mode=advanced{% endcapture %}
+    <dt>{{ site.data.metadata.udk.institution }}</dt>
+    <dd>
+      <div>Shelfmark <a class="udk" href="{{ include.item.udk_url | default: lookup | escape }}">{{ include.item.udk | escape }}</a></div>
+      {% if include.item.udk_as_written %}
+        <div>Shelfmark in manuscript {{ include.item.udk_as_written | escape }}</div>
+      {% endif %}
+      {% if include.item.analysis.udk_note %}
+        <div>{% include ai-tag.html context="shelfmark review" %} {{ include.item.analysis.udk_note | escape }}</div>
+      {% endif %}
+    </dd>
+  {% endif %}
   {% for source in site.data.catalogues %}
     {% assign key = source[0] %}
     {% assign catalogue = source[1] %}
