@@ -1,0 +1,391 @@
+# Editorial access links keyed by _data/sources.yml. See _documentation/sources.md.
+# pid points to a Gilly record. Editions map labels to URLs, dnb maps labels to DNB identifiers.
+---
+literature:
+  adb:
+    editions:
+      Deutsche Biographie: "https://www.deutsche-biographie.de/"
+  akademie-kat-1854:
+    editions:
+      Digital edition: "https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1"
+  akademie-kat-1893:
+    editions:
+      Digital edition: "https://digital.zlb.de/viewer/image/34431674/"
+  akl:
+    editions:
+      Online dictionary (licensed): "https://doi.org/10.1515/AKL"
+  akl-online:
+    editions:
+      Online dictionary (licensed): "https://doi.org/10.1515/AKL"
+  alz:
+    editions:
+      Digitized journal: "https://zs.thulb.uni-jena.de/receive/jportal_jpjournal_00000005"
+  bda:
+    editions:
+      Online database (licensed): "https://www.degruyterbrill.com/database/DBA/html"
+  bibliothek-1820:
+    editions:
+      Digital edition · 1820: "https://digital.zlb.de/viewer/image/16048041_1820/1/"
+  biesler-2005:
+    dnb:
+      German National Library: "974961884"
+  bisky-2000:
+    editions:
+      E-book and evidence: "https://link.springer.com/book/10.1007/978-3-476-01498-6"
+  bolle-schuetze-2004:
+    dnb:
+      German National Library: "972729151"
+  boettiger-1795:
+    pid: octavo-244
+  buttlar-1982:
+    dnb:
+      German National Library: "830725636"
+  cillessen-2000:
+    dnb:
+      DNB · dated 1999: "957342802"
+  dalberg-1792:
+    pid: octavo-4
+  daprile-2005:
+    dnb:
+      DNB · containing volume: "968478433"
+  decultot-2011:
+    editions:
+      Online chapter: "https://doi.org/10.1524/9783050057125.211"
+  der-archaeologe-1983:
+    dnb:
+      German National Library: "840433581"
+  dickel-1987:
+    dnb:
+      German National Library: "880503629"
+  dnp:
+    editions:
+      Online dictionary (licensed): "https://referenceworks.brill.com/display/db/npog"
+  dobai-1974-84:
+    dnb:
+      German National Library: "551412739"
+  dobbert-meyer-1899:
+    editions:
+      Digital edition: "https://archive.org/details/bub_gb_o1XU_LLqxMYC"
+  ebhardt-1918:
+    editions:
+      Digital edition: "https://archive.org/details/diezehnbcherde00ebhauoft"
+  evers-thoenes-2011:
+    dnb:
+      DNB · volume 1: "1016502664"
+      DNB · volume 2: "1017212937"
+  eytelwein-1799:
+    pid: quarto-76-82
+    editions:
+      Scan · p. 28: "https://digital.ub.tu-berlin.de/view/work/bv002599571_3/214/"
+  fabian-1983:
+    dnb:
+      German National Library: "830558497"
+  focillon-1918:
+    editions:
+      Digital edition: "https://archive.org/details/giovannibattista00fociuoft"
+  freyh-1978:
+    dnb:
+      German National Library: "780475399"
+  fuehr-teut-2008:
+    dnb:
+      German National Library: "99003724X"
+  grunert-stiening-2011:
+    editions:
+      E-book: "https://doi.org/10.1524/9783050057125"
+  haeberle-1994:
+    dnb:
+      DNB · published thesis (1995): "94557066X"
+  haeberle-1995:
+    dnb:
+      German National Library: "94557066X"
+  handbuch-1800-1801:
+    editions:
+      Digital edition · 1800: "https://www.digitale-sammlungen.de/en/view/bsb10799146"
+      Digital edition · 1801: "https://www.digitale-sammlungen.de/en/view/bsb10799147"
+  harris-1970:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/sirwilliamchambe0000harr"
+  heinsius-1793:
+    editions:
+      Digital edition: "https://doi.org/10.3931/e-rara-14517"
+  heinsius-1812:
+    editions:
+      Volume 1: "https://www.digitale-sammlungen.de/en/view/bsb10710847"
+      Volume 2: "https://www.digitale-sammlungen.de/en/view/bsb10710848"
+      Volume 3: "https://www.digitale-sammlungen.de/en/view/bsb10710849"
+      Volume 4 (1813): "https://www.digitale-sammlungen.de/en/view/bsb10710850"
+  hoeper-1999:
+    dnb:
+      German National Library: "955899818"
+  ingamells-1997:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/dictionaryofbrit0000unse_z0m1"
+  jaeger-1992:
+    dnb:
+      German National Library: "920407854"
+  justi-1956:
+    dnb:
+      German National Library: "452273838"
+  kamm-kyburz-1983:
+    dnb:
+      German National Library: "881049239"
+  kat-architekt-und-ingenieur:
+    dnb:
+      German National Library: "900225475"
+  kat-gilly-1984:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/friedrichgilly170000unse"
+  kat-piranesi-1976:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/piraneseetlesfra0000unse"
+  kearsley-1791:
+    pid: octavo-172
+    editions:
+      Digital edition: "https://archive.org/details/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791"
+  kirchner-1996:
+    editions:
+      Article (PDF): "https://archiv.ub.uni-heidelberg.de/artdok/291/1/Kirchner_modell_akademie_1996.pdf"
+  kruft-1986:
+    editions:
+      Later e-book · 6th edition (2017): "https://www.chbeck.de/kruft-geschichte-architekturtheorie/product/34265651"
+  lammert-1964:
+    editions:
+      E-book: "https://doi.org/10.1515/9783112712290"
+  lthk:
+    dnb:
+      German National Library: "551202432"
+  luke-1987:
+    editions:
+      Online article and evidence: "https://academic.oup.com/oaj/article-abstract/10/1/15/1600337"
+  lutz-1991:
+    dnb:
+      German National Library: "911190120"
+  mallgrave-2006-2008:
+    editions:
+      Volume 2 (restricted): "https://archive.org/details/architecturalthe0000unse_s3j6"
+  mertens-1993:
+    dnb:
+      German National Library: "94699787X"
+  mohr-de-perez-2001:
+    dnb:
+      German National Library: "963557866"
+  moritz-1791:
+    pid: octavo-201
+  mueller-1896:
+    editions:
+      Digital edition: "https://archive.org/details/bub_gb_qzoEAAAAYAAJ"
+  mueller-posner-1934:
+    dnb:
+      German National Library: "363212604"
+  muenter-2005:
+    dnb:
+      DNB · containing volume: "968478433"
+  naredi-rainer-1994:
+    dnb:
+      German National Library: "940258439"
+  ndb:
+    editions:
+      Deutsche Biographie: "https://www.deutsche-biographie.de/"
+  nehring-2011:
+    editions:
+      Online chapter: "https://doi.org/10.1515/9783110217476.36"
+  nekrolog-1792:
+    editions:
+      Scan · p. 294: "https://archive.org/details/nekrologaufdasj04schlgoog/page/n304/mode/1up"
+  neumeyer-1997:
+    dnb:
+      German National Library: "950342963"
+  os-1977:
+    dnb:
+      German National Library: "780100263"
+  perronet-1820:
+    editions:
+      Volume 1: "https://www.digitale-sammlungen.de/en/view/bsb10048997"
+      Volume 2: "https://www.digitale-sammlungen.de/en/view/bsb10048998"
+  peschken-1985:
+    dnb:
+      DNB · journal: "011453192"
+  philipp-1997-1:
+    dnb:
+      German National Library: "952158493"
+  philipp-1997-2:
+    dnb:
+      DNB · journal: "010673385"
+  philipp-2000:
+    dnb:
+      German National Library: "959979581"
+  platz-horster-2005:
+    dnb:
+      DNB · containing volume: "968478433"
+  pollak-schudt-1930:
+    editions:
+      1971 reprint (restricted): "https://archive.org/details/leguidediromamat0000schu"
+  rau-2003:
+    dnb:
+      German National Library: "969749465"
+  rehm-1938:
+    dnb:
+      DNB · yearbook: "010040919"
+  riedel-1798:
+    pid: quarto-76-82
+    editions:
+      Scan · p. 107: "https://digital.ub.tu-berlin.de/view/work/bv002599571_2/119/"
+  rietdorf-1940:
+    dnb:
+      German National Library: "361624905"
+  robson-scott-1953:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/germantravellers0000wdro"
+  rode-1788:
+    editions:
+      Digital edition: "https://gdz.sub.uni-goettingen.de/id/PPN630861439"
+  roettgen-2003:
+    dnb:
+      German National Library: "955587417"
+  rostisch-1786:
+    editions:
+      Digital edition: "https://gdz.sub.uni-goettingen.de/id/PPN374889082"
+  salge-2014:
+    dnb:
+      DNB · containing volume: "994013450"
+  sammlung-nuetzlicher-aufsaetze:
+    pid: quarto-76-82
+    coverage: "probably the first seven issues, 1797–1800"
+    editions:
+      Digitized series: "https://digital.ub.tu-berlin.de/view/work/BV002599571/1"
+  schoeller-1993:
+    dnb:
+      German National Library: "930437381"
+  schoemig-1988:
+    dnb:
+      DNB · thesis dated 1989: "891404686"
+  schuette-1986:
+    editions:
+      E-book: "https://doi.org/10.1007/978-3-322-86020-0"
+  seiler-2007:
+    dnb:
+      DNB · containing volume: "983925410"
+  spies-1994:
+    dnb:
+      German National Library: "943517885"
+  stark-1880:
+    editions:
+      Digital edition: "https://rcin.org.pl/dlibra/publication/604/edition/1297"
+  steck-1943:
+    dnb:
+      German National Library: "361125283"
+  stockhorst-2013:
+    editions:
+      E-book: "https://doi.org/10.14220/9783847099147"
+  stockinger-scherer-2011:
+    editions:
+      E-book: "https://doi.org/10.1515/9783110217476"
+  stoll-1960:
+    editions:
+      Digital reprint (2022): "https://doi.org/10.1515/9783112527849"
+  straubel-2009:
+    editions:
+      E-book: "https://doi.org/10.1515/9783598441301"
+  strecke-1996-1:
+    dnb:
+      DNB · containing volume: "949248770"
+  strecke-2000-2:
+    dnb:
+      DNB · containing volume: "958838313"
+  strecke-2000-3:
+    dnb:
+      DNB · containing volume: "95824409X"
+  strecke-2000-4:
+    dnb:
+      DNB · containing volume: "958838313"
+  strecke-2000-5:
+    dnb:
+      DNB · series: "018605656"
+  strecke-2007-6:
+    dnb:
+      DNB · containing volume: "983369194"
+  stuebel-1912:
+    dnb:
+      German National Library: "361739052"
+  sulzer-i-iv:
+    editions:
+      Volume 1: "https://www.digitale-sammlungen.de/en/view/bsb10574700"
+      Volume 2: "https://www.digitale-sammlungen.de/en/view/bsb10574701"
+      Volume 3: "https://www.digitale-sammlungen.de/en/view/bsb10574702"
+      Volume 4: "https://www.digitale-sammlungen.de/en/view/bsb10574703"
+      Index: "https://archive.org/details/bub_gb_u2I6AAAAMAAJ"
+  teut-nedeljkov-1979:
+    dnb:
+      DNB · containing volume: "800714563"
+  thieme-becker:
+    editions:
+      Index of digitized volumes: "https://de.wikisource.org/wiki/Thieme-Becker_Allgemeines_Lexikon_der_bildenden_K%C3%BCnstler"
+  tintemann-wingertszahn-2005:
+    dnb:
+      German National Library: "968478433"
+  trauzettel-1996:
+    dnb:
+      DNB · containing volume: "949657522"
+  walle-1899:
+    editions:
+      Scan · pp. 157–160: "https://digital.zlb.de/viewer/image/14688302_1899/171/"
+      Scan · pp. 236–238: "https://digital.zlb.de/viewer/image/14688302_1899/250/"
+  wiebenson-1969:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/sourcesofgreekre0000wieb"
+  wiesinger-1979:
+    dnb:
+      DNB · containing volume: "790329719"
+  wiggermann-2010:
+    editions:
+      E-book: "https://www.mohrsiebeck.com/buch/woellner-und-das-religionsedikt-9783161510601/"
+  wimmer-1989:
+    editions:
+      Digital copy (restricted): "https://archive.org/details/geschichtedergar0000wimm"
+  wittman-1991:
+    dnb:
+      German National Library: "910772843"
+  wolzogen-2016:
+    dnb:
+      German National Library: "1096521067"
+  zazoff-1983:
+    dnb:
+      German National Library: "830095969"
+  zitelmann-1803:
+    editions:
+      Scan · p. 90: "https://digital.ub.tu-berlin.de/view/work/bv002599571_5/98/"
+
+repositories:
+  gsta-pk:
+    label: Archive database and finding aids
+    url: "https://gsta.preussischer-kulturbesitz.de/recherche/archivdatenbank.html"
+  kupferstichkabinett:
+    label: Museum acquisition registers
+    url: "https://www.smb.museum/museen-einrichtungen/kupferstichkabinett/sammeln-forschen/erwerbungsbuecher/"
+
+# Each fragment is the file anchor on the corresponding section of the finding aid.
+archives:
+  gsta-i-96-a-12-m: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_96_und_96_a/xml/inhalt/GStA_i_ha_rep_96_und_96_a_5_2_6_12.htm#GStA_i_ha_rep_96_und_96_a_I_HA_Rep_96_A_Nr_12_M"
+  gsta-i-96-b-104: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_96_b/xml/inhalt/GStA_i_ha_rep_96_b_1.htm#GStA_i_ha_rep_96_b_I_HA_Rep_96_B_Nr_104"
+  gsta-ii-12-bausachen-8: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_12/xml/inhalt/GStA_ii_ha_gd_abt_12_4_6.htm#GStA_ii_ha_gd_abt_12_II_HA_GD_Abt_12_Polizeiverwaltung_Bauangelegenheiten_Nr_8"
+  gsta-ii-11-50: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_11/xml/inhalt/GStA_ii_ha_gd_abt_11_6_3.htm#GStA_ii_ha_gd_abt_11_II_HA_GD_Abt_11_VI_Nr_50"
+  gsta-ii-30-i-1: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_30_i/xml/inhalt/GStA_ii_ha_gd_abt_30_i_1_1.htm#GStA_ii_ha_gd_abt_30_i_II_HA_GD_Abt_30_I_Nr_1"
+  gsta-ii-30-i-12: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_30_i/xml/inhalt/GStA_ii_ha_gd_abt_30_i_1_2.htm#GStA_ii_ha_gd_abt_30_i_II_HA_GD_Abt_30_I_Nr_12"
+  gsta-ii-30-ii-4: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_30_ii/xml/inhalt/GStA_ii_ha_gd_abt_30_ii_1_3.htm#GStA_ii_ha_gd_abt_30_ii_II_HA_GD_Abt_30_II_Nr_4"
+  gsta-ii-30-ii-9-1: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_30_ii/xml/inhalt/GStA_ii_ha_gd_abt_30_ii_1_2.htm#GStA_ii_ha_gd_abt_30_ii_II_HA_GD_Abt_30_II_Nr_9"
+  gsta-i-76-alt-iii-145: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_3_4.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_III_Nr_145"
+  gsta-i-76-alt-iv-1: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_1.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_1"
+  gsta-i-76-alt-iv-2: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_1.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_2"
+  gsta-i-76-alt-iv-13-a: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_2.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_13_a"
+  gsta-i-76-alt-iv-15-1: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_3.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_15"
+  gsta-i-76-alt-iv-25: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_3.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_25"
+  gsta-i-76-alt-iv-31: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_4.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_31"
+  gsta-76-alt-iv-37: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_5.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_37"
+  gsta-i-76-alt-iv-48-1: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_7.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_48"
+  gsta-i-76-alt-iv-50: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_7.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_50"
+  gsta-i-76-alt-iv-53: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_8.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_53"
+  gsta-i-76-alt-iv-69: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_15.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_69"
+  gsta-i-76-alt-iv-71: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_76_alt/xml/inhalt/GStA_i_ha_rep_76_alt_4_15.htm#GStA_i_ha_rep_76_alt_I_HA_Rep_76_alt_IV_Nr_71"
+  gsta-i-93-b-12-2: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_93_b/xml/inhalt/GStA_i_ha_rep_93_b_1_2_1.htm#GStA_i_ha_rep_93_b_I_HA_Rep_93_B_Nr_12"
+  gsta-i-93-d-5: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_93_d/xml/inhalt/GStA_i_ha_rep_93_d_1.htm#GStA_i_ha_rep_93_d_I_HA_Rep_93_D_Nr_5"
+  gsta-i-93-d-947: "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_rep_93_d/xml/inhalt/GStA_i_ha_rep_93_d_13.htm#GStA_i_ha_rep_93_d_I_HA_Rep_93_D_Nr_947"

@@ -2,6 +2,35 @@
 
 The [source data](../_data/sources.yml) combine the reference lists in Michael Bollé and María Ocón Fernández, *Die Büchersammlung Friedrich Gillys (1772–1800)*, Berlin, Gebr. Mann, 2019, pp. 563–573, with later identifications. See the [link log](source-links.csv) for each link and the [review log](source-review.csv) for the evidence and remaining uncertainties.
 
+## Access links on the Sources page
+
+The [access table](../_data/source_access.yml) uses the stable keys in [sources.yml](../_data/sources.yml). The links are editorial additions. The printed citations and the evidence for later identifications remain separate. The Sources page no longer opens with a link to this log. About still links here.
+
+The review on 23 December 2026 found access links for **113 of 116 literature entries**. Four entries have both a Gilly record and a digital edition.
+
+| Destination | Entries | Checks and scope |
+| --- | ---: | --- |
+| Gilly’s Library | 7 | Five catalogue records. Compare the work, imprint and dates. For a periodical, check which issues Gilly owned. |
+| Digital editions | 53 | Scans, e-books, chapters, online reference works and an index of scans for Thieme/Becker. Some require library access. |
+| German National Library (DNB) | 57 | Compare the title, author, year, edition and volume in the [DNB catalogue](https://portal.dnb.de/). For articles, the link label identifies a containing volume or journal. |
+
+### Edition and date decisions
+
+- Böttiger, Dalberg, Kearsley and Moritz link to Octavo 244, 4, 172 and 201 respectively. Quarto 76–82 probably represents the first seven issues of *Sammlung nützlicher Aufsätze*. Eytelwein and Riedel fall within that run. Zitelmann appeared in 1803. The [TU Berlin scans](https://digital.ub.tu-berlin.de/view/work/BV002599571/1) supply direct links to all three articles. The printed page numbers repeat between parts, so I checked the headings in the OCR.
+- Sulzer’s cited edition dates from 1792–99. Octavo 37–40 describes the 1786–87 edition. I linked [the later edition’s four volumes and index](https://enzyklothek.de/en/werk/sulzer-1792-1799-%E2%80%93-allgemeine-theorie-der-schonen-kunste-7e9373d8-f4c0-47c6-a1f8-7266267a8a00) individually. Rode 1788 and Perronet 1820 also differ from the editions in Gilly’s catalogue.
+- The fourth Heinsius volume bears the date 1813. The links distinguish [Kruft’s sixth edition](https://www.chbeck.de/kruft-geschichte-architekturtheorie/product/34265651) from the cited second edition, the [1971 Pollak/Schudt reprint](https://archive.org/details/leguidediromamat0000schu) from the 1930 original, and the [2022 Stoll reprint](https://doi.org/10.1515/9783112527849) from 1960.
+- [Internet Archive’s Mallgrave record](https://archive.org/details/architecturalthe0000unse_s3j6) describes both volumes and gives 2006. The cover and [Open Library edition](https://openlibrary.org/books/OL11649888M) identify volume 2. I could not confirm a scan of volume 1.
+- The DNB dates [Cilleßen](https://d-nb.info/957342802) to 1999 and [Schömig](https://d-nb.info/891404686) to 1989. [Häberle’s 1995 record](https://d-nb.info/94557066X) explicitly identifies the 1994 dissertation. The [Moritz volume](https://d-nb.info/968478433) gives 1786–1793 in its title. The bibliography gives 1789–1793. The [contents](https://d-nb.info/968478433/04) confirm D’Aprile, Münter and Platz-Horster.
+- No matching digital edition or DNB record was confirmed for Dobbert’s 1884 offprint, the 2010 Rome exhibition catalogue or issue 115 of the 1799 *Königsberger Intelligenz-Zettel*. The Rome entry retains its [French national library record](https://catalogue.bnf.fr/ark%3A/12148/cb421834143) as evidence.
+
+### Archival inventories
+
+Of the 29 GStA citations, 24 link to the specific file in a finding aid. I compared the shelfmark, subject and date range and used the file anchor on the inventory page. Cover titles sometimes differ from inventory titles, as the printed list notes. The [GStA archive database](https://gsta.preussischer-kulturbesitz.de/recherche/archivdatenbank.html) is the starting point for the three Generaldepartement files, the Generalfinanzkontrolle file and the Kultusministerium file where I could not confirm an individual entry. The [Kupferstichkabinett acquisition registers](https://www.smb.museum/museen-einrichtungen/kupferstichkabinett/sammeln-forschen/erwerbungsbuecher/) cover the museum. I could not verify a separate inventory for Sammlung Soldan.
+
+### Maintaining access links
+
+Use `pid` for the catalogue record and optional `coverage` for partial holdings. Under `editions`, map each label to an HTTPS URL. Under `dnb`, map each label to the quoted DNB identifier, preserving leading zeros. If a digital edition also supplies the existing evidence URL, label both roles and use the identical URL so it renders once. The build checks verify source keys, rendered links, Gilly records, DNB identifier formats and inventory fragments. They run offline and do not test external availability.
+
 ## Follow-up review
 
 The [bibliography](../sources.html) has one alphabetical literature list with **79 printed entries and 37 AI-assisted additions**. The additions identify all 35 short forms previously marked `unlisted`, plus the online AKL and the 1995 book by Häberle. Both have distinct counterparts in print. The printed citations, page numbers, archive entries and abbreviation expansions are unchanged.
