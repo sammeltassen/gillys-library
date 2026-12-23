@@ -128,15 +128,15 @@ For future updates, keep the local viewer page and replace the bundled `dist/umd
 
 | Measure | Count |
 | --- | ---: |
-| Inventory records with verified digital access | 481 |
-| Inventory records with IIIF access | 438 |
-| Inventory records with a local opening preview | 475 |
-| Distinct digitizations or volumes with a local opening preview | 803 |
-| Distinct digitizations or volumes with a local plate preview | 351 |
-| Catalogue records with a saved plate preview | 197 |
-| Distinct IIIF responses cached, including inventories and collections | 756 |
+| Inventory records with verified digital access | 483 |
+| Inventory records with IIIF access | 439 |
+| Inventory records with a local opening preview | 477 |
+| Distinct digitizations or volumes with a local opening preview | 809 |
+| Distinct digitizations or volumes with a local plate preview | 353 |
+| Catalogue records with a saved plate preview | 198 |
+| Distinct IIIF responses cached, including inventories and collections | 757 |
 
-The data has 794 access records. A set can contain several digitized volumes, and multiple inventory records can refer to one scan. The edition review therefore records 827 access-record and volume combinations. The page data stores the selected canvas or native page, the selection method, the image URL and the local WebP. Repository rights URIs are retained where supplied. [Edition review](edition-page-review.csv) · [Changed edition links](edition-link-changes.csv) · [Selected pages and plates](../_data/edition_pages.json)
+The data has 795 access records. A set can contain several digitized volumes, and multiple inventory records can refer to one scan. The edition review therefore records 828 access-record and volume combinations. The page data stores the selected canvas or native page, the selection method, the image URL and the local WebP. Repository rights URIs are retained where supplied. [Edition review](edition-page-review.csv) · [Changed edition links](edition-link-changes.csv) · [Selected pages and plates](../_data/edition_pages.json)
 
 **22 December 2026 · Radboud Universiteitsbibliotheek.** Octavo 168 now includes [Arkstée’s Nijmegen edition of 1788](https://bijzonderecollecties.ubn.ru.nl/digital/collection/p21010coll14/id/720071), printed by Isaac van Campen (shelfmark OD 241 c 77). The 1801 sale catalogue specifies Amsterdam 1739. The 1733 Google Books copy remains available. Radboud’s [record](https://bijzonderecollecties.ubn.ru.nl/digital/api/singleitem/collection/p21010coll14/id/720071) notes the loss of the title page and some engravings. The viewer opens at the surviving half-title on image 5 of 399. A separate preview preserves the folding plate on image 150.
 
@@ -169,6 +169,8 @@ The [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/i
 Berlin State Library image requests were rate-limited even where the manifest identified a title canvas. The Royal Academy record has no verified public title image in this review. A blank plate field means that no suitable plate was confirmed for that volume during the review. The log distinguishes unavailable images from the absence of a known digital edition.
 
 **23 December 2026 · Universität der Künste Berlin.** The [OPUS digitization](https://opus4.kobv.de/opus4-udk/frontdoor/index/index/docId/920) of Quarto 52 shows RK 0045 on the title page, with Meyer and Böttiger as authors and Weimar 1794 as the imprint. The online date is 2015. The public PDF has 89 scan pages, including three plates at the end. The title page and plate previews use PDF pages 1 and 88, rendered with Poppler at a maximum of 560 pixels and encoded as WebP. The repository supplies RIS and BibTeX metadata. No IIIF manifest was listed.
+
+**23 December 2026 · Internet Archive.** Octavo 172 now links to [Kearsleys’ stranger’s guide](https://archive.org/details/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791). The first scan shows the undated London imprint of C. and G. Kearsley. The [foldout plan](https://archive.org/details/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791/page/n15/mode/1up) shows new buildings up to 1791, and [printed page 320](https://archive.org/details/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791/page/n342/mode/1up) matches the extent in the bibliography. The title page and plan are saved as the opening and plate previews. I also recalculated the table above from the current catalogue, page selections and local cache.
 
 ## Search and reproducibility
 

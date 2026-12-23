@@ -6854,6 +6854,24 @@
       "thumbnail": "/assets/img/editions/d716527bf0bd8eec-start.webp"
     }
   },
+  "https://iiif.archive.org/iiif/3/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791/manifest.json": {
+    "plate": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791$15/canvas",
+      "canvas_index": 15,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_jp2.zip%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_jp2%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_0015.jp2/full/640,/0/default.jpg",
+      "label": "Plan of London, Westminster and Southwark",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/1f78a94d72d4a5d9-plate.webp"
+    },
+    "start_page": {
+      "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791$0/canvas",
+      "canvas_index": 0,
+      "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_jp2.zip%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_jp2%2Fbim_eighteenth-century_kearsleys-strangers-gu_kearsley-catharine_1791_0000.jp2/full/384,/0/default.jpg",
+      "label": "Title page",
+      "method": "visual inspection",
+      "thumbnail": "/assets/img/editions/1f78a94d72d4a5d9-start.webp"
+    }
+  },
   "https://iiif.archive.org/iiif/3/bim_eighteenth-century_m-t-ciceronis-epistol_cicero-marcus-tullius_1702/manifest.json": {
     "start_page": {
       "canvas": "https://iiif.archive.org/iiif/bim_eighteenth-century_m-t-ciceronis-epistol_cicero-marcus-tullius_1702$0/canvas",
