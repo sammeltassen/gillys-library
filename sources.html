@@ -1,0 +1,59 @@
+---
+layout: article
+title: Bibliography and abbreviations
+permalink: /sources/
+---
+{% assign sources = site.data.sources %}
+<nav class="reading-sidebar" aria-labelledby="contents">
+  <h2 id="contents">Contents</h2>
+  <ul>
+    <li><a href="#literature">Literature</a></li>
+    <li><a href="#archives">Archival sources</a>
+      <ul>
+        {% for pair in sources.repositories %}
+          <li><a lang="de" href="#{{ pair[0] }}">{{ pair[1].name | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </li>
+    <li><a href="#abbreviations">Abbreviations</a></li>
+  </ul>
+</nav>
+<article class="reading-text source-list">
+  <p>The short citations and abbreviations used in the catalogue come from the reference lists on pp. 563–573 of the following book. Page numbers below refer to those lists.</p>
+  <p>{% include gilly-bibliography-source.html %} {% include ai-tag.html context="transcription and citation matching" %}</p>
+
+  <h2 id="literature">Literature</h2>
+  <dl lang="de">
+    {% for pair in sources.literature %}
+      {% assign entry = pair[1] %}
+      <div id="{{ pair[0] }}">
+        <dt>{{ entry.label | escape }} <small lang="en">{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small></dt>
+        <dd>{{ entry.citation | escape }}</dd>
+      </div>
+    {% endfor %}
+  </dl>
+
+  <h2 id="archives">Archival sources</h2>
+  <p lang="de">{{ sources.archive_note | escape }}</p>
+  {% for repository in sources.repositories %}
+    <h3 lang="de" id="{{ repository[0] }}">{{ repository[1].name | escape }}</h3>
+    <dl lang="de">
+      {% for pair in sources.archives %}
+        {% assign entry = pair[1] %}
+        {% unless entry.repository == repository[0] %}{% continue %}{% endunless %}
+        <div id="{{ pair[0] }}">
+          <dt>{{ entry.shelfmark | default: entry.title | escape }} <small lang="en">p. {{ entry.pages.first }}</small></dt>
+          <dd>{% if entry.shelfmark %}{{ entry.title | escape }}{% else %}{{ repository[1].name | escape }}{% endif %}</dd>
+          {% if entry.abbreviated %}<dd>Abgekürzt: {{ entry.abbreviated | escape }}</dd>{% endif %}
+        </div>
+      {% endfor %}
+    </dl>
+  {% endfor %}
+
+  <h2 id="abbreviations">Abbreviations <small>p. 573</small></h2>
+  <dl lang="de" class="abbreviations">
+    {% for pair in sources.abbreviations %}
+      <div id="{{ pair[0] }}"><dt>{{ pair[1].label | escape }}</dt><dd>{{ pair[1].expansion | escape }}</dd></div>
+    {% endfor %}
+  </dl>
+</article>

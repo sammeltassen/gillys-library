@@ -1,0 +1,780 @@
+# Michael Bollé and María Ocón Fernández, Die Büchersammlung Friedrich Gillys
+# (1772–1800), Berlin, Gebr. Mann, 2019, pp. 563–573.
+# AI-assisted transcription from 202612231015.pdf. See _documentation/sources.md.
+# Keys are stable link targets. Pages refer to the printed book.
+---
+headings:
+  literature: "Verzeichnis abgekürzter Literatur"
+  archives: "Verzeichnis der ungedruckten Quellen (Archivalien)"
+  abbreviations: "Abkürzungen"
+
+# Editorial links from structured item fields to entries in the printed list.
+structured:
+  catalogues:
+    akademie_1854: akademie-kat-1854
+    akademie_1893: akademie-kat-1893
+  prices:
+    heinsius_1793: heinsius-1793
+    heinsius_1812: heinsius-1812
+    rostisch_1786: rostisch-1786
+
+literature:
+  akademie-kat-1854:
+    label: "Akademie-Kat. 1854"
+    citation: "Caspar, Joseph: Verzeichnis der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin, Berlin 1854"
+    pages: [563]
+  akademie-kat-1893:
+    label: "Akademie-Kat. 1893"
+    citation: "Dobbert, Eduard/Grohmann, Wilhelm: Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin, Berlin 1893"
+    pages: [563]
+  akl:
+    label: "AKL"
+    citation: "Allgemeines Künstlerlexikon, Die Bildenden Künstler aller Zeiten und Völker, hg. von Beyer, Andreas/Savoy, Bénédicte/Tegethoff, Wolf, bisher erschienen 96 Bde. und 9 Registerbände, Leipzig Berlin 1992ff."
+    pages: [563]
+  bibliothek-1820:
+    label: "Bibliothek 1820"
+    citation: "Bibliothek. Adreß-Kalender für die Königl. Haupt- und Residenz-Städte Berlin und Potsdam auf das Jahr 1820. Mit Genehmigung Seiner Durchlaucht des Königl. Staatskanzlers Herrn Fürsten von Hardenberg, Berlin 1820"
+    pages: [563]
+  biesler-2005:
+    label: "Biesler 2005"
+    citation: "Biesler, Jörg: BauKunstKritik, Deutsche Architekturtheorie im 18. Jahrhundert, Berlin 2005"
+    pages: [563]
+  bolle-schuetze-2004:
+    label: "Bollé/Schütze 2004"
+    citation: "Bollé, Michael/Schütze, Karl-Robert (Hgg.): Heinrich Gentz, 1766–1811, Reise nach Rom und Sizilien, 1790-1795, Aufzeichnungen und Skizzen eines Berliner Architekten, Berlin 2004"
+    pages: [563]
+  buttlar-1982:
+    label: "Buttlar 1982"
+    citation: "Buttlar, Adrian von: Der englische Landsitz, 1715–1760, Symbol eines liberalen Weltentwurfs, Mittenwald 1982 (Studia Iconologica, hg. von Hermann Bauer u. Friedrich Piel, Bd. 4)"
+    pages: [563]
+  der-archaeologe-1983:
+    label: "Der Archäologe 1983"
+    citation: "Kat. Der Archäologe, Graphische Bildnisse aus dem Porträtarchiv Diepenbroick, hg. vom Westfälischen Landesmuseum für Kunst- und Kulturgeschichte, Münster 1983"
+    pages: [563]
+  dickel-1987:
+    label: "Dickel 1987"
+    citation: "Dickel, Hans: Deutsche Zeichenbücher des Barock, Eine Studie zur Geschichte der Künstlerausbildung, Hildesheim/Zürich/New York 1987"
+    pages: [563]
+  dnp:
+    label: "DNP"
+    citation: "Der neue Pauly, Enzyklopädie der Antike, hg. von Hubert Cancik und Helmuth Schneider, 16 Bde., Stuttgart/Weimar 1996-2003"
+    pages: [563]
+  dobai-1974-84:
+    label: "Dobai 1974–84"
+    citation: "Dobai, Johannes: Die Kunstliteratur des Klassizismus und der Romantik in England, 3 Bde. u. Registerbd., Bern 1974–84"
+    pages: [563]
+  dobbert-1884:
+    label: "Dobbert 1884"
+    citation: "Dobbert, Eduard: Bau-Akademie, Gewerbe-Akademie und Technische Hochschule zu Berlin. Historische Skizze. Separaterdruck aus der Festschrift der Königlichen Technischen Hochschule zu Berlin zur Feier der Einweihung ihres neuen Gebäudes, Berlin 1884"
+    pages: [563]
+  dobbert-meyer-1899:
+    label: "Dobbert/Meyer 1899"
+    citation: "[Dobbert, Eduard/Meyer, Alfred G.]: Chronik der Königlichen Technischen Hochschule zu Berlin 1799–1899, Berlin 1899"
+    pages: [563]
+  ebhardt-1918:
+    label: "Ebhardt 1918"
+    citation: "Ebhardt, Bodo: Vitruvius, Die Zehn Bücher der Architektur des Vitruv und ihre Herausgeber, Mit einem Verzeichnis der vorhandenen Ausgaben und Erlaeuterungen, Berlin 1918 (Reprint Ossinig/New York 1962)"
+    pages: [563]
+  evers-thoenes-2011:
+    label: "Evers/Thoenes I–II, 2011"
+    citation: "Evers, Bernd/Thoenes, Christoph: Architekturtheorie von der Renaissance bis zur Gegenwart, 89 Beiträge zu 117 Traktaten, 2 Bde., Köln 2011"
+    pages: [564]
+  eytelwein-1799:
+    label: "Eytelwein 1799"
+    citation: "Eytelwein, Johann Albrecht: Nachricht von der Errichtung der Königlichen Bauakademie zu Berlin, in: Sammlung von Aufsätzen und Nachrichten, Jg. 1799, Bd. 2, S. 28–40"
+    pages: [564]
+  focillon-1918:
+    label: "Focillon 1918"
+    citation: "Focillon, Henri: Giovanni-Battista Piranesi, Essai de catalogue raisonné de son Œuvre, Paris 1918"
+    pages: [564]
+  fuehr-teut-2008:
+    label: "Führ/Teut 2008"
+    citation: "David Gilly – Erneuerer der Baukunst. Zugleich Begleitbuch zur Ausstellung in Zusammenarbeit mit Gerd Biegel Braunschweigisches Landesmuseum, hg. v. Eduard Führ u. Anna Teut, Münster/New York/München/Berlin 2008"
+    pages: [564]
+  haeberle-1994:
+    label: "Häberle 1994"
+    citation: "Häberle, Michael: Pariser Architektur zwischen 1750 und 1800. Die Entstehung des Elementarismus, Diss. Albert-Ludwigs-Universität zu Freiburg i. Br., Freiburg 1994"
+    pages: [564]
+  handbuch-1800-1801:
+    label: "Handbuch 1800, 1801"
+    citation: "Handbuch über den Königlich Preußischen Hof und Staat für das Jahr 1800, 1801, Berlin 1800, 1801"
+    pages: [564]
+  heinsius-1793:
+    label: "Heinsius 1793"
+    citation: "Heinsius, Wilhelm: Allgemeines Bücher-Lexikon oder alphabetisches Verzeichniß der in Deutschland und den angrenzenden Ländern gedruckten Bücher, nebst beygesetzten Verlegern und Preisen, 4 Bde., Leipzig 1793 [mit handschriftlichen Annotationen der Zeit]"
+    pages: [564]
+  heinsius-1812:
+    label: "Heinsius 1812"
+    citation: "Heinsius, Wilhelm/Schulz, Otto August/Heumann, Karl Robert: Allgemeines oder vollständiges Bücher-Lexikon oder alphabetisches Verzeichniß der von 1700 bis 1810 erschienenen Bücher, welche in Deutschland und den durch Sprache und Literatur damit verwandten Ländern gedruckt worden sind, Nebst Angabe der Druckorte, der Verleger und der Preise, 4 Bde., Leipzig 1812"
+    pages: [564]
+  hoeper-1999:
+    label: "Höper 1999"
+    citation: "Höper, Corinna: G. B. Piranesi, Die poetische Wahrheit, Radierungen, Stuttgart 1999"
+    pages: [564]
+  ingamells-1997:
+    label: "Ingamells 1997"
+    citation: "Ingamells, John: A Dictionary of british and irish Travellers in Italy, 1701 – 1800, New Haven/London 1997"
+    pages: [564]
+  jaeger-1992:
+    label: "Jäger 1992"
+    citation: "Jäger, Hans-Wolf (Hg.): Europäisches Reisen im Zeitalter der Aufklärung, Heidelberg 1992 (Neue Bremer Beiträge, 7. Bd.)"
+    pages: [564]
+  justi-1956:
+    label: "Justi 1956, I–III"
+    citation: "Justi, Carl: Winckelmann und seine Zeitgenossen, 3 Bde., 5. Aufl. Köln 1956 [1. Aufl. 1866]"
+    pages: [564]
+  kat-architekt-und-ingenieur:
+    label: "Kat. Architekt und Ingenieur"
+    citation: "Katalog Architekt und Ingenieur, Baumeister in Krieg und Frieden (Herzog August Bibliothek Wolfenbüttel) Wolfenbüttel 1984"
+    pages: [564]
+  kat-gilly-1984:
+    label: "Kat. Gilly 1984"
+    citation: "Kat. Friedrich Gilly, 1772–1800, und die Privatgesellschaft junger Architekten (Berlin, Berlin Museum), Berlin 1984"
+    pages: [564]
+  kat-piranesi-1976:
+    label: "Kat. Piranesi 1976"
+    citation: "Académie de France à Rome (Hg.): Kat. Piranèse et les Français, 1740 – 1790 (Rom, Villa Medici; Dijon, Palais des États de Bourgogne; Paris Hôtel de Sully, Mai/November 1976), Rom 1976"
+    pages: [564]
+  kirchner-1996:
+    label: "Kirchner 1996"
+    citation: "Kirchner, Thomas: Die Gründung der Akademie der Künste und mechanischen Wissenschaften, in: Kat. “Die Kunst hat nie ein Mensch allein besessen”. 1696–1996 Dreihundert Jahre Akademie der Künste, Hochschule der Künste, hg. v. der Akademie der Künste und der Hochschule der Künste, Berlin 1996, S. 25–29"
+    pages: [565]
+  koenigsberger-intelligenz-zettel-1799:
+    label: "Königsberger Intelligenz-Zettel 1799"
+    citation: "Königsberger Intelligenz-Zettel, zum Nutzen und Besten des Publici, Nr. 115, 26. September 1799, S. 1613f."
+    pages: [565]
+  kruft-1986:
+    label: "Kruft 1986"
+    citation: "Kruft, Hanno-Walter: Geschichte der Architekturtheorie, Von der Antike bis zur Gegenwart, ²München 1986"
+    pages: [565]
+  lthk:
+    label: "LThK"
+    citation: "Lexikon für Theologie und Kirche, hg. von Josef Höfer und Karl Rahner, 14 Bde., ²Freiburg 1986"
+    pages: [565]
+  lutz-1991:
+    label: "Lutz 1991"
+    citation: "Lutz, Thomas: Die Wiederentdeckung der Tempel von Paestum, Ihre Wirkung auf die Architektur und Architekturtheorie besonders in Deutschland, Bamberg 1991"
+    pages: [565]
+  mallgrave-2006-2008:
+    label: "Mallgrave 2006/2008"
+    citation: "Mallgrave, Harry Francis (Hg.): Architectural Theory, Bd. 1: An Anthology from Vitruvius to 1870, Bd. 2: An Anthology from 1871–2005, Malden/Oxford/Carlton 2006–2008"
+    pages: [565]
+  mueller-1896:
+    label: "Müller 1896"
+    citation: "Müller, Hans: Die Königliche Akademie der Künste in Berlin 1696–1896, München 1896"
+    pages: [565]
+  mueller-posner-1934:
+    label: "Müller/Posner 1934"
+    citation: "Müller, Ernst/Posner, Ernst: Über die Bestände des Geheimen Staatsarchivs zu Berlin-Dahlem I. Hauptabteilung, Leipzig 1934"
+    pages: [565]
+  mohr-de-perez-2001:
+    label: "Mohr de Pérez 2001"
+    citation: "Mohr de Pérez, Rita: Die Anfänge der staatlichen Denkmalpflege in Preußen. Ermittlung und Erhaltung alterthümlicher Merkwürdigkeiten, Worms 2001 (Forschungen und Beiträge zur Denkmalpflege im Land Brandenburg, hg. v. Brandenburgischen Landesamt für Denkmalpflege und Archäologischem Landesmuseum, Prof. Dr. Detlef Karg, Bd. 4)"
+    pages: [565]
+  naredi-rainer-1994:
+    label: "Naredi-Rainer 1994"
+    citation: "Naredi-Rainer, Paul von: Salomos Tempel und das Abendland, Monumentale Folgen historischer Irrtümer, Köln 1994"
+    pages: [565]
+  neumeyer-1997:
+    label: "Neumeyer 1997"
+    citation: "Neumeyer, Fritz (Hg.): Friedrich Gilly, Essays zur Architektur, 1796–1799, Berlin 1997 (Erstausgabe Santa Monica 1994)"
+    pages: [565]
+  os-1977:
+    label: "OS 1977"
+    citation: "Katalog der Architektur- und Ornamentstichsammlung, Teil 1, Baukunst England, bearb. von Marianne Fischer, Berlin 1977"
+    pages: [565]
+  perronet-1820:
+    label: "Perronet 1820"
+    citation: "Perronet, Jean-Rodolphe: Perronets Werke, die Beschreibung der Entwürfe und der Bauarten der Brücken bei Neuilli, Mantes Orleans, Ludwig XVI. ec., den Entwurf des Burgundischen Kanals und den der Wasserleitung von der Yvette und Biebre nach Paris, so wie mehrere einzelne Abhandlungen enthalten. Aus dem Französischen übersetzt von J. F. Dietlein, […]. Mit 54 Kupfertafeln, Halle 1820"
+    pages: [565]
+  peschken-1985:
+    label: "Peschken 1985"
+    citation: "Peschken, Monika: Friedrich Gillys Aufenthalt in Paris, in: Bauwelt 76 (1985), S. 1531-45"
+    pages: [565]
+  philipp-1997-1:
+    label: "Philipp 1997-1"
+    citation: "Philipp, Klaus Jan: Um 1800, Architekturtheorie und Architekturkritik in Deutschland zwischen 1790 und 1810, Stuttgart/London 1997"
+    pages: [565]
+  philipp-1997-2:
+    label: "Philipp 1997-2"
+    citation: "Philipp, Klaus Jan: Die Bibliothek von David Gilly, in: architectura 27 (1997), S. 173-80"
+    pages: [566]
+  philipp-2000:
+    label: "Philipp 2000"
+    citation: "Philipp, Klaus Jan (Hg.): David Gillys Bibliothek, Reprint des Auktionskataloges von 1808, Berlin 2000"
+    pages: [566]
+  pollak-schudt-1930:
+    label: "Pollak/Schudt 1930"
+    citation: "Le guide de Roma, Materialien zu einer Geschichte der römischen Topographie, Unter Benüzung des handschriftlichen Nachlasses von Oskar Pollak, hg. von Ludwig Schudt, Wien/Augsburg 1930 (Republished in 1971 by Gregg International Publishers Limited, Westmead, Farnborough, Hants., England)"
+    pages: [566]
+  riedel-1798:
+    label: "Riedel 1798"
+    citation: "Riedel, Heinrich August: Nachricht wegen Fortsetzung der allgemeinen Betrachtungen über die Baukunst, in: Sammlung nützlicher Aufsätze, Jg. 1798, Tl. 1, S. 107–16"
+    pages: [566]
+  rietdorf-1940:
+    label: "Rietdorf 1940"
+    citation: "Rietdorf, Alfred: Gilly, Wiedergeburt der Architektur, Berlin 1940"
+    pages: [566]
+  robson-scott-1953:
+    label: "Robson-Scott 1953"
+    citation: "Robson-Scott, William Douglas: German Travellers in England, 1400 – 1800, Oxford 1953"
+    pages: [566]
+  rostisch-1786:
+    label: "Rostisch 1786"
+    citation: "Anzeige aller Kunstwerke der Rostischen Kunsthandlung zu Leipzig, Erste Abtheilung, Leipzig 1786"
+    pages: [566]
+  salge-2014:
+    label: "Salge 2014"
+    citation: "Salge, Christiane: Aloys Hirt und die Berliner Bauakademie. “Bildung des Geschmacks muß der erste und letzte Zweck jeder Bauschule seyn”, in: Aloys Hirt in Berlin. Kulturmanagement im frühen 19. Jahrhundert, hg. von Astrid Fendt, Claudia Sedlarz, Jürgen Zimmer, Berlin 2014, S. 115-40"
+    pages: [566]
+  sammlung-nuetzlicher-aufsaetze:
+    label: "Sammlung nützlicher Aufsätze"
+    citation: "Sammlung nützlicher Aufsätze, die Baukunst betreffend. Für angehende Baumeister und Freunde der Architektur (hg. von mehreren Mitglieder des königl. Preußischen Ober-Bau-Departements), Berlin 1797-1804, [Namensänderung der Zeitschrift: Jg. 4 (1800), 2 Bde.: Sammlung von Aufsätzen und Nachrichten, die Baukunst betreffend]. Die Bände zu den Jahren 1801 und 1802 sind nicht erschienen."
+    pages: [566]
+  schoeller-1993:
+    label: "Schöller 1993"
+    citation: "Schöller, Wolfgang: Die “Académie Royale d’Architecture”, 1671 – 1793, Anatomie einer Institution, Köln/Weimar/Wien 1993"
+    pages: [566]
+  schoemig-1988:
+    label: "Schömig 1988"
+    citation: "Schömig, Ulrike: Politik und Öffentlichkeit in Preußen, Entwicklung der Zensur- und Pressepolitik zwischen 1740 und 1819, Typoscript, Diss. Uni Würzburg 1988"
+    pages: [566]
+  schuette-1986:
+    label: "Schütte 1986"
+    citation: "Schütte, Ulrich: Ordnung und Verzierung, Untersuchungen zur deutschsprachigen Architekturtheorie des 18. Jahrhunderts, Braunschweig/Wiesbaden 1986"
+    pages: [566]
+  stark-1880:
+    label: "Stark 1880"
+    citation: "Stark, Carl Bernhard: Systematik und Geschichte der Archäologie der Kunst, Leipzig 1880"
+    pages: [566]
+  stockhorst-2013:
+    label: "Stockhorst 2013"
+    citation: "Stockhorst, Stefanie (Hg.): Friedrich Nicolai im Kontext der kritischen Kultur der Aufklärung, Göttingen 2013 (Schriften des Frühneuzeitzentrums Potsdam 2)"
+    pages: [566]
+  stoll-1960:
+    label: "Stoll 1960"
+    citation: "Stoll, Heinrich Alexander: Winckelmann, seine Verleger und seine Drucker, Berlin 1960 (Jahresgabe der Winckelmann-Gesellschaft Stendal 1960)"
+    pages: [566]
+  straubel-2009:
+    label: "Straubel 2009"
+    citation: "Straubel, Rolf: Biographisches Handbuch der preußischen Verwaltungs- und Justizbeamten 1740–1806/15, Tl. 1, München 2009"
+    pages: [567]
+  strecke-1996-1:
+    label: "Strecke 1996 -1"
+    citation: "“Dem Geist der neuen Verfassung gemäß”. Vom Oberbaudepartement zur Oberbaudeputation, in: Aus der Arbeit des Geheimen Staatsarchivs Preußischer Kulturbesitz, hg. v. Jürgen Kloosterhuis, Berlin 1996, S. 75–102 [Veröffentlichungen aus den Archiven Preußischer Kulturbesitz. Arbeitsberichte 1]"
+    pages: [567]
+  strecke-2000-2:
+    label: "Strecke 2000-2"
+    citation: "Strecke, Reinhart: Versachlichung des Charismas: Die Gründung der Bauakademie (mit einem Exkurs über Geschmacksbildung in der Aufklärung), in: Anfänge und Innovation der preußischen Bauverwaltung. Von David Gilly zu Karl Friedrich Schinkel, Köln/Weimar/Wien 2000, S. 117–45 (Veröffentlichungen aus den Archiven preußischer Kulturbesitz, hg. von Jürgen Kloosterhuis u. Iselin Gundermann, Beiheft 6), 2. Aufl. 2002"
+    pages: [567]
+  strecke-2000-3:
+    label: "Strecke 2000-3"
+    citation: "Strecke, Reinhart: Prediger, Mathematiker und Architekten. Die Anfänge der preußischen Bauverwaltung und die Verwissenschaftlichung des Bauwesens, in: Kat. Mathematisches Calcul und Sinn für Ästhetik. Die preußische Bauverwaltung 1770–1848, hg. vom Geheimen Staatsarchiv Preußischer Kulturbesitz, Berlin 2000, S. 25–36"
+    pages: [567]
+  strecke-2000-4:
+    label: "Strecke 2000-4"
+    citation: "Strecke, Reinhart: Ökonomisch-technologisches Denken und l’utilité publique, in: Strecke-2 2000, S. 86–116"
+    pages: [567]
+  strecke-2000-5:
+    label: "Strecke 2000-5"
+    citation: "Die Anfänge der Bauakademie, ihre Protagonisten und deren Widersacher, in: Dahlemer Archivsgespräche, hg. vom Archiv zur Geschichte der Max-Planck-Gesellschaft, Bd. 6 (2000), Berlin 2000, S. 140–57"
+    pages: [567]
+  strecke-2007-6:
+    label: "Strecke 2007-6"
+    citation: "Strecke, Reinhart: Bauschüler in Berlin. Zwischen Wissenschaft und Baustelle, in: Neue Baukunst, Berlin um 1800, hg. von Elke Blauert, Ausst.-Kat. Staatliche Mussen zu Berlin, Kunstbibliothek, Berlin 2007, S. 37–47"
+    pages: [567]
+  teut-nedeljkov-1979:
+    label: "Teut-Nedeljkov 1979"
+    citation: "Teut, Anna/Nedeljkov, Georgije: Zwischen Revolution und Reform: in Preußen entsteht das erste deutschprachige Polytechnikum / Präliminarien zur Entstehungsgeschichte, in: 100 Jahre Technische Universität Berlin 1879–1979, hg. im Auftrage des Präsidenten der Technischen Universität Berlin von Karl Schwarz, Ausst.-Kat. Berlin 1979, S. 58–80"
+    pages: [567]
+  sulzer-i-iv:
+    label: "Sulzer I-IV"
+    citation: "Sulzer, Johann George: Allgemeine Theorie der Schönen Künste in einzeln, nach alphabetischer Ordnung der Kunstwörter auf einander folgenden, Artikeln abgehandelt, 4 Bde. u. Register-Bd., Leipzig 1792–99"
+    pages: [567]
+  thieme-becker:
+    label: "Thieme/Becker"
+    citation: "Thieme, Ulrich/Becker, Felix (Hgg.): Allgemeines Lexikon der bildenden Künstler von der Antike bis zur Gegenwart, 37 Bde., Leipzig 1907-50 (Reprint München 1992)"
+    pages: [567]
+  tintemann-wingertszahn-2005:
+    label: "Tintemann/Wingertszahn 2005"
+    citation: "Tintemann, Ute/Wingertszahn Christoph: Karl Philipp Moritz in Berlin 1789–1793, Hannover-Laatzen 2005 (Berliner Klassik. Eine Großstadtkultur um 1800. Studien und Dokumente, hg. v. der Berlin-Brandenburgischen Akademie der Wissenschaften, betreut von Conrad Wiedemann, Bd. 4)."
+    pages: [567]
+  walle-1899:
+    label: "Wallé 1899"
+    citation: "Wallé, Peter: Aus der Geschichte der Technischen Hochschule in Berlin, in: Centralblatt der Bauverwaltung, Jg. 19 (1899), Nr. 27, S. 157–160, Nr. 33, S. 236–238"
+    pages: [567, 568]
+  wiebenson-1969:
+    label: "Wiebenson 1969"
+    citation: "Wiebenson, Dora: Sources of Greek Revival Architecture, London 1969 (Studies in Architecture 6)"
+    pages: [568]
+  wiesinger-1979:
+    label: "Wiesinger 1979"
+    citation: "Wiesinger, Liselotte: Berliner Maler um 1700 und die Gründung der Akademie der Künste und mechanischen Wissenschaften, in: Kat. Berlin und die Antike, Berlin 1979, S. 80–82"
+    pages: [568]
+  wiggermann-2010:
+    label: "Wiggermann 2010"
+    citation: "Wiggermann, Uta: Woellner und das Religionsedikt, Kirchenpolititk und kirchliche Wirklichkeit im Preußen des späten 18. Jahrhunderts, Tübingen 2010 (Beiträge zur historischen Theologie 150, hg. von Albrecht Beutel)"
+    pages: [568]
+  wimmer-1989:
+    label: "Wimmer 1989"
+    citation: "Wimmer, Clemens Alexander: Geschichte der Gartentheorie, Darmstadt 1989"
+    pages: [568]
+  wittman-1991:
+    label: "Wittman 1991"
+    citation: "Wittmann, Reinhard: Geschichte des deutschen Buchhandels, München 1991"
+    pages: [568]
+  wolzogen-2016:
+    label: "Wolzogen 2016"
+    citation: "Wolzogen, Christoph von: Karl Friedrich Schinkel, Unter dem bestirnten Himmel, 2 Bde., Frankfurt/Main 2016"
+    pages: [568]
+  zazoff-1983:
+    label: "Zazoff 1983"
+    citation: "Zazoff, Peter und Hilde: Gemmensammler und Gemmenforscher, Von einer noblen Passion zur Wissenschaft, München1983"
+    pages: [568]
+  zitelmann-1803:
+    label: "Zitelmann 1803"
+    citation: "Zitelmann, Joachim Ludewig: VIII. Kurze Darstellung der Geschichte und Verfassung des Königlen Preussischen Ober-Bau-Departements, in: Sammlung nützlicher Aufsätze, Jg. 5 (1803), Bd. 1, S. 90–104"
+    pages: [568]
+
+archive_note: "Die Aktentitel werden nach den Titeln auf der Aktentektur (Aktendeckel) zitiert. Diese entspricht nicht immer den Titeln in den entsprechenden Findbüchern."
+
+repositories:
+  gsta-pk:
+    name: "Geheimes Staatsarchiv Preußischer Kulturbesitz"
+    pages: [569]
+  kupferstichkabinett:
+    name: "Kupferstichkabinett, Staatliche Museen zu Berlin PK"
+    pages: [572]
+
+# A printed “Abgekürzt” can designate a series shared by several files.
+# Record it where it appears, never as a unique file identifier.
+archives:
+  gsta-i-96-a-12-m:
+    repository: "gsta-pk"
+    title: "Acta des Kabinets König Friedrich Wilhelms III. die Bau-Akademie und die Akademische deputation des Oberbaudepartements, 1798–1806. [?] Schreibens Herzogs Karl August von Sachsen=Weimar betr. den Professor Genz 1801 Bau des Münzgebäudes, 1798–1806"
+    shelfmark: "GStA PK, I. HA Rep. 96 A Geheimes Kabinett, Tit. 12 M"
+    abbreviated: "GStA PK, I. HA Rep. 96 A"
+    pages: [569]
+  gsta-i-96-b-104:
+    repository: "gsta-pk"
+    title: "Abschriften von Kabinettsorders, angefertigt vom Geheimen Kabinettsrat Mencken, 1799"
+    shelfmark: "GStA PK, I. HA, Rep. 96 B Geheimes Kabinett (Minüten, Extrakte, Remissionsjournale), Nr. 104"
+    abbreviated: "GStA PK, I. HA, Rep. 96 B"
+    pages: [569]
+  gsta-ii-12-bausachen-8:
+    repository: "gsta-pk"
+    title: "Die in Pommern einzuführende Bau=Art mit Lehmpatzen u. Einführung der Lehmschindeldächer bei ländlichen Gebäuden, 1790–1801"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 12, Pommern. Materien, Bausachen, Nr. 8"
+    pages: [569]
+  gsta-ii-11-50:
+    repository: "gsta-pk"
+    title: "Acta Gen. wegen Einrichtung einer eigenen mit der architectonischen Unterrichts Anstalt beÿ der Kunst Academie in Verbindung zusetzenden Bau Academie, und Aufbringung eines Beÿtrages, 1799–1802"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 11 Neuostpreußen, Nr. 50"
+    pages: [569]
+  gsta-ii-3-xii-1-1:
+    repository: "gsta-pk"
+    title: "Acta wegen Einrichtung des Ober-Bau-Departements, Bestellung der dabey nötigen Directoren und Räthe p. und der an dasselbe, wegen Beförderung und Wahrnehmung der Dienst-Geschäfte, ergangenen Verordnungen, (1766) 1770–1786"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 3 Generaldepartement, Tit. XII, Nr. 1, Bd. 1"
+    abbreviated: "GStA PK, II. HA GD, Abt. 3"
+    pages: [569]
+  gsta-ii-3-xii-1-2:
+    repository: "gsta-pk"
+    title: "Acta wegen Errichtung der Ober-Bau-Deputation und der demselben ertheilten Instruction, 1787–1801"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 3 Generaldepartement, Tit. XII, Nr. 1, Bd. 2"
+    pages: [569]
+  gsta-ii-3-xii-12:
+    repository: "gsta-pk"
+    title: "Acta wegen Errichtung einer öffentliche Lehranstalt für diejenigen welche sich dem Baufach widmen wollen, 1798–1805"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 3 Generaldepartement, Tit. XII, Nr. 12"
+    pages: [569]
+  gsta-ii-5-xxiii-1-16:
+    repository: "gsta-pk"
+    title: "Acta betreffend die Etats der Academie der bildenden Künste und mechanischen Wissenschaften, 1798–1807"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 5 Generalfinanzkontrolle, Tit. XXIII, Sekt. 1, Nr. 16"
+    pages: [570]
+  gsta-ii-30-i-1:
+    repository: "gsta-pk"
+    title: "Acta die Etablierung des Königl. Ober=Baudepartements betr[effend], 1798–1806"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 30 I, Oberbaudepartement bzw. [ab 1804] Technische Oberbaudeputation, Nr. 1"
+    abbreviated: "GStA PK, II. HA GD, Abt. 30 I"
+    pages: [570]
+  gsta-ii-30-i-12:
+    repository: "gsta-pk"
+    title: "Acta die in Vorschlag gekommene Vereinigung der Academie der Maler Bildhauer und Bau Kunst mit dem Ober Bau Departement betr., 1770–1800"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 30 I, Oberbaudepartement bzw. [ab 1804] Technische Oberbaudeputation, Nr. 12"
+    pages: [570]
+  gsta-ii-30-ii-4:
+    repository: "gsta-pk"
+    title: "Acta wegen des Unterrichts in der Optik und Perspective Professor Gilly [und] Simon, 1799–1809"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 30 II Bauakademische Deputation bzw. [ab 1804] Akademische Oberbaudeputation, Nr. 4"
+    pages: [570]
+  gsta-ii-30-ii-9-1:
+    repository: "gsta-pk"
+    title: "Acta wegen der Zimmer für die Königliche Bau=Akademie, 1799–1802"
+    shelfmark: "GStA PK, II. HA Generaldirektorium, Abt. 30 II Bauakademische Deputation bzw. [ab 1804] Akademische Oberbaudeputation, Nr. 9, Bd. 1"
+    abbreviated: "GStA PK, II. HA GD, Abt. 30 II"
+    pages: [570]
+  gsta-i-76-alt-iii-145:
+    repository: "gsta-pk"
+    title: "Betr[effend] das zur Versorgung des gesamten Provinzial=Kunstschulwesens mit den benötigten zweckmäßigen Vorbildern ernannte beständige Comité, desgleichen wegen des von dem Vizedirector Frisch entworfenen Plans zu einem Zeichen=Werk, 1800–1803"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. III, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 145"
+    pages: [570]
+  gsta-i-76-alt-iv-1:
+    repository: "gsta-pk"
+    title: "Acta betr[effend] der Organisirung einer allgemeinen Bau=Unterrichts=Anstalt in Verbindung mit der Akademie der bildenden Künste, 1798–1801"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 1"
+    abbreviated: "GStA PK, I. HA Rep. 76 alt IV"
+    pages: [570]
+  gsta-i-76-alt-iv-2:
+    repository: "gsta-pk"
+    title: "Acta comissionis betr[effend] die Organisierung einer allgemeinen Bau=Unterrichts=Anstalt bey der Academie der bildenden in Künste, 1798–1799"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 2"
+    pages: [570]
+  gsta-i-76-alt-iv-13-a:
+    repository: "gsta-pk"
+    title: "Kabinetts Ordres wegen der Acten f. die Abgabenotiz im Repertoris, 1800–1806"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 13 a"
+    pages: [570]
+  gsta-i-76-alt-iv-15-1:
+    repository: "gsta-pk"
+    title: "Acta betr[effend] die Rapporte über den gesammten Unterricht bei der Königlichen Bauakademie, Bd. 1, 1800–1802"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 15, Bd. 1"
+    pages: [570]
+  gsta-i-76-alt-iv-25:
+    repository: "gsta-pk"
+    title: "Acta wegen des, dem Hr. Professor und Bau=Inspector Gilly übertragenen Unterrichts in der Optik und Perspective und in der architectonischen und Maschinen=Zeichnung, 1799–1800"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 25"
+    pages: [571]
+  gsta-i-76-alt-iv-31:
+    repository: "gsta-pk"
+    title: "Betr[effend] den, dem Professor und Bau=Inspector Simon übertragenen Unterricht in der Bau Physic oder in die physicalische Beschaffenheit der Bau=Materialien, desgleichen in der Optic und Perspective, 1799–1809"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 31"
+    pages: [571]
+  gsta-76-alt-iv-37:
+    repository: "gsta-pk"
+    title: "Acta betreffend die Anordnung des Christian Friedrich Wilhelm Meisner zum Secretario und Registrator bey der Direction der Könil. Bau=Academie. Desgleichen wegen der von dem Geh. Secret. Paetsch und Grapow zu leitenden Assistenten bey der Registratur, 1800–1806"
+    shelfmark: "GStA PK, Rep. 76 alt IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 37"
+    pages: [571]
+  gsta-i-76-alt-iv-48-1:
+    repository: "gsta-pk"
+    title: "Acta betreffend die zum Unterricht bey der Königl. Bau Academie anzuschaffenden Modelle, Instrumente, Maschinen und sonstige Inventarienstücke, 1799–1802"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 48, Bd. 1"
+    pages: [571]
+  gsta-i-76-alt-iv-50:
+    repository: "gsta-pk"
+    title: "Acta betr[effend] das Inventarium der Königl. Bau Academie, 1801–1806"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 50"
+    pages: [571]
+  gsta-i-76-alt-iv-53:
+    repository: "gsta-pk"
+    title: "Acta betr[effend] die Errichtung einer Bibliothec Behufs der Königl. Bau=Academie, 1800–1808"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 53"
+    pages: [571]
+  gsta-i-76-alt-iv-69:
+    repository: "gsta-pk"
+    title: "Betr[effend] Rechnung über Einnahme und Ausgabe der Königl. Bau=Akademie, 1803–1804"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 69"
+    pages: [571]
+  gsta-i-76-alt-iv-71:
+    repository: "gsta-pk"
+    title: "Betr[effend] Rechnung über Einnahme und Ausgabe der Königl. Bau=Akademie, 1805–1806"
+    shelfmark: "GStA PK, I. HA Rep. 76 alt Abt. IV, Ältere Oberbehörden für Wissenschaft, Kunst, Kirchen- und Schulsachen, Nr. 71"
+    pages: [571]
+  gsta-76-v-b-4-xi-12-1:
+    repository: "gsta-pk"
+    title: "Acta betreffend die Bibliothek, die Model und Karten=Samlung der technischen Ober=Bau Deputation. Teilnahme der Academie der Künste p an dieser, (1807) 1810–1852"
+    shelfmark: "GStA PK, Rep. 76 Kultusministerium, V b, Sekt. 4, Tit. XI, Nr. 12, Bd. 1"
+    abbreviated: "GStA PK, I. HA Rep. 76"
+    pages: [571]
+  gsta-i-93-b-12-2:
+    repository: "gsta-pk"
+    title: "Akten betreffen die andernweite Organisation der Technischen Ober=Bau=Deputation. Die Instruction für diese Behörde vom 26/9 1809 wird originaliter in einem Heft ad A. 25–5 aufbewahrt; Copia vid: befindet sich hierin bei V. vom 15/10 1809, 1809–1815"
+    shelfmark: "GStA PK, I. HA 93 B Ministerium der öffentlichen Arbeiten, Nr. 12, Bd. 2"
+    pages: [571]
+  gsta-i-93-d-5:
+    repository: "gsta-pk"
+    title: "Acta wegen der Dienstzimmer der Königlichen Ober=Bau=Deputation, 1806–1826"
+    shelfmark: "GStA PK, I. HA Rep. 93 D Technische Oberbaudeputation, Nr. 5"
+    abbreviated: "GStA PK, I. HA Rep. 93 D"
+    pages: [572]
+  gsta-i-93-d-947:
+    repository: "gsta-pk"
+    title: "Acta wegen der zur Königlichen Ober Bau Deputation Bibliothec angekauften Bücher, 1810–1815"
+    shelfmark: "GStA PK, I. HA Rep. 93 D Technische Oberbaudeputation, Nr. 947, 1810–1815"
+    pages: [572]
+  sammlung-soldan:
+    repository: "kupferstichkabinett"
+    title: "Sammlung Soldan"
+    pages: [572]
+
+abbreviations:
+  abbr-abb:
+    label: "Abb."
+    expansion: "Abbildung"
+    pages: [573]
+  abbr-anm:
+    label: "Anm."
+    expansion: "Anmerkung"
+    pages: [573]
+  abbr-aufl:
+    label: "Aufl."
+    expansion: "Auflage"
+    pages: [573]
+  abbr-bd:
+    label: "Bd."
+    expansion: "Band"
+    pages: [573]
+  abbr-bde:
+    label: "Bde."
+    expansion: "Bände"
+    pages: [573]
+  abbr-bdn:
+    label: "Bdn."
+    expansion: "Bänden"
+    pages: [573]
+  abbr-bl:
+    label: "Bl."
+    expansion: "Blatt, Blätter"
+    pages: [573]
+  abbr-bzw:
+    label: "bzw."
+    expansion: "beziehungsweise"
+    pages: [573]
+  abbr-ca:
+    label: "ca."
+    expansion: "circa"
+    pages: [573]
+  abbr-d-ae:
+    label: "d. Ä."
+    expansion: "der Ältere"
+    pages: [573]
+  abbr-d-h:
+    label: "d. h."
+    expansion: "das heißt"
+    pages: [573]
+  abbr-d-j:
+    label: "d. J."
+    expansion: "der Jüngere"
+    pages: [573]
+  abbr-dt:
+    label: "dt."
+    expansion: "deutsch(e)"
+    pages: [573]
+  abbr-etc:
+    label: "etc."
+    expansion: "et cetera"
+    pages: [573]
+  abbr-exempl:
+    label: "Exempl."
+    expansion: "Exemplar"
+    pages: [573]
+  abbr-f:
+    label: "f."
+    expansion: "folgende Seite"
+    pages: [573]
+  abbr-fol:
+    label: "Fol."
+    expansion: "Folio"
+    pages: [573]
+  abbr-fr:
+    label: "fr."
+    expansion: "französisch"
+    pages: [573]
+  abbr-gd:
+    label: "GD"
+    expansion: "Generaldirektorium"
+    pages: [573]
+  abbr-gen:
+    label: "gen."
+    expansion: "genannt"
+    pages: [573]
+  abbr-gr-groschen:
+    label: "Gr."
+    expansion: "Groschen, Große"
+    pages: [573]
+  abbr-gr-gross:
+    label: "gr."
+    expansion: "groß"
+    pages: [573]
+  abbr-gsta:
+    label: "GStA"
+    expansion: "Geheimes Staatsarchiv"
+    pages: [573]
+  abbr-h:
+    label: "H."
+    expansion: "Heft(e)"
+    pages: [573]
+  abbr-ha:
+    label: "HA"
+    expansion: "Hauptabteilung"
+    pages: [573]
+  abbr-hg-herausgegeben:
+    label: "hg."
+    expansion: "herausgegeben"
+    pages: [573]
+  abbr-hg-hgg:
+    label: "Hg., Hgg."
+    forms: ["Hg.", "Hgg."]
+    expansion: "Herausgeber"
+    pages: [573]
+  abbr-inv:
+    label: "Inv."
+    expansion: "Inventar"
+    pages: [573]
+  abbr-ital:
+    label: "ital."
+    expansion: "italienisch"
+    pages: [573]
+  abbr-jh:
+    label: "Jh."
+    expansion: "Jahrhundert"
+    pages: [573]
+  abbr-kat:
+    label: "Kat."
+    expansion: "Katalog"
+    pages: [573]
+  abbr-korr:
+    label: "korr."
+    expansion: "korigiert(e)"
+    pages: [573]
+  abbr-m-k:
+    label: "m. K."
+    expansion: "mit Kupfertafeln"
+    pages: [573]
+  abbr-n-chr:
+    label: "n. Chr."
+    expansion: "nach Christus"
+    pages: [573]
+  abbr-n-n:
+    label: "N. N."
+    expansion: "nemini notus (Namen unbekannt)"
+    pages: [573]
+  abbr-no:
+    label: "No."
+    expansion: "Nummero"
+    pages: [573]
+  abbr-nr:
+    label: "Nr."
+    expansion: "Nummer"
+    pages: [573]
+  abbr-o-j:
+    label: "o. J."
+    expansion: "ohne Jahr"
+    pages: [573]
+  abbr-o-o:
+    label: "o. O"
+    expansion: "ohne Ort"
+    pages: [573]
+  abbr-o-s:
+    label: "o. S."
+    expansion: "ohne Seitenzahl"
+    pages: [573]
+  abbr-obd:
+    label: "OBD"
+    expansion: "Ober-Bau-Deputation"
+    pages: [573]
+  abbr-pag:
+    label: "pag."
+    expansion: "Pagina (Seite), paginiert"
+    pages: [573]
+  abbr-pk:
+    label: "PK"
+    expansion: "Preußischer Kulturbesitz"
+    pages: [573]
+  abbr-rthl:
+    label: "Rthl."
+    expansion: "Reichsthaler"
+    pages: [573]
+  abbr-s:
+    label: "s."
+    expansion: "siehe"
+    pages: [573]
+  abbr-s-o:
+    label: "s. o."
+    expansion: "siehe oben"
+    pages: [573]
+  abbr-s-u:
+    label: "s. u."
+    expansion: "siehe unten"
+    pages: [573]
+  abbr-sgr:
+    label: "Sgr."
+    expansion: "Silbergroschen"
+    pages: [573]
+  abbr-sh:
+    label: "Sh."
+    expansion: "Shilling"
+    pages: [573]
+  abbr-slg:
+    label: "Slg."
+    expansion: "Sammlung"
+    pages: [573]
+  abbr-sp:
+    label: "Sp."
+    expansion: "Spalte"
+    pages: [573]
+  abbr-t:
+    label: "T."
+    expansion: "Teil(e)"
+    pages: [573]
+  abbr-tf-taf:
+    label: "Tf., Taf."
+    forms: ["Tf.", "Taf."]
+    expansion: "Tafel(n)"
+    pages: [573]
+  abbr-thl:
+    label: "Thl."
+    expansion: "Thaler"
+    pages: [573]
+  abbr-u:
+    label: "u."
+    expansion: "und"
+    pages: [573]
+  abbr-u-a:
+    label: "u. a."
+    expansion: "unter anderem, und Andere"
+    pages: [573]
+  abbr-ub:
+    label: "UB"
+    expansion: "Universitätsbibliothek"
+    pages: [573]
+  abbr-udk:
+    label: "UdK"
+    expansion: "Universität der Künste Berlin"
+    pages: [573]
+  abbr-v:
+    label: "v"
+    expansion: "verso (rückseitig)"
+    pages: [573]
+  abbr-v-a:
+    label: "v. a."
+    expansion: "vor allem"
+    pages: [573]
+  abbr-v-chr:
+    label: "v. Chr."
+    expansion: "vor Christus"
+    pages: [573]
+  abbr-verb:
+    label: "verb."
+    expansion: "verbesserte"
+    pages: [573]
+  abbr-verm:
+    label: "verm."
+    expansion: "vermehrte"
+    pages: [573]
+  abbr-vgl:
+    label: "vgl."
+    expansion: "vergleiche"
+    pages: [573]
+  abbr-vol:
+    label: "Vol."
+    expansion: "Volume"
+    pages: [573]
+  abbr-z-t:
+    label: "z. T."
+    expansion: "zum Teil"
+    pages: [573]
+  abbr-zit:
+    label: "zit."
+    expansion: "zitiert"
+    pages: [573]

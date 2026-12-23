@@ -88,6 +88,9 @@ These booksellers’ and art dealers’ catalogues give asking prices. They do n
 </ul>
 
 ## Secondary literature
+
+The [bibliography and abbreviations]({{ '/sources/' | relative_url }}) give the full references for the short citations in the catalogue, including the archival sources used by Bollé and Ocón Fernández.
+
 - {% include gilly-bibliography-source.html %}
 - [Friedrich Gilly (1994) *Essays on Architecture, 1796-1799,* Santa Monica, CA: Getty Center for the History of Art and the Humanities.](http://www.getty.edu/publications/virtuallibrary/0892362812.html) With an introduction by Fritz Neumeyer and a facsimile of the 1801 sale catalogue.
 
@@ -153,6 +156,8 @@ For the printed lot numbers, use the `lots` list in `catalogue_location`. It exp
 The catalogue preserves emphasis from the research manuscript within the text of `title`, `description`, `ownership` and `annotations`. In the data downloads, Markdown underscores mark italics (`_Portu Iccio_`) and inline HTML marks underlining (`<u>herauf</u>gezogen`).
 
 References to other works use Markdown links such as `[Octavo 78](/items/octavo-78/)`. The wording comes from the bibliography. AI helped identify the corresponding records. References to several works may open the catalogue filtered by author.
+
+Links such as `[Kruft 1986](/sources/#kruft-1986)` point to entries in the [source data]({{ site.repository_url }}/blob/main/_data/sources.yml). The fragment after `#` is the entry’s key. On item pages, hover over a linked reference or focus it with the keyboard to read its full text. Follow the link to see it in the bibliography.
 
 `pid` · `index`
 :   The record’s persistent identifier and its position in bibliography order.
@@ -283,6 +288,8 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 {: #use-of-ai}
 
 The **AI** tag marks additions made with AI assistance. These include publication dates used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
+
+AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | relative_url }}) from the printed lists and link citations to them. The links are editorial. The wording of the catalogue notes is unchanged.
 
 For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
 </section>

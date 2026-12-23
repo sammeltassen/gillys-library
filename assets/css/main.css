@@ -97,6 +97,13 @@ body {
 .reading-sidebar ul { margin: 0; padding: 0; list-style: none; }
 .reading-sidebar ul ul { padding-top: .5rem; padding-inline-start: 1.25rem; }
 .reading-page li + li { margin-top: .45rem; }
+.source-list [id] { scroll-margin-top: 2rem; }
+.source-list dl > div { padding: .85rem 0; border-top: 1px solid var(--border); }
+.source-list dt { margin: 0; }
+.source-list small { font-size: .85rem; font-weight: normal; color: var(--text-muted); white-space: nowrap; }
+.source-list :target { background: var(--background-alt); box-shadow: -.3rem 0 var(--links); padding-inline: .75rem; }
+.source-list .abbreviations > div { display: grid; grid-template-columns: 7rem 1fr; padding-block: .35rem; }
+.source-list .abbreviations dd { margin: 0; }
 /* Give Universal Viewer the available viewport below the close button. */
 html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 #manifest-viewer:not([open]) { display: none; }
