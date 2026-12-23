@@ -51,6 +51,8 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       abort "#{pid}: missing #{param} link for #{value}" unless html.include?(%Q(?#{param}=#{CGI.escape(value)}"))
     end
   end
+  abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
+  abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   labels.fetch("copy_fields").each do |key, label|
     next unless item[key] && item[key] != "-"
     abort "#{pid}: missing #{key}" unless html.include?(%Q(<th scope="row">#{label}</th>))

@@ -34,13 +34,17 @@ module GillysLibrary
     end
 
     def catalogue_work(item, url)
+      analysis = item.fetch("analysis")
+      languages = analysis.fetch("languages") - %w[und zxx]
       work = {
         "@type" => item["identification_status"] ? "CreativeWork" : "Book",
         "@id" => "#{url}#work",
         "name" => plain_text(item["title"]),
+        "keywords" => analysis.fetch("subjects"),
         "description" => plain_text(item["description"]),
         "materialExtent" => plain_text(item["extent"])
       }.compact
+      work["inLanguage"] = languages unless languages.empty?
       original = plain_text(item["original_title"])
       if original && original != work["name"] && !item["inventory_title_incorrect"] && !item["inventory_title_partial"] && !item["inventory_title_missing"]
         work["alternateName"] = original
