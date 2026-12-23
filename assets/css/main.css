@@ -5,9 +5,10 @@ html { scrollbar-gutter: stable; }
   html, .facet-groups { scroll-behavior: smooth; }
 }
 body {
+  --page-bottom-space: 4rem;
   max-width: 74rem;
   margin: 0 auto;
-  padding: 0 clamp(1rem, 3.5vw, 3rem) 4rem;
+  padding: 0 clamp(1rem, 3.5vw, 3rem) var(--page-bottom-space);
   font-family: "Bodoni Moda", Georgia, "Times New Roman", serif;
 }
 [hidden] { display: none !important; }
@@ -548,6 +549,9 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .inventory-clipping img { display: block; margin-top: .35rem; width: auto; max-width: min(100%, 34rem); height: auto; }
 
 @media (width > 48rem) {
+  /* Keep the space after the last result inside the grid so the sticky
+     filters can stay below the search bar all the way to the page end. */
+  body:has(.catalogue-layout) { padding-bottom: 0; }
   .catalogue-layout {
     display: grid;
     grid-template-columns: clamp(14rem, 23vw, 18rem) minmax(0, 1fr);
@@ -563,7 +567,7 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   }
   #catalogue-controls { grid-column: 1 / -1; top: 0; }
   .catalogue-filters { grid-row: 2 / 4; }
-  .catalogue-results { grid-column: 2; }
+  .catalogue-results { grid-column: 2; padding-bottom: var(--page-bottom-space); }
 }
 @media (max-width: 48rem) {
   .reading-columns { display: block; }
