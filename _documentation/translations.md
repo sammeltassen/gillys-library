@@ -8,6 +8,34 @@ All 548 catalogue records have English text. All 534 descriptions and four share
 - The [review queue](translation-review.csv) lists 248 checks across 179 records and introductions in the new batch. Start with the 33 high-priority checks. Each row gives the ID, field, reason and a German excerpt. Repeated IDs can refer to different passages. The [pilot notes](#work-log-and-review-queue) below cover the earlier batch separately.
 - A flag can indicate an uncertain reading in the manuscript, a translation choice or a passage selected for a second reading. The queue is a starting point for review. Unflagged text still needs checking.
 
+### Inline reviews · 23 December 2026
+
+The first pass added all 248 questions to the English YAML in CriticMarkup. The 245 item notes and three collection notes covered 205 fields and introductions. Each highlight marks the words in question or the start of a longer passage. Notes about footnotes appear in the footnotes themselves. The two CSV files preserve the original batch and German excerpts. The inline comments determine which reviews appear on the site.
+
+Open an item in **English** or **Both** and hover over, tap or focus a highlighted phrase. A solid amber line marks high priority and a dotted blue line marks normal priority. A closed section containing a note says **Translation review**. The listing shows notes for the fields included in Details. Open the full item for collection introductions, prices and catalogue references.
+
+The temporary **Translation reviews** facet counts distinct records for each priority. Each member of a collection shares the introduction’s notes. These are the counts when the comments were added.
+
+| Catalogue filter | Questions | Records |
+| --- | ---: | ---: |
+| [High priority](http://localhost:4000/?translation-reviews=high) | 33 | 51 |
+| [Normal priority](http://localhost:4000/?translation-reviews=normal) | 215 | 160 |
+| [Either priority](http://localhost:4000/?translation-reviews=high&translation-reviews=normal) | 248 | 194 |
+| [Both priorities](http://localhost:4000/?translation-reviews=high&translation-reviews=normal&translation-reviews-match=all) | | 17 |
+
+#### Editing a review
+
+Pair a CriticMarkup highlight with a comment on the same line in the English `text` value. For example, the extent in [Quarto 49](http://localhost:4000/items/quarto-49/?lang=both#bibliography) reads
+
+```yaml
+text: |-
+  {==no text==}{>>high | interpretation | Check whether “o. T.” here means without text or without a title. The draft reads “no text”.<<}
+```
+
+Use `high` or `normal`, a short category and a plain-text question, separated by ` | `. Highlight plain words outside Markdown links, formatting and footnote labels. To flag a note, mark its wording after the definition label. Keep the two pairs of braces adjacent. The build rejects malformed pairs and unresolved comments on a passage marked `reviewed`.
+
+To resolve a question, replace the entire pair with the accepted wording. Only mark a passage `reviewed` after checking the whole passage and its footnotes. Record the decision here. Rebuilding updates the filter and tooltips. Search, JSON-LD and translation downloads use the underlying text without review comments.
+
 ### Coverage
 
 | Passage | Added | Total including pilot |
