@@ -12,6 +12,7 @@
   const loading = document.querySelector('#catalogue-loading');
   const reset = document.querySelector('#catalogue-reset');
   const panel = document.querySelector('#filter-panel');
+  const facetGroups = panel.querySelector('.facet-groups');
   const compact = window.matchMedia('(max-width: 48rem)');
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
@@ -439,7 +440,7 @@
     restoreFromHistory();
     for (const section of sections) section.open = initiallyOpen.includes(section);
     panel.open = !compact.matches;
-    panel.querySelector('.facet-groups').scrollTop = 0;
+    facetGroups.scrollTop = 0;
     for (const details of list.querySelectorAll('details[open]')) details.open = false;
     window.scrollTo(0, 0);
   });
@@ -454,6 +455,25 @@
   window.addEventListener('pageshow', event => {
     if (event.persisted) restoreFromHistory();
   });
+
+  // The title and introduction take up space until the search bar sticks.
+  // Measure their combined height only when the header or intro reflows.
+  let controlsStart = 0;
+  let controlsTop;
+  function fitFilters() {
+    const top = Math.max(0, Math.ceil(controlsStart - window.scrollY));
+    if (top === controlsTop) return;
+    controlsTop = top;
+    facetGroups.style.setProperty('--controls-top', top + 'px');
+  }
+  const headerSize = new ResizeObserver(() => {
+    controlsStart = layout.getBoundingClientRect().top + window.scrollY;
+    fitFilters();
+  });
+  headerSize.observe(document.querySelector('.site-header'));
+  headerSize.observe(catalogue.querySelector('.catalogue-intro'));
+  window.addEventListener('scroll', fitFilters, { passive: true });
+
   function adaptControls() {
     panel.open = !compact.matches;
     query.placeholder = compact.matches ? 'Search by title or author…' : fullPlaceholder;

@@ -167,9 +167,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   height: var(--search-height);
 }
 .facet-groups {
-  max-height: calc(100dvh - var(--sticky-height) - 1rem);
+  --available-height: max(6rem, 100dvh - var(--controls-top, 0px) - var(--sticky-height) - 1rem);
+  max-height: var(--available-height);
   padding-inline: .375rem .625rem;
   overflow-y: auto;
+  overscroll-behavior-y: contain;
   scrollbar-width: thin;
 }
 .search-field { position: relative; }
@@ -604,8 +606,9 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
     font-size: 1.05rem;
   }
   .facet-groups {
+    box-sizing: border-box;
     border-top: 1px solid var(--border);
-    max-height: var(--panel-height);
+    max-height: min(var(--panel-height), var(--available-height));
   }
   .results-toolbar { display: contents; }
   .results-summary { place-self: start end; min-height: 2.5rem; font-size: .9rem; }
