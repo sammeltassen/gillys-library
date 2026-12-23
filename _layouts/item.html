@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign item = page.item %}
+{% assign collections = site.data.collections | where_exp: "entry", "entry.pids contains item.pid" %}
 {% capture prices %}{% include price-references.html item=item %}{% endcapture %}
 {% assign prices = prices | strip %}
 {% capture inventories %}{% include catalogue-citations.html item=item %}{% endcapture %}
@@ -26,6 +27,7 @@ layout: default
         </p>
       {% endif %}
       <nav class="item-jumps" aria-label="Record sections">
+        {% if collections.size > 0 %}<a href="#collection">Collection{% if collections.size > 1 %}s{% endif %}</a>{% endif %}
         {% unless prices == empty %}<a href="#prices">Historical price references</a>{% endunless %}
         {% unless inventories == empty %}<a href="#inventories">Catalogues and holdings</a>{% endunless %}
         <a href="#digital-editions">Digital editions</a>
@@ -47,6 +49,7 @@ layout: default
         </section>
       {% endif %}
       {% include item-metadata.html item=item %}
+      {% if collections.size > 0 %}{% include item-collections.html collections=collections item=item %}{% endif %}
       {{ prices }}
       {{ inventories }}
     </div>

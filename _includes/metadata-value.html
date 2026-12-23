@@ -1,5 +1,5 @@
 {%- assign formatted_value = include.value | escape -%}
-{%- if include.value contains '[^' or include.value contains '_' -%}
+{%- if include.markdown or include.value contains '[^' or include.value contains '_' -%}
   {%- comment -%}Protect transcribed quotation marks and ellipses from smart punctuation.{%- endcomment -%}
   {%- assign formatted_value = formatted_value | replace: '...', '&#46;&#46;&#46;' | markdownify -%}
 {%- endif -%}

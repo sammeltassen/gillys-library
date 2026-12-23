@@ -1,0 +1,33 @@
+<section class="item-collection" aria-labelledby="collection">
+  <h2 id="collection">Collection{% if include.collections.size > 1 %}s{% endif %}</h2>
+  {% for entry in include.collections %}
+    <h3><a href="{{ '/' | relative_url }}?collection={{ entry.id | url_encode }}">{{ entry.title | escape }}</a></h3>
+    <div class="item-description" lang="de">{% include metadata-value.html value=entry.text markdown=true %}</div>
+    {% if entry.pids.size > 1 %}
+      <details class="related-works">
+        <summary><h4>Other works in this collection ({{ entry.pids.size | minus: 1 }})</h4></summary>
+        <ul>
+          {% for pid in entry.pids %}
+            {% if pid == include.item.pid %}{% continue %}{% endif %}
+            {% assign related = site.data.index | where: 'pid', pid | first %}
+            {% assign related_editions = site.data.digital | where: 'pid', pid %}
+            {% include select-item-cover.html editions=related_editions %}
+            <li>
+              <a href="{{ '/items/' | append: related.pid | append: '/' | relative_url }}">
+                {% if preview_page.thumbnail %}
+                  <img loading="lazy" decoding="async" src="{{ preview_page.thumbnail | relative_url }}" alt="" title="{{ preview_credit | escape }}">
+                {% else %}
+                  <span class="empty-cover" aria-hidden="true"></span>
+                {% endif %}
+                <span>
+                  <span class="item-lot">{% include item-lot.html item=related %}</span>
+                  {% include item-title.html item=related %}
+                </span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}
+  {% endfor %}
+</section>

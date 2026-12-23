@@ -98,21 +98,38 @@
 .item-description { font-size: 1.05rem; line-height: 1.65; }
 .item-page .footnotes { margin-top: 1rem; font-size: .9rem; }
 .item-page .footnotes ol { padding-left: 1.6rem; }
-.item-page .inventory-records {
+.item-collection h3 { margin: 0 0 .75rem; font-size: 1.18rem; font-weight: 500; }
+.item-collection ul { padding-left: 1.4rem; }
+.item-page :is(.inventory-records, .related-works) {
   display: block;
   padding: 1.4rem 0 0;
   background: transparent;
   border-radius: 0;
   overflow: visible;
 }
-.item-page .inventory-records > summary {
+.item-page :is(.inventory-records, .related-works) > summary {
   display: list-item;
   width: fit-content;
   margin: 0;
   padding: 0;
   background: transparent;
 }
-.item-page .inventory-records h2 { display: inline; }
+.item-page .inventory-records h2, .related-works h4 { display: inline; }
+.item-page .related-works { margin: 1.25rem 0 0; padding: 0; }
+.related-works ul { list-style: none; padding: 0; margin: 1rem 0 0; }
+.related-works li + li { margin-top: 1rem; }
+.related-works a {
+  display: grid;
+  grid-template-columns: clamp(3rem, 12vw, 4rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+}
+.related-works img, .related-works .empty-cover {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+}
+.related-works .item-lot { display: block; margin-bottom: .15rem; }
 .item-page .inventory-records dl { margin: 1rem 0 0; }
 .item-page .inventory-records dt { margin-top: 1.3rem; }
 .item-page .inventory-clipping img { max-width: 100%; }
