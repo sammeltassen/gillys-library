@@ -21,16 +21,28 @@ biblioteca-de-la-universidad-de-sevilla:
   name: Biblioteca de la Universidad de Sevilla
   roles:
   - contributor
+biblioteca-statale-isontina:
+  name: Biblioteca Statale Isontina di Gorizia
+  roles:
+  - contributor
 bibliothek-der-kunstsammlungen-weimar:
   name: Bibliothek der Kunstsammlungen Weimar
   roles:
   - contributor
 bibliotheque-jesuite-des-fontaines:
-  name: Bibliothèque jésuite des Fontaines
+  name: Bibliothèque municipale de Lyon (Bibliothèque jésuite des Fontaines)
   roles:
   - contributor
 biu-sante:
   name: Bibliothèque interuniversitaire de santé (Paris)
+  roles:
+  - contributor
+casanatense:
+  name: Biblioteca Casanatense, Rome
+  roles:
+  - contributor
+catalan-alpine-club-library:
+  name: Catalan Alpine Club Library
   roles:
   - contributor
 central-library-of-geography-and-environmental-protection-institute-of-geography-and-spatial-organization-pas:
@@ -61,6 +73,10 @@ ddb:
   roles:
   - host
   iiif: image_only
+deutsches-museum:
+  name: Deutsches Museum
+  roles:
+  - contributor
 dresden:
   name: SLUB Dresden · Sachsen.digital
   url: https://sachsen.digital
@@ -138,6 +154,10 @@ heidelberg:
   roles:
   - host
   iiif: verified
+hendrik-conscience-heritage-library:
+  name: Hendrik Conscience Heritage Library
+  roles:
+  - contributor
 ia:
   name: Internet Archive
   url: https://archive.org
@@ -162,6 +182,14 @@ john-carter-brown-library:
   - contributor
 koninklijke-bibliotheek-nationale-bibliotheek-van-nederland:
   name: Koninklijke Bibliotheek, Nationale bibliotheek van Nederland
+  roles:
+  - contributor
+landesbibliothek-coburg:
+  name: Landesbibliothek Coburg
+  roles:
+  - contributor
+library-of-catalonia:
+  name: Library of Catalonia
   roles:
   - contributor
 mdz:
@@ -195,6 +223,10 @@ naples:
   - contributor
 national-central-library-of-rome:
   name: National Central Library of Rome
+  roles:
+  - contributor
+national-library-of-the-czech-republic:
+  name: National Library of the Czech Republic
   roles:
   - contributor
 national-library-of-the-netherlands-original-from-the-university-of-amsterdam:
@@ -254,6 +286,14 @@ royal-academy:
   roles:
   - host
   iiif: not_observed
+royal-library-of-belgium:
+  name: Royal Library of Belgium
+  roles:
+  - contributor
+sapienza-economia:
+  name: Sapienza University of Rome · Biblioteca Generale E. Barone della Facoltà di Economia
+  roles:
+  - contributor
 sbb:
   name: Staatsbibliothek zu Berlin
   url: https://digital.staatsbibliothek-berlin.de
@@ -268,6 +308,14 @@ smb-kunstbibliothek:
   iiif: not_observed
 smithsonian-libraries:
   name: Smithsonian Libraries
+  roles:
+  - contributor
+staats-und-stadtbibliothek-augsburg:
+  name: Staats- und Stadtbibliothek Augsburg
+  roles:
+  - contributor
+staatsbibliothek-bamberg:
+  name: Staatsbibliothek Bamberg
   roles:
   - contributor
 the-british-library:
@@ -300,8 +348,16 @@ udk:
   roles:
   - host
   iiif: not_observed
+university-library-basel:
+  name: University Library Basel
+  roles:
+  - contributor
 university-library-university-of-north-carolina-at-chapel-hill:
   name: University Library, University of North Carolina at Chapel Hill
+  roles:
+  - contributor
+university-of-bern:
+  name: University of Bern
   roles:
   - contributor
 university-of-california-libraries:
@@ -312,8 +368,20 @@ university-of-lausanne:
   name: University of Lausanne
   roles:
   - contributor
+university-of-luzern:
+  name: University of Luzern
+  roles:
+  - contributor
 university-of-michigan:
   name: University of Michigan
+  roles:
+  - contributor
+university-of-turin:
+  name: University of Turin
+  roles:
+  - contributor
+university-of-zurich-library:
+  name: University of Zurich Library
   roles:
   - contributor
 weimar-haab:
@@ -332,6 +400,10 @@ wisc:
   roles:
   - host
   iiif: not_observed
+bibliotheque-municipale-de-lyon:
+  name: Bibliothèque municipale de Lyon
+  roles:
+  - contributor
 bielefeld:
   name: Universitätsbibliothek Bielefeld
   url: https://ds.ub.uni-bielefeld.de

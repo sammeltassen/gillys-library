@@ -378,6 +378,7 @@
   provider: google
   url: https://books.google.com/books?id=fMdmAAAAcAAJ
   status: verified
+  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
   title: Description de l'hôtel de ville d'Amsterdam, avec les explications de tous les emblèmes, figures, tableaux, statuës etc. qui se trouvent au dehors, et au-dedans de ce bâtiment, Volume 1 Description de l'hôtel de ville d'Amsterdam, avec les explications de tous les emblèmes, figures, tableaux, statuës etc. qui se trouvent au dehors, et au-dedans de ce bâtiment
   date: 1737
   imprint: chez les héritiers de J. Ratelband et Compagnie, 1737
@@ -417,6 +418,7 @@
   provider: google
   url: https://books.google.com/books?id=x8FmAAAAcAAJ
   status: verified
+  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
   title: Le guide, ou Nouvelle description d'Amsterdam; enseignant aux voyageurs, et aux negocians, son origine, ... renferme de courieux, Volume 1 Le guide, ou Nouvelle description d'Amsterdam; enseignant aux voyageurs, et aux negocians, son origine, ... renferme de courieux
   date: 1734
   imprint: chez les héritiers de J. Ratelband & Comp, 1734
@@ -574,6 +576,7 @@
   provider: google
   url: https://books.google.com/books?id=16OS9Ef9STEC
   status: verified
+  contributor: the-british-library
   title: 'A Description of Stonehenge, on Salisbury Plain; Extracted from the Works of the Most Eminent Authors: with Some Modern Observations on that Stupendous Structure: To which is Added, an Account of the Fall of Three Stones, Jan. 3, 1897'
   date: 1801
   imprint: J. Easton ... Sold also by Messrs. Crosby and Letterman ... London, 1801
@@ -608,6 +611,7 @@
   provider: google
   url: https://books.google.com/books?id=zBoUAAAAQAAJ
   status: verified
+  contributor: ghent-university
   title: 'Nymegen, de oude hoofdstad der Batavieren: in dichtmaat beschreven, en met aantekeningen, de oudheden van de stad, en die van het Quartier van Nymegen betreffende'
   date: 1733
   imprint: Petrus Mortier, 1733
@@ -635,6 +639,7 @@
   provider: google
   url: https://books.google.com/books?id=cRw7IbSb8Z8C
   status: verified
+  contributor: florence
   title: Idea di un teatro nelle principali sue parti simile a' teatri antichi all'uso moderno accomodato del conte Enea Arnaldi Accademico Olimpico. Con due discorsi l'uno che versa intorno a' teatri in generale, riguardo solo al coperto della scena esteriore, l'altro intorno al sofitto di quella del ...
   date: 1762
   imprint: appresso Antonio Veronese, 1762
@@ -878,6 +883,7 @@
   provider: google
   url: https://books.google.com/books?id=kdJbAAAAcAAJ
   status: verified
+  contributor: national-library-of-the-czech-republic
   title: 'Jo. Andr. Benign. Bergsträssers der evangel. luther Schule zu Hanau Rector, gesammletes, vermehrtes und berichtigtes Realwörterbuch über die clasischen Schriftsteller der Griechen und Lateiner beides die heiligen und profanen, in erläuterungen der dahin gehörigen Künste und ..., Volume 2 Jo. Andr. Benign. Bergsträssers der evangel. luther Schule zu Hanau Rector, gesammletes, vermehrtes und berichtigtes Realwörterbuch über die clasischen Schriftsteller der Griechen und Lateiner beides die heiligen und profanen, in erläuterungen der dahin gehörigen Künste und Wissenschaften: Aler. - Apoc. Zweiter Band , Johann Andreas Benignus Bergsträsser'
   date: 1772
   imprint: den J.Just.Gebauers Wittwe und Joh. Jac. Gebauer, 1772
@@ -902,6 +908,7 @@
   provider: google
   url: https://books.google.com/books?id=zdb9gLf6rCUC
   status: verified
+  contributor: casanatense
   title: L' origine dell'Accademia Olimpica di Vicenza con una breue descrizione del suo teatro. Opera di Ottauio Bertotti Scamozzi architetto
   date: 1790
   imprint: Per Giouanni Rossi, 1790
@@ -1062,6 +1069,7 @@
   provider: google
   url: https://books.google.com/books?id=-YPBvtlCupEC
   status: verified
+  contributor: onb
   title: 'Briefe über Sicilien und Maltha: mit Charten vom Etna, von dem alten und neuen Sicilien, nebst 24 Kupferstichen. Erster Theil'
   date: 1783
   imprint: bey der neuen typographischen Gesellschaft, 1783
@@ -1153,6 +1161,7 @@
   provider: google
   url: https://books.google.com/books?id=n74hsV_GcQ4C
   status: verified
+  contributor: sapienza-economia
   title: 'Geographie ancienne abregee, par M. d''Anville ... Tome premier -troisieme: 1: Tome premier, contenant l''Europe'
   date: 1768
   imprint: chez Merlin, 1768
@@ -1392,6 +1401,7 @@
   provider: google
   url: https://books.google.com/books?id=n4c85PflLBcC
   status: verified
+  contributor: staatsbibliothek-bamberg
   title: Versuch über das Alter der Oehlmahlerey, zur Vertheidigung des Vasari
   date: 1792
   imprint: Dieterich, 1792
@@ -1531,6 +1541,7 @@
   provider: google
   url: https://books.google.com/books?id=5JSt7AntLxYC
   status: verified
+  contributor: national-library-of-the-czech-republic
   title: 'Fr. L. v. Cancrin praktische Anweisung, wie Dekken durch neue Spreng- und Hängwerke zu bauen: Nebst Beschreibung und Abbildung eines Exercierhauses mit zwei Kasernen. Mit 12 Kupfertafeln'
   date: 1796
   imprint: in der Kriegerischen Buchhandlung, 1796
@@ -1765,6 +1776,7 @@
   provider: google
   url: https://books.google.com/books?id=o95jgZMQA7QC
   status: verified
+  contributor: bibliotheque-jesuite-des-fontaines
   title: 'Année Religieuse des Théophilantropes, ou Adorateurs de Dieu et Amis des Hommes: Recueil de Discours et Extraits sur la religion et la morale universelles, pour être lus pendant le cours de l''année, soit dans les temples publics, soit dans les familles, Volumes 1-2 Année Religieuse des Théophilantropes, ou Adorateurs de Dieu et Amis des Hommes: Recueil de Discours et Extraits sur la religion et la morale universelles, pour être lus pendant le cours de l''année, soit dans les temples publics, soit dans les familles , Jean-Baptiste Chemin-Dupontès'
   date: 1797
   imprint: Au Bureau des ouvrages de la Théophilantropie, rue de la Harpe, n°307, près celle du Foin, 1797
@@ -1776,6 +1788,7 @@
   provider: google
   url: https://books.google.com/books?id=cXdeAAAAcAAJ
   status: verified
+  contributor: onb
   title: Instruction Élémentaire Sur La Morale Religieuse, Par Demandes Et Par Réponses
   date: 1797
   imprint: Au Bureau du Courir de la Librairie, 1797
@@ -2090,6 +2103,7 @@
   provider: google
   url: https://books.google.com/books?id=jsm-xPwP_6gC
   status: verified
+  contributor: the-british-library
   title: Dissertation sur un monument antique découvert à Lyon, etc
   date: 1705
   imprint: T. Amaulry, 1705
@@ -2432,6 +2446,7 @@
   provider: google
   url: https://books.google.com/books?id=9d4-AAAAcAAJ
   status: verified
+  contributor: mdz
   title: 'Recherches sur la nature et l''étendue d''un ancien ouvrage des Romains, appellé communement Briquétage de Marsal: avec un abrégé de l''histoire de cette ville, et une description de quelques antiquités qui se trouvent à Tarquinople'
   date: 1740
   imprint: Jombert, 1740
@@ -2660,6 +2675,7 @@
   provider: google
   url: https://books.google.com/books?id=N08e31p9qUoC
   status: verified
+  contributor: university-library-basel
   title: 'Geschichte der Schiffbrüche: oder Nachrichten von den merkwürdigsten Schicksalen und Begebenheiten der berühmtesten Seefahrer auf ihren Reisen in verschiedene Weltgegenden : nach dem Französischen, Volume 2 Geschichte der Schiffbrüche: oder Nachrichten von den merkwürdigsten Schicksalen und Begebenheiten der berühmtesten Seefahrer auf ihren Reisen in verschiedene Weltgegenden : nach dem Französischen , Deperthes'
   date: 1791
   links:
@@ -3359,6 +3375,7 @@
   provider: google
   url: https://books.google.com/books?id=n5SRkmNQBTUC
   status: verified
+  contributor: university-of-zurich-library
   title: Sal. Gessners Schriften, Volume 3 Sal. Gessners Schriften , Salomon Geßner
   date: 1790
   imprint: Bey Orell, Gessner, Füssli u Comp., 1790
@@ -3397,6 +3414,7 @@
   provider: google
   url: https://books.google.com/books?id=GVfCaqAIWdsC
   status: verified
+  contributor: university-library-basel
   title: 'Geschichte von Altgriechenland, und von dessen Pflanzstätten und Eroberungen, von den frühesten Nachrichten an, bis zu der Theilung des Macedonischen Reiches in Asien: Mit Innbegriff der Geschichte der griechischen Litteratur, Philosophie und schönen Künste, Deel 4 Geschichte von Altgriechenland, und von dessen Pflanzstätten und Eroberungen, von den frühesten Nachrichten an, bis zu der Theilung des Macedonischen Reiches in Asien: Mit Innbegriff der Geschichte der griechischen Litteratur, Philosophie und schönen Künste , Gillies'
   date: 1797
   imprint: Weidmanns Erben, 1797
@@ -3932,6 +3950,7 @@
   provider: google
   url: https://books.google.com/books?id=D_gkFTgDlUoC
   status: verified
+  contributor: royal-library-of-belgium
   title: Observations sur les ombres colorées, contenant une suite d'Expériences sur les différentes Couleurs des Ombres, sur les moyens de rendre les Ombres colorées, & sur les Causes de la différence de leurs Couleurs. Par H. F. T.
   date: 1782
   imprint: chez la veuve Duchesne, libraire, rue St. Jacques, 1782
@@ -4292,6 +4311,7 @@
   provider: google
   url: https://books.google.com/books?id=2ZFlAAAAcAAJ
   status: verified
+  contributor: onb
   title: Homers Ilias. Verdeutscht durch Fried(rich) Leop(old) Graf zu Stolberg, Volume 2
   date: 1780
   imprint: Koch, 1780
@@ -4357,6 +4377,7 @@
   provider: google
   url: https://books.google.com/books?id=m0tWAAAAcAAJ
   status: verified
+  contributor: the-british-library
   title: Q. Horatii Flacci Eclogae, cum scholiis veteribus castigavit et notis illustravit G. Baxterus. Varias lectiones et observationes addidit J. M. Gesnerus. Editio secunda emendatior
   links:
   - type: metadata
@@ -4447,6 +4468,7 @@
   provider: google
   url: https://books.google.com/books?id=KY5bAAAAcAAJ
   status: verified
+  contributor: koninklijke-bibliotheek-nationale-bibliotheek-van-nederland
   title: Justini Historiae Philippicae
   date: 1722
   imprint: S. Luchtmans, 1722
@@ -4458,6 +4480,7 @@
   provider: google
   url: https://books.google.com/books?id=8qtQLhrUOyAC
   status: verified
+  contributor: national-library-of-the-czech-republic
   title: Justini historiarum ex Trogo Pompeio libri XLIV.
   date: 1770
   imprint: J. Barbou, 1770
@@ -4875,6 +4898,7 @@
   provider: google
   url: https://books.google.com/books?id=52BgwDYOfS0C
   status: verified
+  contributor: landesbibliothek-coburg
   title: Herrn F. A. Krubsacius, königl. pohlnischen und churfürstlich-sächsischen Hofbaumeisters, wahrscheinlicher Entwurf, von des jüngern Plinius Landhause und Garten, Laurens genannt, nach Anzeige seines 17ten Briefes des II. Buchs, an den Gallus
   date: 1760
   imprint: gedruckt bey Joh. Gottlob Breitkopf, 1760
@@ -4952,6 +4976,7 @@
   provider: google
   url: https://books.google.com/books?id=ZIi4WBz0KXQC
   status: verified
+  contributor: university-of-zurich-library
   title: 'Beyträge zur Kenntnis vorzüglich des Innern von England und seiner Bewohner: aus den Briefen eines Freundes gezogen, Volume 13 Volume 13 van Beyträge zur Kenntnis vorzüglich des Innern von England und seiner Bewohner , Karl Gottlob Küttner Beyträge zur Kenntnis vorzüglich des Innern von England und seiner Bewohner: aus den Briefen eines Freundes gezogen , Karl Gottlob Küttner'
   links:
   - type: metadata
@@ -4961,6 +4986,7 @@
   provider: google
   url: https://books.google.com/books?id=Q_lT3hx1p6YC
   status: verified
+  contributor: hendrik-conscience-heritage-library
   title: Mémoire pour servir de suite aux recherches sur la préparation que les Romains donnoient à la chaux dont ils se servoient pour leur constructions, et sur la composition et l'emploi de leurs mortiers
   date: 1777
   imprint: Imprimerie Royale, 1777
@@ -5373,6 +5399,7 @@
   provider: google
   url: https://books.google.com/books?id=YuNkAAAAcAAJ
   status: verified
+  contributor: onb
   title: Beschreibung der Ebene von Troja mit einer auf der Stelle aufgenommenen Charte. Der Kön. Societät in Edinburg ... 1791 vorgelegt ... Mit Anmerkungen u. Erläuterungen von Andreas Dalzel ...
   date: 1792
   imprint: in der Weidmannschen Buchhandlung, 1792
@@ -5716,6 +5743,7 @@
   provider: google
   url: https://books.google.com/books?id=HGbXnA8wgusC
   status: verified
+  contributor: the-british-library
   title: Pianta, esteriore, e spaccato de nuovo Teatro di Reggio di Lombardia
   date: 1742
   imprint: per Bartolomeo Soliana, stampator ducale, 1742
@@ -6695,6 +6723,7 @@
   provider: google
   url: https://books.google.com/books?id=Lu6H36vIrqcC
   status: verified
+  contributor: library-of-catalonia
   title: 'Explication abregée des coutumes et ceremonies observées chez les Romains: pour faciliter l''intelligence des anciens auteurs, ouvrage écrit en Latin'
   date: 1741
   imprint: chez Jean Desaint, 1741
@@ -6892,6 +6921,7 @@
   provider: google
   url: https://books.google.com/books?id=4TcImYHeed0C
   status: verified
+  contributor: bibliotheque-municipale-de-lyon
   title: Premier [et deuxième] essai sur le département de la Seine-Inférieure, contenant les districts de Gournay, Neufchâtel, Dieppe et Cany...
   links:
   - type: metadata
@@ -7610,6 +7640,7 @@
   provider: google
   url: https://books.google.com/books?id=r7j11KZmO3sC
   status: verified
+  contributor: biblioteca-statale-isontina
   title: Caius Plinius Secundus Naturgeschichte übersetzt von Gottfried Grosse, Oberlehrer der physikalischen und mathematischen Wissenschaften am Pädagogium zu Klosterbergen, Konventual des Klosters und Mitglied der Naturforschenden Gesellschaft zu Halle. Erster °-zwölfteré Band, Volume 8 Caius Plinius Secundus Naturgeschichte übersetzt von Gottfried Grosse, Oberlehrer der physikalischen und mathematischen Wissenschaften am Pädagogium zu Klosterbergen, Konventual des Klosters und Mitglied der Naturforschenden Gesellschaft zu Halle. Erster °-zwölfteré Band
   date: 1786
   links:
@@ -7620,6 +7651,7 @@
   provider: google
   url: https://books.google.com/books?id=g_2H_cDNeSMC
   status: verified
+  contributor: staats-und-stadtbibliothek-augsburg
   title: 'Historiae mundi libri XXXVII: Cum castigationibus et adnotationibus doctiss. & variis praeterea lectionibus est mss. compluribus ad oram paginarum accurate indicatis ; ex novissima & laboriosissima editione Iacobi Dalechampii &, Volume 1 Historiae mundi libri XXXVII: Cum castigationibus et adnotationibus doctiss. & variis praeterea lectionibus est mss. compluribus ad oram paginarum accurate indicatis ; ex novissima & laboriosissima editione Iacobi Dalechampii &'
   date: 1608
   imprint: Marnius & Aubrius, 1608
@@ -7934,6 +7966,7 @@
   provider: google
   url: https://books.google.com/books?id=oz86AAAAcAAJ
   status: verified
+  contributor: mdz
   title: 'Le diner au pré Saint-Gervais: comédie en un acte et en prose mêlée de vaudevilles'
   date: 1797
   imprint: Migneret, 1797
@@ -8190,6 +8223,7 @@
   provider: google
   url: https://books.google.com/books?id=B1f2JAsFUK4C
   status: verified
+  contributor: bibliotheque-municipale-de-lyon
   title: Romanarum antiquitatum libri decem Ex variis Scriptoribus... collecti à Ioanne Rosino Bartholomaei F. Isennacensi Thuringo...
   links:
   - type: metadata
@@ -8389,6 +8423,7 @@
   provider: google
   url: https://books.google.com/books?id=KFrKBc2Wbc8C
   status: verified
+  contributor: staats-und-stadtbibliothek-augsburg
   title: C. Sallustii Crispi quae extant
   date: 1790
   imprint: Remondini, 1790
@@ -8616,6 +8651,7 @@
   provider: google
   url: https://books.google.com/books?id=ex46fkqrFXoC
   status: verified
+  contributor: national-library-of-the-czech-republic
   title: Musen-Almanach für das Jahr 1799
   date: 1799
   imprint: in der J.G. Cottaischen Buchhandlung, 1799
@@ -8742,6 +8778,7 @@
   provider: google
   url: https://books.google.com/books?id=dkRRAAAAcAAJ
   status: verified
+  contributor: onb
   title: 'Repertorium der Geschichte und Staatsverfassung von Teutschland: nach Anleitung der Häberlinschen ausführlichen Reichshistorie. Von der Erwählung Rudolfs'' von Habsburg zum Könige von Teutschland an, bis zum Ende der Regierung Friederich des Dritten ; 1273 bis 1493 : Geschichte während der ... Volume 3 van Repertorium der Geschichte und Staatsverfassung von Teutschland etc'
   date: 1791
   imprint: Gebauer, 1791
@@ -8769,6 +8806,7 @@
   provider: google
   url: https://books.google.com/books?id=Qk--XJacdgoC
   status: verified
+  contributor: university-of-luzern
   title: Neue Reise durch Italien, Volume 1 Neue Reise durch Italien , Schulz
   date: 1797
   imprint: F. Vieweg, 1797
@@ -8872,6 +8910,7 @@
   provider: google
   url: https://books.google.com/books?id=9sIHJ-BqnPEC
   status: verified
+  contributor: university-of-turin
   title: 'Voyages de Monsr. Shaw ... Dans plusieurs provinces de la Barbarie et du Levant: contenant des observations geographiques, physiques, philologiques et mele''es sur les royaumes d''Alger et de Tunis, sur la Syrie, l''Egypte et l''Arabie petree. Avec des cartes et des figures. Traduits de l ..., Volume 1 Voyages de Monsr. Shaw ... Dans plusieurs provinces de la Barbarie et du Levant: contenant des observations geographiques, physiques, philologiques et mele''es sur les royaumes d''Alger et de Tunis, sur la Syrie, l''Egypte et l''Arabie petree. Avec des cartes et des figures. Traduits de l''anglois. Tome premier .-second , Collegio di S. Francesco da Paola Torino'
   links:
   - type: metadata
@@ -8909,6 +8948,7 @@
   provider: google
   url: https://books.google.com/books?id=eTViAAAAcAAJ
   status: verified
+  contributor: onb
   title: Gallische Alterthümer oder eine Sammlung alter Gedichte aus dem Gallischen des Ullin, Ossian, Orran, u.s.w. von John Smith ins Engländische und aus diesem ins Deutsche übersetzt, benebst einer Geschichte der Druiden, hauptsächlich der Caledonischen, und einer Abhandlung über die ..., Volume 2
   date: 1781
   imprint: Weidmanns Erben, 1781
@@ -8920,6 +8960,7 @@
   provider: google
   url: https://books.google.com/books?id=ZCFExOvrq60C
   status: verified
+  contributor: deutsches-museum
   title: Vollständiger Lehrbegriff der Optik Volume 1 van Vollstaendiger Lehrbegriff der Optik , Abraham Gotthelf Kaestner
   date: 1755
   imprint: Richter, 1755
@@ -8956,6 +8997,7 @@
   provider: google
   url: https://books.google.com/books?id=-mVdAAAAcAAJ
   status: verified
+  contributor: onb
   title: 'Julii Cæsaris Portus Iccius Illustratus: Sive 1. Gulielmi Somneri ad Chiffletii Librum de Portu Iccio, responsio; nunc primum ex MS. edita. 2. Caroli Du Fresne Dissertatio de Portu Iccio'
   date: 1694
   imprint: Theatrum Sheldonianum, 1694
@@ -9835,6 +9877,7 @@
   provider: google
   url: https://books.google.com/books?id=kMud3RYk8gIC
   status: verified
+  contributor: mdz
   title: 'M. Vitruvii Pollionis, Viri Svae professionis pertissimi, De Architectvra: libri X ; hac editione emendati'
   date: 1550
   imprint: Knobloch, 1550
@@ -9865,6 +9908,7 @@
   provider: google
   url: https://books.google.com/books?id=a7AyRxDKdu0C
   status: verified
+  contributor: bibliotheque-municipale-de-lyon
   title: Abrégé des dix livres d'architecture de Vitruve
   date: 1674
   imprint: chez Jean-Baptiste Coignard, 1674
@@ -10403,6 +10447,7 @@
   provider: google
   url: https://books.google.com/books?id=5E3XqNBsRuoC
   status: verified
+  contributor: bibliotheque-municipale-de-lyon
   title: Anmerkungen über die Baukunst der Alten, entworfen von Johann Winckelmann,...
   date: 1762
   imprint: éditeur non identifié, 1762
@@ -10815,6 +10860,7 @@
   provider: google
   url: https://books.google.com/books?id=M1IVAAAAQAAJ
   status: verified
+  contributor: oxford-university
   title: Catalogue des livres de la bibliothèque de feu le citoyen Blondel
   date: 1796
   note: Paris, Bleuet aîné, an IV. The title gives the address and the starting date of the sale, 1 Vendémiaire an V.
@@ -10826,6 +10872,7 @@
   provider: google
   url: https://books.google.com/books?id=gQv_1a8FjuYC
   status: verified
+  contributor: university-of-zurich-library
   title: Le culte des Théophilantropes, ou adorateurs de Dieu et amis des hommes
   date: 1797
   match: related_edition
@@ -10838,6 +10885,7 @@
   provider: google
   url: https://books.google.com/books?id=bsJmAAAAcAAJ
   status: verified
+  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
   title: Cl. Claudianus ex optimorum codicum fide
   date: 1628
   note: The engraved title gives Amsterdam, Joannes Janssonius, 1628.
@@ -10866,6 +10914,7 @@
   provider: google
   url: https://books.google.com/books?id=rnhYAAAAcAAJ
   status: verified
+  contributor: koninklijke-bibliotheek-nationale-bibliotheek-van-nederland
   title: Architecture périodique, ou notice des travaux et approvisionnemens
   date: 1792
   links:
@@ -10876,6 +10925,7 @@
   provider: google
   url: https://books.google.com/books?id=7atgAAAAcAAJ
   status: verified
+  contributor: the-british-library
   title: Architecture périodique, ou notice des travaux et approvisionnemens
   date: 1792
   links:
@@ -10915,6 +10965,7 @@
   provider: google
   url: https://books.google.com/books?id=rH35KOAAzhQC
   status: verified
+  contributor: university-of-bern
   title: Voyage historique d’Italie, tome premier
   date: 1729
   match: partial
@@ -10941,6 +10992,7 @@
   provider: google
   url: https://books.google.com/books?id=jdJiAAAAcAAJ
   status: verified
+  contributor: onb
   title: Litterarische Chronik, zweyter Band
   date: 1786
   links:
@@ -10951,6 +11003,7 @@
   provider: google
   url: https://books.google.com/books?id=TaGnRjjHK3MC
   status: verified
+  contributor: university-of-zurich-library
   title: Litterarische Chronik, zweyter Band
   date: 1786
   links:
@@ -11057,6 +11110,7 @@
   provider: google
   url: https://books.google.com/books?id=q3Qv6H-Hm3sC
   status: verified
+  contributor: university-of-zurich-library
   title: Grundsätze der bürgerlichen Baukunst in drey Theilen, Teil 1
   date: 1784
   note: Leipzig, Schwickert. The first volume bears the general title.
@@ -11068,6 +11122,7 @@
   provider: google
   url: https://books.google.com/books?id=p322UgOrFLEC
   status: verified
+  contributor: university-of-luzern
   title: Grundsätze der bürgerlichen Baukunst, zweyter Theil
   date: 1785
   links:
@@ -11078,6 +11133,7 @@
   provider: google
   url: https://books.google.com/books?id=8mmfTzyavLEC
   status: verified
+  contributor: deutsches-museum
   title: Grundsätze der bürgerlichen Baukunst, dritter und letzter Theil
   date: 1786
   links:
@@ -11117,6 +11173,7 @@
   provider: google
   url: https://books.google.com/books?id=4LV_uF55it0C
   status: verified
+  contributor: bibliotheque-municipale-de-lyon
   title: Romanorum principum et eorum quorum maxima in Italia imperia fuerunt libri IIII
   date: 1558
   note: The Basel title page names Heinrich Petri and also lists De comitiis imperatoriis.
@@ -11157,6 +11214,7 @@
   provider: google
   url: https://books.google.com/books?id=mI1CAAAAcAAJ
   status: verified
+  contributor: mdz
   title: Lettres sur Dresde à Madame ***
   date: 1800
   note: The title page gives Berlin, 1800, De l’imprimerie de G. Hayn. The work was sold by Henri Frölich.
@@ -11421,6 +11479,7 @@
   provider: google
   url: https://books.google.com/books?id=xlnfcR0MAz8C
   status: verified
+  contributor: onb
   title: Reise nach Griechenland. Aus dem Französischen in einem Auszuge übersetzt
   date: 1789
   note: This abridgement appears in Bibliothek der neuesten Reisebeschreibungen, volume 12, section 1. The series title gives Frankfurt and Leipzig, Weigel and Schneider, 1789. The bibliography gives Nuremberg for the same publisher and year.
@@ -11432,6 +11491,7 @@
   provider: google
   url: https://books.google.com/books?id=qxhnAAAAcAAJ
   status: verified
+  contributor: onb
   title: Savarys Reise nach Griechenland und Bemerkungen über die Türken
   date: 1789
   match: related_edition
@@ -11474,6 +11534,7 @@
   provider: google
   url: https://books.google.com/books?id=_XQkRulriWMC
   status: verified
+  contributor: staatsbibliothek-bamberg
   title: Anfangsgründe der griechischen Sprache
   date: 1788
   match: related_edition
@@ -11486,6 +11547,7 @@
   provider: google
   url: https://books.google.com/books?id=7hytZpV8vg4C
   status: verified
+  contributor: university-library-basel
   title: Anfangsgründe der griechischen Sprache
   date: 1796
   match: related_edition
@@ -11570,6 +11632,7 @@
   provider: google
   url: https://books.google.com/books?id=2Oe_mZT5SvQC
   status: verified
+  contributor: catalan-alpine-club-library
   title: Le voyageur à Paris, tableau pittoresque et moral de cette capitale
   date: 1800
   match: related_edition
@@ -11588,6 +11651,7 @@
   provider: google
   url: https://books.google.com/books?id=qPFPAAAAcAAJ
   status: verified
+  contributor: mdz
   title: Études d’architecture, première suite
   date: 1755
   note: The engraved title identifies Pierre Patte’s first suite. The plates include a niche from the Louvre peristyle.

@@ -6,7 +6,7 @@
         {% include edition-readers.html edition=edition credit=provider.name %}
         <div class="edition-provider">
           <strong>{% if provider.url %}<a href="{{ provider.url | escape }}">{{ provider.name | escape }}</a>{% else %}{{ provider.name | escape }}{% endif %}</strong>
-          {% if edition.contributor %} · {{ site.data.content_providers[edition.contributor].name | escape }}{% endif %}
+          {% if edition.contributor %} · {% if edition.provider == 'google' %}Source copy from {% endif %}{{ site.data.content_providers[edition.contributor].name | escape }}{% endif %}
         </div>
         {% if edition.title or edition.date or edition.volume %}
           <p>

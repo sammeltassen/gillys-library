@@ -13,6 +13,7 @@ items = YAML.safe_load_file(File.join(root, "_data/index.yaml"))
 collections = YAML.safe_load_file(File.join(root, "_data/collections.yml"))
 labels = YAML.safe_load_file(File.join(root, "_data/metadata.yml"))
 digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
+providers = YAML.safe_load_file(File.join(root, "_data/content_providers.yaml"))
 editions = digital.group_by { |e| e["pid"] }
 manifests = Hash.new { |hash, id| hash[id] = [] }
 listing = File.read(File.join(output, "index.html"))
@@ -283,6 +284,12 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   imprints = html.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
   abort "#{pid}: incorrect digital edition imprints" unless imprints == originals.filter_map { |e| e["imprint"] }
   copies.zip(originals).each do |copy, edition|
+    if edition["contributor"]
+      library = providers.fetch(edition["contributor"]).fetch("name")
+      abort "#{pid}: incorrect contributing library" unless copy.dig("contributor", "name") == library && html.include?(CGI.escapeHTML(library))
+    elsif copy.key?("contributor")
+      abort "#{pid}: unexpected contributing library"
+    end
     if edition["thumb"] && !html.include?(%(href="#{CGI.escapeHTML(edition["thumb"])}"))
       abort "#{pid}: missing source thumbnail"
     end

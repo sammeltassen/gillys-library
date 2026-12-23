@@ -92,6 +92,10 @@ module GillysLibrary
         "name" => plain_text(edition["title"]),
         "provider" => { "@type" => "Organization", "name" => provider["name"], "url" => provider["url"] }.compact
       }.compact
+      if edition["contributor"]
+        library = providers.fetch(edition["contributor"])
+        copy["contributor"] = { "@type" => "Organization", "name" => library.fetch("name"), "url" => library["url"] }.compact
+      end
       if edition["volume"]
         copy["identifier"] = {
           "@type" => "PropertyValue", "propertyID" => "Repository volume, part or copy", "value" => edition["volume"].to_s
