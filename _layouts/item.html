@@ -36,7 +36,6 @@ layout: default
       <section aria-labelledby="bibliography">
         <h2 id="bibliography">Bibliographic details</h2>
         {% include bibliography.html item=item %}
-        <small class="indexing-source">Years, languages, subjects and names use <a href="{{ '/about/' | relative_url }}#catalogue-fields">AI-assisted indexing</a>.</small>
       </section>
       {% if item.description %}
         <section aria-labelledby="description">
@@ -50,7 +49,7 @@ layout: default
 
     <aside class="item-sidebar" aria-label="Editions and sharing">
       <section aria-labelledby="digital-editions">
-        <h2 id="digital-editions">Digital editions</h2>
+        <h2 id="digital-editions" aria-label="Digital editions">Digital editions{% if page.editions.size > 0 %} {% include ai-tag.html context="edition matching" %}{% endif %}</h2>
         {% include digital.html editions=page.editions %}
       </section>
       <section aria-labelledby="share">

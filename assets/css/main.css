@@ -459,6 +459,22 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.ai-tag {
+  display: inline-block;
+  vertical-align: .1em;
+  padding: .12em .36em;
+  border: 1px solid var(--border);
+  border-radius: .25rem;
+  color: var(--text-muted);
+  font: 500 .68rem/1.2 system-ui, sans-serif;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+.ai-tag:is(:hover, :focus-visible) {
+  color: var(--links);
+  border-color: currentColor;
+  text-decoration: none;
+}
 .description { font-style: italic; }
 .edition-list {
   margin: 0;

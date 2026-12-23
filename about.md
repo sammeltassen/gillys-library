@@ -266,5 +266,12 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 `links`
 :   Additional resources, each with a `type`, `title` and `url`. For example, `iiif` identifies a Presentation manifest and `iiif_image` an image service. A link can have its own `status` or a `role` of `alternate`.
 </details>
+
+### How this project uses AI
+{: #use-of-ai}
+
+The **AI** tag marks additions made with AI assistance. These include publication dates used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
+
+For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
 </section>
 </article>

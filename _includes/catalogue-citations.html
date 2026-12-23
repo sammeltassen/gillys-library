@@ -10,7 +10,10 @@
       <dt>{{ catalogue.label }}</dt>
       <dd>
         {% if transcription %}
-          <div class="transcription">{% include metadata-value.html value=transcription %}</div>
+          <div class="transcription">
+            {% if include.item.catalogue_as_transcribed %}{% include ai-tag.html context="reading of the 1801 scan" %} {% endif %}
+            {% include metadata-value.html value=transcription %}
+          </div>
         {% endif %}
         {% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %}
           <div><strong>Researchers’ transcription</strong><br>{% include metadata-value.html value=include.item.catalogue_as_transcribed %}</div>
@@ -18,7 +21,7 @@
         {% for ref in refs %}
           <div>
             {% if ref.text %}{% include metadata-value.html value=ref.text %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}
-            {% if ref.source == 'scan_review' %}<small>Identified in the catalogue scan.</small>{% endif %}
+            {% if ref.source == 'scan_review' %}<small>{% include ai-tag.html context="catalogue identification" %} Identified in the catalogue scan.</small>{% endif %}
             {% if ref.see_pid %} · <a href="{{ '/items/' | append: ref.see_pid | append: '/' | relative_url }}">See linked record</a>{% endif %}
           </div>
         {% endfor %}

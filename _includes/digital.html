@@ -19,10 +19,15 @@
           </p>
         {% endif %}
         <a class="edition-homepage" href="{{ edition.url | escape }}">Edition homepage<span class="sr-only"> at {{ provider.name | escape }}</span></a>
-        {% if edition.match == 'related_edition' %}<p><em>Related edition</em></p>{% endif %}
-        {% if edition.note %}<p>{{ edition.note | escape }}</p>{% endif %}
-        {% if edition.status == 'unconfirmed' %}<p><em>Previously listed. Access could not be confirmed.</em></p>{% endif %}
-        {% if edition.status == 'catalogue_attested' %}<p><em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em></p>{% endif %}
+        {% capture assessment %}
+          {% if edition.match == 'related_edition' %}<em>Related edition.</em>{% endif %}
+          {% if edition.match == 'preparatory_drawing' and edition.note == nil %}<em>Preparatory drawing.</em>{% endif %}
+          {% if edition.note %}{{ edition.note | escape }}{% endif %}
+          {% if edition.status == 'unconfirmed' %}<em>Previously listed. Access could not be confirmed.</em>{% endif %}
+          {% if edition.status == 'catalogue_attested' %}<em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em>{% endif %}
+        {% endcapture %}
+        {% assign assessment = assessment | strip %}
+        {% unless assessment == empty %}<p>{% include ai-tag.html context="edition review" %} {{ assessment }}</p>{% endunless %}
         {% if edition.also_at %}<p>Corresponding <a href="{{ edition.also_at | escape }}">Bavarian State Library scan</a></p>{% endif %}
         {% if edition.links and edition.links.size > 0 %}
           <details class="edition-sources">

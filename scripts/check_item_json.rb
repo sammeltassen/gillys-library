@@ -69,6 +69,13 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
 
   copies = record.fetch("mentions", [])
   originals = editions.fetch(pid, [])
+  ["Publication year", "Language", "Subjects"].each do |field|
+    abort "#{pid}: missing AI label for #{field}" unless html.include?(%(<th scope="row">#{field} <a class="ai-tag"))
+  end
+  abort "#{pid}: incorrect edition label" unless html.include?('title="AI-assisted edition matching"') == !originals.empty?
+  if originals.any? { |edition| edition["note"] || edition["match"] }
+    abort "#{pid}: missing AI label for edition review" unless html.include?('title="AI-assisted edition review"')
+  end
   abort "#{pid}: edition links differ" unless copies.map { |e| e["url"] } == originals.map { |e| e["url"] }
   copies.zip(originals).each do |copy, edition|
     expected = Array(edition["links"]).filter_map do |link|
