@@ -138,6 +138,18 @@ For the printed lot numbers, use the `lots` list in `catalogue_location`. It exp
 `author` · `title` · `publisher`
 :   The author and title identified by the researchers. The imprint in `publisher` can include the edition, number of volumes, place, publisher and date.
 
+<code id="catalogue-fields">analysis</code>
+:   AI-assisted indexing for this website. The language and subject tags are editorial judgments based on the identified edition, title and research notes. They can be uncertain, especially for works known only through the 1801 catalogue. The original bibliographic fields remain available for comparison.
+
+`analysis.languages` · `analysis.subjects`
+:   Language codes for the edition, including parallel texts, and English subject tags. A translation is indexed in the language of the translation. The codes `zxx` and `und` indicate plates without text and undetermined language respectively.
+
+`analysis.contributors`
+:   Searchable names from the author credit. These can include editors, translators and institutions. See the original credit for roles and uncertain attributions.
+
+`analysis.year_ranges` · `analysis.note` · `analysis.note_source`
+:   Inclusive pairs of publication years from the imprint, research notes or cited scholarship. A single year appears twice in a pair. Separate pairs can represent individual volumes or alternative dates. A range search includes any overlapping pair. Undated works have an empty list and appear when the full period is selected. An optional note explains difficult cases and can link to its source.
+
 `original_title` · `catalogue_as_transcribed`
 :   The wording of the 1801 entry and, where it differs, the researchers’ transcription.
 

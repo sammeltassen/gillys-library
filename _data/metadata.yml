@@ -1,0 +1,37 @@
+languages:
+  de: German
+  en: English
+  fr: French
+  grc: Ancient Greek
+  it: Italian
+  la: Latin
+  nl: Dutch
+  und: Undetermined
+  zxx: Plates without text
+
+prices:
+  heinsius_1793: Heinsius (1793)
+  heinsius_1812: Heinsius (1812)
+  heinsius_1813: Heinsius (1813)
+  heinsius_undated: Heinsius (undated)
+  rostisch_1786: Rostisch (1786)
+  preis: Price
+  allgemeine_literaturzeitung_1802: Allgemeine Literatur-Zeitung (1802)
+  schropp_hof_landkartenhandlung: Schropp court map shop
+  schropp_landkartenverzeichnis_1794: Schropp map catalogue (1794)
+  handbuch_theologische_literatur_1818: Handbuch der theologischen Literatur (1818)
+  bayreuther_zeitung_1792_05_29: Bayreuther Zeitung (29 May 1792)
+
+copy_fields:
+  extent: Extent
+  illustrations: Illustrations
+  binding: Binding
+  ownership: Ownership marks and former shelfmarks
+  annotations: Inscriptions and annotations
+  remarks: Research remarks
+  other_details: Other details
+  index_cross_reference: Bibliography cross-reference
+
+catalogue_basis:
+  Übergabeprotokoll: Handover record
+  Beiband: Bound with another work
