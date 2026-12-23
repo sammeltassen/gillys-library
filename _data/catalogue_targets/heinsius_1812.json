@@ -1,0 +1,147 @@
+{
+  "octavo-53a": [
+    {
+      "canvas_index": 68,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/69",
+      "xywh": [
+        1136,
+        1558,
+        1124,
+        93
+      ],
+      "viewer_xywh": [
+        1068,
+        1558,
+        1260,
+        93
+      ],
+      "volume": 2,
+      "column": 122,
+      "locator": "col. 122",
+      "citation": "heinsius_undated",
+      "status": "ambiguous",
+      "note": "This later edition also lists the 1791 work at 3 groschen.",
+      "image": "/assets/img/catalogue/heinsius_1812/68-1136-1558-1124-93.webp"
+    }
+  ],
+  "quarto-27": [
+    {
+      "canvas_index": 68,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/69",
+      "xywh": [
+        1136,
+        1868,
+        1124,
+        127
+      ],
+      "viewer_xywh": [
+        1068,
+        1868,
+        1260,
+        127
+      ],
+      "volume": 2,
+      "column": 122,
+      "locator": "col. 122",
+      "status": "verified",
+      "image": "/assets/img/catalogue/heinsius_1812/68-1136-1868-1124-127.webp"
+    }
+  ],
+  "quarto-59": [
+    {
+      "canvas_index": 71,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/72",
+      "xywh": [
+        1256,
+        1457,
+        1070,
+        125
+      ],
+      "viewer_xywh": [
+        1188,
+        1457,
+        1206,
+        125
+      ],
+      "volume": 2,
+      "column": 128,
+      "locator": "col. 128",
+      "citation": "heinsius_1813",
+      "status": "qualified",
+      "note": "The citation gives Heinsius 1813. Volume 2 of the 1812–13 edition is dated 1812 and lists 7 Reichsthaler, or 11 for the coloured copy.",
+      "image": "/assets/img/catalogue/heinsius_1812/71-1256-1457-1070-125.webp"
+    }
+  ],
+  "octavo-anhang-71": [
+    {
+      "canvas_index": 76,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/77",
+      "xywh": [
+        68,
+        2510,
+        1097,
+        94
+      ],
+      "viewer_xywh": [
+        0,
+        2510,
+        1233,
+        94
+      ],
+      "volume": 2,
+      "column": 137,
+      "locator": "col. 137",
+      "status": "verified",
+      "image": "/assets/img/catalogue/heinsius_1812/76-68-2510-1097-94.webp"
+    }
+  ],
+  "folio-120": [
+    {
+      "canvas_index": 309,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/310",
+      "xywh": [
+        133,
+        1693,
+        1084,
+        101
+      ],
+      "viewer_xywh": [
+        65,
+        1693,
+        1220,
+        101
+      ],
+      "volume": 2,
+      "column": 603,
+      "locator": "col. 603",
+      "status": "related",
+      "note": "The scan gives Dresden, Arnold, 1802. The bibliography suggests 1799.",
+      "image": "/assets/img/catalogue/heinsius_1812/309-133-1693-1084-101.webp"
+    }
+  ],
+  "octavo-53b": [
+    {
+      "canvas_index": 68,
+      "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/canvas/69",
+      "xywh": [
+        1136,
+        1558,
+        1124,
+        93
+      ],
+      "viewer_xywh": [
+        1068,
+        1558,
+        1260,
+        93
+      ],
+      "volume": 2,
+      "column": 122,
+      "locator": "col. 122",
+      "citation": "heinsius_undated",
+      "status": "ambiguous",
+      "note": "This later edition also lists the 1791 work at 3 groschen.",
+      "image": "/assets/img/catalogue/heinsius_1812/68-1136-1558-1124-93.webp"
+    }
+  ]
+}

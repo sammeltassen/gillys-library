@@ -1,0 +1,210 @@
+index,pid,citation,cited_text,scan_price,status,passages,note
+3,folio-10,rostisch_1786,20 – 25 Thl.,20–25 thl,verified,rostisch_1786 p. 29,
+4,octavo-anhang-85,heinsius_1793,14 Gr. (für eine dt. Ausgabe 1752),14 gr,verified,"heinsius_1793 vol. 1, p. 21",
+5,octavo-252,heinsius_1793,6 Gr.,6 gr,verified,"heinsius_1793 vol. 1, p. 21",
+7,quarto-56,heinsius_1793,3 Thl. (Schulhandel),3 thl,verified,"heinsius_1793 vol. 1, p. 22",
+8,octavo-173,heinsius_1793,6 Gr.,6 gr,verified,"heinsius_1793 vol. 1, p. 22",
+11,octavo-111,heinsius_1793,12 Gr.,12 gr,verified,"heinsius_1793 vol. 1, p. 28",
+12,octavo-94,heinsius_1793,6 Gr.,6 gr,verified,"heinsius_1793 vol. 1, p. 29",
+20,octavo-176,heinsius_1793,3 Gr.,3 gr,verified,"heinsius_1793 vol. 1, p. 135",
+24,octavo-anhang-107,heinsius_1793,"3 Thl., 8 Gr. (für 5 Teile, unter Geschichte ...)",3 thl 8 gr,verified,"heinsius_1793 vol. 2, p. 110",
+28,octavo-58,heinsius_1793,"1 Thl., 6 Gr.",1 thl 6 gr,verified,"heinsius_1793 vol. 4, p. 298",
+30,octavo-91b,heinsius_1793,"18 Gr. für eine vierteilige Ausgabe 1784-88 (unter ""Erzählungen ..."")",18 gr,verified,"heinsius_1793 vol. 1, p. 445",
+37,folio-89,rostisch_1786,15-18 Rthl. (für die fr. Ausgabe),15–18 thl (two candidates),ambiguous,rostisch_1786 p. 36,Two Barbault titles here cost 15–18 thalers. Neither entry securely identifies the French edition cited by the researchers.
+39,octavo-48,heinsius_1793,10 Gr.,10 gr,verified,"heinsius_1793 vol. 1, p. 91",
+42,octavo-anhang-8,heinsius_1793,"2 Thl., 16 Gr. (für 3 Theile)",2 thl 16 gr,discrepancy,"heinsius_1793 vol. 1, p. 102","The price agrees. Heinsius lists two parts, while the price note specifies three."
+44,octavo-anhang-78-84,heinsius_1793,14 Thl.,14 thl,verified,"heinsius_1793 vol. 1, p. 124",
+48,octavo-121,heinsius_1793,10 Gr. (unter Dauw),10 gr,verified,"heinsius_1793 vol. 1, p. 375",
+53,octavo-221-222,heinsius_1793,3 Thl.,3 thl,verified,"heinsius_1793 vol. 1, p. 189",
+54,klein-format-14,heinsius_1793,10 Gr. für eine Ausgabe Leipzig 1787,10 gr,verified,"heinsius_1793 vol. 1, p. 193",
+69,octavo-anhang-112-120,heinsius_1793,"5 Thl., 22 Gr. (für eine siebenbändige Kleinformat-Ausgabe Ulm 1731–36)",5 thl 22 gr,verified,"heinsius_1793 vol. 1, p. 223",
+70,octavo-anhang-108,heinsius_1793,"1 Thl. (für 2 Bde., unter ""Biographien"")",1 thl,discrepancy,"heinsius_1793 vol. 1, p. 168","The price agrees. The scan lists the first volume of 1792, while the price note refers to two volumes."
+72,octavo-216,heinsius_1793,"1 Thl., 4 Gr. (für eine Ausgabe 1783)",1 thl 4 gr,verified,"heinsius_1793 vol. 1, p. 227",
+75,octavo-45,heinsius_1793,1 Thl. (für eine englische Ausgabe 1792),1 thl,verified,"heinsius_1793 vol. 1, p. 238",
+78,folio-100,heinsius_1793,"3 Thl., 8 Gr.",3 thl 8 gr,verified,"heinsius_1793 vol. 1, p. 138",
+79,octavo-84,heinsius_1793,8 Gr. (unter Bylarret),8 gr,verified,"heinsius_1793 vol. 1, p. 245",
+83,octavo-242,heinsius_1793,7 Gr.,7 gr,verified,"heinsius_1793 vol. 1, p. 261",
+88,quarto-15-16,heinsius_1793,"10 Thl., 16 Gr.",10 thl 16 gr,verified,"heinsius_1793 vol. 1, p. 266",
+89,octavo-110,heinsius_1793,9 Gr.,9 gr,verified,"heinsius_1793 vol. 1, p. 267",
+90,octavo-91c,heinsius_1793,4 Gr.,4 gr,verified,"heinsius_1793 vol. 1, p. 268",
+91,folio-5-6,rostisch_1786,10-15 Thl.,10–15 thl,verified,rostisch_1786 p. 29,
+98,folio-26,rostisch_1786,3½ Thl. pro Heft,3½ thl per issue,verified,rostisch_1786 p. 26,
+102,klein-format-anhang-5,heinsius_1793,2 Gr.,2 gr,verified,"heinsius_1793 vol. 1, p. 281",
+107,folio-70,rostisch_1786,17 Thl.,17 thl,verified,rostisch_1786 p. 27,
+116,octavo-174,heinsius_1793,9 Gr.,9 gr,verified,"heinsius_1793 vol. 1, p. 357",
+118,octavo-anhang-55-62,heinsius_1793,"9 Thl., 8 Gr. (für 12 Bde., unter ""Histoire ..."")",9 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 512",
+120,quarto-37,heinsius_1793,5 Thl. für die Erstausgabe Amsterdam 1699 (unter Daviller). 3 Thl. 16 Gr. für eine Ausgabe Augsburg 1724 (unter Sturm),5 thl (Daviller) / 3 thl 16 gr (Sturm),verified,"heinsius_1793 vol. 1, p. 375 | heinsius_1793 vol. 4, p. 216",
+122,octavo-95,heinsius_1793,7 Gr. (unter Montami),7 gr,verified,"heinsius_1793 vol. 3, p. 84",
+123,octavo-245,heinsius_1793,2 Thl.,2 thl,verified,"heinsius_1793 vol. 1, p. 369",
+124,octavo-4,heinsius_1793,7 Gr.,7 gr,verified,"heinsius_1793 vol. 1, p. 370",
+125,quarto-61,heinsius_1793,5 Thl. (unter Bardon),5 thl,verified,"heinsius_1793 vol. 1, p. 85",
+127,octavo-239,heinsius_1793,"1 Thl., 4 Gr. (unter Winkelmann)",1 thl 4 gr,verified,"heinsius_1793 vol. 4, p. 417",
+135,octavo-anhang-66,heinsius_1793,"3 Thl. (für die ersten beiden Bde., unter Geschichte ...)",3 thl,verified,"heinsius_1793 vol. 2, p. 112",
+140,octavo-anhang-100,heinsius_1793,"1 Thl., 18 Gr. (für die 2. Aufl. 1792)",1 thl 18 gr,verified,"heinsius_1793 vol. 1, p. 389",
+148,octavo-anhang-75,heinsius_1793,"1 Thl., 12 Gr. (für eine Ausgabe 1791)",1 thl 12 gr,verified,"heinsius_1793 vol. 1, p. 443",
+149,octavo-anhang-72,heinsius_1793,"1 Thl., 16 Gr. (für einen Teil 2, 1792)",1 thl 16 gr,verified,"heinsius_1793 vol. 1, p. 447",
+154,folio-127,heinsius_1793,16 Gr.,16 gr,related,"heinsius_1793 vol. 2, p. 10","The 16 groschen entry under Fäsch is for Grundregeln der fünf Säulen, dated 1788. This differs from the architectural designs in the bibliography."
+155,octavo-118,heinsius_1793,12 Gr. (unter Fond),12 gr,verified,"heinsius_1793 vol. 2, p. 32",
+161,octavo-anhang-16,heinsius_1793,2 Thl. (für die Ausgabe 1790),2 thl,qualified,"heinsius_1793 vol. 2, p. 23",Heinsius lists the 1790 work as Briefe über die südlichen Provinzen von Frankreich.
+162,folio-106,heinsius_1793,12 Thl.,12 thl,verified,"heinsius_1793 vol. 2, p. 25",
+167,octavo-anhang-51,heinsius_1793,3 Thl. (für 3 Teile),3 thl,discrepancy,"heinsius_1793 vol. 2, p. 35","Heinsius gives 3 thalers for two parts, with a higher price on writing paper. The price note specifies three parts."
+168,octavo-149,heinsius_1793,18 Gr.,18 gr,verified,"heinsius_1793 vol. 2, p. 38",
+171,octavo-anhang-69,heinsius_1793,"2 Thl., 8 Gr.",2 thl 8 gr,verified,"heinsius_1793 vol. 2, p. 70",
+175,octavo-anhang-1,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 2, p. 83",
+177,octavo-anhang-76,heinsius_1793,12 Gr. (für eine Ausgabe Leipzig: Löwe 1763),12 gr,qualified,"heinsius_1793 vol. 2, p. 117","The amount is for Gessner’s Idyllen, Leipzig, 1763."
+178,octavo-anhang-52-54,heinsius_1793,3 Thl.,3 thl,qualified,"heinsius_1793 vol. 2, p. 123",The entry specifies an abridgement in three volumes.
+179,octavo-246-247,heinsius_1793,"2 Thl., 20 Gr.",2 thl 20 gr,verified,"heinsius_1793 vol. 2, p. 124",
+181,octavo-53a,heinsius_undated,"3 Gr. (Lehmziegel, für eine Ausgabe 1791)",3 gr,ambiguous,"heinsius_1793 vol. 2, p. 124 | heinsius_1812 col. 122",Both editions of Heinsius list the 1791 Lehmziegel work at 3 groschen. The citation gives no lexicon year. This later edition also lists the 1791 work at 3 groschen.
+185,quarto-27,heinsius_1812,"2 Thl., 12 Gr. (normales Papier), 3 Thl, 12 Gr. (Velinausgabe)",2 rthl 12 gr / 3 rthl 12 gr (Velin),verified,heinsius_1812 col. 122,
+186,octavo-224-225,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,verified,"heinsius_1793 vol. 2, p. 124",
+188,quarto-59,heinsius_1813,7 Rthl. für eine Ausgabe Leipzig: Hinrichs 1802,7 rthl / 11 rthl (coloured),qualified,heinsius_1812 col. 128,"The citation gives Heinsius 1813. Volume 2 of the 1812–13 edition is dated 1812 and lists 7 Reichsthaler, or 11 for the coloured copy."
+189,octavo-anhang-71,heinsius_1812,"1 Thl., 12 Gr.",1 rthl 12 gr,verified,heinsius_1812 col. 137,
+197,quarto-51,heinsius_1793,1 Thl.,1 thl,verified,"heinsius_1793 vol. 2, p. 173",
+200,octavo-97-98,heinsius_1793,"1 Thl., 16 Gr.",1 thl 16 gr,verified,"heinsius_1793 vol. 2, p. 180",
+204,octavo-anhang-147,heinsius_1793,"5 Thl., 4 Gr. (für 3 Teile einer Ausgabe Halle: Hemmerde 1771–81)",5 thl 4 gr,verified,"heinsius_1793 vol. 2, p. 212",
+205,octavo-anhang-146,heinsius_1793,10 Gr.,10 gr,qualified,"heinsius_1793 vol. 2, p. 211",The entry is dated 1765. The bibliography gives 1766.
+207,octavo-anhang-156,heinsius_1793,"2 Thl., 8 Gr.",2 thl 8 gr,verified,"heinsius_1793 vol. 2, p. 218",
+212,octavo-anhang-106,heinsius_1793,12 Gr.,12 gr,verified,"heinsius_1793 vol. 2, p. 237",
+215,octavo-32,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,qualified,"heinsius_1793 vol. 2, p. 252",Heinsius specifies the first part.
+216,octavo-230,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 2, p. 254",
+218,klein-format-anhang-29,heinsius_1793,18 Gr.,18 gr,verified,"heinsius_1793 vol. 2, p. 263",
+220,octavo-83,heinsius_1793,4 Gr.,4 gr,verified,"heinsius_1793 vol. 2, p. 277",
+221,quarto-28,heinsius_1793,"2 Thl. (als ""Hogart, Wilh. [...] aus dem engl. von Mylius. London. Voß"")",2 thl,qualified,"heinsius_1793 vol. 2, p. 278","The scan gives London and Voß, as in the price note."
+223,octavo-255,heinsius_1793,2 Thl.,2 thl,qualified,"heinsius_1793 vol. 2, p. 284",Heinsius dates the translation to 1781.
+225,quarto-anhang-3-4,heinsius_1793,"handschriftlich nachgetragen: ""793 [= 1793] Hammerich"" (2 Thl.)",2 thl (1781),related,"heinsius_1793 vol. 2, p. 284","This copy lists Voß’s Odyssey of 1781 at 2 thalers. The reported handwritten addition for Hammerich, 1793, is not visible here."
+226,octavo-anhang-5,heinsius_1793,"1 Thl., 8 Gr. (für eine Ausgabe 1788)",1 thl 8 gr,verified,"heinsius_1793 vol. 2, p. 288",
+229,octavo-62,heinsius_1793,"2 Thl., 20 Gr.",2 thl 20 gr,verified,"heinsius_1793 vol. 2, p. 294",
+231,klein-format-anhang-27,heinsius_1793,12-20 Gr. (für spätere Ausgaben),12 gr / 20 gr (selected editions),qualified,"heinsius_1793 vol. 2, p. 337",The printed entries include 12 and 20 groschen for different editions. Other prices also appear.
+232,klein-format-anhang-26,heinsius_1793,4 Gr.,4 gr (1769),related,"heinsius_1793 vol. 2, p. 337",The 4 groschen price is for the Halle printing of 1769. The bibliography gives 1780.
+233,octavo-anhang-18-20,heinsius_1793,"6 Thl., 16 Gr. (für alle 4 Bde.)",6 thl 16 gr,verified,"heinsius_1793 vol. 2, p. 313",
+236,octavo-100,heinsius_1793,1 Thl.,1 thl,verified,"heinsius_1793 vol. 2, p. 333",
+237,octavo-88,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 2, p. 334",
+239,octavo-251,heinsius_1793,"1 Thl., 12 Gr. (für eine Ausgabe 1793)",1 thl 12 gr (1792),related,"heinsius_1793 vol. 2, p. 341",Heinsius dates this entry to 1792.
+241,klein-format-anhang-14,heinsius_1793,16 Gr.,16 gr,verified,"heinsius_1793 vol. 2, p. 345",
+243,quarto-88-89,heinsius_1793,6 Thl.,6 thl,verified,"heinsius_1793 vol. 2, p. 354",
+244,folio-59-62,rostisch_1786,"37 Rth., 6 Sgr. (für acht Bde.)",22–24 thl per volume (Naples),related,rostisch_1786 p. 35,Rost lists the eight-volume Naples edition of Le Antichità d’Ercolano at 22–24 thalers per volume. This does not verify the quotation of 37 Reichsthaler 6 Silbergroschen for eight volumes.
+244,folio-59-62,heinsius_1793,2 Thl. (für drei Lieferungen 1792),24 thl (six parts),related,"heinsius_1793 vol. 1, p. 1","The Murr entry for the Herculaneum illustrations gives 24 thalers for six parts, 1776–82. The quotation of 2 thalers for three instalments in 1792 remains unverified."
+247,folio-120,heinsius_1812,2 Thl.,2 rthl (1802),related,heinsius_1812 col. 603,"The scan gives Dresden, Arnold, 1802. The bibliography suggests 1799."
+248,octavo-127,heinsius_1793,"1 Thl., 4 Gr. (unter Kloz)",1 thl 4 gr,verified,"heinsius_1793 vol. 2, p. 368",
+253,octavo-anhang-96-99,heinsius_1793,"5 Thl., 4 Gr.",5 thl 4 gr,qualified,"heinsius_1793 vol. 2, p. 401",The four parts are dated 1771–74.
+255,octavo-256,heinsius_1793,"2 ""Stücke"" genannt (1791/92) 1 Thl., 12 Gr. (unter ""Beyträge"")",1 thl 12 gr,discrepancy,"heinsius_1793 vol. 1, p. 152",The printed entry appears to read four parts at 1 thaler 12 groschen. The price note says two.
+258,octavo-102,heinsius_1793,"1 Thl., 16 Gr. (unter Dictionaire)",1 thl 16 gr,qualified,"heinsius_1793 vol. 4, p. 491",Heinsius lists a Paris printing of 1757.
+260,quarto-46-47,heinsius_1793,"5 Thl., 16 Gr. (für die dreibändige Ausgabe)",5 thl 16 gr,verified,"heinsius_1793 vol. 2, p. 412",
+262,octavo-13,heinsius_1793,"1 Thl., 4 Gr.",1 thl 4 gr,verified,"heinsius_1793 vol. 2, p. 413",
+264,octavo-14,heinsius_1793,4 Gr.,4 gr,verified,"heinsius_1793 vol. 2, p. 413",
+265,octavo-184,heinsius_1793,5 Gr.,5 gr,verified,"heinsius_1793 vol. 2, p. 414",
+273,folio-15,rostisch_1786,25 – 30 Thl. (für eine zweibändige Ausgabe 1770),25–30 thl,verified,rostisch_1786 p. 26,
+276,octavo-257,heinsius_1793,"1 Thl., 16 Gr.",1 thl 16 gr,verified,"heinsius_1793 vol. 2, p. 445",
+281,octavo-anhang-92-93,heinsius_1793,2 Thl. (für eine Ausgabe Bern: Haller 1786),2 thl,verified,"heinsius_1793 vol. 2, p. 462",
+282,octavo-113,heinsius_1793,"1 Thl., 4 Gr. (für eine Ausgabe 1788)",1 thl 4 gr,verified,"heinsius_1793 vol. 2, p. 461",
+285,klein-format-anhang-38,heinsius_1793,"Diese Ausgabe nicht verzeichnet, jedoch zahlreiche andere zwischen 3 und 11 Thl.",1 thl 16 gr (Halle 1777),discrepancy,"heinsius_1793 vol. 2, p. 483",The scan lists a three-volume Halle edition of 1777 at 1 thaler 16 groschen. The note reports that edition absent and summarises prices for other editions.
+286,klein-format-anhang-15-17,heinsius_1793,"38 Thl. für eine siebenbändige Ausgabe Amstelodami: Wettlein 1738-46. Einzelbände anderer Ausgaben zwischen 2 Thl, 8 Gr. u. 6 Thl.",38 thl (seven volumes),partial,"heinsius_1793 vol. 2, p. 482 | heinsius_1793 vol. 2, p. 483","The seven-volume Amsterdam edition costs 38 thalers. The other prices are for different editions and sets, with no clear unit price per volume."
+289,octavo-anhang-121,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 2, p. 497",
+293,folio-4,heinsius_1793,"11 Thl. (für eine dt. Ausgabe 1787, unter ""Ruinen"")",11 thl,verified,"heinsius_1793 vol. 3, p. 460",
+301,octavo-71,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 3, p. 46",
+302,octavo-119,heinsius_1793,5 Gr.,5 gr,qualified,"heinsius_1793 vol. 3, p. 45",The title is abbreviated to Geschichte des Luxus der Athenienser. The printed date appears to read 1782.
+303,octavo-60,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 3, p. 49",
+304,octavo-87,heinsius_1793,5 Gr.,5 gr,verified,"heinsius_1793 vol. 3, p. 55",
+308,octavo-anhang-142-145,heinsius_1793,"2 Thl., 12 Gr. (für 6 T.)",2 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 63",
+310,octavo-18,heinsius_1793,3 Gr. (unter Meier),3 gr,qualified,"heinsius_1793 vol. 3, p. 40","The price matches. The publisher in the scan is Crusius, while the bibliography names Winter."
+311,octavo-223,heinsius_1793,"1 Thl., 16 Gr. (unter Meier)",1 thl 16 gr,verified,"heinsius_1793 vol. 3, p. 41",
+314,quarto-anhang-6,heinsius_1793,1 Thl. (für eine Ausgabe Frankfurt: Garbe 1763),1 thl,verified,"heinsius_1793 vol. 4, p. 546",
+316,octavo-9-11,heinsius_1793,3 Th.,3 thl,verified,"heinsius_1793 vol. 2, p. 162",
+317,octavo-116,heinsius_1793,4 Gr. (unter Anmerkungen),4 gr,verified,"heinsius_1793 vol. 1, p. 44",
+321,octavo-anhang-137,heinsius_1793,"2 Thl. (für 3 Teile, unter Oeuvres ...)",2 thl,verified,"heinsius_1793 vol. 4, p. 537",
+322,octavo-53b,heinsius_undated,3 Gr. (für eine Ausgabe 1791),3 gr,ambiguous,"heinsius_1793 vol. 2, p. 124 | heinsius_1812 col. 122",Both editions of Heinsius list the 1791 Lehmziegel work at 3 groschen. The citation gives no lexicon year. This later edition also lists the 1791 work at 3 groschen.
+329,octavo-80,heinsius_1793,"1 Thl., 12 Gr. (ohne Kupfertafel), 1. Thl., 18 Gr. (mit Kupfertafeln)",1 thl 12 gr / 1 thl 18 gr (coloured),discrepancy,"heinsius_1793 vol. 3, p. 88",The higher price is for coloured plates. The lower price already includes plates.
+330,octavo-201,heinsius_1793,"1 Thl., 12 Gr.",1 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 88",
+331,klein-format-9,heinsius_1793,1 Thl.,1 thl,qualified,"heinsius_1793 vol. 3, p. 88",The almanac is dated 1791 here. The bibliography gives 1792.
+332,octavo-138-140,heinsius_1793,"1 Thl., 12 Gr. (für die ersten beiden Bde.)",1 thl 12 gr / 2 thl (coloured),qualified,"heinsius_1793 vol. 3, p. 88",The two parts cost 1 thaler 12 groschen. A second price applies to coloured plates.
+333,octavo-49,heinsius_1793,3 Gr.,3 gr,verified,"heinsius_1793 vol. 3, p. 88",
+334,octavo-anhang-128,heinsius_1793,12 Gr. (für eine Ausgabe 1782),"2 gr (1781) / 12 gr (Kleine Schriften, 1782)",partial,"heinsius_1793 vol. 3, p. 88 | heinsius_1793 vol. 3, p. 87","The separately listed grammar costs 2 groschen in 1781. The 12 groschen entry of 1782 is for Kleine Schriften, die deutsche Sprache betreffend."
+336,octavo-anhang-133-35,heinsius_1793,"1 Thl., 4 Gr. (für eine Ausgabe London 1753, unter ""Lettres ..."")",1 thl 4 gr,verified,"heinsius_1793 vol. 4, p. 521",
+344,octavo-177-178,heinsius_1793,"5 Thl., 22 Gr.",5 thl 22 gr,verified,"heinsius_1793 vol. 3, p. 181",
+345,quarto-85,heinsius_1793,9 Thl. (für eine französische Ausgabe Kopenhagen: Faber 1773),9 thl,verified,"heinsius_1793 vol. 4, p. 489",
+347,octavo-anhang-7,heinsius_1793,1 Thl. (für eine Ausgabe 1784),1 thl,verified,"heinsius_1793 vol. 3, p. 184",
+348,octavo-129-130,heinsius_1793,"2 Thl., 4 Gr.",2 thl 4 gr,verified,"heinsius_1793 vol. 1, p. 138",
+349,octavo-136,heinsius_1793,"1 Thl., 12 Gr.",1 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 185",
+350,octavo-120,heinsius_1793,1 Thl.,1 thl,verified,"heinsius_1793 vol. 3, p. 185",
+351,octavo-195,heinsius_1793,"2 Thl., 8 Gr. (für eine Ausgabe 1792)",,discrepancy,"heinsius_1793 vol. 3, p. 185",The 1792 entry under Nitsch has no visible price. The quoted 2 thalers 8 groschen remain unconfirmed here.
+352,octavo-anhang-48,heinsius_1793,12 Gr. (für eine Ausgabe 1792),12 gr,verified,"heinsius_1793 vol. 3, p. 185",
+354,quarto-83-84,heinsius_1793,2 Thl. für eine deutsche Ausgabe Breslau: Meyer 1779,2 thl,verified,"heinsius_1793 vol. 3, p. 188",
+355,octavo-anhang-45,heinsius_1793,16 Gr. (für eine Ausgabe 1789),16 gr,verified,"heinsius_1793 vol. 3, p. 192",
+356,octavo-142,heinsius_1793,8 Gr. (für eine Ausgabe Berlin: Decker 1778),8 gr,qualified,"heinsius_1793 vol. 3, p. 208","The price agrees. This entry appears to give 1774, while the price note gives 1778."
+358,folio-44,heinsius_1793,"dreibändige Ausgabe unter lateinischem Titel aufgeführt (Regiom. [Regiomontum = Königsberg]: Kanter 1763), ohne Preisangabe",,unpriced,"heinsius_1793 vol. 3, p. 212",The three-volume Regiomontum edition appears under Overbeck with no price.
+367,octavo-248-249,heinsius_1793,"3 Thl., 12 Gr. (für eine Ausgabe 1789)",3 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 229",
+368,folio-123,heinsius_1793,"2 Thl, 12 Gr.",2 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 231",
+379,folio-32,rostisch_1786,18 – 20 Ducaten (für 4 Bde.),18–20 ducats,related,rostisch_1786 p. 30,"Rost lists four volumes and 218 plates. The bibliography identifies an earlier, shorter work with a similar title."
+380,folio-35,rostisch_1786,7–8 Ducaten,7–8 ducats,verified,rostisch_1786 p. 30,
+381,folio-34,rostisch_1786,18 – 20 Thl.,18–20 thl,verified,rostisch_1786 p. 31,
+383,folio-33,rostisch_1786,35 – 40 Thl. (für 130 Bl.),35–40 thl,verified,rostisch_1786 p. 31,
+386,octavo-anhang-34-38,heinsius_1793,"7 Thl., 4 Gr. (für alle 12 Bde.)",7 thl 4 gr,qualified,"heinsius_1793 vol. 3, p. 262",The twelve volumes are dated 1781–88 in the scan.
+389,quarto-90-92,heinsius_1793,12 Thl. (für eine Ausgabe Erlangen: Walther 1790/91),12 thl,verified,"heinsius_1793 vol. 3, p. 265",
+393,folio-97,heinsius_1793,3 Thl. (für alle 4 H.),3 thl,qualified,"heinsius_1793 vol. 3, p. 275",The four issues are listed together under 1784.
+394,octavo-154,heinsius_1793,1 Thl.,1 thl,verified,"heinsius_1793 vol. 3, p. 281",
+402,octavo-anhang-46,heinsius_1793,"2 Thl., 12 Gr. (für eine Ausgabe Leipzig: Weygand 1792, unter Handbuch ....)",2 thl 12 gr,verified,"heinsius_1793 vol. 2, p. 194",
+404,octavo-92,heinsius_1793,"1 Thl., 12 Gr.",1 thl 12 gr,verified,"heinsius_1793 vol. 3, p. 327",
+409,quarto-60,heinsius_1793,"3 Thl., 12 Gr. bzw. 4 Thl., 8 Gr. (""auf Schreibpapier""), unter dem Stichwort ""Mahlerey"", mit dem Zusatz ""Ein wieder entdecktes Geheimnis""",3 thl 12 gr / 4 thl 8 gr (writing paper),verified,"heinsius_1793 vol. 3, p. 9",
+421,folio-20-24,rostisch_1786,143 Thl. (für eine Ausgabe ohne Bd. 5),143 thl,qualified,rostisch_1786 p. 26,Rost calls the work Voyages pittoresques d’Italie. The description includes Naples and Sicily and lists deliveries through volume four.
+422,octavo-anhang-101,heinsius_1793,Diverse Ausgaben der Zeit zwischen 4 und 20 Gr.,4 gr / 20 gr (selected editions),qualified,"heinsius_1793 vol. 4, p. 7","The list includes editions at 4 and 20 groschen, as well as prices beyond that range."
+429,octavo-219,heinsius_1793,12 Gr.,12 gr,verified,"heinsius_1793 vol. 4, p. 32",
+430,folio-88,rostisch_1786,"1 £, 10 Sh. (gebunden 2 £, 2 Sh., für die englische Ausgabe)",,unlocated,,The two prices in pounds and shillings for the English edition were not found in Rost’s catalogue.
+430,folio-88,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 33",
+432,octavo-79,heinsius_1793,9 Gr. (für eine Ausgabe 1742),9 gr,verified,"heinsius_1793 vol. 4, p. 40",
+433,octavo-anhang-157-160,heinsius_1793,"7 Thl., 12 Gr. (für eine Ausgabe 1791)",7 thl 12 gr,qualified,"heinsius_1793 vol. 4, p. 47",The 1791 edition is listed in three parts.
+434,octavo-anhang-6,heinsius_1793,1 Thl.,1 thl,qualified,"heinsius_1793 vol. 4, p. 47",The one-thaler price is for the 1790 grammar.
+438,octavo-anhang-42,heinsius_1793,20 Gr. (für beide Teile),20 gr,verified,"heinsius_1793 vol. 4, p. 62",
+441,octavo-anhang-141,heinsius_1793,"6 Thl., 6 Gr. (für alle 6 Abteilungen)",6 thl 6 gr,verified,"heinsius_1793 vol. 4, p. 72",
+444,octavo-151,heinsius_1793,"20 Gr. (unter ""Wegweiser"")",20 gr,verified,"heinsius_1793 vol. 4, p. 377",
+447,octavo-109,heinsius_1793,10 Gr. (für eine Ausgabe Breslau 1747),10 gr,qualified,"heinsius_1793 vol. 4, p. 134",The entry uses the shortened title Erläuterung der ägyptischen Alterthümer.
+449,quarto-86,heinsius_1793,"eine deutsche Ausgabe vermerkt: ""Reisen und Anmerkungen über Theile der Barbarey und Levante, Leipzig: Breitkopf 1765 (4 Thl.)""",4 thl (German translation),related,"heinsius_1793 vol. 4, p. 145",The four-thaler entry is for the German translation of 1765.
+452,octavo-anhang-111,heinsius_1793,"1 Th., 12 Gr. (unter Alterthümer)",1 thl 12 gr,verified,"heinsius_1793 vol. 1, p. 31",
+453,quarto-75,heinsius_1793,"3 Thl., 8 Gr.",3 thl 8 gr,qualified,"heinsius_1793 vol. 2, p. 344",Smith’s Optik is priced under Kästner.
+458,octavo-anhang-63,heinsius_1793,"1 Th., 6 Gr. (unter Mysterien ...)",1 thl 6 gr,verified,"heinsius_1793 vol. 3, p. 153",
+461,folio-130,heinsius_1793,"Ausgabe 1782 ohne Preisangabe, eine Ausgabe 1781 (als Fortsetzung von Fäsch, s. Folio 127) 16 Gr.",16 gr (1781),partial,"heinsius_1793 vol. 2, p. 10",The continuation by Stettner is listed under Fäsch at 16 groschen for 1781.
+463,octavo-5,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,qualified,"heinsius_1793 vol. 4, p. 197","The price agrees. Heinsius gives Leipzig, Jacobäer, 1791."
+464,octavo-61,heinsius_1793,"Handschriftlich ohne Preis (mit Verweis ""s. Grotesken"", die es aber bei Heinsius nicht gibt)",,unlocated,,The reported handwritten reference to Grotesken without a price is not visible under Stieglitz in this copy.
+465,octavo-200,heinsius_1793,"5 Gr. (unter ""Versuch"")",5 gr,verified,"heinsius_1793 vol. 4, p. 320",
+467,quarto-anhang-12,heinsius_1793,"2 Thl., 8 Gr. (für eine verm., dreiteilige Ausgabe Jena: Güth 1736)",2 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 199",
+469,folio-1-3,rostisch_1786,25 – 30 Thl. (für Bd. 1),25–30 thl,verified,rostisch_1786 p. 29,
+471,folio-124,heinsius_1793,"2 Thl., 8 Gr.",2 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 216",
+472,folio-109,heinsius_1793,3 Th.,3 thl,verified,"heinsius_1793 vol. 4, p. 215",
+473,octavo-37-40,heinsius_1793,"3 Thl., 12 Gr. (für die Bd. 1 u. 2 der 3. Aufl. 1792)",3 thl 12 gr,verified,"heinsius_1793 vol. 4, p. 220",
+475,octavo-258,heinsius_1793,"3 Thl., 6 Gr.",3 thl 6 gr,qualified,"heinsius_1793 vol. 4, p. 223",The two parts are listed under 1786.
+476,octavo-anhang-102-104,heinsius_1793,"Je nach Ausgabe bis 3 Thl., 16 Gr.",3 thl 16 gr (upper price),qualified,"heinsius_1793 vol. 4, p. 227",The list of editions reaches 3 thalers 16 groschen.
+479,octavo-anhang-17,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 234",
+480,folio-131,heinsius_1793,"4 Thl., 12 Gr. (für drei Teile)",4 thl 12 gr,qualified,"heinsius_1793 vol. 4, p. 235",The price matches the Geneva edition of 1681. The entry mentions the Oriental travels together with Spon and Wheler.
+481,octavo-anhang-130,heinsius_1793,"4 Thl., 12 Gr. (für drei Teile)",4 thl 12 gr (German edition),related,"heinsius_1793 vol. 4, p. 235",The same price is listed for Tavernier’s German travel account of 1681. This passage does not identify the Paris edition of 1679.
+482,octavo-anhang-131,heinsius_1793,10–12 Gr. für diverse Ausgaben,10 gr / 12 gr (selected editions),related,"heinsius_1793 vol. 4, p. 240","The German section lists multiple editions of Terence, including ones at 10 and 12 groschen. This range does not specifically identify the Dacier edition."
+488,octavo-anhang-2,heinsius_1793,12 Gr.,12 gr,qualified,"heinsius_1793 vol. 4, p. 272",The entry refers to the third edition with a printed date of 1791.
+489,quarto-70,heinsius_1793,18 Gr. für eine Ausgabe Wien 1792,18 gr,verified,"heinsius_1793 vol. 4, p. 285",
+492,octavo-85b,heinsius_1793,2 Gr.,,unlocated,,"No separate entry for Vasa Murrina could be identified. The 2 groschen entry under Veltheim is for the Portland vase, bound with this text."
+493,octavo-85a,heinsius_1793,2 Gr.,2 gr,qualified,"heinsius_1793 vol. 4, p. 309",The scan gives 1792.
+494,octavo-anhang-9,heinsius_1793,12 Gr.,12 gr,verified,"heinsius_1793 vol. 4, p. 310",
+500,octavo-anhang-138,heinsius_1793,2 Thl. (für eine Ausgabe Bern: Haller 1789),2 thl,verified,"heinsius_1793 vol. 4, p. 520",
+508,octavo-6,heinsius_1793,8 Gr.,8 gr,verified,"heinsius_1793 vol. 4, p. 334",
+514,octavo-213-215,heinsius_1793,"5 Thl., 16 Gr. (für eine Ausgabe 1777)",5 thl 16 gr,verified,"heinsius_1793 vol. 4, p. 341",
+515,octavo-206-209,heinsius_1793,"5 Rthl., 12 Gr.",5 thl 12 gr,qualified,"heinsius_1793 vol. 4, p. 341",The figure agrees. The price note says Rthl. and the column in Heinsius is headed Thl.
+516,octavo-210,heinsius_1793,"1 Thl., 8 Gr.",1 thl 8 gr,verified,"heinsius_1793 vol. 4, p. 341",
+517,octavo-217-218,heinsius_1793,2 Thl. (für 3 Bde.),2 thl,discrepancy,"heinsius_1793 vol. 4, p. 342","The amount agrees, but Heinsius lists two volumes and the price note specifies three."
+518,folio-15-16,rostisch_1786,45 – 50 Thl. (für 3 Theile),45–50 thl,verified,rostisch_1786 p. 32,
+522,quarto-33-35,heinsius_1793,9 Thl.,9 thl,verified,"heinsius_1793 vol. 1, p. 215",
+523,octavo-anhang-26-29,heinsius_1793,4 Thl.,4 thl,qualified,"heinsius_1793 vol. 4, p. 390",The scan dates the four parts to 1785–87.
+526,octavo-197-198,heinsius_1793,"1 Thl., 16 Gr.",1 thl 16 gr,verified,"heinsius_1793 vol. 4, p. 415",
+528,quarto-23,heinsius_1793,8 Gr. (unter Winkelmann),8 gr,verified,"heinsius_1793 vol. 4, p. 417",
+529,quarto-22,heinsius_1793,16 Gr. (unter Winkelmann),16 gr,qualified,"heinsius_1793 vol. 4, p. 417",The scan gives 1761.
+530,quarto-31,heinsius_1793,20 Gr. (unter Winkelmann),20 gr,verified,"heinsius_1793 vol. 4, p. 417",
+531,quarto-66-68,heinsius_1793,10 Thl. (unter Winkelmann),10 thl,qualified,"heinsius_1793 vol. 4, p. 511",The French edition is filed under Histoire in the French supplement.
+533,quarto-21,heinsius_1793,1 Thl. (unter Winkelmann),1 thl,verified,"heinsius_1793 vol. 4, p. 417",
+534,quarto-99,heinsius_1793,8 Gr. (unter Winkelmann),8 gr,verified,"heinsius_1793 vol. 4, p. 417",
+535,folio-64-65,rostisch_1786,20 – 25 Thl (für die italienische 1. Ausgabe 1767),20–25 thl,verified,rostisch_1786 p. 35,
+535,folio-64-65,heinsius_1793,22 Thl. 3 Gr. (unter Winkelmann),22 thl 8 gr,discrepancy,"heinsius_1793 vol. 4, p. 417","The printed price reads 22 thalers 8 groschen, compared with 22 thalers 3 groschen in the price note."
+536,octavo-81,heinsius_1793,6 Gr.,6 gr,verified,"heinsius_1793 vol. 4, p. 417",
+538,quarto-32,heinsius_1793,4 Thl.,4 thl,qualified,"heinsius_1793 vol. 4, p. 426",The Berlin entry under Wogen agrees on the price and gives 1772.
+540,folio-19,rostisch_1786,18 – 22 Thl.,18–22 thl,related,rostisch_1786 p. 29,Rost lists Wood’s London edition with an English title.
+540,folio-19,heinsius_1793,32 Thl.,32 thl,qualified,"heinsius_1793 vol. 4, p. 549","The French title is listed under Ruines, Leipzig, 1757."
+541,folio-18,rostisch_1786,20–25 Thl.,20–25 thl,related,rostisch_1786 p. 29,Rost lists the London edition of 1753 with an English title.
+541,folio-18,heinsius_1793,"32 Thl. (für eine Ausgabe Leipzig 1757)[^folio-18-3]
+
+[^folio-18-3]: Das Erscheinungsjahr bei Heinsius ist wohl eine Verwechslung mit der Publikation desselben Autors zu Baalbek, die 1757 erschien (vgl. Folio 19). Eine zweite Ausgabe 1757 für Palmyra ist nicht belegt und wäre so kurz nach der Erstausgabe auch unwahrscheinlich.",32 thl,verified,"heinsius_1793 vol. 4, p. 549",
+542,quarto-42,heinsius_1793,4 Gr.,4 gr,verified,"heinsius_1793 vol. 4, p. 458",

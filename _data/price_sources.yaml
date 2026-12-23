@@ -1,0 +1,72 @@
+# One entry per IIIF manifest. The later Heinsius edition has four volumes.
+rostisch_1786:
+  label: Rost (1786)
+  author: Carl Christian Heinrich Rost
+  title: Anzeige aller Kunstwerke der Rostischen Kunsthandlung zu Leipzig
+  year: 1786
+  volume: 1
+  provider: Niedersächsische Staats- und Universitätsbibliothek Göttingen
+  shelfmark: 8 ART PLAST IV, 4658:1
+  url: https://gdz.sub.uni-goettingen.de/id/PPN374889082
+  manifest: https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN374889082/manifest
+  rights: https://creativecommons.org/publicdomain/mark/1.0/
+  unlocated:
+    folio-88: The two prices in pounds and shillings for the English edition were not found in Rost’s catalogue.
+heinsius_1793:
+  label: Heinsius (1793)
+  author: Wilhelm Heinsius
+  title: Allgemeines Bücher-Lexikon
+  year: 1793
+  volumes: [1, 2, 3, 4]
+  provider: ETH-Bibliothek Zürich, e-rara
+  shelfmark: Rar 1826
+  url: https://doi.org/10.3931/e-rara-14517
+  manifest: https://www.e-rara.ch/i3f/v20/4530138/manifest
+  rights: https://creativecommons.org/publicdomain/mark/1.0/
+  unlocated:
+    octavo-61: The reported handwritten reference to Grotesken without a price is not visible under Stieglitz in this copy.
+    octavo-85b: No separate entry for Vasa Murrina could be identified. The 2 groschen entry under Veltheim is for the Portland vase, bound with this text.
+heinsius_1812_af:
+  label: Heinsius (1812), vol. 1 · A–F
+  author: Wilhelm Heinsius
+  title: Allgemeines Bücher-Lexikon
+  year: 1812
+  volume: 1
+  provider: Bayerische Staatsbibliothek
+  shelfmark: Bibl.Mont. 29 d-1
+  url: https://www.digitale-sammlungen.de/en/view/bsb10710847
+  manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710847/manifest
+  rights: https://rightsstatements.org/vocab/NoC-NC/1.0/
+heinsius_1812:
+  label: Heinsius (1812), vol. 2 · G–M
+  author: Wilhelm Heinsius
+  title: Allgemeines Bücher-Lexikon
+  year: 1812
+  volume: 2
+  provider: Bayerische Staatsbibliothek
+  shelfmark: Bibl.Mont. 29 d-2
+  url: https://www.digitale-sammlungen.de/en/view/bsb10710848
+  manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710848/manifest
+  rights: https://rightsstatements.org/vocab/NoC-NC/1.0/
+heinsius_1812_ns:
+  label: Heinsius (1812), vol. 3 · N–S
+  author: Wilhelm Heinsius
+  title: Allgemeines Bücher-Lexikon
+  year: 1812
+  volume: 3
+  provider: Bayerische Staatsbibliothek
+  shelfmark: Bibl.Mont. 29 d-3
+  url: https://www.digitale-sammlungen.de/en/view/bsb10710849
+  manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710849/manifest
+  rights: https://rightsstatements.org/vocab/NoC-NC/1.0/
+heinsius_1813:
+  label: Heinsius (1813), vol. 4 · T–Z, novels and plays
+  author: Wilhelm Heinsius
+  title: Allgemeines Bücher-Lexikon
+  year: 1813
+  volume: 4
+  provider: Bayerische Staatsbibliothek
+  shelfmark: Bibl.Mont. 29 d-4
+  url: https://www.digitale-sammlungen.de/en/view/bsb10710850
+  manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10710850/manifest
+  rights: https://rightsstatements.org/vocab/NoC-NC/1.0/
