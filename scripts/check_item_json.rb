@@ -87,9 +87,14 @@ def catalogue_links(value)
 end
 
 def check_links(label, expected, html, base_path)
+  return if expected.empty?
+
+  rendered = html.scan(%r{<a href="([^"]+)">([^<]+)</a>}).map do |href, text|
+    [CGI.unescapeHTML(text), CGI.unescapeHTML(href)]
+  end.tally
   expected.tally.each do |(text, path), count|
-    link = %(<a href="#{CGI.escapeHTML(base_path + path)}">#{CGI.escapeHTML(text)}</a>)
-    abort "#{label}: missing cross-reference #{text} to #{path}" unless html.scan(link).size >= count
+    href = base_path + path
+    abort "#{label}: missing cross-reference #{text} to #{href}" unless rendered.fetch([text, href], 0) >= count
   end
 end
 

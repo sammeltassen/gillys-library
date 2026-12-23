@@ -1,6 +1,38 @@
 # Sources and abbreviations
 
-The [source data](../_data/sources.yml) transcribe the reference lists in Michael Bollé and María Ocón Fernández, *Die Büchersammlung Friedrich Gillys (1772–1800)*, Berlin, Gebr. Mann, 2019, pp. 563–573. See the [link log](source-links.csv) for individual matches and the [review queue](source-review.csv) for unresolved citations and conflicting details.
+The [source data](../_data/sources.yml) combine the reference lists in Michael Bollé and María Ocón Fernández, *Die Büchersammlung Friedrich Gillys (1772–1800)*, Berlin, Gebr. Mann, 2019, pp. 563–573, with later identifications. See the [link log](source-links.csv) for each link and the [review log](source-review.csv) for the evidence and remaining uncertainties.
+
+## Follow-up review
+
+The [bibliography](../sources.html) has one alphabetical literature list with **79 printed entries and 37 AI-assisted additions**. The additions identify all 35 short forms previously marked `unlisted`, plus the online AKL and the 1995 book by Häberle. Both have distinct counterparts in print. The printed citations, page numbers, archive entries and abbreviation expansions are unchanged.
+
+I compared the 116 flagged occurrences with the surrounding notes, fuller citations elsewhere in the catalogue, and publisher records, library catalogues, finding aids, scholarly references or digitised editions. The review identifies works and editions. It does not establish that every quotation, page or entry number is correct. For example, the bibliography compiled by Marie-Luise Spieckermann in the [volume edited by Bernhard Fabian](https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2018/01/Jahresbericht-1984_1985.pdf#page=71) spans both cited pages. I could not independently check entry 133 on p. 281.
+
+The review log retains all the original columns, including `status`, the initial decision. Use `outcome` for the latest assessment. The new `source` column gives the linked key, `finding` explains the decision and `evidence` lists supporting records separated by ` | `. Filter `outcome` to see the cases left open.
+
+| Outcome | Occurrences | Meaning |
+| --- | ---: | --- |
+| `verified` | 94 | The reference identifies the work or edition. |
+| `qualified` | 19 | The work is identifiable, with a variant name, supplied date, differing pagination or another discrepancy recorded in the finding. |
+| `unresolved` | 3 | The available evidence does not settle the edition or the intended reference. |
+
+### Decisions and exceptions
+
+- **Short forms.** The 89 unlisted occurrences now link to 35 entries. ADB and NDB link to their respective series, ALZ includes its *Intelligenzblatt*, and Octavo 18 spells out the archive it calls BDA. [DBIS](https://dbis.ur.de/BSB/resources/4844) uses DBA. For articles in edited books the source names the contribution and the host volume. For Böttiger, Dalberg and Moritz I checked the book described in the item against the cached Göttingen or Munich IIIF metadata.
+- **Editions.** The references in Octavo 84 identify the [online AKL](https://dbis.ur.de/ZIKG/resources/4999). Folios 4 and 7 specify the [1995 Tübingen book](https://ediss.sub.uni-hamburg.de/bitstream/ediss/3930/2/Dissertationsschrift.pdf#page=157). Their links are separate from the printed AKL and Häberle’s 1994 Freiburg dissertation. In the Piranesi essay, [Höper’s exhibition catalogue](https://ci.nii.ac.jp/ncid/BA44779830) has Ostfildern-Ruit as its imprint and Stuttgart as its exhibition venue.
+- **Dates and pages.** The identification of Trauzettel follows the essay citation in Octavo 91c, note 1. The [Berlin library record](https://www.bgbm.org/de/neuerwerbungen-seit-2001/neuerwerbungen-november-2015) and [Gartenreich](https://gartenreich.de/de/publikationen) date the symposium volume to 1997. I retained the short label “Trauzettel 1996” and flagged the year. [Décultot’s own bibliography](https://schriftkultur.uni-halle.de/files/2020/12/Publikationsliste.Decultot.Stand-02.01.2021.pdf#page=10) and Octavo 48 agree on pp. 211–225. The [publisher](https://doi.org/10.1524/9783050057125.211) includes p. 226.
+- **Abbreviated citations.** All eight unnumbered “Philipp 1997” references in Octavos 33–34, 58 and 61 fit [*Um 1800*](https://books.google.com/books/about/Um_1800.html?id=fMjl3PRcoKgC). None of their page numbers are in the article. Quarto 7 follows Octavo 7 in bibliography order. The latter ends with Evers/Thoenes I. The reference “Ebenda II” in Quarto 7 concerns Rivius’s *Vitruvius Teutsch*, for which [Stefan Bürger](https://archiv.ub.uni-heidelberg.de/artdok/8197/1/Buerger_Text_Bild_Beziehungen_in_der_Fachliteratur_2021.pdf#page=20) cites the same pp. 482–493.
+- **Prices.** The [price checks](price-verification.csv) identify Heinsius 1793 in Folio 106 and Quarto 46–47. Quarto 59’s “Heinsius (1813)” now links to the set listed under 1812. The quotation is in [vol. 2](https://www.digitale-sammlungen.de/en/view/bsb10710848), col. 128, dated 1812. [Vol. 4](https://www.digitale-sammlungen.de/en/view/bsb10710850) bears the date 1813. The displayed heading and scan assessment retain the distinction.
+- **Archival dates.** The [finding aid](https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/ii_ha_gd_abt_30_ii/xml/inhalt/GStA_ii_ha_gd_abt_30_ii_1_3.htm) identifies file 4 on optics and perspective. The [archive hierarchy](https://archive.spk-berlin.de/actaproweb/archive.xhtml?id=Klas++++e26b366b-de77-575a-9e8d-cb6625d16d1c) confirms the change of name in 1804. Seven notes retain the Word file’s reading “[ab 1894]” and their existing links.
+
+### Still open
+
+- **Octavos 53a and 53b.** Both editions of Heinsius list the 1791 work at three groschen. The undated headings remain unlinked. Both sets of scan targets remain available.
+- **Octavo 148, note 7.** “Philipp 1997-2” remains linked to the explicitly named article. Page 234 falls outside both the printed bibliography’s pp. 173–180 and the [author’s pp. 173–182](https://www.ifag.uni-stuttgart.de/dokumente/publikationen-philipp.pdf#page=6). The placement of other lots in Folio 5–6 and Octavo 255 suggests *David Gillys Bibliothek* (Philipp 2000). Check the reprint for Bartels, no. 304 on p. 234, before changing the target.
+
+### Link totals after review
+
+I added 106 decisions to the link log. The 93 `addition` rows point to later entries, 12 `reviewed` rows point to printed entries, and one `heading` row covers Quarto 59. These changes add 110 links across 68 item pages because the Piranesi footnote appears on five pages. There are now **2,232 logged occurrences and 2,270 rendered links on 477 item pages**. I compared the rendered labels and destinations with the log, counting each shared essay on its member pages. Removing the source links from both versions of the YAML yielded identical catalogue and essay text.
 
 ## Transcription log
 
@@ -13,7 +45,7 @@ The original scan is `source_data/202612231015.pdf`. The local reading copy in `
 | 8–11 | 569–572 | Verzeichnis der ungedruckten Quellen (Archivalien) | 30 |
 | 12 | 573 | Abkürzungen | 67 |
 
-This is an AI-assisted transcription checked visually against the scan and compared with German OCR. The entries follow the reading order of the printed columns. I joined line wraps and divided words, retained historical spellings, and separated labels from their explanations. The keys are editorial identifiers. Keep them stable when making corrections. Each `pages` array gives the printed page or pages where the entry appears.
+This is an AI-assisted transcription checked visually against the scan and compared with German OCR. I joined line wraps and divided words, retained historical spellings, and separated labels from their explanations. The keys are editorial identifiers. Keep them stable when making corrections. Each `pages` array gives the printed page or pages where the entry appears.
 
 - **Literature** pairs each short `label` with its full `citation`. Heinsius 1812 and Strecke 2000-5 each span two columns. Wallé 1899 spans pp. 567–568. The heading “Wittman 1991” and the name “Wittmann, Reinhard” differ in print.
 - **Archives** contains 29 files at the Geheimes Staatsarchiv Preußischer Kulturbesitz and the Sammlung Soldan at the Kupferstichkabinett. Each `repository` points to a name in `repositories`. The titles come from the file covers and can differ from finding aids, as the printed `archive_note` explains. The title and `shelfmark` are separate, without enclosing quotation marks. The scan gives no shelfmark for the Sammlung Soldan. Eight entries carry an explicit “Abgekürzt” line, stored as `abbreviated`. Several files can share the same shortened series name.
@@ -36,11 +68,11 @@ I checked `description`, `remarks`, `annotations`, `other_details`, `ownership`,
 | Rep. 76 alt, Abt. III, Nº 145 | `gsta-i-76-alt-iii-145` | 1 |
 | Sammlung Soldan | `sammlung-soldan` | 5 |
 
-**Date to review.** On p. 570 the reference for Abt. 30 II, Nr. 4 reads “[ab 1804]”. Five matching endnotes in the supplied Word file agree. Seven read “[ab 1894]”, in Folios 4, 8, 20–24, 39, 42, 54 and 89. The existing YAML preserves the Word readings. The links retain these dates and flag the seven differences in the review queue.
+**Date discrepancy.** On p. 570 the reference for Abt. 30 II, Nr. 4 reads “[ab 1804]”. Five matching endnotes in the supplied Word file agree. Seven read “[ab 1894]”, in Folios 4, 8, 20–24, 39, 42, 54 and 89. See the archival finding above.
 
-## Linking log
+## Initial linking pass
 
-The [link log](source-links.csv) records 2,126 decisions. The [review queue](source-review.csv) lists exceptions, including candidate IDs and excerpts from the original text. Both logs use the item PID in `record`, or the collection ID for a shared essay. The `field` path uses zero-based array positions. The `note` column identifies a Markdown footnote. An occurrence number distinguishes repeated identical matches within the same field and note.
+The first pass logged 2,126 decisions and set aside 116 occurrences for review. Both logs use the item PID in `record`, or the collection ID for a shared essay. The `field` path uses zero-based array positions. The `note` column identifies a Markdown footnote. An occurrence number distinguishes repeated identical matches within the same field and note.
 
 | Link log category | Count | Basis |
 | --- | ---: | --- |
@@ -59,9 +91,9 @@ The first six categories account for 1,291 Markdown links in 418 catalogue recor
 - I matched the complete archival reference before considering individual abbreviations. Five more archival footnotes occur in `original_title` in Octavos 99, 169, 177–178 and 19–24. The 1801 title itself is unchanged. The two Soldan references introduced with “Ebenda” in Folio 11 link to the collection. Letter dates and inventory numbers remain in the note.
 - The Evers/Thoenes I and II citations link to the two-volume set. Dobai 1974 and 1975 link to the 1974–84 set. I retained the original volume, year and locators, including the three different Justi references. Abbreviated Akademie catalogue references were matched by year.
 - The abbreviation pass uses case-sensitive forms and avoids existing links, historical quotations, initials and ambiguous single letters. I linked selected forms once per description, copy section or essay. Common connective words such as “u.” remain plain. In prices, “Th.” and “Rth.” point to “Thl.” and “Rthl.” where the recorded currency confirms that reading. “Gr.” is linked in money amounts only. Its printed expansion gives both senses.
-- `structured` in [sources.yml](../_data/sources.yml) maps the 1854 and 1893 Akademie catalogues, Rost 1786 and Heinsius 1793 and 1812 to literature IDs. This preserves the separate scan links, price evidence and dates. Undated Heinsius references and the 1813 label have no direct mapping.
+- The initial `structured` mappings covered the 1854 and 1893 Akademie catalogues, Rost 1786 and Heinsius 1793 and 1812. The follow-up review added the 1813 heading.
 
-### Review queue
+### Original review queue
 
 | Status | Occurrences | Action |
 | --- | ---: | --- |
@@ -69,9 +101,9 @@ The first six categories account for 1,291 Markdown links in 418 catalogue recor
 | `linked` | 8 | The explicit reference identifies a target, but a detail disagrees. Seven notes have the archival date conflict above. Octavo 148 cites Philipp 1997-2, p. 234, outside the article’s pp. 173–80. |
 | `unlisted` | 89 | Left unlinked. These 35 distinct short forms, including Lammert 1964, ALZ, ADB and NDB, have no entry in the supplied lists. This is a list of candidates encountered during matching, not an exhaustive bibliography of every work mentioned in the prose. |
 
-Review the `held` and `linked` rows first. Check each note in context before changing the target. For a confirmed match, wrap only the original wording in Markdown and keep the page or leaf number outside the link. Add the decision to the link log and update the review row. Document any later additions to the printed lists with their own provenance.
-
 ## Maintaining links
+
+Keep `literature` in alphabetical order by short label, ignoring case, accents, spaces and punctuation. Printed entries keep their `pages`. Later entries use `origin: editorial` and an `evidence` URL, with an optional English `note`. This displays an AI tag beside the label and identifies the addition in German in item tooltips. Record the evidence in the review log, link only the original wording, leave locators outside the link and add each occurrence to the link log.
 
 The [static bibliography](../sources.html) uses the source keys as anchors at `/sources/`. Examples from Quarto 94–95, Quarto 56, Folio 25 and Folio 42 follow.
 
