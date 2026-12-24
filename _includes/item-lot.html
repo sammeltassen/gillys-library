@@ -1,1 +1,28 @@
-{%- if include.item.catalogue_location.lots -%}{{ include.item.format | escape }}{%- else -%}{{ include.item.catalogue_location.format | capitalize }} · no independent 1801 lot{%- endif -%}
+{%- assign location = include.item.catalogue_location -%}
+{%- assign numbers = location.lots -%}
+{%- assign original = include.item.format -%}
+{%- capture label -%}
+  {%- if location.section == 'appendix' %}Appendix · {% endif -%}
+  {{- site.data.metadata.formats[location.format] -}}
+  {%- if numbers -%}
+    {%- comment -%}Keep separately cited lots distinct, e.g. 122 and 123–126.{%- endcomment -%}
+    {%- if original contains ' u. ' or original contains ' und ' or original contains ', ' -%}
+      {%- assign grouped = numbers | slice: 1, numbers.size %} {{ numbers.first }} and {{ grouped.first }}
+      {%- if grouped.size > 1 %}–{{ grouped.last }}{% endif -%}
+    {%- else %} {{ numbers.first }}{% if numbers.size > 1 %}–{{ numbers.last }}{% endif %}
+    {%- endif %}
+  {%- elsif include.item.bound_with_pid == nil %} · no independent 1801 lot
+  {%- endif -%}
+  {%- if include.item.bound_with_pid -%}
+    {%- assign bound_host = site.data.index | where: 'pid', include.item.bound_with_pid | first -%}
+    {{- ' · ' -}}{% if numbers %}also {% endif %}bound with {{ bound_host.format }}
+  {%- endif -%}
+{%- endcapture -%}
+{%- assign normalized = original | replace: '-', '–' -%}
+{%- if label == normalized -%}
+  {{- original | escape -}}
+{%- elsif include.summary -%}
+  {{- label | escape -}}
+{%- else -%}
+  <span class="lot-english" lang="en">{{ label | escape }}</span> <span class="lot-original" lang="de">{{ original | escape }}{% unless numbers %} · keine eigene Nummer im Verzeichnis von 1801{% endunless %}</span>
+{%- endif -%}

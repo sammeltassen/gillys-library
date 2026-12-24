@@ -619,8 +619,12 @@ a.ai-tag:is(:hover, :focus-visible) {
 .version-text blockquote > p + p { margin-top: .8em; }
 .translation + .original { margin-top: .9rem; }
 .translation-tag { display: none; }
+.lot-original::before { content: "· "; }
 @supports selector(:has(*)) {
   .translation-options { display: flex; }
+  :is(.item-page, #catalogue-list > li):has(.translation-options [value=en]:checked) .lot-original,
+  :is(.item-page, #catalogue-list > li):has(.translation-options [value=de]:checked) .lot-english { display: none; }
+  :is(.item-page, #catalogue-list > li):has(.translation-options [value=de]:checked) .lot-original::before { content: none; }
   :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .translation-tag { display: inline; }
   :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .original,
   :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .translation,

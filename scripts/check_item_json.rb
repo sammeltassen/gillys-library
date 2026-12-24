@@ -24,6 +24,7 @@ abort "Missing Translator’s notes under Research" unless research.scan('name="
 abort "Unexpected public review priorities" if facets.include?("translation-reviews") || listing.include?('data-priority=')
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
 headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
+lot_labels = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<span class="lot">((?:<span [^>]+>[^<]+</span> ?)+|[^<]+)</span>}m).to_h
 author_facet = listing[%r{<details class="facet" data-name="author".*?</details>}m].to_s
 abort "Missing authorship filters" unless author_facet.include?('data-field="contributors"') &&
   JSON.parse(CGI.unescapeHTML(author_facet[/data-authorship="([^"]+)"/, 1])) == labels.fetch("authorship")
@@ -364,6 +365,19 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   expected_authors = names.map { |name| [CGI.escape(name), CGI.escapeHTML(name)] }
   expected_authors << [status, labels.fetch("authorship").fetch(status)] if status
   format = item.dig("catalogue_location", "format")
+  lot = lot_labels.fetch(pid)
+  abort "#{pid}: missing original format label" unless CGI.unescapeHTML(lot).include?(item.fetch("format")) &&
+    heading.include?(%(<p class="item-lot">#{lot}</p>))
+  english_lot = lot[%r{<span class="lot-english" lang="en">([^<]+)</span>}, 1] || lot
+  location = item.fetch("catalogue_location")
+  abort "#{pid}: incorrect English format label" unless english_lot.include?(labels.fetch("formats").fetch(format)) &&
+    english_lot.start_with?("Appendix · ") == (location["section"] == "appendix") &&
+    !english_lot.match?(/\b(?:Anhang|Klein Format|und|u\.|beigebunden)/)
+  if location["lots"]
+    numbers = english_lot.delete_prefix("Appendix · ").split(" · ").first
+    printed = numbers.scan(/(\d+)(?:[–-](\d+))?/).flat_map { |lo, hi| (lo.to_i..(hi || lo).to_i).to_a }
+    abort "#{pid}: incorrect lot numbers" unless printed == location["lots"]
+  end
   format_link = %(href="#{base_path}/?format=#{format}">#{labels.fetch("formats").fetch(format)}</a>)
   bibliography_section = html[%r{<section aria-labelledby="bibliography">.*?</section>}m].to_s
   [bibliography_section, detail].each do |section|

@@ -91,7 +91,7 @@ Since this 13 December snapshot, the Internet Archive count has risen from 282 t
 
 ## Titles and identification
 
-Catalogue headings show up to three lines of the bibliographic title. The complete title remains in the link text for search and sorting, in the expanded details and on the item page.
+Catalogue headings show up to three lines of the bibliographic title. The complete title remains in the link text for search and sorting, in the expanded details and on the item page. English lot labels use the structured numbers, preserving distinct groups such as *Octavo 122 and 123–126*. The language switch shows the original `format` wording when it differs. The catalogue downloads retain the original value.
 
 The listing and item pages use the bibliographic `title`, preserving brackets already in the bibliography. The 1801 wording in `original_title` remains searchable and appears in **Catalogues and holdings** on the item page and in the listing’s expanded details. The 15 works without an independent 1801 title comprise 11 works documented at handover and four works bound into other volumes. Their persistent site identifiers still resolve. The description retains the research and its footnotes. Where the protocol quotes a title, `handover_title` preserves that wording separately. All 598 existing Markdown footnote definitions survive the changes. [Item-by-item title changes](inventory-title-changes.csv)
 

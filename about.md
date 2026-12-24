@@ -190,7 +190,7 @@ Some websites cited in the footnotes have moved. The [web address log]({{ site.r
 :   The wording of the 1801 entry and, where it differs, the researchers’ transcription.
 
 `format` · `catalogue_location`
-:   The catalogue reference as written and its structured form, with book format, section (`main` or `appendix`) and lot numbers (`lots`) where available.
+:   The catalogue reference as written and its structured form, with book format, section (`main` or `appendix`) and lot numbers (`lots`) where available. English labels use *Appendix* for *Anhang* and *Small format* for *Klein Format*. Select **German** or **Both** to see the original wording.
 
 `catalogue_basis` · `handover_title` · `bound_with_pid`
 :   The evidence for a work without its own lot, any title quoted at handover and the identifier of the host volume for works bound together.
