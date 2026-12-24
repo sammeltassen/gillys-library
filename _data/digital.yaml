@@ -140,9 +140,10 @@
     url: https://archive.org/metadata/11232912bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11232912
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-122-126
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11232912
   status: verified
   title: 'Matern de Cilano, Georg Christian: Georg Christian Maternus von Cilano ... Justizraths ... ausführliche Abhandlung der römischen Alterthümer. 1'
@@ -232,6 +233,7 @@
     title: Item metadata (JSON)
 - pid: octavo-111
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11709949
   status: verified
   title: Herrn d'Alembert Abhandlung von dem Ursprung, Fortgang und Verbindung der Künste und Wissenschaften
@@ -363,9 +365,10 @@
     url: https://archive.org/metadata/11277762bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11277762
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-176
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11277762
   status: verified
   title: Beschreibung des grünen Gewölbes oder der Schatzkammer zu Dreßden und der kaiserlichen Schatzkammer in Wien
@@ -378,7 +381,7 @@
   provider: google
   url: https://books.google.com/books?id=fMdmAAAAcAAJ
   status: verified
-  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
+  contributor: university-of-amsterdam
   title: Description de l'hôtel de ville d'Amsterdam, avec les explications de tous les emblèmes, figures, tableaux, statuës etc. qui se trouvent au dehors, et au-dedans de ce bâtiment, Volume 1 Description de l'hôtel de ville d'Amsterdam, avec les explications de tous les emblèmes, figures, tableaux, statuës etc. qui se trouvent au dehors, et au-dedans de ce bâtiment
   date: 1737
   imprint: chez les héritiers de J. Ratelband et Compagnie, 1737
@@ -418,7 +421,7 @@
   provider: google
   url: https://books.google.com/books?id=x8FmAAAAcAAJ
   status: verified
-  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
+  contributor: university-of-amsterdam
   title: Le guide, ou Nouvelle description d'Amsterdam; enseignant aux voyageurs, et aux negocians, son origine, ... renferme de courieux, Volume 1 Le guide, ou Nouvelle description d'Amsterdam; enseignant aux voyageurs, et aux negocians, son origine, ... renferme de courieux
   date: 1734
   imprint: chez les héritiers de J. Ratelband & Comp, 1734
@@ -548,9 +551,10 @@
     url: https://archive.org/metadata/11081537bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11081537
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: octavo-58
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11081537
   status: verified
   title: Untersuchungen über den Charakter der Gebäude; über die Verbindung der Baukunst mit den schönen Künsten, und über die Wirkungen, welche durch dieselbe hervorgebracht werden sollen
@@ -1105,6 +1109,7 @@
     title: Catalogue metadata (XML)
 - pid: klein-format-4
   provider: erara
+  contributor: zentralbibliothek-zuerich
   url: https://www.e-rara.ch/content/titleinfo/15620536
   status: verified
   title: Abgebildetes Unterirdisches Rom
@@ -1464,6 +1469,7 @@
   date: 1773
 - pid: octavo-93
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711581
   status: verified
   title: Entwurf einer Geschichte der zeichnenden schönen Künste
@@ -1528,9 +1534,10 @@
     url: https://archive.org/metadata/11711681bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11711681
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-84
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711681
   status: verified
   title: 'Bylaert, Johannes Jacobus: Neue Manier Kupferstiche von verschiedenen Farben zu verfertigen nach Art der Zeichnungen'
@@ -1642,9 +1649,10 @@
     url: https://archive.org/metadata/11711805bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11711805
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-108
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711805
   status: verified
   title: 'Causid, Simon: Verzeichniß der Hochfürstlich-Heßischen Gemälde-Sammlung in Cassel'
@@ -1708,9 +1716,10 @@
     url: https://archive.org/metadata/11911655bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11911655
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: quarto-15-16
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11911655
   status: verified
   title: 'Caylus, Anne Claude Philippe de: Des Herrn Grafen Caylus Sammlung von Aegyptischen, Hetrurischen, Griechischen und Römischen Alterthümern'
@@ -1954,6 +1963,7 @@
     title: K10plus catalogue (MARCXML)
 - pid: octavo-56
   provider: erara
+  contributor: zentralbibliothek-zuerich
   url: https://www.e-rara.ch/content/titleinfo/8978619
   status: verified
   title: Anweisung holzersparende Oefen zu Stuben- Pfannen- Brat- und Kessel-Feuerungen anzulegen
@@ -1976,6 +1986,7 @@
     title: K10plus catalogue (MARCXML)
 - pid: octavo-anhang-123
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11264932
   status: verified
   title: 'Chrestomathia Ciceroniana Oder: Auserlesene Stellen Aus den Schriften M. Tvllii Ciceronis Nach den besten Ausgaben Gruteri, Graevii und Gronovii recensirt, an unterschiedenen Orten verbessert, mit ausführliche Anmerkungen und einer Erzehlung von dem Leben Ciceronis, wie auch einem Register versehen und bei dieser Auflage verbessert und vermehret, auch mit neuen Zusätzen versehen'
@@ -2142,9 +2153,10 @@
     url: https://archive.org/metadata/11916044bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11916044
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-anhang-12
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11916044
   status: verified
   title: 'Condorcet, Jean Antoine Nicolas de Caritat de: Entwurf eines historischen Gemähldes der Fortschritte des menschlichen Geistes'
@@ -2234,9 +2246,10 @@
     url: https://archive.org/metadata/11251220bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11251220
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-174
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11251220
   status: verified
   title: 'Cramer, Heinrich Matthias August: Heinr. Matth. Aug. Cramers Adiunctus des Ministerii zu Quedlinburg Nachrichten zur Geschichte der Herculanischen Entdeckungen'
@@ -2367,9 +2380,10 @@
     url: https://archive.org/metadata/11710064bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11710064
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-245
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11710064
   status: verified
   title: 'Dahler, Johann Georg: Handbuch zum Gebrauch bey Vorlesungen über die Geschichte der Literatur und der Kunst'
@@ -2545,6 +2559,7 @@
     title: Gallica object record (Dublin Core XML)
 - pid: klein-format-1
   provider: gallica
+  contributor: bnu-strasbourg
   url: https://gallica.bnf.fr/ark:/12148/bpt6k9100156s
   status: verified
   title: Les Jardins ou l'Art d'embellir les paysages. Poème par M. l'abbé De Lille,... 5e édition
@@ -2719,6 +2734,7 @@
   title: 'Les Edifices Antiques De Rome: Dessinés Et Mesurés Très Exactement (1682)'
 - pid: octavo-59
   provider: gallica
+  contributor: universite-paris-sud
   url: https://gallica.bnf.fr/ark:/12148/bpt6k92750s
   status: verified
   title: Les loix des bâtimens suivant la coutume de Paris ,traitant de ce qui concerne les servitudes réelles, les rapports des jurés experts, les réparations locatives, douairières, usufruitières, bénéficiales, &. Enseignées par M. Desgodets,... avec les notes de M. Goupi,... Nouvelle édition...
@@ -2893,9 +2909,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11913592
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-anhang-72
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11913592
   status: verified
   title: 'Eschenburg, Johann Joachim: Handbuch der klassischen Literatur'
@@ -3065,6 +3082,7 @@
     title: Item metadata (JSON)
 - pid: octavo-anhang-23
   provider: ia
+  contributor: mdz
   url: https://archive.org/details/10040511
   status: verified
   title: Die Bestimmung des Menschen
@@ -3116,6 +3134,7 @@
     title: Item metadata (JSON)
 - pid: octavo-64
   provider: mpg
+  contributor: mpi-wissenschaftsgeschichte
   url: https://doi.org/10.48644/183781841X
   status: verified
   title: 'Anfangsgründe der mechanischen Wissenschaften, oder die Statik, Hydrostatik, Aerometrie, Mechanik, Hydraulik und Maschinenlehre zum Gebrauch der Vorlesungen aufgesetzt : nebst 6 Kupfertafeln'
@@ -3200,9 +3219,10 @@
     url: https://archive.org/metadata/11247937bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11247937
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-anhang-51
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11247937
   status: verified
   title: 'Forster, Georg: Ansichten vom Niederrhein, von Brabant, Flandern, Holland, England und Frankreich. 2'
@@ -3402,9 +3422,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11691049
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-anhang-52-54
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11691049
   status: verified
   title: 'Gibbon, Edward: Eduard Gibbon''s Geschichte des Verfalls und Untergangs des Römischen Reichs. 1'
@@ -3456,9 +3477,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11915847
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-55
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915847
   status: verified
   title: 'Gilly, David: Abriss der Cameral-Bauwissenschaft'
@@ -3470,6 +3492,7 @@
   match: related_edition
 - pid: octavo-53a
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915846
   status: verified
   title: Beschreibung der Feuer abhaltenden Lehmschindeldächer nebst gesammelten Nachrichten und Erfahrungen über die Bauart mit getrockneten Lehmziegeln ; Mit vier illum. Kupfertafeln
@@ -3554,9 +3577,10 @@
     url: https://archive.org/metadata/11215629bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11215629
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: quarto-94-95
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11215629
   status: verified
   title: 'Gilly, David: Handbuch der Land-Bau-Kunst. Erster Theil'
@@ -3886,6 +3910,7 @@
     title: Item metadata (JSON)
 - pid: octavo-97-98
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711621
   status: verified
   title: Betrachtungen über die Mahlerey Erster Theil
@@ -4211,9 +4236,10 @@
     url: https://archive.org/metadata/11916481bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11916481
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-74
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11916481
   status: verified
   title: 'Hippel, Theodor Gottlieb von: Ueber die Mittel gegen die Verletzung öffentlicher Anlagen und Zierrathen'
@@ -4824,9 +4850,10 @@
     url: https://archive.org/metadata/11233017bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11233017
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-127
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11233017
   status: verified
   title: 'Klotz, Christian Adolf: Ueber den Nutzen und Gebrauch der alten geschnittenen Steine und ihrer Abdrücke'
@@ -4888,9 +4915,10 @@
     url: https://archive.org/metadata/11711957bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11711957
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-192
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711957
   status: verified
   title: 'Kreuchauf, Franz Wilhelm: Historische Erklærungen der Gemælde welche Herr Gottfried Winkler in Leipzig gesammlet'
@@ -4940,9 +4968,10 @@
     url: https://archive.org/metadata/11251935bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11251935
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-anhang-96-99
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11251935
   status: verified
   title: 'Krüger, Johann Gottlob: Johann Gottlob Krügers, der Weltweisheit und Artzneygelahrtheit Doctors und Professors auf der Friedrichs-Universität, der Römisch-Käyserlichen Academie der Naturforscher und der Königlich-Preußischen Academie der Wissenschaften Mitgliedes, Naturlehre. 1'
@@ -4966,9 +4995,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11713780
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-148
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11713780
   status: verified
   title: 'Kurzböck, Joseph von: Neuester Wienerischer Wegweiser für Fremde und Inländer vom Jahre 1802'
@@ -5543,9 +5573,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11939546
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-113
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11939546
   status: verified
   title: 'Lessing, Gotthold Ephraim: Laokoon oder über die Grenzen der Mahlerey und Poesie'
@@ -5841,9 +5872,10 @@
     url: https://archive.org/metadata/11096177bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11096177
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: octavo-70
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11096177
   status: verified
   title: 'Martini, Georg Heinrich: Abhandlung von den Odeen der Alten'
@@ -5943,6 +5975,7 @@
     title: K10plus catalogue (MARCXML)
 - pid: octavo-87
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11696941
   status: verified
   title: R. Raph. Mengs Gedanken über die Schönheit und über den Geschmak in der Malerey
@@ -6377,9 +6410,10 @@
     url: https://archive.org/metadata/11233055bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11233055
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-80
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11233055
   status: verified
   title: 'Moritz, Karl Philipp: Anthusa oder Roms Alterthümer. [Erster Theil], Die heiligen Gebräuche der Römer'
@@ -6402,9 +6436,10 @@
     url: https://archive.org/metadata/11252313bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11252313
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-201
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11252313
   status: verified
   title: 'Moritz, Karl Philipp: Götterlehre oder mythologische Dichtungen der Alten'
@@ -6440,9 +6475,10 @@
     url: https://archive.org/metadata/11709454bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11709454
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-138-140
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11709454
   status: verified
   title: 'Moritz, Karl Philipp: Reisen eines Deutschen in Italien in den Jahren 1786 bis 1788. 1'
@@ -6505,9 +6541,10 @@
     url: https://archive.org/metadata/11915267bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11915267
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-46
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915267
   status: verified
   title: 'Moritz, Karl Philipp: Vorbegriffe zu einer Theorie der Ornamente'
@@ -6677,9 +6714,10 @@
     url: https://archive.org/metadata/11713437bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11713437
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-179
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11713437
   status: verified
   title: 'Nicolai, Friedrich: Beschreibung der Königl. Residenzstädte Berlin und Potsdam, Anhang; oder Nachrichten von den Baumeistern, Bildhauern, Kupferstechern, Malern, Stukkaturern und andern Künstlern welche vom dreyzehnten Jahrhunderte bis jetzt in und um Berlin sich aufgehalten haben und deren Kunstwerke zum Theil daselbst noch vorhanden sind'
@@ -6885,9 +6923,10 @@
     url: https://archive.org/metadata/11911891bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11911891
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-195
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11911891
   status: verified
   title: 'Nitsch, Paul Friedrich Achat: Neues Mythologisches Wörterbuch'
@@ -7178,9 +7217,10 @@
     url: https://archive.org/metadata/11423578bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11423578
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: folio-123
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11423578
   status: verified
   title: 'Penther, Johann Friedrich: Bau-Anschlag oder richtige Anweisung in zweyen Beyspielen, als bey einem gemeinen höltzernen und bey einem ansehnlichen steinernen Hause'
@@ -7203,7 +7243,7 @@
     url: https://archive.org/metadata/11197889bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11197889
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: folio-125
   provider: mdz
   url: https://www.digitale-sammlungen.de/en/view/bsb10053227
@@ -7220,6 +7260,7 @@
   match: related_edition
 - pid: folio-125
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11197889
   status: verified
   title: 'Penther, Johann Friedrich: Gnomonica fundamentalis et mechanica'
@@ -7631,6 +7672,7 @@
   match: related_edition
 - pid: klein-format-anhang-19
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11417651
   status: verified
   title: 'M. Accii Plauti Comoediae Superstites Viginti Ad Optimas Editiones Collatae : Accedit Index Rarioris Et Obsoletae Latinitatis Tomi Secundi Pars Secunda'
@@ -7695,9 +7737,10 @@
     url: https://archive.org/metadata/11062211bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11062211
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: quarto-90-92
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11062211
   status: verified
   title: 'Pococke, Richard: Richard Pocockes, Der Rechten Doctors und der Königl. Grosbrit. Gesellsch. der Wissensch. ... Mitgliedes Beschreibung des Morgenlandes und einiger anderer Länder. 1, Egypten'
@@ -7762,7 +7805,7 @@
     url: https://archive.org/metadata/11199808bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11199808
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: folio-93
   provider: goettingen
   url: https://gdz.sub.uni-goettingen.de/de/id/PPN1768080488
@@ -7780,6 +7823,7 @@
   match: related_edition
 - pid: folio-93
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11199808
   status: verified
   title: 'Pozzo, Andrea: Perspectivae pictorum atque architectorum pars .... 1, Quâ facillima ac expeditissima Methodus omne id, quod ad Achritecturam attinet, ... = Worinnen gezeiget wird, wie man auf das allergeschwindest- und leichteste alles, was zur Architectur und Bau-Kunst gehöret, ins Perspectiv bringen solle, ...'
@@ -7837,9 +7881,10 @@
     url: https://archive.org/metadata/11095709bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11095709
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: octavo-154
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11095709
   status: verified
   title: 'Preuschen, August Gottlieb: Denkmäler von alten phisischen und politischen Revoluzionen in Deutschland, besonders in Rheingegenden'
@@ -7898,6 +7943,7 @@
     title: Gallica object record (Dublin Core XML)
 - pid: octavo-190
   provider: gallica
+  contributor: bibliotheque-carre-art-nimes
   url: https://gallica.bnf.fr/ark:/12148/bd6t53938750c
   status: verified
   title: Lettres à M. Bailly sur l'histoire primitive de la Grèce.... Tome 3 / par Rabaut-Saint-Etienne
@@ -7932,7 +7978,7 @@
     url: https://archive.org/metadata/11915074bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11915074
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: quarto-64
   provider: goettingen
   url: https://gdz.sub.uni-goettingen.de/de/id/PPN654375984
@@ -7949,6 +7995,7 @@
   match: related_edition
 - pid: quarto-64
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915074
   status: verified
   title: 'Racknitz, Joseph Friedrich zu: Briefe über die Kunst an eine Freundinn'
@@ -7986,6 +8033,7 @@
     title: Full-view access metadata (Google Books JavaScript)
 - pid: octavo-33-34
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11712895
   status: verified
   title: Charis oder Ueber das Schöne und die Schönheit in den nachbildenden Künsten Erster Theil
@@ -8051,9 +8099,10 @@
     url: https://archive.org/metadata/11252606bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11252606
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-anhang-46
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11252606
   status: verified
   title: 'Reichard, Heinrich August Ottokar: Handbuch für Reisende aus allen Ständen'
@@ -8089,9 +8138,10 @@
     url: https://archive.org/metadata/11711594bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11711594
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: octavo-92
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11711594
   status: verified
   title: 'Reinhold, Christian L.: Christian Ludolph Reinhold der Weltweisheit Doktor und schönen Künste Magister, Lehrer der Mathematik und bildenden Künste an dem Osnabrückischen Gymnasium, Mitglied der Pfalzbayerischen ökonomischen Gesellschaft, wie auch verschiedener gelehrten Gesellschaften Mitarbeiter und Correspondent. Akademie der bildenden schönen Künste'
@@ -8515,6 +8565,7 @@
     title: Item metadata (JSON)
 - pid: folio-88
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11193486
   status: verified
   thumb: https://api.digitale-sammlungen.de/iiif/image/v2/bsb11193486_00005/full/500,/0/default.jpg
@@ -8698,6 +8749,7 @@
     title: K10plus catalogue (MARCXML)
 - pid: octavo-anhang-42
   provider: ia
+  contributor: mdz
   url: https://archive.org/details/10033656bsb
   status: verified
   title: 'Weltgeschichte: nach ihren HauptTheilen im Auszug und Zusammenhange. 2'
@@ -8711,6 +8763,7 @@
     title: Item metadata (JSON)
 - pid: octavo-anhang-136
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11278968
   status: verified
   title: Das natürliche Staatsrecht
@@ -8774,9 +8827,10 @@
     url: https://archive.org/metadata/11915544bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11915544
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-30
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915544
   status: verified
   title: 'Schmidt-Phiseldek, Konrad Friedrich von: Briefe Ästhetischen Inhalts. Erste Sammlung, Über Die Allgemeinen Grundsätze Der Ästhetik, Und Die Dichtkunst Insbesondere'
@@ -8814,7 +8868,7 @@
     url: https://archive.org/metadata/11095885bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11095885
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: octavo-anhang-73
   provider: google
   url: https://books.google.com/books?id=Qk--XJacdgoC
@@ -8830,6 +8884,7 @@
   note: This scan opens volume 1. The 2019 bibliography specifies issue 7.
 - pid: octavo-anhang-73
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11095885
   status: verified
   title: 'Schulz, Friedrich: Reise eines Liefländers durch Italien. [1,1] = 7. Heft, Enthaltend die Reise von Botzen über Trient, Roveredo, Verona, Mantua und Kremona, bis nach Mailand'
@@ -8996,9 +9051,10 @@
     url: https://archive.org/metadata/11081346bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11081346
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: octavo-42
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11081346
   status: verified
   title: 'Snell, Christian Wilhelm: Lehrbuch der Kritik des Geschmacks'
@@ -9099,9 +9155,10 @@
     url: https://archive.org/metadata/11247950bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11247950
-  contributor: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
 - pid: octavo-anhang-70
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11247950
   status: verified
   title: 'Stegmann, Karl Joseph: Fragmente über Italien. 1'
@@ -9137,9 +9194,10 @@
     url: https://archive.org/metadata/11916630bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11916630
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-241
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11916630
   status: verified
   title: 'Stieglitz, Christian Ludwig: Die Baukunst Der Alten'
@@ -9227,9 +9285,10 @@
     title: Item metadata (JSON)
   match: related_edition
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11093625
-  contributor: mdz
+  contributor: staatliche-bibliothek-regensburg
 - pid: quarto-anhang-12
   provider: mdz
+  contributor: staatliche-bibliothek-regensburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11093625
   status: verified
   title: 'Stolle, Gottlieb: Kurtze Anleitung zur Historie der Gelahrtheit. 1. Von der Historia Litteraria überhaupt, und der freyen Künste insonderheit. - 1718. - 423, [28] S.'
@@ -9245,7 +9304,7 @@
   status: verified
   title: Drie aanmerkelijke en seer rampspoedige reysen door Italien, Griekenlandt, Lijflandt, Moscovien, Tartarijen, Meden, Persien, OostIndien, Japan, en verscheyden andere gewesten ... Aangevangen anno 1647. en voor de derde, of laatste reyse t'huys gekomen 1673. begrijpende soo in alles den tijdt van 26 jaren. Nevens twee brieven ...
   date: 1677
-  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
+  contributor: university-of-amsterdam
   links:
   - type: iiif
     url: https://iiif.archive.org/iiif/3/bub_gb_DiRmAAAAcAAJ/manifest.json
@@ -9615,6 +9674,7 @@
     title: Item metadata (JSON)
 - pid: octavo-anhang-131
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11913306
   status: verified
   title: 'Terentius Afer, Publius: Les Comedies de Terence. Tome Second'
@@ -9723,9 +9783,10 @@
     url: https://archive.org/metadata/11922167bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11922167
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: quarto-70
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11922167
   status: verified
   title: 'Uhlich, Gottfried: Versuch einer Numismatik für Künstler'
@@ -9790,6 +9851,7 @@
     title: K10plus catalogue (MARCXML)
 - pid: octavo-anhang-9
   provider: erara
+  contributor: eth-zurich
   url: https://www.e-rara.ch/content/titleinfo/8290415
   status: verified
   title: Herrn von Veneroni italiänisch-französisch- und teutsche Grammatica oder Sprach-Meister ...
@@ -9881,6 +9943,7 @@
     title: Item metadata (JSON)
 - pid: octavo-7
   provider: erara
+  contributor: stiftung-bibliothek-werner-oechslin
   url: https://www.e-rara.ch/content/titleinfo/6155037
   status: verified
   title: M. Vitruvii De architectura libri decem
@@ -10235,9 +10298,10 @@
     url: https://archive.org/metadata/11915548bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11915548
-  contributor: mdz
+  contributor: landesbibliothek-coburg
 - pid: octavo-43
   provider: mdz
+  contributor: landesbibliothek-coburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11915548
   status: verified
   title: 'Wackenroder, Wilhelm Heinrich: Phantasien über die Kunst'
@@ -10485,9 +10549,10 @@
     url: https://archive.org/metadata/11712903bsb
     title: Item metadata (JSON)
   also_at: https://www.digitale-sammlungen.de/en/view/bsb11712903
-  contributor: mdz
+  contributor: staatsbibliothek-bamberg
 - pid: quarto-31
   provider: mdz
+  contributor: staatsbibliothek-bamberg
   url: https://www.digitale-sammlungen.de/en/view/bsb11712903
   status: verified
   title: 'Winckelmann, Johann Joachim: Gedanken über die Nachahmung der Griechischen Werke in der Malerey und Bildhauerkunst'
@@ -10623,6 +10688,7 @@
     title: Item metadata (JSON)
 - pid: octavo-81
   provider: ia
+  contributor: mdz
   url: https://archive.org/details/10257839bsb
   status: verified
   title: M. Johann Kaspar Eberhard Wineken Rektors des fürstl. Gymnasii zu Quedlinburg Antiquarische Anmerkungen über ein altes und schätzbares, in dem Zittergewölbe der hohen Stiftskirche zu Quedlinburg aufbewahrtes Gefäß
@@ -10901,7 +10967,7 @@
   provider: google
   url: https://books.google.com/books?id=bsJmAAAAcAAJ
   status: verified
-  contributor: national-library-of-the-netherlands-original-from-the-university-of-amsterdam
+  contributor: university-of-amsterdam
   title: Cl. Claudianus ex optimorum codicum fide
   date: 1628
   note: The engraved title gives Amsterdam, Joannes Janssonius, 1628.
@@ -10992,6 +11058,7 @@
     title: Volume metadata (Atom XML)
 - pid: octavo-anhang-74
   provider: erara
+  contributor: zentralbibliothek-zuerich
   url: https://www.e-rara.ch/zuz/content/titleinfo/7685644
   status: verified
   title: Litterarische Chronik, zweyter Band
@@ -11481,6 +11548,7 @@
     title: Item metadata (JSON)
 - pid: quarto-57
   provider: ia
+  contributor: uttarpara-jaykrishna
   url: https://archive.org/details/in.ernet.dli.2015.109575
   status: verified
   title: A treatise on theatres
@@ -11606,6 +11674,7 @@
     title: Bavarian State Library catalogue (MARCXML)
 - pid: folio-121
   provider: mdz
+  contributor: staats-und-stadtbibliothek-augsburg
   url: https://www.digitale-sammlungen.de/en/view/bsb11223632
   status: verified
   title: Anweisung zu Schlosserarbeiten, mit Zeichnungen. Erster Theil

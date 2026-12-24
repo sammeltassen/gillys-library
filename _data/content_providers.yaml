@@ -29,8 +29,16 @@ bibliothek-der-kunstsammlungen-weimar:
   name: Bibliothek der Kunstsammlungen Weimar
   roles:
   - contributor
+bibliotheque-carre-art-nimes:
+  name: Bibliothèque Carré d’art, Nîmes
+  roles:
+  - contributor
 bibliotheque-jesuite-des-fontaines:
   name: Bibliothèque municipale de Lyon (Bibliothèque jésuite des Fontaines)
+  roles:
+  - contributor
+bnu-strasbourg:
+  name: Bibliothèque nationale et universitaire de Strasbourg
   roles:
   - contributor
 biu-sante:
@@ -205,6 +213,10 @@ met:
   roles:
   - host
   iiif: not_observed
+mpi-wissenschaftsgeschichte:
+  name: Max-Planck-Institut für Wissenschaftsgeschichte
+  roles:
+  - contributor
 mpg:
   name: Max Planck Digital Library · Digital Collections
   url: https://dlc.mpg.de
@@ -227,10 +239,6 @@ national-central-library-of-rome:
   - contributor
 national-library-of-the-czech-republic:
   name: National Library of the Czech Republic
-  roles:
-  - contributor
-national-library-of-the-netherlands-original-from-the-university-of-amsterdam:
-  name: National Library of the Netherlands (original from the University of Amsterdam)
   roles:
   - contributor
 new-york-public-library:
@@ -268,7 +276,7 @@ princeton:
   - contributor
   iiif: verified
 radboud:
-  name: Radboud Universiteitsbibliotheek · Digitale Bijzondere Collecties
+  name: Radboud Universiteitsbibliotheek
   url: https://bijzonderecollecties.ubn.ru.nl/
   roles:
   - host
@@ -313,12 +321,20 @@ smithsonian-libraries:
   name: Smithsonian Libraries
   roles:
   - contributor
+staatliche-bibliothek-regensburg:
+  name: Staatliche Bibliothek Regensburg
+  roles:
+  - contributor
 staats-und-stadtbibliothek-augsburg:
   name: Staats- und Stadtbibliothek Augsburg
   roles:
   - contributor
 staatsbibliothek-bamberg:
   name: Staatsbibliothek Bamberg
+  roles:
+  - contributor
+stiftung-bibliothek-werner-oechslin:
+  name: Stiftung Bibliothek Werner Oechslin
   roles:
   - contributor
 the-british-library:
@@ -351,12 +367,20 @@ udk:
   roles:
   - host
   iiif: not_observed
+universite-paris-sud:
+  name: Université Paris Sud
+  roles:
+  - contributor
 university-library-basel:
   name: University Library Basel
   roles:
   - contributor
 university-library-university-of-north-carolina-at-chapel-hill:
   name: University Library, University of North Carolina at Chapel Hill
+  roles:
+  - contributor
+university-of-amsterdam:
+  name: University of Amsterdam
   roles:
   - contributor
 university-of-bern:
@@ -387,6 +411,10 @@ university-of-zurich-library:
   name: University of Zurich Library
   roles:
   - contributor
+uttarpara-jaykrishna:
+  name: Uttarpara Jaykrishna Public Library, Hooghly
+  roles:
+  - contributor
 weimar-haab:
   name: Herzogin Anna Amalia Bibliothek
   url: https://haab-digital.klassik-stiftung.de
@@ -403,6 +431,10 @@ wisc:
   roles:
   - host
   iiif: not_observed
+zentralbibliothek-zuerich:
+  name: Zentralbibliothek Zürich
+  roles:
+  - contributor
 bibliotheque-municipale-de-lyon:
   name: Bibliothèque municipale de Lyon
   roles:
