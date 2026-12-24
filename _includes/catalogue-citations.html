@@ -18,19 +18,10 @@
     {% assign catalogue = source[1] %}
     {% assign refs = include.item.catalogue_references[key] %}
     {% assign targets = site.data.catalogue_targets[key][include.item.pid] %}
-    {% assign transcription = nil %}
-    {% if key == 'gilly_1801' %}{% assign transcription = include.item.original_title %}{% endif %}
-    {% if transcription or refs or targets %}
-      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}{% if english.catalogue_references[key] or transcription and english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if transcription and include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</dt>
+    {% if key == 'gilly_1801' or refs or targets %}
+      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}{% if english.catalogue_references[key] or key == 'gilly_1801' and english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</dt>
       <dd>
-        {% if transcription %}
-          <div class="transcription">
-            {% include metadata-value.html value=transcription translation=english.original_title %}
-          </div>
-        {% endif %}
-        {% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %}
-          <div><strong>Researchers’ transcription</strong><br>{% include metadata-value.html value=include.item.catalogue_as_transcribed %}</div>
-        {% endif %}
+        {% if key == 'gilly_1801' %}{% include sale-entry.html item=include.item %}{% endif %}
         {% for ref in refs %}
           {% assign translated_ref = english.catalogue_references[key][forloop.index0] %}
           <div>

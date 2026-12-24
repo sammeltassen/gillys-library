@@ -91,7 +91,9 @@ Since this 13 December snapshot, the Internet Archive count has risen from 282 t
 
 ## Titles and identification
 
-The listing uses the 1801 wording from `original_title` for complete titles. Square brackets identify a supplied bibliography title. The 15 works without an independent 1801 title comprise 11 works documented at handover and four works bound into other volumes. Their persistent site identifiers still resolve. The description retains the research and its footnotes. Where the protocol quotes a title, `handover_title` preserves that wording separately. All 598 existing Markdown footnote definitions survive the changes. [Item-by-item title changes](inventory-title-changes.csv)
+Catalogue headings show up to three lines of the bibliographic title. The complete title remains in the link text for search and sorting, in the expanded details and on the item page.
+
+The listing and item pages use the bibliographic `title`, preserving brackets already in the bibliography. The 1801 wording in `original_title` remains searchable and appears in **Catalogues and holdings** on the item page and in the listing’s expanded details. The 15 works without an independent 1801 title comprise 11 works documented at handover and four works bound into other volumes. Their persistent site identifiers still resolve. The description retains the research and its footnotes. Where the protocol quotes a title, `handover_title` preserves that wording separately. All 598 existing Markdown footnote definitions survive the changes. [Item-by-item title changes](inventory-title-changes.csv)
 
 Eleven entries have partial wording, including ditto marks and two explicitly untitled collections of prints. Four titles or attributions are erroneous. The full record retains the 1801 transcription beside the bibliography. For example, the Homer entry at Anhang Quarto 3–4 preserves the printed continuation marks and records the expanded research transcription separately. When the bibliography itself gives only a provisional description, its wording remains provisional in brackets.
 
@@ -196,7 +198,7 @@ Berlin State Library image requests were rate-limited even where the manifest id
 
 The catalogue reserves the sidebar and toolbar space as soon as the page renders. On small screens the filter panel starts closed. Returning to a filtered or sorted catalogue shows the loading indicator while the saved query is applied, so the full list does not appear first. With JavaScript disabled, the entries use the full width.
 
-MiniSearch indexes the displayed title, bibliography, transcription, author, imprint, lot, shelfmark, persistent identifier and description. By default the list follows bibliography order. Sorting by the 1801 sale catalogue uses scan order and vertical position.
+MiniSearch indexes the bibliographic title, 1801 transcription, author credit, contributor names, imprint, lot, shelfmark, persistent identifier, description, copy notes and subjects. By default the list follows bibliography order. Sorting by the 1801 sale catalogue uses scan order and vertical position.
 
 Entering a search term switches to **Search relevance**, with the most relevant matches first. A manual sort chosen during a search stays in effect while the term or filters change. Clearing the search restores the previous sort and direction. **Reset all** returns to bibliography order.
 

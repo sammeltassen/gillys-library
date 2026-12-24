@@ -226,15 +226,15 @@
   function search(term) {
     if (!engine) {
       engine = new MiniSearch({
-        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'copyNotes', 'subjects'],
+        fields: ['id', 'title', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'copyNotes', 'subjects'],
         processTerm: normalize,
-        searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, bibliography: 3 }, prefix: true, combineWith: 'AND' }
+        searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, transcription: 3 }, prefix: true, combineWith: 'AND' }
       });
       const withHeadings = (text, headings) => [text, ...headings.filter(value => !text.includes(value))].join(' ');
       engine.addAll(records.map(record => ({
         id: record.id, title: record.title, subjects: record.analysis.subjects.join(' '),
         author: withHeadings(record.author, record.analysis.contributors),
-        bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
+        transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
         lot: field(record.element, 'lot'),
         shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description'),

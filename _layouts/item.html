@@ -21,7 +21,7 @@ layout: default
     <div class="item-cover">{% include item-cover.html editions=page.editions %}</div>
     <div>
       <p class="item-lot">{% include item-lot.html item=item %}</p>
-      <h1>{% include item-title.html item=item %}</h1>
+      <h1{% if item.title.size > 450 %} class="very-long-title"{% elsif item.title.size > 180 %} class="long-title"{% endif %}>{% include item-title.html item=item %}</h1>
       {% if item.author and item.author != '-' %}
         <p class="item-author">
           {% if item.analysis.contributors.first == item.author %}

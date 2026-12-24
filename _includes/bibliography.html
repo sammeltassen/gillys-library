@@ -1,20 +1,6 @@
 <table class="metadata">
   {% if page.layout != 'item' and include.item.author and include.item.author != '-' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endif %}
   <tr><th scope="row">Bibliographic title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
-  {% if page.layout == 'list' and include.item.original_title %}
-    <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}{% if english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th>
-      <td class="transcription">{% include metadata-value.html value=include.item.original_title translation=english.original_title %}</td></tr>
-  {% endif %}
-  {% if include.item.inventory_title_missing or include.item.inventory_title_partial or include.item.inventory_title_incorrect %}
-    <tr><th scope="row">Listing title {% include ai-tag.html context="title assessment" %}</th><td>The title in brackets comes from the 2019 bibliography.
-      {% if include.item.inventory_title_missing %}The 1801 sale catalogue gives no separate title for this work.{% elsif include.item.inventory_title_incorrect %}The 1801 sale catalogue gives an incorrect title or attribution.{% else %}The 1801 sale catalogue gives only part of the title.{% endif %}
-    </td></tr>
-  {% endif %}
-  {% if include.item.inventory_description_errors or include.item.inventory_description_doubts %}
-    <tr><th scope="row">1801 description</th><td>{% if include.item.inventory_description_errors %}Documented error in {{ include.item.inventory_description_errors | join: ', ' | replace: '_', ' ' }}.{% endif %}{% if include.item.inventory_description_doubts %}The research questions the {{ include.item.inventory_description_doubts | join: ', ' | replace: '_', ' ' }}.{% endif %}
-    </td></tr>
-  {% endif %}
-  {% if include.item.handover_title %}<tr><th scope="row">Handover title</th><td>{{ include.item.handover_title | escape }}</td></tr>{% endif %}
   {% if include.item.publisher and include.item.publisher != '-' %}<tr><th scope="row">Imprint{% if english.publisher %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td class="publisher">{% include metadata-value.html value=include.item.publisher translation=english.publisher %}</td></tr>{% endif %}
   {% if page.layout == 'item' %}
     {% assign analysis = include.item.analysis %}
@@ -65,6 +51,8 @@
     </td></tr>
   {% endif %}
   {% if page.layout == 'list' %}
+    <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}{% if english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th>
+      <td>{% include sale-entry.html item=include.item %}</td></tr>
     {% if include.item.description %}
       <tr><th scope="row">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th>
         <td class="description" lang="de">{% include metadata-value.html value=include.item.description translation=english.description paragraphs=true preview_url=include.item_url %}</td></tr>

@@ -19,7 +19,7 @@ permalink: /about/
 
 This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world.
 
-Michael Bollé and María Ocón Fernández generously shared the research behind their [2019 bibliography](#secondary-literature). Their work supplies the bibliographic details and descriptions in this catalogue. If a title is missing, incomplete or incorrect in the 1801 sale catalogue, the title from the bibliography appears in square brackets.
+Michael Bollé and María Ocón Fernández generously shared the research behind their [2019 bibliography](#secondary-literature). Their work supplies the titles, bibliographic details and descriptions in this catalogue. Open **Catalogues and holdings** on an item page to compare the bibliographic title with the wording of the 1801 sale catalogue.
 
 ## Introduction
 
@@ -193,7 +193,7 @@ Some websites cited in the footnotes have moved. The [web address log]({{ site.r
 :   The evidence for a work without its own lot, any title quoted at handover and the identifier of the host volume for works bound together.
 
 `inventory_title_missing` · `inventory_title_partial` · `inventory_title_incorrect`
-:   A value of `true` marks a missing, incomplete or incorrect 1801 title. The listing supplies a title in square brackets.
+:   A value of `true` marks a missing, incomplete or incorrect 1801 title. Use the **Research** filters to find these entries.
 
 `inventory_description_errors` · `inventory_description_doubts`
 :   Details in the 1801 entry that researchers identified as wrong or questioned, such as the date or attribution.

@@ -462,7 +462,16 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 }
 .record-byline { font-size: .87rem; line-height: 1.4; color: var(--text-muted); }
 .lot { color: var(--text-main); font-weight: 600; }
-.listing-title { font-size: clamp(1.08rem, 1.65vw, 1.35rem); line-height: 1.4; color: var(--text-bright); }
+.listing-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: clamp(1.08rem, 1.65vw, 1.35rem);
+  line-height: 1.4;
+  color: var(--text-bright);
+}
 #catalogue .record-details { position: relative; }
 #catalogue .record-details > summary {
   margin: .35rem 0 0 calc(var(--thumb-width) + 1.05rem);

@@ -23,6 +23,7 @@ research = listing[%r{<details class="facet" data-name="research".*?</details>}m
 abort "Missing Translator’s notes under Research" unless research.scan('name="research" value="translator-notes"').one?
 abort "Unexpected public review priorities" if facets.include?("translation-reviews") || listing.include?('data-priority=')
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
+headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
 place_facet = listing[%r{<details class="facet" data-name="place".*?</details>}m]
 abort "Missing place finder" unless place_facet.include?('class="facet-search"') &&
                                    place_facet.include?('data-field="publication_places"') && place_facet.include?('data-missing="No place recorded"')
@@ -259,7 +260,10 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: source markup in JSON-LD" if embedded.first.include?("/sources/#")
   abort "#{pid}: incorrect identifier" unless record["identifier"] == pid
   title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
-  abort "#{pid}: incorrect title" unless record.dig("mainEntity", "name") == title
+  heading = html[%r{<header class="item-heading">.*?</header>}m]
+  abort "#{pid}: incorrect bibliographic title" unless record.dig("mainEntity", "name") == title &&
+    record["name"] == title && CGI.unescapeHTML(headings.fetch(pid)) == title &&
+    CGI.unescapeHTML(heading[%r{<h1[^>]*>(.*?)</h1>}m, 1]) == title
   groups = collections.select { |group| group.fetch("pids").include?(pid) }
   translated = english.fetch("items").fetch(pid, {})
   if translated["original_title"]
@@ -345,10 +349,14 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       abort "#{pid}: missing #{param} link for #{value}" unless html.include?(%Q(?#{param}=#{CGI.escape(value)}"))
     end
   end
+  bibliography_section = html[%r{<section aria-labelledby="bibliography">.*?</section>}m].to_s
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   institution = labels.dig("udk", "institution")
   inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
+  abort "#{pid}: misplaced sale catalogue entry" if bibliography_section.include?('class="transcription"') ||
+    inventories.include?('class="transcription"') != !!item["original_title"]
+  abort "#{pid}: missing title assessment" if item["inventory_title_missing"] && !inventories.include?("no separate title")
   sources.fetch("structured").fetch("catalogues").each do |catalogue, key|
     next unless item.dig("catalogue_references", catalogue)
 

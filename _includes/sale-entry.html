@@ -1,0 +1,15 @@
+{% if include.item.original_title %}
+  <div class="transcription">{% include metadata-value.html value=include.item.original_title translation=english.original_title %}</div>
+{% endif %}
+{% if page.layout == 'item' and include.item.catalogue_as_transcribed %}
+  <div><strong>Researchers’ transcription</strong><br>{% include metadata-value.html value=include.item.catalogue_as_transcribed %}</div>
+{% endif %}
+{% if include.item.inventory_title_missing or include.item.inventory_title_partial or include.item.inventory_title_incorrect %}
+  <div>
+    {% if include.item.inventory_title_missing %}The 1801 sale catalogue gives no separate title for this work.{% elsif include.item.inventory_title_incorrect %}The 1801 sale catalogue gives an incorrect title or attribution.{% else %}The 1801 sale catalogue gives only part of the title.{% endif %}
+    {% include ai-tag.html context="title assessment" %}
+  </div>
+{% endif %}
+{% if include.item.inventory_description_errors %}<div>Documented error in {{ include.item.inventory_description_errors | join: ', ' | replace: '_', ' ' }}.</div>{% endif %}
+{% if include.item.inventory_description_doubts %}<div>The research questions the {{ include.item.inventory_description_doubts | join: ', ' | replace: '_', ' ' }}.</div>{% endif %}
+{% if include.item.handover_title %}<div><strong>Handover title</strong><br>{{ include.item.handover_title | escape }}</div>{% endif %}
