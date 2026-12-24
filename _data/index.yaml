@@ -358,6 +358,7 @@
     year_ranges: [[1740, 1740]]
     publication_places: [Venice]
     contributors: ["Albrizzi, Giovanni Battista"]
+    authorship: anonymous
   description: |
     Albrizzi (1698-1777) war ein in Venedig ansässiger Drucker und Verleger[^octavo-158-1] und zudem Autor dieses anonym erschienenen, reich illustrierten Venedig-Führers.[^octavo-158-2] Er stammte aus einer Familie von Druckern und Verlegern. Bekannt wurde er unter anderem als Verleger der "Novelle della Repubblica delle Lettere", die ab 1733 unter dem Titel "Novelle della Repubblica Letteraria" erschien. Es handelt sich hierbei um eine Art bibliographisches Mitteilungsblatt.
 
@@ -495,6 +496,7 @@
     year_ranges: [[1792, 1792]]
     publication_places: [Berlin]
     contributors: []
+    authorship: unknown
   description: |
     Der "Almanac historique" erschien von 1787 bis 1801 in französicher und deutscher Sprache. Die deutsche Ausgabe von 1792 trug den Titel "Historisch-genealogischer Calender auf das Jahr 1792. Mit Genehmhaltung der Königl. Academie der Wissenschaften zu Berlin". F. Gilly besaß zu diesem Jahr nur die französiche Ausgabe. Das Frontispiz stellt ein Bildnis von Philippine Charlotte ("verwitw. Herzogin von Braunschweig") dar. Die einzelnen Monate dieses Jahres werden mit Bildnissen adliger Persönlichkeiten eingeführt. Bei einigen von ihnen (Friedrich Anton Freiherr von Heinitz, Karl George Heinrich Graf von Hoym, Friedrich Wilhelm Graf von der Schulenburg) handelt es sich um Staatsträger mit großem Einfluss auf das damalige politische und kulturelle Leben Preußens. Außer dem Monatskalender enthielt dieser Almanach auch einen historischen Abriss: "Histoire des etats de la Prusse et du Brandenbourg", eine Abhandlung zur Geschichte der Mark Brandenburg, die in mehreren Fortsetzungen in den verschiedenen Ausgaben veröffentlicht wurde. In der Ausgabe von 1792 erschien der dritte Teil, der sich mit dem Zeitabschnitt von 1640 bis 1688 befasst. Der Almanach enthielt auch eine sogennannte "Liste généalogique des maisons souveraines et des princes de l'europe" ("Genealogie der regierenden hohen Häupter und anderer fürstlichen Personen in Europa"). Vermutlich wurde der Titel "Almanac" ab 1797 durch "Almanach" ersetzt. Der Verleger Unger (1753-1804) war 1788 zum Akademischen Buchhändler ernannt worden und gab seither alle Schriften der Akademie der Wissenschaften heraus. Er legte sich verschiedentlich mit dem für Zensur zuständigen Staatsminister Johann Christoph von Woellner (1732-1800) an.[^klein-format-anhang-34-1]
 
@@ -530,6 +532,7 @@
     year_ranges: [[1793, 1793]]
     publication_places: [Berlin]
     contributors: []
+    authorship: unknown
   description: |
     Der Aufbau dieses Almanchs gleicht dem von 1792 (s. [vorigen Titel](/items/klein-format-anhang-34/)), mit dem Unterschied, dass hier ein Bildnis von "Anna Amalia, Prinzessin v. Preußen" als Frontispiz zum Titelblatt diente. Diese Augabe enthielt den vierten Teil der preußisch-brandenburgischen Staatsgeschichte von 1688 bis 1740.
   catalogue_references:
@@ -560,6 +563,7 @@
     year_ranges: [[1796, 1796]]
     publication_places: [Cambridge]
     contributors: []
+    authorship: unknown
   description: |
     Es handelt sich um eine Polizeiverordnung zu Brandwänden und anderen Vorkehrungen für die Feuersicherheit von Gebäuden. 
   catalogue_references:
@@ -592,6 +596,7 @@
     year_ranges: [[1799, 1799]]
     publication_places: [Leipzig]
     contributors: ["Anderson, James"]
+    authorship: anonymous
   description: |
     Anderson (1739-1808) war ein schottischer Agrar- und Wirtschaftswissenschaftler, der einige Jahre für die Regierung tätig war.[^octavo-63-1] Seine Schrift, an der der Schriftsteller und Übersetzer Christian August Wichmann (1735-1807) beteiligt war, handelt von Kuhmelkerei und Milchwirtschaft. Mit anderen Worten: Milch bei der Zubereitung von Butter und Käse zum höchst möglichen Vorteil zu gebrauchen (S. 3). Dabei geht es auch um die Bebauung und Ausrichtung der Ställe zur Unterbringung der Kühe. Der Autor erklärt zum Beispiel wie solche in sehr heißen Gegenden ausgerichtet und gebaut werden müssten. Die Bildtafel mit einer Gebäudeansicht und dem dazugehörigen Grundriss gibt die Darstellung eines Milchhauses wieder. Dieses wird von dem Autor ausführlich behandelt. Damit verknüpft er die Darstellung eines eigenen Gebäudetypus, den er als eigenständige Bauaufgabe auffasst: "Da es nun in den mehresten Fällen schwer hält, einen Platz innerhalb des Wohn-Hauses zu finden, der alle diese Erfordernisse besäße; so möchte ich wohl rathen, daß überall ein eignes Gebäude dazu errichtet würde" (S. 36f.). Die zahlreichen Anmerkungen des deutschen Übersetzers dienen dazu, die allgemeinen Ausführungen Andersons auf Deutschland zu beziehen und dort für die Errichtung von Milchhäusern zu plädieren.
 
@@ -627,6 +632,7 @@
     year_ranges: [[1719, 1719]]
     publication_places: [Augsburg]
     contributors: []
+    authorship: unknown
   description: |
     Die Kupfertafeln sind in deutscher und französischer Sprache beschriftet. Die Initiative für dieses Stichwerk zum barocken Wien ging von Johann Bernhard Fischer von Erlach (1656-1723) und seinem Sohn Joseph Emanuel (1693-1742) aus, die auch den Kupferstecher Johann Adam Delsenbach (1687-1765) heranzogen. Das Werk erschien erstmals als Manuskript 1713 mit nur 16 Tafeln. 
   orientation: "landscape"
@@ -662,6 +668,7 @@
     year_ranges: [[1794, 1794]]
     publication_places: [Gotha]
     contributors: []
+    authorship: anonymous
   description: |
     Die pennsylvanischen Öfen ("Pennsylvania Fireplaces") sind eine Erfindung von Benjamin Franklin (1709-90) aus den 40er Jahren des 18. Jahrhunderts. Es ging dabei um die Maximierung der erzeugten Wärme und damit verbunden einer Minimierung der Rauchbelastung. Feuer und Rauch erhitzten dabei eine Kochplatte und wurden über einen Kanal in einen Kamin geleitet. Ein Patent dafür anzumelden, lehnte Franklin ab, um die Erfindung erschwinglich bleiben zu lassen. Letztendlich setzte sich der Ofen nicht durch. Mit den heutigen gusseidernen Öfen, die gemeinhin als Franklinöfen bezeichnet werden, haben die pennsylvanischen nichts zu tun. Diese Erfindung wurde viel diskutiert und fand auch bei Franceco Milizia oder in D. Gillys "Handbuch der Landbaukunst" Erwähnung ([Quarto 94-95](/items/quarto-94-95/)).
   catalogue_references:
@@ -696,6 +703,7 @@
     year_ranges: [[1786, 1786]]
     publication_places: [Leipzig]
     contributors: []
+    authorship: anonymous
   udk: "RK 1147"
   description: |
     Die 1786 in Leipzig erschienene und anonym verfasste Schrift geht auf eine "Beschreibung des grünen Gewölbes oder der Schatzkammer zu Dresden" vom 3. Mai 1784 zurück, so nach der Überschrift des ersten Teils dieser kurzen Abhandlung. Bereits 1737 erschien in Frankfurt und Leipzig eine "Beschreibung des Grünen-Gewölbes in Dreßden",[^octavo-176-1] die wie auch die vierzig Jahre später veröffentlichte Arbeit entsprechend der aus acht Zimmern bestehenden Schatzkammer gegliedert war. Das achte Zimmer, die sogenannte "Jubelen Kammer", bildet den Abschluss der Beschreibung, wobei hier außer auf die Farbigkeit der Räume und Exponate auf die Darstellung von sechs Kästen bzw. Vitrinen mit Glastüren ausführlich eingegangen wird. Der Wert des sogenannten "grünen Gewölbes" wurde damals auf 14 Millionen Reichstaler geschätzt.
@@ -737,6 +745,7 @@
     year_ranges: [[1751, 1751]]
     publication_places: [Amsterdam]
     contributors: []
+    authorship: anonymous
   description: |
     Von dieser Publikation über das Rathaus von Amsterdam (Paleis op de Dam) erschienen mehrere Auflagen. Die erste soll wohl von 1705 sein. Weitere folgten 1716, 1727, 1747, 1766, 1780 und 1782. Das Rathaus wurde nach einem Entwurf von Jacob van Campen (1595-1657) in den Jahren 1648 bis 1665 errichtet, die Ausführung übernahm Daniël Stalpaert (1615-76). Es handelt sich um einen fünfgeschossigen Bau mit übergiebeltem Mittelrisalit und seitlichen Pavillons, bekrönt von einem Turm. Das Mauerwerk besteht aus hellem Bentheimer Sandstein. Gegründet wurde das Gebäude auf 13.659 Pfählen. Der bildhauerische Schmuck wurde in der Werkstatt von Artus Quellijn [Quellinus] (1609-68) gefertigt. Seit 1808 wird das Rathaus von der königlichen Familie bewohnt. 
   catalogue_references:
@@ -768,6 +777,7 @@
     year_ranges: [[1720, 1720]]
     publication_places: [Magdeburg]
     contributors: []
+    authorship: anonymous
   description: |
     Die im Titel genannte Belagerung und Zerstörung der Stadt bezieht sich auf die 1631 erfolgte Einnahme durch die Feldherrn der kaiserlichen Truppen, Johann Tserklaes Graf von Tilly (1559-1632) und Gottlieb Heinrich Graf von Pappenheim (1594-1632), während des Dreißigjährigen Krieges, bei dem das Feuer möglicherweise absichtlich gelegt worden war. Der 1207 begonnene und 1363 geweihte Dom blieb von der Zerstörung verschont. 
   catalogue_references:
@@ -800,6 +810,7 @@
     year_ranges: [[1772, 1772]]
     publication_places: [Amsterdam]
     contributors: []
+    authorship: anonymous
   description: |
     Es handelt sich um eine spätere Edition von der 1720 bei P. de la Feuille in Amsterdam veröffentlichten ersten Auflage dieses Amsterdam-Führers in französischer Sprache. Dieser erfreute sich großer Beliebtheit, denn in dem Abschnitt "Avis au lecteur" wird mitgeteilt, dass die vorherige Auflage bereits vergriffen war und deshalb eine neue, vemehrt und korrigiert, verlegt werden sollte: "Comme la précédente edition de cet ouvrage étoit toute venduë, les editeurs s'avisoient à mettre sous la presse une nouvelle, et à cette ocasion la faire revoir et corriger de nouveau" (S. IV). Der Führer ist nach dem verheerenden Brand vom 11. Mai 1772 entstanden, worüber auch im ersten Abschnitt berichtet wird. Nach der Erstauflage 1720 erschienen drei weitere, 1722, 1734 und 1753. 
   catalogue_references:
@@ -831,6 +842,7 @@
     year_ranges: [[1778, 1778]]
     publication_places: [Berlin]
     contributors: []
+    authorship: anonymous
   description: |
     Es handelt sich um ein historische Beschreibung der skandinavischen Länder, Grönlands, des nördlichen Russlands etc. Welche Bände F. Gilly besaß, konnte nicht ermittelt werden, vermutlich die ersten vier, da Band 5 erst 1779 erschien. Die Schrift wurde sehr negativ rezensiert.[^octavo-anhang-107-2]
 
@@ -873,6 +885,7 @@
     year_ranges: [[1733, 1733]]
     publication_places: [Rome]
     contributors: []
+    authorship: anonymous
   description: |
     Bericht über die Zeremonien des Kardinalspriester von S. Clemente, Albani (1682-1751), für eine Leichenfeier für den polnischen König August II. (1670-1733) - als Friedrich August I. (der Starke) Kurfürst von Sachsen - in S. Clemente in Rom. August II. war 1697 zum Katholizismus übergetreten, um die polnische Königswürde zu erlangen (vgl. auch Curicke, [Folio 122](/items/folio-122/)).
   catalogue_references:
@@ -903,6 +916,7 @@
     year_ranges: [[1796, 1796]]
     publication_places: [London]
     contributors: []
+    authorship: anonymous
   udk: "RK 0663"
   description: |
     Es handelt sich bei dieser Publikation um eine Auflistung von Preisen, die nach den verschiedenen Handwerkszweigen des Bauwesens aufgelistet wurden: Maurer (Bricklayer) bzw. Mauerwerk (Brickwork); Schreiner (Joiners), Zimmermann (Carpenters Work); Sägewerk (Sawyer), Schnitzer (Carver), Tünchen (Plaister); Maurer (Mason); Maler (Painters); Glaser (Glazier); Schmied (Blacksmith); Schieferdecker (Slaters), Straßenfertiger (Paver), Klempner (Plumber). In der ersten Auflage von 1776 wird dem Leser mitgeteilt, dass dem Herausgeber dieser Veröffentlichung diese Seiten in die Hand fielen, die von einem eminenten Vermesser und Landvermesser verfasst wurden. 
@@ -936,6 +950,7 @@
     year_ranges: [[1799, 1799]]
     publication_places: [Königsberg]
     contributors: []
+    authorship: anonymous
   udk: "RK 0934"
   description: |
     Es handelt sich um eine theoretische und praktische Anleitung für Autodidakten. 
@@ -969,6 +984,7 @@
     year_ranges: [[1788, 1788]]
     publication_places: [Leipzig]
     contributors: []
+    authorship: anonymous
   description: |
     Für Hanno-Walter Kruft ist die wohl erst 1788 in Dessau anonym erschienene Schrift "die deutlichste deutsche Parallele zur sogenannten Revolutionsarchitektur".[^octavo-58-1] Nicht weniger lobend äußert sich Jens Bisky zu dieser Publikation. Für ihn gilt sie "als wichtigste architektonische Schrift der deutschen Aufklärung".[^octavo-58-2] Bereits 1785 rezensierte Christian Cay Laurenz Hirschfeld (1742-92) das Buch im "Gartenkalender auf das Jahr 1785". Den Begriff des "Charakters", der im Zentrum der "Untersuchungen" steht, hätte der anonyme Autor gerade von Hirschfelds Schrift "Theorie der Gartenkunst" (1779-85) entnommen haben können, die er in seinem Buch ausführlich zitiert und auch kritisiert. Ansonsten war der Terminus schon damals sehr verbreitet. Johann George Sulzer (1720-79) beispielsweise spricht im Artikel "Anordnung" seiner "Allgemeinen Theorie der schönen Künste" (2 [Bde.](/sources/#abbr-bde), 1771/72-74, Leipzig) ([Octavo 37-40](/items/octavo-37-40/)) vom Charakter der Gebäude und den Leidenschaften.[^octavo-58-3] Der anonyme Autor definiert Charakter wie folgt: "Die Eigenschaft eines Gebäudes, wodurch es eine merkliche Wirkung auf unser Herz thut, nenne ich seinen Character" (S. 11). Diese Eigenschaft drückt zum einen die Wirkungsweise der Gebäude auf den Betrachter aus, zum anderen ermöglicht diese dadurch auch, eine Verbindung der Architektur zu den bildenden Künsten herzustellen. Neben der Abkehr von der vitruvianischen Lehre der Proportions- und Säulenordnungen, treten hier einige Kategorien (Wahrnehmung, Empfindung, Effekt bzw. Wirkung), vor allem aber Einbildungskraft in den Vordergrund. Gerade bei ihr herrscht Uneinigkeit in der Forschung. Während Einbildungskraft von einigen Autoren völlig ignoriert wird, führt sie bei anderen, wie zum Beispiel bei Bisky, zur folgenden Feststellung und Einschätzung dieser Publikation: "Nach Hirschfeld _Theorie der Gartenkunst_ und in ihrem unmittelbaren Gefolge sind die _Untersuchungen über den Charakter der Gebäude_ die zweite Schrift der deutschsprachigen Kunstliteratur, in der _alle_ Regeln aus den Gesetzen der Einbildungskraft entwickelt werden."[^octavo-58-4] Nach Philipp kommt dem Menschen in den "Untersuchungen" ein noch prominenterer Stellenwert als der Einbildungskraft zu: "Alles ist auf den Menschen bezogen und daher muß auch die Architektur nicht irgendwelchen Regelwerken folgen, sondern allein der 'Einbildungskraft' des Menschen genügen leisten, um durch den ihr jeweils angemessenen Charakter 'eine merkliche Wirkung auf unser Herz' zu nehmen".[^octavo-58-5] Diese subjektbezogene Wende in der Architekturtheorie ist eine der wichtigsten Leistungen der Charakter-Theorien. Die neuere Forschung vermutet als Autor Friedrich Wilhelm von Erdmannsdorff (1736-1800).[^octavo-58-6]
 
@@ -1023,6 +1039,7 @@
     year_ranges: [[1795, 1795]]
     publication_places: [Dresden, Leipzig]
     contributors: []
+    authorship: anonymous
   description: |
     Enthält 21 Liedertexte. 
   catalogue_references:
@@ -1053,6 +1070,7 @@
     year_ranges: [[1784, 1784]]
     publication_places: [Magdeburg]
     contributors: []
+    authorship: anonymous
   udk: "RK 0787"
   description: |-
     beigebunden [Octavo 91](/items/octavo-91a/) (Krubsacius)
@@ -1098,6 +1116,7 @@
     year_ranges: [[1795, 1795]]
     publication_places: [Salisbury]
     contributors: []
+    authorship: anonymous
   udk: "RK 1013"
   description: |
     Das 1795 erschienene Buch stellt eine Kompilation von Texten bekannter englischer Autoren dar, die vom frühen Mittelalter bis zur Mitte des 18. Jahrhunderts Beiträge zu Stonehenge (Choir Gaure) und somit zu den Anfängen der Geschichte Großbritanniens geleistet hatten. Unter den Autoren befinden sich einige der wichtigsten Vertreter der britischen Geschichtsschreibung wie zum Beispiel Geoffrey [Jeffery] of Monmouth (um 1100-um 1154) oder William Camden (1551-1623). Ebenfalls wurden dabei Auszüge aus den Schriften des Architekten Inigo Jones (1573-1652),[^octavo-171-1] des Physikers und Naturphilosophen Walter Charleton [Charlton] (1619-1707)[^octavo-171-2] sowie des Antiquars Thomas Hearne [Hearn] (1678-1735) berücksichtigt. Die Zusammenstellung erfolgt chronologisch. Die Beiträge von William Stukeley (1687-1765),[^octavo-171-3] Antiquar und Wegbereiter der archäologischen Forschung in England, sowie von John Wood d.Ä. (1704-54), Architekt und Anhänger des sogenannten Neo-Druismus, stehen am Ende dieser Textsammlung, die mit dem Bericht über Stonehenge eines anonymen Autors ("by a Gentleman of Salisbury") abgeschlossen wird. Mit dem Zweck, kontroverse Standpunkte zu einem der umstrittensten Gegenstände in der Geschichte Großbritanniens zusammenzustellen, setzt diese Veröffentlichung den Beginn einer Reihe von weiteren Beiträgen zu diesem Thema an, die um und nach 1800 erschienen sind.[^octavo-171-4] Ob Stonehenge ein Monument der Kelten bzw. der Druiden oder Dänen ist oder ob es eher als Zeugnis römischer Besiedlung in England zu bewerten wäre, blieben stets kontroverse Standpunkte. Auch die Frage, ob es sich bei diesen Zirkeln aus Steinen um Tempel der Druiden oder um Grabmäler handelte, war Gegenstand der Auseinandersetzung, so dass die Diskussion darüber bereits in dem Beitrag von 1795 zum dem Schluss kam: "Amidst the variety of these conjectures, it would be vanity indeed, in any writer of the present day, to pretend to satisfy enquiring mind on this subject. The best thing he can do, is to trace out the opinions of the various writers from the most ancient time to the present day [...]" (S. 78).
@@ -2270,6 +2289,7 @@
     year_ranges: [[1708, 1708]]
     publication_places: [The Hague]
     contributors: ["Boutet, Claude"]
+    authorship: anonymous
   description: |
     Die biographischen Angaben Boutets sind unbekannt. Die Veröffentlichung zur Miniaturmalerei erschien zuerst 1672 unter dem Titel "Traite' de mignature, pour apprendre aisément à peindre sans maître. Et le secret de faire les plus belles couleurs, l'or bruny, et l'or coquille".[^octavo-128-1] Eine zweite Auflage ist für das Jahr 1676 nachweisbar. Das Werk erlebte mehrere Auflagen und wurde in verschiedene Sprachen, auch ins Deutsche (1688), übersetzt. Es enthält auch eine Farbenlehre.
 
@@ -2343,6 +2363,7 @@
     year_ranges: [[1794, 1794]]
     publication_places: [Leipzig]
     contributors: ["Breitenbauch, Georg August von"]
+    authorship: anonymous
   udk: "RK 1084"
   description: |
     Breitenbauch (1731-1817) war Mitglied der "Akademie gemeinnütziger Wissenschaften" in Erfurt. Das vorliegende Werk ist die erste deutschsprachige Beschreibung Athens, die allerdings nicht auf eigener Anschauung beruhte. Breitenbauch hat sich mit historischen Studien, vor allem zu Griechenland beschäftigt. 
@@ -2379,6 +2400,7 @@
     year_ranges: [[1793, 1793]]
     publication_places: [Berlin]
     contributors: ["Bremer, Johann Gottfried", "Moritz, Karl Philipp"]
+    authorship: anonymous
   description: |
     Alle Arbeiten des Schriftstellers und Dichters Bremer (*1744) sind anonym erschienen, auch in der von Moritz (1757-93) herausgegebenen Ausgabe wird er als Autor nicht genannt. Die Publikation befasst sich mit der Erklärung ägyptischer Figuren und Hieroglyphen, wurde aber von der Kritik regelrecht verrissen. Rezensiert wurde es unter dem Stichwort Freimaurerei[^octavo-anhang-43-1], was wohl erklärt, warum Gilly das Werk besaß.
 
@@ -2893,6 +2915,7 @@
     year_ranges: [[1774, 1774]]
     publication_places: [Copenhagen]
     contributors: ["Butty, Henri d'Ursy"]
+    authorship: anonymous
   description: |
     Friedrich V. König von Dänemark (1723-66) galt als aufgeklärter Despot. Die Bronzestatue auf dem Amalienborgplatz wurde von der Dänisch-Asiatischen Kompanie gestiftet, die von Friedrich mit Privilegien ausgestattet worden war. Der Entwurf stammt von dem französischen Bildhauer Jacques François Joseph Saly (1717-76). Saly war schon 1752 wegen dieses Auftrags nach Kopenhagen berufen worden, wo er 1754 auch zum Direktor der Kunstakademie ernannt wurde. Saly hat selbst zwei Denkschriften zu dieser Statue verfasst, es handelt sich vermutlich um eine Übersetzung einer dieser beiden Schriften. Gegossen wurde die Statue von Pierre Gor (1720-73), der auch ein Reiterstandbild Ludwig XV. in Paris verfertigte (vgl. [Folio 69](/items/folio-69/)).
     Butty (?) entstammte vermutlich einer Familie aus Fribourg (CH). 
@@ -3144,6 +3167,7 @@
     year_ranges: [[1796, 1796]]
     publication_places: [Paris]
     contributors: []
+    authorship: unknown
   udk: "RK 1332"
   description: |
     Hierbei handelt es sich um einen umfangreichen Katalog einer Privatbibliothek, der keinen spezifisch architektonischen Bestand enthält und den F. Gilly vermutlich wie ein Bücherverzeichnis benutzte. Der Name Blondel ist in Frankreich sehr häufig und konnte nicht verifiziert werden. 
@@ -3474,6 +3498,7 @@
     year_ranges: [[1797, 1797]]
     publication_places: [Paris]
     contributors: ["Chemin-Dupontès, Jean-Baptiste"]
+    authorship: anonymous
   description: |
     Der Band enthält religiöse Gedichte und Lieder.
   catalogue_references:
@@ -3500,6 +3525,7 @@
     year_ranges: [[1796, 1796]]
     publication_places: [Basel]
     contributors: ["Chemin-Dupontès, Jean-Baptiste"]
+    authorship: anonymous
   description: |
     Die Schrift enthält Essays und Gedichte.
   catalogue_references:
@@ -4014,6 +4040,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   udk: "RK 2021"
   description: |
     Die Sammlung ist schwer einzuordnen. Es handelt sich in jedem Fall nicht um ein Konvolut unterschiedlicher Provenienz. Aufgenommen sind Grundrisse und Fassaden, gelegentlich auch Schnitte, überwiegend von Kirchen und Palästen, jeweils mehrere Tafeln pro Objekt. Keines davon scheint einem realisierten Bau zuzuordnen zu sein. Die Projekte sind nicht beschriftet, aber mit Großbuchstaben gekennzeichnet, aus denen die Zusammengehörigkeit der Pläne hervor geht. Beim Binden ist das aber offenbar nicht aufgefallen, weil die Reihenfolge des Alphabets nicht eingehalten wurde. Verwendung fanden die Buchstaben von A bis R, wobei I doppelt vergeben wurde. Dass die Buchstaben S bis Z fehlen, lässt möglicherweise darauf schließen, dass die "Collection" nicht vollständig ist. Die Bemerkung im Verzeichnis 1801 "sehr alt" ist nicht nachvollziehbar. Es dürfte sich hierbei um Stiche aus dem letzten Drittel des 18. Jahrhundert handeln, die wohl aus Frankreich stammen.
@@ -5098,6 +5125,7 @@
     year_ranges: [[1747, 1747]]
     publication_places: [Paris]
     contributors: ["Dézailler d'Argensville, Antoine-Joseph"]
+    authorship: anonymous
   description: |
     Die Schrift befasst sich mit barocken Ziergärten, erschien erstmals anonym in Paris 1709 und wurde zunächst dem Architekten Alexandre Jean-Baptiste Le Blond (1679-1719) zugeschrieben, der aber nur die Zeichnungen lieferte. Schon die dritte Auflage wurde erheblich erweitert und umfasst 482 Seiten. Dézailler (1680-1765), in erster Linie Kunstliterat, aber auch dilettierender Radierer, unterteilte diese Schrift in einen entwerferischen und einen ausführenden Teil, wobei Nutzpflanzen unberücksichtigt blieben, weil diese zu weit vom jeweiligen Haus entfernt seien, und deswegen "nicht dazu angetan [seien], seine Schönheit und Pracht zu vermehren".[^quarto-41-1] Gilt als erste französische Publikation, die auch "Pleasure Gardens" enthält[^quarto-41-2], der geometrische Gartenstil dominiert jedoch. Dieser blieb im übrigen auch in England bis ins erste Drittel des 18. Jahrhunderts weiter bestehen, wie englische Übersetzungen dieses Buches zeigen (1728 und 1743).[^quarto-41-3]
 
@@ -5310,6 +5338,7 @@
     year_ranges: [[1710, 1710]]
     publication_places: [Augsburg]
     contributors: ["Du Breuil, Jean", "Rembold, Johann Christoph"]
+    authorship: anonymous
   description: |
     Rembold (Daten unbekannt) war Silberdrechsler, Zeichner und Silberhändler in Augsburg, gestorben ist er in Berlin. Übersetzt wurde Jean Du Breuils anonym erschienene "La Perspective Pratique, Necessaire A Tous Peintres, Graveurs, Sculpteurs, Architectes, Orphevres, Brodeurs, Tapissiers, & autres qui se mêlent de desseigner [...] par un Relig. de la Comp. de Iesus", Paris 1642. Das Werk wurde mehrfach ergänzt, 1647 und 1649. Auch sind Ausgaben 1663 und 1679 bekannt.[^quarto-43-1]
     Über De Breuil (1602-70) ist wenig bekannt. Er entstammte einer Buchhändlerfamilie und trat dem Jesuitenorden bei. 
@@ -6513,6 +6542,7 @@
     year_ranges: [[1790, 1790]]
     publication_places: [Vienna]
     contributors: ["Gessner, Salomon"]
+    authorship: anonymous
   udk: "RK 0512"
   description: |
     Der Schweizer Gessner (1730-88) ist eher als Maler und Graphiker bekannt. Sein Vater war Verleger, Drucker und Buchhändler. Gessner sollte in dessen Fußstapfen treten, brach jedoch eine Buchhändlerlehre in Berlin ab und wandte sich der Kunst zu. In seiner Heimatstadt Zürich schloss er sich der sog. Dienstags-Compagnie an, eine Art Salon, in welchem sich junge Männer aus besseren Kreisen einmal wöchentlich trafen, um sich mit schöngeistigen Dingen zu beschäftigen, insbesondere mit der idyllischen Schäferdichtung der Antike (Theokrit, Longos). Die Idyllen sind kurze Prosastücke, die sich durch eine konfliktfreie und harmonische Weltsicht auszeichnen, mit einem gewissen Hang zum Sentimentalen. 
@@ -7182,6 +7212,7 @@
     year_ranges: [[1795, 1795]]
     publication_places: [Leipzig]
     contributors: ["Grohmann, Johann Gottfried", "Blümner, Heinrich"]
+    authorship: anonymous
   description: |
     Dieser zweiter Band umfasst die Buchstaben E bis I. Der erste Eintrag gilt dem Buchstaben "E." selbst, der der Kunstgattung Musik zugeordnet und wie folgt beschrieben wird: "Dieser Buchstabe ist die Benennung für die dritte Tonstufe der heutigen diatonischen Tonleiter, und macht von C., welches Intervall als die erste gilt, die grosse Terz aus." Dieser lexikalischen Erklärung schließt sich ein weiter Eintrag an, der der "Ebene" gilt und mit der "Schöne[n] Gartenkunst" verbunden wird: "So langweilig und ermüdend eine Ebene, als ein Ganzes an und für sich selbst, ist, so angenehm und unterhaltend kann sie werden, wenn der Gartenkünstler sich derselben als eines Theiles eines Ganzen gut zu bedienen weiss" (S. 349, Hervorhebung des Autors). Diesen beiden Einträgen folgen zwei weitere, die sich mit dem Begriff "Ebenmaass" und "Echinus" befassen und der Gattung Baukunst zugeordnet werden. Die Tatsache, dass in diesem "Handwörterbuch" - wie es auch bei Johann George Sulzers (1720-79) "Allgemeine Theorie der Schönen Künste" ([Octavo 37-40](/items/octavo-37-40/)) der Fall ist - allen dort behandelten Stichwörtern eine der bildenden Künste zugewiesen wird, belegt die Kenntnis der Herausgeber von der Veröffentlichung des Schweizer Gelehrten. Der Rezensent des ersten Bandes in der "Allgemeine[n] Literatur-Zeitung" von 1796 geht sogar darauf ein.[^octavo-99-2] Den Mehrwert dieses Werkes sieht der anonyme Rezensent in der Aktualisierung sowie in einer etwas kürzeren Fassung der Beiträge. Zudem hätten sich die Herausgeber des Handwörterbuches um eine vermehrte Erklärung der musikalischen Kunstwörter bemüht sowie zwei weiteren Gattungen (Gartenkunst, Deklamation), "Künste welche bey S.[ulzer] wenig oder nicht bearbeitet sind, einen grossern Raum und eine angemessenere Sorgfalt" gegeben.[^octavo-99-3] Kritisch äußert er sich aber zu den Artikeln zur allgemeinen Theorie der schönen Künste, die von Karl Heinrich Heydenreich (1764-1801) ([Octavo 32](/items/octavo-32/)) verfasst wurden: "[...] die von ihm verfertigten Artikel gerade diejenigen, aus denen die Classe von Lesern, für welche das Handwörterbuch bestimmt seyn kann, die wenigsten Belehrung schöpfen wird, [...]". Ein der kantischen Philosophie und insbesondere der "Critik der Urtheilskraft" (1790) ([Octavo 251](/items/octavo-251/)) geschuldeter Sprachduktus würde der Verständlichkeit dieser Beiträge schaden.[^octavo-99-4]
     Grohmann (1763-1805) war Kupferstecher, Kunsttheoretiker und hatte ab 1791 eine Professur für Philosophie in Leipzig inne. Er war auch als Übersetzer und Herausgeber mit enzyklopädischem Anspruch tätig. Bekannt wurde er als Herausgeber des „Ideenmagazins für Gartenliebhaber" (ab 1796).
@@ -7735,6 +7766,7 @@
     year_ranges: [[1738, 1738]]
     publication_places: [Leipzig, Hamburg]
     contributors: ["Heineken, Carl Heinrich (von)"]
+    authorship: anonymous
   description: |
     Heineken (1707-91) - seit 1749 von Heineken - war Kunstschriftsteller und -sammler, Bibliothekar, Direktor des Dresdener Kupferstichkabinetts, Diplomat, Kursächsischer Geheimer Kammerrat und Erb-, Lehn- und Gerichtsherr von Altdöbern.[^octavo-238-1] Er besuchte das Katharineum zu Lübeck, wo er mit den Werken von Gottfried Wilhelm (1646-1716) Leibniz und Christian Wolff [Christian Freiherr von Wolff] (1679-1754) in Berührung kam. Seit 1724 studierte er Literatur und Recht in Leipzig. Dort lernte er auch Johann Christoph Gottscheds (1700-66) Aufklärungsgedanken und die umfangreichen Kunstsammlungen der Messestadt kennen. 1730 wurde Heineken Hauslehrer für die Kinder des kurfürstlich-sächsischen Hofpoeten Johann Ulrich (von) König (1688-1744) in Dresden. Um 1733 wechselte er in den Haushalt des Ministers Aleksander Józef Sułkowski (1695-1762), dem er als Hofmeister bis zu dessen Sturz durch den kursächsischen Premierminister Heinrich Graf von Brühl (1700-63) diente. 1739 trat Heineken als Privatsekretär und Bibliothekar in den Dienst von Brühl, dessen Vertrauter er bald wurde und der ihm 1741 die Verwaltung seiner Kassen, Güter und Manufakturen in Sachsen übertrug. Heinekens Nachfolger im Amt des Direktors des Kupferstichkabinetts in Dresden wurde Christian Ludwig von Hagedorn (1712-80). Im Nekrolog auf das Jahr 1791 wird auf seine Herausgabe des verdeutschten Longin eingegangen, dabei aber das Jahr 1737 angegeben. Im selben Textpassus wird auf eine frühere Ausgabe, die anonym erschienen war, und auf eine spätere von 1742 Bezug genommen.[^octavo-238-2]
     Longin wurde fälschlich eine aus dem ersten nachchristlichen Jahrhundert stammende Schrift über das Erhabene zugeschrieben. 
@@ -7802,6 +7834,7 @@
     year_ranges: [[1786, 1786]]
     publication_places: [Bern]
     contributors: ["Heinzmann, Johann Georg"]
+    authorship: anonymous
   udk: "RK 0416-2.1786"
   description: |
     Die "Litterarische Chronik" war von Heinzmann (1757-1802) ins Leben gerufen worden, um entlegen publizierte deutschsprachige Aufsätze zu Themen der schönen Literatur, der Philosophie, Pädagogik und der deutschen Sprache zu sammeln. In diesem zweiten Band finden sich unter anderem Beiträge von Klopstock, Herder und Winckelmann. Dies erklärt die Tatsache, warum die Namen von Klopstock und Winckelmann auf dem Buchrücken vorkommen, nicht aber derjenige von Heinzmann. In der Vorrede, die von letzterem verfasst wurde, geht dieser auf den Zweck seines Vorhabens ein: "[...] kleine Aufsätze _deutscher Originale_, die in fliegenden Blättern oder in größeren Werken zerstreut liegen, zu sammlen." Das Unternehmen kam über drei Bände nicht hinaus. Heinzmann war gelernter Buchhändler und arbeitete unter anderem auch in der Buchhandlung, die das Werk verlegte. Wegen seiner politischen Gesinnung wurde er 1798 aus Bern ausgewiesen. Da er auch nicht nach Deutschland zurückkehren konnte, ging er vorübergehend nach Paris, bevor er wieder nach Bern zurückkehrte. Die meisten Schriften dieses Spätaufklärers sind anonym erschienen.
@@ -8059,6 +8092,7 @@
     year_ranges: [[1792, 1792]]
     publication_places: [Berlin]
     contributors: ["Hippel, Theodor Gottlieb von"]
+    authorship: anonymous
   description: |
     Hippel (1775-1843) war preußischer Beamter. Er zog früh zu seinem gleichnamigen Onkel nach Königsberg und wuchs hier in einer geistig anregenden Atmosphäre auf. Mit E. T. A. Hoffmann (1776-1822) verband ihn lebenslange Freundschaft. Seit 1791 studierte er Rechts- und Staatswissenschaften, unter anderem bei dem Kameralwissenschaftler Christian Jakob Kraus (1753-1807), und hörte auch Kant (1724-1804). Er ging 1795 als Auskultator[^octavo-74-1] zur "Regierung" (damals Gerichtsbehörde) in Marienwerder, wurde 1797 Referendar und war bis 1804 in verschiedenen Beamtenstellungen tätig. Unterdessen erbte er 1796 von seinem Onkel ein Vermögen, unter anderem die Güter Groß Leistenau. Seit 1804 widmete er sich der Landwirtschaft. Hippel nahm bereits 1798 als ritterschaftlicher Deputierter am Landtag in Königsberg teil und kam als solcher 1811 nach Berlin. Er verfasste eine Anzahl von staatswirtschaftlichen Denkschriften. Als Nachfolger von Friedrich Ludwig Georg von Raumer (1781-1873) wurde er 1811 zum Vortragenden Rat im Staatsministerium ernannt. Die folgenden Jahre sind durch seine Teilnahme an der Reform des preußischen Staates der Höhepunkt seines Lebens.
     Veranlasst wurde diese Schrift, wie er in seinen einführenden Bemerkungen schreibt, durch die Preisaufgabe der Königlichen Societät der Wissenschaften zu Göttingen vom 1. Juli 1791: "Was ist die Ursache, warum wenigsten in vielen Theilen von Deutschland Zierrathen an öffentlichen Gebäuden, Brücken, Geländern, Monumenten, Meilensäulen, Bäumen und Bänken in Alleen u. d. aus leerem Muthwillen öfter als in Italien und andern Ländern verdorben werden? und wie läßt sich diese wie es scheint nationelle Unart am sichersten und geschwindesten ausrotten?" ([o. S.](/sources/#abbr-o-s)).
@@ -8172,6 +8206,7 @@
     year_ranges: [[1780, 1780]]
     publication_places: [Ansbach]
     contributors: ["Hoffmann, Johann Leonhard"]
+    authorship: anonymous
   description: |
     Hoffmann (1740-1814) war als Zeichner und Maler vorwiegend in Erlangen tätig. Seine Schrift ist dem "Hochfürstlich-Brandenburg-Onolzbach- und Culmbachische[n] löbliche[n] Institut der Moral und schönen Wissenschaften zu Erlangen" zugeeignet. Der Onolzbach ist ein Bach, von dem sich der Name Ansbach ableitet. 
   catalogue_references:
@@ -9445,6 +9480,7 @@
     year_ranges: [[1759, 1759]]
     publication_places: [Leipzig]
     contributors: ["Krubsacius, Friedrich August"]
+    authorship: anonymous
   description: |
     Krubsacius' "Gedanken" erschienen im selben Jahr wie seine Abhandlung "Kurze Untersuchung des Ursprungs der Verzierungen".[^octavo-65-1] Eine verkürzte Fassung seiner Schrift von 1759 erschien ein Jahr später in der "Bibliothek der schönen Wissenschaften und der freyen Künste". Bereits 1747 veröffentlichte er einen Aufsatz mit dem Titel "Betrachtungen über den wahren Geschmack der Alten in der Baukunst, und über desselben Verfalls in neuern Zeiten".[^octavo-65-2] In diesem kurzen unbebilderten Text von nur 17 Seiten wendet sich der Autor gegen das "wilde" und "ungestaltete" Muschelwerk. Der Baukunst seiner Zeit wird dabei Verfall attestiert und ihr der "wahre Geschmacks der Alten", das heißt die griechische Kunst, als Vorbild entgegenhalten. Diese Gedanken nimmt Krubsacius in seinen über 10 Jahre später veröffentlichten "Gedanken" wieder auf und konkretisiert sie, indem er sie mit Bildern illustriert und ihnen ein zeitliches Schema unterlegt. Als Frontispiz seiner Veröffentlichung dient ein Kupferstich von Philippin (geb. Johanna Dorothea Sysangin [Sysang], 1729-91) mit der Darstellung einer Rocaille. Darauf verweist er mit den Worten "das ein nach itziger Mode künstlich verziertes Schild vorstellet" (S. 36, Anmerkung). Der Autor führt es als Exempel einer neumodischen Verzierung an, die er mit der Frage und Aufforderung verbindet: "daß sie dergleichen Auskehricht für eine Zierde gehalten haben? Wann werden wir denn einmal anfangen, diese lächerliche und ungleichseitige Verzierungsart abzuschaffen!" (S. 37). Damit sollte auch seine eigene Gegenwart charakterisiert werden, die er weiterhin als Verfallserscheinung deutet und diese wiederum mit der Ausbreitung des französischen Geschmacks verbindet. Bei seinen Darlegungen zum Ursprung der Verzierung argumentiert er kulturanthropologisch: "Die allerersten Verzierungen haben mit der Baukunst zugleich ihren Ursprung. Denn da die Schäfer ihre Hütten von Baumstämmen, Aesten und Zweigen erbaueten; so wollten sie solche nachher auch verzieren" (S. 14). Verbesserung und Vervollkommnung werden aber mit solchen Völkern wie den Chaldäern, Phöniziern und Ägyptern verbunden, die die hölzerne Hütte in Stein bauten. Dabei beruft er sich auf Johann Bernhard Fischer von Erlachs "Entwurff einer historischen Architectur" (1725) ([Folio 106](/items/folio-106/)). Den Griechen aber gebührt ihm zufolge der Verdienst, "die Baukunst in Regeln und endlich zu einer hohen Stufe der Vollkommenheit" gebracht zu haben (S. 16). Sein Plädoyer für ein Regelwerk in der Baukunst, das der Säulensyntax entsprechen sollte, und seine Kritik gegen den "Mischmasch" der Rocaille legitimiert er unter Berufung auf Vitruv. Aus dessen siebtem Buch referiert Krubsacius ausführlich (S. 17ff.). Vor diesem Hintergrund ist seine Kritik gegen einige französische Architekten wie Auge-Jacques Gabriel (1710-um 1782), Jacques-Germain Soufflot (1713-80) und insbesondere gegen Germain Boffrand (1667-1754), einen der ersten Vertreter der caractère-Lehre, verständlich. Abgeschlossen wird seine Abhandlung mit einem Anhang, der den Verzierungen aus Herculaneum gewidmet ist (S. 42ff.). Von dieser Publikation erschien ein Jahr später eine ausführliche Rezension in der "Bibliothek der schönen Wissenschaften und der freyen Künste".[^octavo-65-3]
     Von Krubsacius befanden sich in der Bibliothek F. Gillys weitere Veröffentlichungen ([Octavo 91](/items/octavo-91a/)). Nicht in der F. Gilly-Bibliothek ist eine weitere Publikation Krubsacius' enthalten, die aber im [OBD](/sources/#abbr-obd)-Verzeichnis vorhanden ist.[^octavo-65-4]
@@ -9573,6 +9609,7 @@
     year_ranges: [[1791, 1792]]
     publication_places: [Leipzig]
     contributors: ["Küttner, Carl Gottlob"]
+    authorship: anonymous
     note: "The date span follows the two volumes described. The full series extended to 1796."
   description: |-
     Das Werk wurde bei der Übergabe als nicht im Verzeichnis von 1801 aufgeführt protokolliert, bezeichnet als "Beyträge zur Kenntniß von England, 2 Bände".[^octavo-256-1]
@@ -10954,6 +10991,7 @@
     year_ranges: [[1737, 1740]]
     publication_places: [Verona]
     contributors: ["Maffei, Francesco Scipione"]
+    authorship: anonymous
   description: |
     Die "Osservazioni" sind eine Fortsetzung des "Giornal de'Letterati d'Italia" und inhaltlich breit aufgestellt. 
   catalogue_references:
@@ -11091,6 +11129,7 @@
     year_ranges: [[1741, 1741]]
     publication_places: [Berlin]
     contributors: ["Martin, David"]
+    authorship: anonymous
   description: |
     Das Neue Testament des französischen protestantischen Pastors Martin (1639-1721) erschien erstmals in Utrecht 1696. 
   catalogue_references:
@@ -11163,6 +11202,7 @@
     year_ranges: [[1797, 1797]]
     publication_places: [London]
     contributors: ["Mavor, William Fordyce"]
+    authorship: anonymous
   udk: "RK 1011"
   description: |
     Man kann mit Sicherheit annehmen, dass Gilly auf seiner Reise 1797/98 in Blenheim war und das Buch dort erworben hat. Die riesige 207 Meter lange Anlage von Blenheim Palace, 1705-25 von John Vanbrugh (1664-1726) für John Churchill Duke of Marlborough (1650-1722) errichtet, war schon während der Erbauungszeit eine touristische Attraktion. Sie gilt als Höhepunkt des englischen Spätbarock.
@@ -11870,6 +11910,7 @@
     year_ranges: [[1776, 1776]]
     publication_places: [Berlin]
     contributors: ["Millenet, Peter Heinrich"]
+    authorship: anonymous
   description: |
     Millenets (1748-88) anonym erschienene Schrift knüpft an Friedrich Nicolai (1733-1811) und dessen berühmte "Beschreibung der königlichen Residenzstädte Berlin und Potsdam [...]" von 1769 an, die F. Gilly in der dritten Auflage von 1786 besaß ([Octavo 177-178](/items/octavo-177-178/)). Nicolai war es auch, der in eben dieser dritten Auflage den Namen des anonymen Verfassers nennt. Millenet war Magistratsbaumeister und Senator in Berlin.[^octavo-116-1] Er setzt sich kritisch mit der preußischen Barockarchitektur auseinander und bemängelt vor allem Asymmetrien und überflüssigen Zierrat. Stattdessen fordert er eine Rückkehr zur "edlen Einfalt" der Griechen. Als Referenz zeitgenössischer Architekten führt er unter anderem Blondel [d. J.](/sources/#abbr-d-j), Piranesi, Le Roy, Soufflot und Nicolas Revett an. Millenets "Anmerkungen" werden in der Literatur als Beginn der Berliner Architekturkritik eingestuft.[^octavo-116-2]
 
@@ -12197,6 +12238,7 @@
     year_ranges: [[1700, 1700]]
     publication_places: [Rome]
     contributors: ["Montelatici, Domenico"]
+    authorship: anonymous
   description: |
     Die Villa Borghese auf dem Pincio in Rom war der Sommerpalast der Familie und steht in einem ausgedehnten Park. Erworben hatte das Gelände Kardinal Scipione Caffarelli-Borghese (1577-1633), ein Neffe von Papst Paul V. Der Bau wurde 1612 bis 1616 durch die Architekten Flaminio Ponzio (1560?-1613) und seinem Nachfolger Giovanni Vasanzio (um 1550-1621) errichtet. In der Casino genannten Villa war ursprünglich nur die Antiken- und Skulpturensammlung des Kardinals untergebracht, der auch vielfach Auftraggeber für Gianlorenzo Bernini (1598-1680) war, von dem sich einige Plastiken in der Sammlung befinden. 1682 wurde sie durch die Gemäldesammlung von Olimpia Aldobrandini (1623-81), die mit Paolo Borghese (1622-46) verheiratet war, erweitert. Der Bestand erhielt durch Napoleon erhebliche Verluste, vieles davon ist noch heute im Louvre in Paris.
     Montelatici (Daten unbekannt) war möglicherweise Kustode der Sammlung. 
@@ -13325,6 +13367,7 @@
     year_ranges: [[1768, 1768]]
     publication_places: [Berlin]
     contributors: ["Oesterreich, Matthias"]
+    authorship: anonymous
   description: |
     Oesterreich (1716-78) war "Inspector der großen königlichen Bilder-Gallerie zu Sans-Souci" und Verfasser mehrerer Schriften zu den Sammlungen im Potsdamer Schloss. Zu diesen gehört die 1764 erschienene "Beschreibung der königlichen Bildergallerie und des Kabinets im Sans-Souci". Das [OBD](/sources/#abbr-obd)-Verzeichnis von 1825 enthält die Schrift Österreichs "Beschreibung von den 7 neu erbauten Zimmern, 2 Sälen und 2 Gallerien in dem gewesenen Orangenhause in Sanssoucis, wie auch aller Alterthümer u. s. w. so darin befindelich", die 1777 in Potsdam erschien. Von Oesterreich sind im [Akademie-Katalog von 1854](/sources/#akademie-kat-1854) einige Werke verzeichnet, nicht aber dieses von 1768.
   catalogue_references:
@@ -14960,6 +15003,7 @@
     year_ranges: [[1784, 1784]]
     publication_places: [Leipzig]
     contributors: ["Reichard, Heinrich August Ottokar"]
+    authorship: anonymous
   description: |
     Der außerordentlich produktive Schriftsteller Reichard (1752-1828) verfasste einen viel benutzten und oft verlegten Reiseführer. Mit den Gletschern von Faucigny dürfte der Mont Blanc gemeint sein. 
   catalogue_references:
@@ -14999,6 +15043,7 @@
     year_ranges: [[1800, 1800]]
     publication_places: [Berlin]
     contributors: ["Reinhardt, François Joseph"]
+    authorship: anonymous
   description: |
     Es handelt sich um einen Bericht einer 1799 unternommenen Reise nach Dresden und Umgebung in 13 Briefen in französischer Sprache. Die Daten Reinhardts sind nicht bekannt. 
   catalogue_references:
@@ -15138,6 +15183,7 @@
     year_ranges: [[1791, 1791]]
     publication_places: [Berlin]
     contributors: ["Ribbe, Johann Christian"]
+    authorship: anonymous
   description: |
     Für das Charlottenburger Theater (1787-91 von Carl Gotthard Langhans) wurde 1790 der Maler Johann Christoph Kimpfel (1750-1805) mit dem Entwurf für einen Bühnenvorhang beauftragt, der unter anderem einen Apollontempel und Darstellungen von Musen aufwies.[^octavo-72-1] Ob es sich bei Ribbe um den Veterinär Johann Christian (1755-1828) handelt, ist unklar.
     Das Sendschreiben richtete sich vermutlich an den Porträtmaler Friedrich Carl Gröger (1766-1838), der seit 1785 in Lübeck ansässig war. Gröger war als Maler Autodidakt, bevor er 1789 an der Berliner Kunstakademie ein Studium aufnahm. In der Folge entwickelte er sich zu einem bedeutenden Portraitisten. 
@@ -15175,6 +15221,7 @@
     year_ranges: [[1771, 1771]]
     publication_places: [Zürich]
     contributors: ["Riedesel, Johann Hermann"]
+    authorship: anonymous
   udk: "RK 1018"
   description: |
     Riedesel (1740-84/85) war Kammerherr, Reiseschriftsteller und Diplomat.[^octavo-220-1] Nach einer Erziehung durch Hauslehrer studierte er Jura in Erlangen. Seine körperliche Konstitution verhinderte eine militärische Laufbahn. Im Dezember 1761 begann er eine Kavalierstour, die ihn nach Paris, wo er erste Kontakte zu Aufklärern knüpfte, und dann nach Italien führte. Hier entdeckte er sein Interesse an klassischen Altertümern. Mit Johann Joachim Winckelmann (1717-68), den er 1763 in Rom kennenlernte, entstand ein reger Schriftverkehr. Zwischenzeitlich kehrte Riedesel wieder nach Deutschland zurück. 1765 begab er sich für einige Zeit nach Lausanne. Gegen Ende desselben Jahres ging er wieder nach Italien. In Rom verbrachte er in engem Kontakt mit Winckelmann das darauffolgende Jahr. Anfang des Jahres 1767 begab er sich nach Neapel, wo er seine Großgriechenlandreise vorbereitete, die vom 17. März bis Juni desselben Jahres dauern sollte. Diese Reise steht im Mittelpunkt der beiden privaten Briefe (Sendschreiben), die er an Winckelmann richtete und die er in Form eines kleinen Büchleins, ohne Verfassernamen und Illustrationen, 1771 in Zürich unter dem Titel "Reise durch Sizilien und Großgriechenland" publizierte. Dem Titelblatt mit einer Vignette von Salomon Geßner (1730-88) folgt ein Widmungsblatt mit den Worten: "Seinem Freunde Winckelmann zugeeignet". Unmissverständlich macht Riedesel auf diese persönliche Form des Briefverkehrs mit Winckelmann aufmerksam, indem er das erste Sendschreiben mit den Worten beginnen lässt: "Das Sie mir erlauben, mein werthester Freund, Ihnen meine Anmerkungen über die vollbrachte Reise um Sicilien und das Königsreich Neapel mitzutheilen, so machen Sie sich gefaßt, verschiedenes, und nicht nur allein die Alterthümer, sondern auch andere Gegenstände betreffendes, zu hören." (S. 5). Dieser Anfang, der auch dem zweiten, im Umfang etwas kürzeren Sendschreiben ähnlich ist, lässt allzu deutlich erkennen, dass er mit seiner Veröffentlichung keine Fortführung der Reisebeschreibung im traditionellen Sinne beabsichtigte. Riedesel beschreibt die von ihm durchreisten Gegenden als "Mann von Stand und Welt und Erudition" und nicht primär als Archäologe. So steht er mit seinem Buch "am Beginn der modernen, nicht nur deutschen, sondern überhaupt transalpinen, nordischen Sizilienbetrachtung". Riedesel nannte sich selbst "un voyageur moderne".[^octavo-220-2]
@@ -15582,6 +15629,7 @@
     year_ranges: [[1797, 1797]]
     publication_places: [Paris]
     contributors: []
+    authorship: unknown
   udk: "RK 1034"
   description: |
     Ein Ausstellungskatalog der Teppiche und Gobelins, des Tafelgeschirrs und der Gemälde aus dem Schloss Saint-Cloud, westlich von Paris. Das Schloss mitsamt Park war 1787 von Ludwig XVI. (1754-93) für Marie Antoinette (1755-93) gekauft worden. Beide wurden in der französischen Revolution hingerichtet. Die Ausstellung hatte demnach einen politischen Hintergrund. 
@@ -15780,6 +15828,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   description: |
     Vermutlich eine gebundene Sammlung von Stichen. Als Buchtitel nicht verifizierbar. 
   catalogue_references:
@@ -16040,6 +16089,7 @@
     year_ranges: [[1792, 1792]]
     publication_places: [Nuremberg, Leipzig]
     contributors: ["Schad, Georg Friedrich Casimir von"]
+    authorship: anonymous
   description: |
     Anlass der 1791 stattgefundenen Reise war die Inbesitznahme Bayreuths durch Preußen. Der Triumphbogen entstand nach einem Entwurf des Bauinspektors Jacob Axel (Daten unbekann). Schad (1737-1793/95) war Jurist und Übersetzer und besaß einen Buchhandel in Nürnberg. 
   catalogue_references:
@@ -16475,6 +16525,7 @@
     year_ranges: [[1787, 1787]]
     publication_places: [Berlin]
     contributors: ["Schulz, Joachim Christoph Friedrich"]
+    authorship: anonymous
   udk: "RK 0998"
   description: |
     Schulz' Wegweiser durch ganz Europa, der kurz vor seiner Übersiedlung nach Paris entstand, wurde ein Jahr danach in der "Allgemeinen Literaturzeitung" rezensiert.[^octavo-151-1] Ohne Angabe eines Verfassers wird der Wegweiser in seinen verschiedenen Abschnitten kommentiert. Ganz zu Beginn hebt der Rezensent die Absicht des Verlegers, "das brauchbarste aus Büchern dieser Art in einem bequemen Taschenbuche [zu sammeln], das Reisende sich leicht anschaffen und mit sich führen könnten" (S. 250), besonders hervor. Dieser Zweck wäre mit diesem Wegweiser gut erfüllt. In den vier Abschnitten dieses Buches fände der Reisende die wichtigsten Informationen, die er für seine Reise nötig habe, so der Autor weiter. Tatsächlich gibt diese Veröffentlichung allgemeine Auskünfte über das Postwesen sowie Nachrichten von Maß-, Münzbezeichnungen und Geldwechseln. Hauptsächlich werden in dieser Publikation die europäischen Städte, in alphabetischer Reihenfolge geordnet, mit ihren Sehenswürdigkeiten einzeln beschrieben und unter Berücksichtigung der wichtigsten Literatur zu dem jeweiligen Land dargestellt. So wird zum Beispiel bei der Beschreibung Dublins und Irlands Richard Twiss' "A Tour in Ireland in 1775" von 1776 oder bei der Schilderung von Bern und der Schweiz das Werk von Jakob Samuel Wyttenbach "Instruction pour les voyageurs qui vont voir les glaciers et les Alpes du Canton Berne" von 1777 verwendet.
@@ -17049,6 +17100,7 @@
     year_ranges: [[1798, 1798]]
     publication_places: [Tübingen]
     contributors: ["Stegmann, Karl Joseph (Carl J.)"]
+    authorship: anonymous
   udk: "RK 1014"
   description: |
     Stegmann (1767-1837) stammte aus Schlesien. Die Jahre 1796 und 1797 verbrachte er in Italien. Der Reisebericht darüber erfuhr eine wohlwollende und ausführliche Rezension in der Allgemeinen Literatur-Zeitung.[^octavo-anhang-70-1] Nach seiner Rückkehr arbeitete er unter anderem als Übersetzer in Zürich und als Mitarbeiter verschiedener Literaturzeitungen. 1804 siedelte er nach Ulm über und wurde hochgeschätzter Chefredakteur der "Allgemeinen Zeitung", eines der einflussreichsten politischen Blätter in Deutschland.[^octavo-anhang-70-2]
@@ -18197,6 +18249,7 @@
     year_ranges: [[1773, 1773]]
     publication_places: [Lemgo]
     contributors: ["Unzer, Ludwig August"]
+    authorship: anonymous
   description: |
     Unzer (1748-74) war Dichter und Kunstkritiker.[^octavo-68-1] Von 1768 bis 1771 studierte er Rechtswissenschaft in Halle (Saale). Die Schrift "Ueber die chinesischen Gärten" bildet thematisch eine Ausnahme in seinem ansonsten sehr ausgedehnten Œuvre. Der Autor behandelt den chinesischen Garten vor dem Hintergrund der Publikationen englischer Autoren wie Henry Home Kames (1696-1782) oder William Chambers (1722-96). Homes "Elements of Criticism" (1761) wurde bereits 1772 von Johann Nikolaus Meinhard (1727-56) ins Deutsche übersetzt.[^octavo-68-2] Unzer rezipierte sowohl Homes Werk als auch Chambers "A Dissertation on Oriental Gardening" (1772). Die deutsche Übersetzung von Chambers Abhandlung (vgl. beigebunden [Octavo 91](/items/octavo-91c/), [Krubsacius](/items/octavo-91a/)) erschien zwei Jahre nach Unzers Buch. Dies macht die Besonderheit von Unzers schmaler Abhandlung aus, die merkwürdigerweise in den einschlägigen Nachschlagewerken zur Architekturtheorie und Gartenkunst nicht rezipiert wurde. Unzer unterscheidet bei seiner Betrachtung des chinesischen Gartens zwischen dem Schönen und dem Erhabenen, dem Reizenden und dem Mannigfaltigen und somit zwischen verschiedenen menschlichen Empfindungen und Stimmungslagen, auch die Imagination kommt bei ihm zur Sprache. Er fasst den Garten als Bild der verschönerten Natur auf: "Wo sich aber die Natur nicht verschönern läßt, muß die Imagination alle ihre Kräfte anspannen, um aus dem Nichts so zu sagen etwas Neues hervorzuschaffen" (S. 19).
 
@@ -19302,6 +19355,7 @@
     year_ranges: [[1796, 1796]]
     publication_places: [Berlin]
     contributors: ["Wackenroder, Wilhelm Heinrich", "Tieck, Ludwig"]
+    authorship: anonymous
     note: "The bibliography corrects 1797 to 1796."
   description: |
     Wackenroder (1773-98) war Dichter und studierte zunächst Theologie und Philologie in Halle und Göttingen, nahm dann aber, begleitet von seinem Freund Ludwig Tieck (1773-1853), ein Jurastudium in Erlangen auf. Bald wandte er sich wieder der Literatur zu und bildete seine musikalischen Fähigkeiten aus. 1794 wurde er Kammergerichtsassesor in Berlin und schrieb nebenbei literarische Aufsätze, die zunächst anonym veröffentlicht wurden. Nach seinem frühen Tod 1798 publizierte Tieck weitere Werke seines Freundes.
@@ -20270,6 +20324,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   identification_status: "nicht verifiziert"
   title_source: "Verzeichnis 1801"
   catalogue_as_transcribed: "Collection (sans titre) de 198 planches, contenants les desseins de diverse meubles, & ornament de portes, cheminés, & fenêtres."
@@ -20293,6 +20348,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   identification_status: "nicht verifiziert"
   title_source: "Verzeichnis 1801"
   identification_note: "Vermutlich gebundene Sammlungen von Kupferstichen"
@@ -20315,6 +20371,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   identification_status: "nicht verifiziert"
   title_source: "Verzeichnis 1801"
   identification_note: "Vermutlich gebundene Sammlungen von Kupferstichen"
@@ -20337,6 +20394,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   identification_status: "nicht verifiziert"
   title_source: "Verzeichnis 1801"
   identification_note: "Vermutlich gebundene Sammlungen von Kupferstichen"
@@ -20363,6 +20421,7 @@
     year_ranges: []
     publication_places: []
     contributors: []
+    authorship: unknown
   identification_status: "nicht verifiziert"
   title_source: "Verzeichnis 1801"
   catalogue_as_transcribed: "Collection des facades & plans de divers maisons, blos Kupfer"

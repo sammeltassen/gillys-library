@@ -4,7 +4,7 @@ ai_tooltips:
   place indexing: AI matched places in the imprint and notes to standard names for the catalogue filters.
   language indexing: AI identified the language of the historical work from the edition, title and research notes. This can be uncertain for unidentified works.
   subject indexing: AI assigned English subject terms based on the title and research notes.
-  contributor indexing: AI identified individual contributors in the bibliographic credits for searching and filtering.
+  contributor indexing: AI indexed the names in the bibliographic credits and used the research notes and title pages to distinguish anonymous publication from missing author information. The original credit above preserves roles and qualifications.
   indexing: AI prepared this note to explain an indexing decision or uncertainty.
   title assessment: AI compared the 1801 entry with the bibliography to identify missing, incomplete or incorrect titles.
   reading of the 1801 scan: AI helped read the original sale catalogue scan. The researchers’ transcription is also available on the item page.
@@ -16,6 +16,16 @@ ai_tooltips:
   edition review: AI helped assess this digital copy, its availability and how closely it matches the catalogue entry.
   bibliographic additions: AI helped identify sources cited in the research notes but missing from the printed bibliography.
   addition to the online bibliography: AI helped identify this source after publication. Follow the supporting evidence to check the match.
+
+formats:
+  folio: Folio
+  quarto: Quarto
+  octavo: Octavo
+  kleinformat: Small format
+
+authorship:
+  anonymous: Anonymous
+  unknown: Unknown author
 
 languages:
   de: German

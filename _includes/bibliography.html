@@ -1,19 +1,30 @@
+{% assign analysis = include.item.analysis %}
+{% assign format_key = include.item.catalogue_location.format %}
 <table class="metadata">
-  {% if page.layout != 'item' and include.item.author and include.item.author != '-' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endif %}
-  <tr><th scope="row">Bibliographic title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
+  <tr><th scope="row">Title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
+  <tr><th scope="row">Authors and <span class="label-with-tag">contributors {% include ai-tag.html context="contributor indexing" %}</span></th><td class="author">
+    {% for name in analysis.contributors %}
+      <div><a href="{{ '/' | relative_url }}?author={{ name | url_encode }}">{{ name | escape }}</a></div>
+    {% endfor %}
+    {% if analysis.authorship %}
+      <div><a href="{{ '/' | relative_url }}?author={{ analysis.authorship }}">{{ site.data.metadata.authorship[analysis.authorship] }}</a></div>
+    {% endif %}
+  </td></tr>
   {% if include.item.publisher and include.item.publisher != '-' %}<tr><th scope="row">Imprint{% if english.publisher %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td class="publisher">{% include metadata-value.html value=include.item.publisher translation=english.publisher %}</td></tr>{% endif %}
   {% if page.layout == 'item' %}
-    {% assign analysis = include.item.analysis %}
-    <tr><th scope="row">Publication year {% include ai-tag.html context="year indexing" %}</th><td>
-      {% for period in analysis.year_ranges %}
-        <a href="{{ '/' | relative_url }}?from={{ period[0] }}&amp;to={{ period[1] }}">{{ period[0] }}{% if period[1] != period[0] %}–{{ period[1] }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
-      {% else %}<a href="{{ '/' | relative_url }}?year=undated">Undated</a>{% endfor %}
-    </td></tr>
     <tr><th scope="row">Place of publication {% include ai-tag.html context="place indexing" %}</th><td>
       {% for place in analysis.publication_places %}
         <a href="{{ '/' | relative_url }}?place={{ place | url_encode }}">{{ place | escape }}</a>{% unless forloop.last %}, {% endunless %}
       {% else %}<a href="{{ '/' | relative_url }}?place=unknown">No place recorded</a>{% endfor %}
     </td></tr>
+    <tr><th scope="row">Publication year {% include ai-tag.html context="year indexing" %}</th><td>
+      {% for period in analysis.year_ranges %}
+        <a href="{{ '/' | relative_url }}?from={{ period[0] }}&amp;to={{ period[1] }}">{{ period[0] }}{% if period[1] != period[0] %}–{{ period[1] }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
+      {% else %}<a href="{{ '/' | relative_url }}?year=undated">Undated</a>{% endfor %}
+    </td></tr>
+  {% endif %}
+  <tr><th scope="row">Format</th><td><a href="{{ '/' | relative_url }}?format={{ format_key }}">{{ site.data.metadata.formats[format_key] }}</a></td></tr>
+  {% if page.layout == 'item' %}
     <tr><th scope="row">Language {% include ai-tag.html context="language indexing" %}</th><td>
       {% for code in analysis.languages %}
         <a href="{{ '/' | relative_url }}?language={{ code }}">{{ site.data.metadata.languages[code] }}</a>{% unless forloop.last %}, {% endunless %}
@@ -24,13 +35,6 @@
         <a href="{{ '/' | relative_url }}?subject={{ subject | url_encode }}">{{ subject | escape }}</a>{% unless forloop.last %}, {% endunless %}
       {% endfor %}
     </td></tr>
-    {% if analysis.contributors.size > 0 and analysis.contributors.first != include.item.author %}
-      <tr><th scope="row">Contributors {% include ai-tag.html context="contributor indexing" %}</th><td>
-        {% for name in analysis.contributors %}
-          <div><a href="{{ '/' | relative_url }}?author={{ name | url_encode }}">{{ name | escape }}</a></div>
-        {% endfor %}
-      </td></tr>
-    {% endif %}
     {% if analysis.note %}
       <tr><th scope="row">Indexing note {% include ai-tag.html context="indexing" %}</th><td>
         {{ analysis.note | escape }}

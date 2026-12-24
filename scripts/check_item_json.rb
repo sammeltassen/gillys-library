@@ -24,6 +24,11 @@ abort "Missing Translator’s notes under Research" unless research.scan('name="
 abort "Unexpected public review priorities" if facets.include?("translation-reviews") || listing.include?('data-priority=')
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
 headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
+author_facet = listing[%r{<details class="facet" data-name="author".*?</details>}m].to_s
+abort "Missing authorship filters" unless author_facet.include?('data-field="contributors"') &&
+  JSON.parse(CGI.unescapeHTML(author_facet[/data-authorship="([^"]+)"/, 1])) == labels.fetch("authorship")
+formats = listing.scan(/name="format" value="([^"]+)"/).flatten
+abort "Incorrect format options" unless formats.sort == labels.fetch("formats").keys.sort
 place_facet = listing[%r{<details class="facet" data-name="place".*?</details>}m]
 abort "Missing place finder" unless place_facet.include?('class="facet-search"') &&
                                    place_facet.include?('data-field="publication_places"') && place_facet.include?('data-missing="No place recorded"')
@@ -264,6 +269,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect bibliographic title" unless record.dig("mainEntity", "name") == title &&
     record["name"] == title && CGI.unescapeHTML(headings.fetch(pid)) == title &&
     CGI.unescapeHTML(heading[%r{<h1[^>]*>(.*?)</h1>}m, 1]) == title
+  abort "#{pid}: linked author in heading" if heading.include?("?author=")
   groups = collections.select { |group| group.fetch("pids").include?(pid) }
   translated = english.fetch("items").fetch(pid, {})
   if translated["original_title"]
@@ -344,12 +350,29 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   expected_places = analysis["publication_places"].map { |place| [CGI.escape(place), CGI.escapeHTML(place)] }
   expected_places = [["unknown", "No place recorded"]] if expected_places.empty?
   abort "#{pid}: incorrect publication place links" unless place_links == expected_places
-  { "author" => "contributors", "subject" => "subjects" }.each do |param, field|
-    analysis[field].each do |value|
-      abort "#{pid}: missing #{param} link for #{value}" unless html.include?(%Q(?#{param}=#{CGI.escape(value)}"))
-    end
+  analysis["subjects"].each do |value|
+    abort "#{pid}: missing subject link for #{value}" unless html.include?(%Q(?subject=#{CGI.escape(value)}"))
   end
+  status = analysis["authorship"]
+  names = analysis.fetch("contributors")
+  if names.empty?
+    expected_status = item["author"].to_s.start_with?("Anonym") ? "anonymous" : "unknown"
+    abort "#{pid}: incorrect authorship status" unless status == expected_status
+  elsif status && status != "anonymous"
+    abort "#{pid}: named contributors with unknown authorship"
+  end
+  expected_authors = names.map { |name| [CGI.escape(name), CGI.escapeHTML(name)] }
+  expected_authors << [status, labels.fetch("authorship").fetch(status)] if status
+  format = item.dig("catalogue_location", "format")
+  format_link = %(href="#{base_path}/?format=#{format}">#{labels.fetch("formats").fetch(format)}</a>)
   bibliography_section = html[%r{<section aria-labelledby="bibliography">.*?</section>}m].to_s
+  [bibliography_section, detail].each do |section|
+    credits = section[%r{<td class="author">(.*?)</td>}m, 1].to_s
+    authors = credits.scan(%r{href="#{Regexp.escape(base_path)}/\?author=([^"]+)">([^<]+)</a>})
+    abort "#{pid}: incorrect contributor links" unless authors == expected_authors
+    abort "#{pid}: missing format link" unless section.include?(format_link)
+    abort "#{pid}: missing bibliographic title" unless section.include?('<td class="title">')
+  end
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   institution = labels.dig("udk", "institution")

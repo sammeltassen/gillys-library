@@ -177,6 +177,9 @@ Some websites cited in the footnotes have moved. The [web address log]({{ site.r
 `analysis.contributors`
 :   Searchable names from the author credit. These can include editors, translators and institutions. See the original credit for roles and uncertain attributions.
 
+`analysis.authorship`
+:   [Anonymous]({{ '/' | relative_url }}?author=anonymous) includes works published without an author’s name, even when the bibliography identifies a contributor. For example, [Octavo 63]({{ '/items/octavo-63/' | relative_url }}#bibliography) appears under both **Anonymous** and **Anderson, James**. [Unknown author]({{ '/' | relative_url }}?author=unknown) means the bibliography supplies no name and there is no clear evidence of anonymous publication.
+
 `analysis.year_ranges` · `analysis.note` · `analysis.note_source`
 :   Inclusive pairs of publication years from the imprint, research notes or cited scholarship. A single year appears twice in a pair. Separate pairs can represent individual volumes or alternative dates. A range search includes any overlapping pair. Undated works have an empty list and appear when the full period is selected. An optional note explains difficult cases and can link to its source.
 

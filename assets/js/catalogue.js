@@ -13,6 +13,7 @@
   const reset = document.querySelector('#catalogue-reset');
   const panel = document.querySelector('#filter-panel');
   const facetGroups = panel.querySelector('.facet-groups');
+  const authorship = JSON.parse(panel.querySelector('[data-authorship]').dataset.authorship);
   const compact = window.matchMedia('(max-width: 48rem)');
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
@@ -32,7 +33,7 @@
     analysis: JSON.parse(element.dataset.analysis),
     index: Number(element.dataset.index), format: element.dataset.format,
     canvas: Number(element.dataset.canvas ?? Infinity), y: Number(element.dataset.y ?? 0),
-    title: field(element, 'listing-title'), author: field(element, 'author')
+    title: field(element, 'listing-title'), author: field(element, 'credit') || field(element, 'author')
   }));
   const years = setupYears();
   const sections = [...panel.querySelectorAll('.facet')];
@@ -48,6 +49,12 @@
       const values = new Map();
       for (const record of records) {
         const entries = record.analysis[key];
+        // A work first published anonymously can also have named contributors.
+        const status = record.analysis.authorship;
+        if (name === 'author' && status) {
+          record.facets.add(token(status));
+          values.set(status, authorship[status]);
+        }
         if (!entries.length && container.dataset.missing) {
           record.facets.add(token('unknown'));
           values.set('unknown', container.dataset.missing);
@@ -233,7 +240,7 @@
       const withHeadings = (text, headings) => [text, ...headings.filter(value => !text.includes(value))].join(' ');
       engine.addAll(records.map(record => ({
         id: record.id, title: record.title, subjects: record.analysis.subjects.join(' '),
-        author: withHeadings(record.author, record.analysis.contributors),
+        author: withHeadings(record.author, [...record.analysis.contributors, authorship[record.analysis.authorship]].filter(Boolean)),
         transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
         lot: field(record.element, 'lot'),

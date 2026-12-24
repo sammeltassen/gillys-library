@@ -490,8 +490,9 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.metadata .label-with-tag { white-space: nowrap; }
 .record-body .metadata th {
-  width: 12rem;
+  width: 12.75rem;
   font-size: .94rem;
   text-wrap: balance;
 }

@@ -46,6 +46,7 @@ layout: default
                   <option value="all">Match all</option>
                 </select>
                 <div class="facet-options"{% if group.field %} data-field="{{ group.field }}"{% endif %}
+                  {% if name == 'author' %}data-authorship="{{ site.data.metadata.authorship | jsonify | escape }}"{% endif %}
                   {% if group.missing %}data-missing="{{ group.missing | escape }}"{% endif %}
                   {% if name == 'place' %}data-variants="{{ site.data.metadata.place_variants | jsonify | escape }}"{% endif %}>
                   {% if name == 'language' %}

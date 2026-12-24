@@ -9,6 +9,7 @@ Each of the 548 records in [the catalogue](../_data/index.yaml) has a separate `
 | `languages` | 548 | 512 with one identified language, 26 with several and 10 sets of plates without text |
 | `subjects` | 548 | One or more English tags, drawn from 96 distinct terms |
 | `contributors` | 522 | 493 distinct names, including people and corporate bodies. 96 entries have several contributors. |
+| `authorship` | 59 | 46 works under Anonymous, including 33 with named contributors, and 13 under Unknown author |
 | `year_ranges` | 541 | 484 single years, 50 continuous spans and 7 records with separate dates or periods |
 | `publication_places` | 538 | 91 distinct places. 500 records list one place, 35 list two and 3 list three. |
 | `note` | 35 | Short explanations of dates, places, edition choices and language assignments, with an optional `note_source` link |
@@ -23,6 +24,17 @@ The codes use ISO 639 two-letter forms where available, with `grc` for Ancient G
 **Subjects.** The tags cover topics, places, forms and genres. Architectural works can have both a general tag such as Architecture and a narrower one such as Architectural orders. Geographic terms describe the subject of the work. Printing places alone do not qualify. These tags are local access terms without authority identifiers. Review them as interpretations, particularly for anonymous works and titles supplied in brackets.
 
 **Contributors.** The index separates names divided by slashes, removes role markers for grouping and reconciles some supplied names and spelling variants. For example, records 59 and 312 share one Böttiger heading, and 98 and 99 group the French and German versions of Choiseul-Gouffier’s travels. The original credit remains visible with roles and qualifications. An empty list covers 13 anonymous entries and 13 with no named credit. The facet makes no claim that every contributor was an author or that similarly named people have been fully disambiguated.
+
+**Anonymous and unknown authors.** The optional `analysis.authorship` field adds a filter alongside the names in `analysis.contributors`. The two labels are never exported as personal names. The classifications refer to the work, including its original publication when the catalogue describes a later edition or translation. The contributor links can include editors or translators. A name in brackets alone is insufficient evidence of anonymity. For example, the title page of Octavo 51 explicitly names François Cointeraux.
+
+| Evidence | Catalogue entries |
+| --- | --- |
+| The credit begins with *Anonym* | The 13 entries at bibliography positions 19–31, including the longer credit for Quarto 74 |
+| The description, a footnote or a research remark mentions publication without a name | Folio 100, Quartos 41 and 43, Octavos 63, 68, 116, 151, 158, 220, 238 and 256, Anhang Octavos 43, 46, 70, 76, 86–91 and 110, Anhang Klein Format 11 and 13 |
+| The bibliography supplies names and a digitized title page omits personal credit or uses a generic description | Quarto 39, Octavos 65, 72, 74, 75, 83, 99, 128, 142, 155 and 170, Anhang Octavos 47, 74 and 148–153 |
+| No name supplied and no evidence of anonymous publication (`unknown`) | Folios 51, 71, 82, 83, 112 and 126, Quartos 49 and 58, Octavos 52 and 229, Klein Format 13, Anhang Klein Format 34 and 35 |
+
+The title-page judgments are provisional. A name may appear elsewhere in a volume. Octavo 99 credits a society of scholars on the title page of the digitized volume. The bibliography gives the same collective credit for Gilly’s volume. The attribution of Octavo 170 is tentative, and the bibliography describes anonymous publication as probable for Octavo 151. References to anonymous reviewers, other books or a possible source text do not establish anonymous publication of the catalogued work.
 
 **Years.** The year ranges follow the imprint in `publisher`, with abbreviated endings expanded and exceptional dates checked against the research notes. A date taken from a linked digital edition could refer to a different edition. A year in a sale description, a price quotation or a later catalogue is likewise insufficient on its own.
 
@@ -55,7 +67,7 @@ The 21 records with just a dash in `illustrations` display “No details given i
 
 ## Display and verification
 
-The contributor, year, place, language and subject links on an item page open the corresponding catalogue filter. Query parameters are `author`, `from`, `to`, `place`, `language` and `subject`. Searching within the contributor, place or subject list narrows the available choices. The main search includes the original imprint, normalized place and contributor names, and subjects. Without JavaScript, the static list, item metadata, notes and data downloads remain readable.
+The links in **Bibliographic details** open catalogue filters for `author`, `place`, `from`, `to`, `format`, `language` and `subject`. Use `?author=anonymous` or `?author=unknown` for the two authorship filters. For example, `?author=anonymous&author=Anderson%2C+James&author-match=all` selects Octavo 63. Searching within the contributor, place or subject list narrows the available choices. The main search includes the original imprint, normalized place and contributor names, and subjects. Without JavaScript, the static list, item metadata, notes and data downloads remain readable.
 
 Catalogue **Details** and **Copy and research notes** on item pages share the same rows for orientation, extent, illustrations, binding, ownership, annotations, remarks, other details and bibliography cross-references. English labels accompany the original wording. Item pages also give copy status, source and identification details, host volumes, variant transcriptions, catalogue entries and historical prices where available. Of 209 records with populated price references, two have only an unpriced citation. The site omits empty catalogue and price citations. The structured currency breakdowns and internal reference keys remain in the catalogue downloads.
 
