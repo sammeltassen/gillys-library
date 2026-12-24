@@ -48,16 +48,19 @@ layout: default
                 <div class="facet-options"{% if group.field %} data-field="{{ group.field }}"{% endif %}
                   {% if name == 'author' %}data-authorship="{{ site.data.metadata.authorship | jsonify | escape }}"{% endif %}
                   {% if group.missing %}data-missing="{{ group.missing | escape }}"{% endif %}
-                  {% if name == 'place' %}data-variants="{{ site.data.metadata.place_variants | jsonify | escape }}"{% endif %}>
+                  {% if name == 'place' %}data-variants="{{ site.data.metadata.place_variants | jsonify | escape }}"{% endif %}
+                  {% if name == 'provider' %}data-variants="{{ site.data.metadata.provider_variants | jsonify | escape }}" data-aliases="{{ site.data.metadata.provider_aliases | jsonify | escape }}"{% endif %}>
                   {% if name == 'language' %}
                     {% for language in site.data.metadata.languages %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ language[0] }}"><span>{{ language[1] | escape }}</span><small data-count></small></label>
                     {% endfor %}
                   {% endif %}
                   {% if name == 'provider' %}
-                    {% for provider in site.data.content_providers %}{% if provider[1].roles contains 'host' %}
-                      <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="provider-{{ provider[0] }}"><span>{{ provider[1].name | escape }}</span><small data-count></small></label>
-                    {% endif %}{% endfor %}
+                    {% for provider in site.data.content_providers %}
+                      {% assign option_key = provider[0] | prepend: 'provider-' %}
+                      {% if site.data.metadata.provider_aliases[option_key] %}{% continue %}{% endif %}
+                      <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ option_key }}"><span>{{ provider[1].name | escape }}</span><small data-count></small></label>
+                    {% endfor %}
                   {% elsif name == 'collection' %}
                     {% for group_text in site.data.collections %}
                       <label><input form="catalogue-controls" type="checkbox" name="{{ name }}" value="{{ group_text.id | escape }}"><span>{{ group_text.title | escape }}</span><small data-count></small></label>
@@ -114,6 +117,8 @@ layout: default
         {% assign english = site.data.display_english.items[item.pid] %}
         {% assign editions = site.data.digital | where: 'pid', item.pid %}
         {% assign identified = editions | where_exp: 'e', "e.status != 'unconfirmed'" %}
+        {% assign contributors = identified | map: 'contributor' | compact %}
+        {% assign providers = identified | map: 'provider' | concat: contributors | uniq %}
         {% assign has_iiif = false %}
         {% for edition in editions %}
           {% for link in edition.links %}
@@ -137,7 +142,7 @@ layout: default
           {% if item.identification_status %}unverified{% endif %}
           {% if item.inventory_title_missing %}missing{% endif %} {% if item.inventory_title_partial %}partial{% endif %} {% if item.inventory_title_incorrect %}incorrect{% endif %}
           {% if identified.size > 0 %}digital{% else %}no-digital{% endif %} {% if has_iiif %}iiif{% else %}no-iiif{% endif %}
-          {% for edition in identified %}provider-{{ edition.provider }} {% endfor %}
+          {% for provider in providers %}provider-{{ provider }} {% endfor %}
           {% if item.inventory_description_errors %}source-error{% endif %} {% if item.inventory_description_doubts %}source-doubt{% endif %}
           {% if sale %}gilly_1801{% endif %}
           {% for group_entry in page.facets.inventories.prices %}

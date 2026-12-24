@@ -42,6 +42,7 @@ facets:
       no-iiif: Without IIIF
   provider:
     label: Content provider
+    search: Find a host or institution
   inventories:
     label: Catalogues and holdings
     options:

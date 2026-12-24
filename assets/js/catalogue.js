@@ -14,6 +14,8 @@
   const panel = document.querySelector('#filter-panel');
   const facetGroups = panel.querySelector('.facet-groups');
   const authorship = JSON.parse(panel.querySelector('[data-authorship]').dataset.authorship);
+  const providerAliases = JSON.parse(panel.querySelector('[data-name="provider"] .facet-options').dataset.aliases || '{}');
+  const providerKey = value => providerAliases[value] ?? value;
   const compact = window.matchMedia('(max-width: 48rem)');
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
@@ -29,7 +31,7 @@
     return copy.textContent;
   }).join(' ').trim();
   const records = [...list.children].map(element => ({
-    id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/)),
+    id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/).map(providerKey)),
     analysis: JSON.parse(element.dataset.analysis),
     index: Number(element.dataset.index), format: element.dataset.format,
     canvas: Number(element.dataset.canvas ?? Infinity), y: Number(element.dataset.y ?? 0),
@@ -293,7 +295,7 @@
     years.restore(params);
     for (const { section, name, mode, options, finder } of facets) {
       if (finder) finder.value = '';
-      const values = params.getAll(name);
+      const values = name === 'provider' ? params.getAll(name).map(providerKey) : params.getAll(name);
       if (name === 'research' && values.includes('highlight')) values.push('surviving');
       mode.value = params.get(mode.name) === 'all' ? 'all' : 'any';
       for (const { input } of options) {

@@ -23,6 +23,19 @@ research = listing[%r{<details class="facet" data-name="research".*?</details>}m
 abort "Missing Translator’s notes under Research" unless research.scan('name="research" value="translator-notes"').one?
 abort "Unexpected public review priorities" if facets.include?("translation-reviews") || listing.include?('data-priority=')
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
+provider_facet = listing[%r{<details class="facet" data-name="provider".*?</details>}m].to_s
+provider_options = provider_facet.scan(%r{name="provider" value="provider-([^"]+)"><span>([^<]+)</span>})
+provider_aliases = JSON.parse(CGI.unescapeHTML(provider_facet[/data-aliases="([^"]+)"/, 1]))
+abort "Incorrect provider aliases" unless provider_aliases == labels.fetch("provider_aliases")
+expected_options = providers.filter_map do |key, entry|
+  [key, CGI.escapeHTML(entry.fetch("name"))] unless provider_aliases.key?("provider-#{key}")
+end
+abort "Missing searchable host and contributor options" unless provider_facet.include?('class="facet-search"') &&
+  provider_options.sort == expected_options.sort
+provider_variants = JSON.parse(CGI.unescapeHTML(provider_facet[/data-variants="([^"]+)"/, 1]))
+option_values = provider_options.map { |key, _| "provider-#{key}" }
+abort "Incorrect provider search variants or alias targets" unless provider_variants == labels.fetch("provider_variants") &&
+  ((provider_variants.keys | provider_aliases.values) - option_values).empty?
 headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
 lot_labels = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<span class="lot">((?:<span [^>]+>[^<]+</span> ?)+|[^<]+)</span>}m).to_h
 author_facet = listing[%r{<details class="facet" data-name="author".*?</details>}m].to_s
@@ -466,6 +479,11 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
 
   copies = record.fetch("mentions", [])
   originals = editions.fetch(pid, [])
+  # Count a provider once per work, including when a host also supplied a mirror.
+  identified = originals.reject { |edition| edition["status"] == "unconfirmed" }
+  expected_providers = identified.flat_map { |edition| edition.values_at("provider", "contributor") }.compact.uniq
+  actual_providers = tokens.fetch(pid).split.grep(/\Aprovider-/).map { |token| token.delete_prefix("provider-") }
+  abort "#{pid}: incorrect content provider facets" unless actual_providers.sort == expected_providers.sort
   ["Publication year", "Place of publication", "Language", "Subjects"].each do |field|
     abort "#{pid}: missing AI label for #{field}" unless html.include?(%(<th scope="row">#{field} <span class="ai-reference"))
   end
@@ -477,8 +495,11 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   imprints = html.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
   abort "#{pid}: incorrect digital edition imprints" unless imprints == originals.filter_map { |e| e["imprint"] }
   copies.zip(originals).each do |copy, edition|
+    abort "#{pid}: invalid host" unless providers.fetch(edition["provider"]).fetch("roles").include?("host")
     if edition["contributor"]
-      library = providers.fetch(edition["contributor"]).fetch("name")
+      source = providers.fetch(edition["contributor"])
+      abort "#{pid}: invalid contributing institution" unless source.fetch("roles").include?("contributor")
+      library = source.fetch("name")
       abort "#{pid}: incorrect contributing library" unless copy.dig("contributor", "name") == library && html.include?(CGI.escapeHTML(library))
     elsif copy.key?("contributor")
       abort "#{pid}: unexpected contributing library"

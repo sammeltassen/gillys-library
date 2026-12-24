@@ -38,6 +38,26 @@ languages:
   und: Undetermined
   zxx: Plates without text
 
+# Group the Max Planck host with the holding institute in the catalogue only.
+# Earlier links to the Amsterdam copies used the full Google Books credit.
+provider_aliases:
+  provider-mpg: provider-mpi-wissenschaftsgeschichte
+  provider-national-library-of-the-netherlands-original-from-the-university-of-amsterdam: provider-university-of-amsterdam
+
+# Common names and addresses for the Content provider search.
+provider_variants:
+  provider-ia: [archive.org]
+  provider-google: [books.google.com]
+  provider-mdz: [BSB, MDZ, Bavarian State Library, digitale-sammlungen.de]
+  provider-onb: [ÖNB, Austrian National Library]
+  provider-gallica: [BnF, gallica.bnf.fr]
+  provider-erara: [e-rara.ch, erara]
+  provider-sbb: [SBB, Berlin State Library]
+  provider-udk: [UdK, Berlin University of the Arts]
+  provider-mpi-wissenschaftsgeschichte: [Max Planck Institute for the History of Science, Max Planck Digital Library, MPIWG, MPG]
+  provider-university-of-amsterdam: [Universiteit van Amsterdam, UvA]
+  provider-radboud: [Digitale Bijzondere Collecties]
+
 # Alternate imprint spellings accepted by the place finder.
 place_variants:
   Amsterdam: [Amstelodami]

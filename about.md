@@ -277,6 +277,8 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 `provider` · `contributor`
 :   The host of the digital edition and, where credited, the institution that supplied the copy. For Google Books, the contributor comes from “Original from” in the volume’s bibliographic information. Where that credit names a local holding library, we use that library. Both fields use keys from the [content provider table]({{ site.repository_url }}/blob/main/_data/content_providers.yaml).
 
+    The **Content provider** filter searches both hosts and contributing institutions. For example, [Getty Research Institute]({{ '/' | relative_url }}?provider=provider-getty) finds works digitized from Getty copies on the Internet Archive. Each work counts once per institution, even if several volumes or copies are available.
+
 `title` · `date` · `imprint` · `volume`
 :   Title, publication date and imprint of the digitized edition. The repository’s `volume` label can identify a volume, part or copy.
 
