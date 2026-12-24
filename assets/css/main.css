@@ -481,10 +481,84 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .listing-title:hover, .listing-title:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
 .record-body { margin-top: 1.25rem; overflow-wrap: anywhere; }
 .metadata th { width: 9rem; }
+.record-body .metadata th {
+  width: 12rem;
+  font-size: .94rem;
+  text-wrap: balance;
+}
+.description .read-more { white-space: nowrap; }
 .metadata th, .metadata td { vertical-align: baseline; }
 /* Markdown can wrap a value in a paragraph, including inside repeated entries. */
 .metadata td p:first-child { margin-top: 0; }
 .metadata td p:last-child, .metadata .footnotes ol { margin-bottom: 0; }
+.source-list { position: relative; }
+.ai-reference { padding-block: .2em; }
+.translation-review {
+  --review-color: #297c9d;
+  padding-block: .2em;
+}
+.translation-review mark {
+  color: inherit;
+  background: color-mix(in srgb, var(--review-color) 13%, transparent);
+  padding: 0;
+  text-decoration: underline dotted var(--review-color) .1em;
+  text-underline-offset: .15em;
+  cursor: help;
+}
+.translation-review:is(:hover, :focus-within) mark {
+  background: color-mix(in srgb, var(--review-color) 24%, transparent);
+}
+.translation-review mark:focus-visible { outline: 2px solid var(--review-color); }
+.translation-review [role="tooltip"] strong {
+  display: block;
+  margin-bottom: .2rem;
+  font-size: .88rem;
+}
+@media (prefers-color-scheme: dark) {
+  .translation-review { --review-color: #86cfe6; }
+}
+:is(.source-reference, .ai-reference, .translation-review) [role="tooltip"] {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  margin-top: 1.55rem;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(31rem, 100%);
+  max-height: 48vh;
+  overflow: auto;
+  padding: .65rem .85rem;
+  border: 1px solid var(--border);
+  background: var(--background-body);
+  box-shadow: 0 .25rem 1rem #0002;
+  color: var(--text-main);
+  font-size: .95rem;
+  letter-spacing: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  user-select: text;
+}
+:is(.source-reference, .ai-reference, .translation-review):is(:hover, :focus-within, .leaving):not(.dismissed) [role="tooltip"] { display: block; }
+:is(.source-reference, .ai-reference, .translation-review) [role="tooltip"][style] { margin-top: 0; }
+@supports (anchor-scope: --reference) {
+  :is(.source-reference, .ai-reference, .translation-review) { anchor-name: --reference; anchor-scope: --reference; }
+  :is(.source-reference, .ai-reference, .translation-review) [role="tooltip"]:not([style]) {
+    position-anchor: --reference;
+    top: anchor(bottom);
+    left: clamp(0px, anchor(left), 100% - min(31rem, 100%));
+    margin: 0;
+    position-try-fallbacks: flip-block;
+  }
+}
+@media print {
+  :is(.source-reference, .ai-reference, .translation-review) [role="tooltip"] { display: none !important; }
+  .translation-review mark { background: none; text-decoration: none; }
+}
 .ai-tag {
   display: inline-block;
   vertical-align: .1em;
@@ -496,10 +570,54 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   letter-spacing: .04em;
   text-decoration: none;
 }
-.ai-tag:is(:hover, :focus-visible) {
+a.ai-tag:is(:hover, :focus-visible) {
   color: var(--links);
   border-color: currentColor;
   text-decoration: none;
+}
+/* The radio group works locally even without JavaScript. Older browsers
+   without :has() show both texts, with their respective labels. */
+.translation-options {
+  display: none;
+  align-items: baseline;
+  gap: 1.15rem;
+  font-size: .94rem;
+  color: var(--text-muted);
+}
+.translation-options label { position: relative; margin: 0; cursor: pointer; }
+.translation-options input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.translation-options span { display: inline-block; padding: .2rem 0; border-bottom: 1px solid transparent; }
+.translation-options label:hover span,
+.translation-options input:checked + span { color: var(--text-bright); border-color: currentColor; }
+.translation-options input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 3px; }
+.record-body .translation-options { margin-bottom: .85rem; }
+.version-label { margin-bottom: .4rem; font-size: .88rem; color: var(--text-muted); }
+.version-text > :first-child { margin-top: 0; }
+.version-text > :last-child { margin-bottom: 0; }
+.version-text blockquote {
+  margin: 1em 0;
+  padding: .15em 0 .15em clamp(.75em, 2vw, 1.25em);
+  border-left: .18em solid var(--border);
+  font-style: normal;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.version-text blockquote > p {
+  margin: 0;
+  white-space: pre-line;
+}
+.version-text blockquote > p + p { margin-top: .8em; }
+.translation + .original { margin-top: .9rem; }
+.translation-tag { display: none; }
+@supports selector(:has(*)) {
+  .translation-options { display: flex; }
+  :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .translation-tag { display: inline; }
+  :is(.item-page, .record-body):has(.translation-options [value=en]:checked) .original,
+  :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .translation,
+  :is(.item-page, .record-body):has(.translation-options [value=both]:not(:checked)) .version-label { display: none; }
+  :is(.item-page, .record-body):has(.translation-options [value=de]:checked) .original { margin-top: 0; }
+  /* When both previews continue, one link below the pair is enough. */
+  .record-body:has([value=both]:checked) .description:has(.original .read-more) .translation .read-more { display: none; }
 }
 .metadata u, .item-description u {
   text-underline-offset: .12em;
@@ -638,6 +756,11 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 @media (scripting: none) {
   .catalogue-layout { display: block; }
   .catalogue-tools { display: none; }
+}
+@media (max-width: 36rem) {
+  .record-body .metadata tr { display: block; margin: .75rem 0; }
+  .record-body .metadata th, .record-body .metadata td { display: block; width: auto; padding: 0; }
+  .record-body .metadata th { margin-bottom: .12rem; }
 }
 @media (max-width: 32rem) {
   .reading-text .portrait { float: none; width: 13rem; margin: 1rem auto; }

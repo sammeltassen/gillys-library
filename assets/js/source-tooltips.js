@@ -1,7 +1,7 @@
 // CSS handles visibility without scripting. Keep the text beside the link
 // and within the reading column, including when a citation wraps.
 (() => {
-  const references = document.querySelectorAll('.source-reference');
+  const references = document.querySelectorAll('.source-reference, .ai-reference, .translation-review');
   if (!references.length) return;
 
   function position(reference) {
@@ -32,7 +32,7 @@
     });
     reference.addEventListener('focusin', show);
   }
-  const active = () => document.querySelectorAll('.source-reference:is(:hover, :focus-within, .leaving)');
+  const active = () => document.querySelectorAll(':is(.source-reference, .ai-reference, .translation-review):is(:hover, :focus-within, .leaving)');
   window.addEventListener('resize', () => active().forEach(position));
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') active().forEach(ref => ref.classList.add('dismissed'));

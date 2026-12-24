@@ -1,8 +1,9 @@
 <section class="item-collection" aria-labelledby="collection">
   <h2 id="collection">Collection{% if include.collections.size > 1 %}s{% endif %}</h2>
   {% for entry in include.collections %}
-    <h3><a href="{{ '/' | relative_url }}?collection={{ entry.id | url_encode }}">{{ entry.title | escape }}</a></h3>
-    <div class="item-description" lang="de">{% include metadata-value.html value=entry.text markdown=true %}</div>
+    {% assign introduction = site.data.display_english.collections[entry.id] %}
+    <h3><a href="{{ '/' | relative_url }}?collection={{ entry.id | url_encode }}">{{ entry.title | escape }}</a>{% if introduction %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</h3>
+    <div class="item-description" lang="de">{% include metadata-value.html value=entry.text markdown=true translation=introduction %}</div>
     {% if entry.pids.size > 1 %}
       <details class="related-works">
         <summary><h4>Other works in this collection ({{ entry.pids.size | minus: 1 }})</h4></summary>

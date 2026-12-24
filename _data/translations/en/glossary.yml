@@ -1,0 +1,96 @@
+# Editorial guidance keyed to _data/sources.yml, not automatic substitutions.
+abbreviations:
+  abbr-abb: illustration
+  abbr-anm: note
+  abbr-aufl: edition
+  abbr-bd: volume
+  abbr-bde: volumes
+  abbr-bdn: volumes
+  abbr-bl: leaf or leaves for foliation, sheet or sheets for prints
+  abbr-bzw: or, respectively, or as appropriate to the context
+  abbr-ca: about
+  abbr-d-ae: the Elder
+  abbr-d-h: that is
+  abbr-d-j: the Younger
+  abbr-dt: German
+  abbr-etc: and so on
+  abbr-exempl: copy
+  abbr-f: and the following page
+  abbr-fol: folio
+  abbr-fr: French
+  abbr-gd: Generaldirektorium
+  abbr-gen: known as
+  abbr-gr-groschen: groschen in a price, otherwise check for große
+  abbr-gr-gross: large
+  abbr-gsta: Geheimes Staatsarchiv
+  abbr-h: issue or part
+  abbr-ha: main division
+  abbr-hg-herausgegeben: edited by
+  abbr-hg-hgg: editor or editors
+  abbr-inv: inventory
+  abbr-ital: Italian
+  abbr-jh: century
+  abbr-kat: catalogue
+  abbr-korr: corrected
+  abbr-m-k: with engraved plates
+  abbr-n-chr: of the Common Era
+  abbr-n-n: name unknown
+  abbr-no: number
+  abbr-nr: number
+  abbr-o-j: undated
+  abbr-o-o: no place of publication given
+  abbr-o-s: unnumbered pages
+  abbr-obd: Ober-Bau-Deputation
+  abbr-pag: page or paginated
+  abbr-pk: Prussian Cultural Heritage
+  abbr-rthl: Reichsthaler
+  abbr-s: see
+  abbr-s-o: see above
+  abbr-s-u: see below
+  abbr-sgr: Silbergroschen
+  abbr-sh: shilling
+  abbr-slg: collection
+  abbr-sp: column
+  abbr-t: part
+  abbr-tf-taf: plate
+  abbr-thl: thaler
+  abbr-u: and
+  abbr-u-a: among others, or and others
+  abbr-ub: university library
+  abbr-udk: Berlin University of the Arts
+  abbr-v: verso
+  abbr-v-a: above all
+  abbr-v-chr: before Christ
+  abbr-verb: improved
+  abbr-verm: enlarged (vermehrt), or presumably when short for vermutlich
+  abbr-vgl: see or compare
+  abbr-vol: volume
+  abbr-z-t: in part
+  abbr-zit: cited
+# In references, use the short form before the number. Preserve quoted material.
+reference_forms:
+  page: p.
+  pages: pp.
+  volume: vol.
+  volumes: vols.
+  number: no.
+  numbers: nos.
+  column: col.
+  columns: cols.
+  folio: fol.
+  folios: fols.
+  note: n.
+  notes: nn.
+  edition: ed.
+terms:
+  S.: page or pages in a bibliographical reference
+  OPAC: online public access catalogue
+  Signatur: shelfmark
+  Kupfer: copper engraving or engraved plate
+  Titelvignette: title-page vignette
+  Originaleinband: original binding
+  Innendeckel: inside cover
+  Übergabe: handover
+  verlagert oder Verlust nicht geklärt: It is unclear whether the work was moved elsewhere or lost.
+  konnte nicht nachgewiesen werden: could not be traced
+  vermutlich: probably

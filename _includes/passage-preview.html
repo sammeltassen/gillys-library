@@ -2,13 +2,13 @@
 {% if include.target.image %}{% assign scan = include.target.image | relative_url %}{% endif %}
 {% if include.target.role %}
   <div>
-    {% include ai-tag.html context="catalogue review" %}
     {% case include.target.role %}
       {% when 'cross_reference' %}Catalogue cross-reference.
       {% when 'disputed' %}The work is absent from the reported page.
       {% when 'shared_reference' %}This reference covers more than one record.
       {% when 'located_elsewhere' %}The bibliography cites page {{ include.target.cited_page }}. The entry appears on page {{ include.target.page }}.
     {% endcase %}
+    {% include ai-tag.html context="catalogue review" %}
   </div>
 {% endif %}
 <a class="manifest source-link{% if include.target.xywh %} inventory-clipping{% endif %}" href="{{ scan | escape }}" data-viewer="{% include viewer-url.html manifest=include.manifest target=include.target %}">

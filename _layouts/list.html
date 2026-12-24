@@ -110,6 +110,7 @@ layout: default
     <section class="catalogue-results" aria-label="Catalogue results">
       <ul id="catalogue-list" class="list">
       {% for item in site.data.index %}
+        {% assign english = site.data.display_english.items[item.pid] %}
         {% assign editions = site.data.digital | where: 'pid', item.pid %}
         {% assign identified = editions | where_exp: 'e', "e.status != 'unconfirmed'" %}
         {% assign has_iiif = false %}
@@ -126,6 +127,7 @@ layout: default
         {% assign sale = site.data.catalogue_targets.gilly_1801[item.pid] | first %}
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
         {% capture facets %}{{ item.catalogue_location.format }}
+          {% if site.data.items_with_translation_notes[item.pid] %}translator-notes{% endif %}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
           {% if item.udk %}udk{% endif %}
           {% if item.replacement_or_other_collection %}replacement{% elsif item.udk %}surviving{% endif %}
@@ -156,7 +158,17 @@ layout: default
           <details class="record-details">
             <summary>Details<span class="sr-only"> for {{ item.pid }}</span></summary>
             <a class="item-link" href="{{ item_url }}">View item page<span class="sr-only"> for {{ item.pid }}</span></a>
-            <div class="record-body">{% include bibliography.html item=item item_url=item_url %}</div>
+            <div class="record-body">
+              {% if english %}
+                {% for field in english %}
+                  {% assign name = field[0] %}
+                  {% if name == 'description' or name == 'publisher' or name == 'original_title' or site.data.metadata.copy_fields[name] %}
+                    {% include translation-options.html pid=item.pid %}{% break %}
+                  {% endif %}
+                {% endfor %}
+              {% endif %}
+              {% include bibliography.html item=item item_url=item_url %}
+            </div>
           </details>
         </li>
       {% endfor %}

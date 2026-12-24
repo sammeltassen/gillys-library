@@ -5,13 +5,17 @@
   {%- assign key = field[0] -%}
   {%- assign value = include.item[key] -%}
   {%- if value == nil or value == empty -%}{% continue %}{%- endif -%}
-  <tr><th scope="row">{{ field[1] | escape }}</th><td lang="de">
+  {%- assign translated_field = english[key] -%}
+  <tr><th scope="row">{{ field[1] | escape }}{% if translated_field %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td lang="de" class="copy-field">
     {%- if value == '-' -%}
       <span lang="en">No details given in the bibliography</span>
     {%- elsif key == 'annotations' or key == 'other_details' or key == 'remarks' -%}
-      {% for entry in value %}<div>{% include metadata-value.html value=entry %}</div>{% endfor %}
+      {% for entry in value %}
+        {% assign translated_entry = translated_field[forloop.index0] %}
+        <div>{% include metadata-value.html value=entry translation=translated_entry %}</div>
+      {% endfor %}
     {%- else -%}
-      {% include metadata-value.html value=value %}
+      {% include metadata-value.html value=value translation=translated_field %}
     {%- endif -%}
   </td></tr>
 {%- endfor -%}

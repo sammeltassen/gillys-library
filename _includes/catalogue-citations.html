@@ -9,7 +9,7 @@
         <div>Shelfmark in manuscript {{ include.item.udk_as_written | escape }}</div>
       {% endif %}
       {% if include.item.analysis.udk_note %}
-        <div>{% include ai-tag.html context="shelfmark review" %} {{ include.item.analysis.udk_note | escape }}</div>
+        <div>{{ include.item.analysis.udk_note | escape }} {% include ai-tag.html context="shelfmark review" %}</div>
       {% endif %}
     </dd>
   {% endif %}
@@ -21,21 +21,21 @@
     {% assign transcription = nil %}
     {% if key == 'gilly_1801' %}{% assign transcription = include.item.original_title %}{% endif %}
     {% if transcription or refs or targets %}
-      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}</dt>
+      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}{% if english.catalogue_references[key] or transcription and english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if transcription and include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</dt>
       <dd>
         {% if transcription %}
           <div class="transcription">
-            {% if include.item.catalogue_as_transcribed %}{% include ai-tag.html context="reading of the 1801 scan" %} {% endif %}
-            {% include metadata-value.html value=transcription %}
+            {% include metadata-value.html value=transcription translation=english.original_title %}
           </div>
         {% endif %}
         {% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %}
           <div><strong>Researchers’ transcription</strong><br>{% include metadata-value.html value=include.item.catalogue_as_transcribed %}</div>
         {% endif %}
         {% for ref in refs %}
+          {% assign translated_ref = english.catalogue_references[key][forloop.index0] %}
           <div>
-            {% if ref.text %}{% include metadata-value.html value=ref.text %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}
-            {% if ref.source == 'scan_review' %}<small>{% include ai-tag.html context="catalogue identification" %} Identified in the catalogue scan.</small>{% endif %}
+            {% if ref.text %}{% include metadata-value.html value=ref.text translation=translated_ref %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}
+            {% if ref.source == 'scan_review' %}<small>Identified in the catalogue scan. {% include ai-tag.html context="catalogue identification" %}</small>{% endif %}
             {% if ref.see_pid %}
               {% assign target_path = '/items/' | append: ref.see_pid | append: '/' %}
               {% unless ref.text contains target_path %} · <a href="{{ target_path | relative_url }}">See linked record</a>{% endunless %}

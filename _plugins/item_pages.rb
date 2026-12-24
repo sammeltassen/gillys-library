@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require "cgi"
 require "set"
 
 module GillysLibrary
@@ -52,13 +53,41 @@ module GillysLibrary
     # Match Markdown underscores at word boundaries, leaving URL components intact.
     def catalogue_plain_text(value)
       value.to_s.sub(/^\[\^[^\]]+\]:.*\z/m, "").gsub(/\[\^[^\]]+\]/, "")
+           .gsub(/^> ?/, "")
            .gsub(LINK, '\1')
            .gsub(%r{</?u>}, "").gsub(/\b_([^_\n]+)_\b/, '\1')
     end
 
-    # Preserve ellipses and keep leading edition numbers out of Markdown lists.
-    def catalogue_punctuation(value)
+    def catalogue_markdown(value, paragraphs = false)
+      # Restore only Markdown quote markers after HTML escaping, including
+      # indented quotes in footnotes. Keep HTML in the quotation escaped.
+      value = value.gsub(/^( {4})?&gt;(?= |$)/, '\1>')
+      # Each prose paragraph occupies one line in the original descriptions.
+      # Leave quoted verse, indented footnote continuations and blank lines alone.
+      value = value.gsub(/(?<=\S)\n(?=[^>\s])/, "\n\n") if paragraphs
+      # Preserve ellipses and keep leading edition numbers out of Markdown lists.
       value.gsub("...", "&#46;&#46;&#46;").sub(/\A(\d+)\.(?=\s)/, '\1&#46;')
+    end
+
+    # Work on the rendered paragraph so that both languages keep inline links,
+    # emphasis and footnote numbers, even when their paragraph breaks differ.
+    def description_preview(html, item_url)
+      first, closing, rest = html.partition("</p>")
+      return html if closing.empty?
+
+      url = CGI.escapeHTML(item_url)
+      first = first.gsub('href="#fn:', %(href="#{url}#fn:))
+      rest = rest.strip
+      return first + closing if rest.empty?
+
+      # Retain just the missing text for full-text search, including notes.
+      # Review comments have already been separated from the highlighted words.
+      plain = rest.gsub(/\{==review-\d+:([^\n]+?)==\}/, '\1').gsub(/<[^>]+>/, "").split.join(" ")
+      first = first.sub("<p>") { %(<p data-search-rest="#{CGI.escapeHTML(CGI.unescapeHTML(plain))}">) }
+      unless rest.start_with?('<div class="footnotes"')
+        first << %( <a class="read-more" lang="en" href="#{url}#description">Read more</a>)
+      end
+      first + closing
     end
 
     def catalogue_excerpt(text, limit)

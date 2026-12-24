@@ -17,7 +17,16 @@
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ſ/g, 's').toLowerCase();
-  const field = (element, name) => element.querySelector('.' + name)?.textContent.trim() || '';
+  // Both versions are searchable regardless of the reading preference.
+  // Keep the highlighted words searchable, but exclude editorial comments.
+  const field = (element, name) => [...element.querySelectorAll('.' + name)].map(cell => {
+    if (!cell.querySelector('.translation, [data-search-rest]')) return cell.textContent;
+    const copy = cell.cloneNode(true);
+    for (const label of copy.querySelectorAll('.version-label, .read-more')) label.replaceWith(' ');
+    for (const tip of copy.querySelectorAll('[role="tooltip"]')) tip.remove();
+    for (const paragraph of copy.querySelectorAll('[data-search-rest]')) paragraph.append(' ', paragraph.dataset.searchRest);
+    return copy.textContent;
+  }).join(' ').trim();
   const records = [...list.children].map(element => ({
     id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/)),
     analysis: JSON.parse(element.dataset.analysis),
@@ -217,7 +226,7 @@
   function search(term) {
     if (!engine) {
       engine = new MiniSearch({
-        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'subjects'],
+        fields: ['id', 'title', 'bibliography', 'transcription', 'author', 'imprint', 'lot', 'shelfmark', 'description', 'copyNotes', 'subjects'],
         processTerm: normalize,
         searchOptions: { boost: { id: 8, shelfmark: 6, title: 4, author: 4, bibliography: 3 }, prefix: true, combineWith: 'AND' }
       });
@@ -228,7 +237,8 @@
         bibliography: field(record.element, 'title'), transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
         lot: field(record.element, 'lot'),
-        shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description')
+        shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description'),
+        copyNotes: field(record.element, 'copy-field')
       })));
     }
     return new Map(engine.search(term).map(hit => [hit.id, hit.score]));
@@ -256,12 +266,17 @@
   const formerGroups = {
     'listed-in': 'inventories', holdings: 'inventories',
     iiif: 'digital-editions',
-    identification: 'research', '1801-titles': 'research', '1801-description': 'research'
+    identification: 'research', '1801-titles': 'research', '1801-description': 'research',
+    'translation-reviews': 'research'
   };
   function restore() {
     const params = new URLSearchParams(location.search);
     for (const [oldName, name] of Object.entries(formerGroups)) {
       if (!params.has(oldName)) continue;
+      if (oldName === 'translation-reviews') {
+        if (!params.getAll(oldName).some(value => value === 'high' || value === 'normal')) continue;
+        params.set(oldName, 'translator-notes');
+      }
       if (params.has(name)) params.set(name + '-match', 'all');
       for (const value of params.getAll(oldName)) {
         params.append(name, value === 'manifest' || value === 'image-only' ? 'iiif' : value);
@@ -290,8 +305,12 @@
   }
   function saveState(term) {
     const url = new URL(location.href);
-    for (const name of ['q', 'sort', 'direction', 'digital-access-evidence', 'digital-access-evidence-match', ...Object.keys(formerGroups)]) {
+    for (const name of ['q', 'sort', 'direction', 'digital-access-evidence', 'digital-access-evidence-match']) {
       url.searchParams.delete(name);
+    }
+    for (const name of Object.keys(formerGroups)) {
+      url.searchParams.delete(name);
+      url.searchParams.delete(name + '-match');
     }
     if (term) url.searchParams.set('q', term);
     years.save(url.searchParams);

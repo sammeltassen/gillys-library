@@ -118,6 +118,7 @@ The [bibliography and abbreviations]({{ '/sources/' | relative_url }}) give the 
 
 - **Catalogue** ({{ site.data.index.size }}) · <a href="{{ '/data/catalogue.json' | relative_url }}" download aria-label="Download the catalogue as JSON">JSON</a>&nbsp;·&nbsp;<a href="{{ '/data/catalogue.csv' | relative_url }}" download aria-label="Download the catalogue as CSV">CSV</a>
 - **Digital editions** ({{ site.data.digital.size }}) · <a href="{{ '/data/digital-editions.json' | relative_url }}" download aria-label="Download digital editions as JSON">JSON</a>&nbsp;·&nbsp;<a href="{{ '/data/digital-editions.csv' | relative_url }}" download aria-label="Download digital editions as CSV">CSV</a>
+- **[English translations](#translations)** · <a href="{{ '/data/translations-en.json' | relative_url }}" download aria-label="Download English translations as JSON">JSON</a>&nbsp;·&nbsp;<a href="{{ '/data/translations-en.yml' | relative_url }}" download aria-label="Download English translations as YAML">YAML</a>
 
 Use the [persistent identifier (`pid`)](#record-identifiers) to match digital editions to catalogue records. Each catalogue record has a unique `pid`. Several digital editions can share it. The CSV files contain one row per entry, with nested fields such as catalogue references and lists of links encoded as JSON.
 
@@ -292,10 +293,25 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 ### How this project uses AI
 {: #use-of-ai}
 
-The **AI** tag marks additions made with AI assistance. These include publication dates and places used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
+The **AI** tag marks additions made with AI assistance. Hover over a linked tag or focus it with the keyboard to see how AI was used. Examples include publication dates and places used for filtering, languages, English subject terms, contributor names for search, and notes comparing the bibliography with catalogue scans and historical prices. The original quotations remain alongside these assessments.
 
 AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | relative_url }}) and link citations to the printed lists. In the alphabetical literature list, an **AI** tag marks references added later to identify works cited in the notes. Each addition links to supporting evidence. The [research log]({{ site.repository_url }}/blob/main/_documentation/sources.md) documents the matches and remaining uncertainties. The wording of the catalogue notes is unchanged.
 
 For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
+
+#### English translations
+{: #translations}
+
+Select **English**, **German** or **Both** at the top of an item page. An **AI** tag beside a heading or field label identifies an AI translation of Michael Bollé and María Ocón Fernández’s German text. In the comparison view the tag appears beside **English**. The translations await human review. Where a translation is missing, the German original remains visible.
+
+Hover over, tap or focus an underlined passage in English to read a **Translator’s note**. These AI-generated notes explain translation choices, uncertain readings and discrepancies in the German original. For example, the note on [Goethe’s parody]({{ '/items/klein-format-anhang-30/' | relative_url }}?lang=both#description) explains the play on the word *Quark*. The authors’ own footnotes appear separately below the text.
+
+Under **Research**, select [Translator’s notes]({{ '/' | relative_url }}?research=translator-notes) to find records with notes on individual works or shared collection introductions.
+
+The English translations cover the descriptions and notes throughout the catalogue, including the shared introductions to [Palladio]({{ '/items/folio-53/' | relative_url }}#collection), [Piranesi]({{ '/items/folio-32/' | relative_url }}#collection), [Vitruvius]({{ '/items/folio-36/' | relative_url }}#collection) and [Winckelmann]({{ '/items/quarto-23/' | relative_url }}#collection). Some records have notes but no separate description in the German original.
+
+The English text expands abbreviations in prose and uses short forms such as *vol.*, *no.*, *p.* and *pp.* in references. Longer quotations, including letters and handwritten notes, appear as indented passages. Select **Both** to compare a translation with the wording in the bibliography. Titles, signatures, catalogue entries and archival identifiers generally retain their original wording. Check the original before citing a passage, especially where a date, attribution or reading is uncertain.
+
+The [translation downloads](#open-data) identify records by `pid` and introductions by collection ID. Each passage records its origin, review status, translation batch and a checksum of the source text. In the JSON-LD of translated records, English and German descriptions carry language tags. The book’s own language is recorded separately.
 </section>
 </article>

@@ -33,11 +33,14 @@
     <main{% if page.layout == 'article' %} class="reading-page"{% endif %}>
       {% if page.layout == 'item' %}
         {{ content | source_tooltips }}
-        <script defer src="{{ '/assets/js/source-tooltips.js' | relative_url }}"></script>
       {% else %}
         {{ content }}
       {% endif %}
     </main>
+    <script defer src="{{ '/assets/js/source-tooltips.js' | relative_url }}"></script>
+    {% if page.layout == 'item' or page.layout == 'list' %}
+      <script defer src="{{ '/assets/js/translations.js' | relative_url }}"></script>
+    {% endif %}
     <dialog id="manifest-viewer" aria-label="Universal Viewer">
       <button type="button" aria-label="Close viewer" autofocus>×</button>
       <a id="viewer-source"></a>

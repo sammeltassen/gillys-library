@@ -2,8 +2,8 @@
   {% if page.layout != 'item' and include.item.author and include.item.author != '-' %}<tr><th scope="row">Author</th><td class="author">{{ include.item.author | escape }}</td></tr>{% endif %}
   <tr><th scope="row">Bibliographic title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
   {% if page.layout == 'list' and include.item.original_title %}
-    <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}{% if include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th>
-      <td class="transcription">{% include metadata-value.html value=include.item.original_title %}</td></tr>
+    <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}{% if english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th>
+      <td class="transcription">{% include metadata-value.html value=include.item.original_title translation=english.original_title %}</td></tr>
   {% endif %}
   {% if include.item.inventory_title_missing or include.item.inventory_title_partial or include.item.inventory_title_incorrect %}
     <tr><th scope="row">Listing title {% include ai-tag.html context="title assessment" %}</th><td>The title in brackets comes from the 2019 bibliography.
@@ -15,31 +15,31 @@
     </td></tr>
   {% endif %}
   {% if include.item.handover_title %}<tr><th scope="row">Handover title</th><td>{{ include.item.handover_title | escape }}</td></tr>{% endif %}
-  {% if include.item.publisher and include.item.publisher != '-' %}<tr><th scope="row">Imprint</th><td class="publisher">{% include metadata-value.html value=include.item.publisher %}</td></tr>{% endif %}
+  {% if include.item.publisher and include.item.publisher != '-' %}<tr><th scope="row">Imprint{% if english.publisher %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td class="publisher">{% include metadata-value.html value=include.item.publisher translation=english.publisher %}</td></tr>{% endif %}
   {% if page.layout == 'item' %}
     {% assign analysis = include.item.analysis %}
-    <tr><th scope="row">Publication year {% include ai-tag.html context="indexing" %}</th><td>
+    <tr><th scope="row">Publication year {% include ai-tag.html context="year indexing" %}</th><td>
       {% for period in analysis.year_ranges %}
         <a href="{{ '/' | relative_url }}?from={{ period[0] }}&amp;to={{ period[1] }}">{{ period[0] }}{% if period[1] != period[0] %}–{{ period[1] }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}
       {% else %}<a href="{{ '/' | relative_url }}?year=undated">Undated</a>{% endfor %}
     </td></tr>
-    <tr><th scope="row">Place of publication {% include ai-tag.html context="indexing" %}</th><td>
+    <tr><th scope="row">Place of publication {% include ai-tag.html context="place indexing" %}</th><td>
       {% for place in analysis.publication_places %}
         <a href="{{ '/' | relative_url }}?place={{ place | url_encode }}">{{ place | escape }}</a>{% unless forloop.last %}, {% endunless %}
       {% else %}<a href="{{ '/' | relative_url }}?place=unknown">No place recorded</a>{% endfor %}
     </td></tr>
-    <tr><th scope="row">Language {% include ai-tag.html context="indexing" %}</th><td>
+    <tr><th scope="row">Language {% include ai-tag.html context="language indexing" %}</th><td>
       {% for code in analysis.languages %}
         <a href="{{ '/' | relative_url }}?language={{ code }}">{{ site.data.metadata.languages[code] }}</a>{% unless forloop.last %}, {% endunless %}
       {% endfor %}
     </td></tr>
-    <tr><th scope="row">Subjects {% include ai-tag.html context="indexing" %}</th><td>
+    <tr><th scope="row">Subjects {% include ai-tag.html context="subject indexing" %}</th><td>
       {% for subject in analysis.subjects %}
         <a href="{{ '/' | relative_url }}?subject={{ subject | url_encode }}">{{ subject | escape }}</a>{% unless forloop.last %}, {% endunless %}
       {% endfor %}
     </td></tr>
     {% if analysis.contributors.size > 0 and analysis.contributors.first != include.item.author %}
-      <tr><th scope="row">Contributors {% include ai-tag.html context="indexing" %}</th><td>
+      <tr><th scope="row">Contributors {% include ai-tag.html context="contributor indexing" %}</th><td>
         {% for name in analysis.contributors %}
           <div><a href="{{ '/' | relative_url }}?author={{ name | url_encode }}">{{ name | escape }}</a></div>
         {% endfor %}
@@ -65,7 +65,10 @@
     </td></tr>
   {% endif %}
   {% if page.layout == 'list' %}
-    {% if include.item.description %}<tr><th scope="row">Description</th><td class="description" lang="de">{% include metadata-value.html value=include.item.description %}</td></tr>{% endif %}
+    {% if include.item.description %}
+      <tr><th scope="row">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th>
+        <td class="description" lang="de">{% include metadata-value.html value=include.item.description translation=english.description paragraphs=true preview_url=include.item_url %}</td></tr>
+    {% endif %}
     {% include copy-fields.html item=include.item %}
   {% endif %}
 </table>
