@@ -19,9 +19,6 @@
       {% assign host = site.data.index | where: 'pid', record.bound_with_pid | first %}
       <tr><th scope="row">Bound with</th><td>
         <a href="{{ '/items/' | append: host.pid | append: '/' | relative_url }}">{{ host.format | escape }} · {% include item-title.html item=host %}</a>
-        {% unless record.catalogue_location.lots or record.format == host.format %}
-          <div lang="de">{% include metadata-value.html value=record.format %}</div>
-        {% endunless %}
       </td></tr>
     {% endif %}
     {% include copy-fields.html item=record %}

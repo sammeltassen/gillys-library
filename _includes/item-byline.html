@@ -1,1 +1,1 @@
-<span class="lot">{% include item-lot.html item=include.item summary=include.summary %}</span>{% if include.item.author and include.item.author != '-' %} · <span class="credit">{{ include.item.author | escape }}</span>{% endif %}
+<span class="lot">{% include item-lot.html item=include.item %}</span>{% if include.item.author and include.item.author != '-' %} · <span class="credit">{{ include.item.author | escape }}</span>{% endif %}

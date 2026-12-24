@@ -37,7 +37,7 @@ option_values = provider_options.map { |key, _| "provider-#{key}" }
 abort "Incorrect provider search variants or alias targets" unless provider_variants == labels.fetch("provider_variants") &&
   ((provider_variants.keys | provider_aliases.values) - option_values).empty?
 headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
-lot_labels = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<span class="lot">((?:<span [^>]+>[^<]+</span> ?)+|[^<]+)</span>}m).to_h
+lot_labels = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<span class="lot">([^<]+)</span>}m).to_h
 author_facet = listing[%r{<details class="facet" data-name="author".*?</details>}m].to_s
 abort "Missing authorship filters" unless author_facet.include?('data-field="contributors"') &&
   JSON.parse(CGI.unescapeHTML(author_facet[/data-authorship="([^"]+)"/, 1])) == labels.fetch("authorship")
@@ -378,10 +378,8 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   expected_authors = names.map { |name| [CGI.escape(name), CGI.escapeHTML(name)] }
   expected_authors << [status, labels.fetch("authorship").fetch(status)] if status
   format = item.dig("catalogue_location", "format")
-  lot = lot_labels.fetch(pid)
-  abort "#{pid}: missing original format label" unless CGI.unescapeHTML(lot).include?(item.fetch("format")) &&
-    heading.include?(%(<p class="item-lot">#{lot}</p>))
-  english_lot = lot[%r{<span class="lot-english" lang="en">([^<]+)</span>}, 1] || lot
+  english_lot = lot_labels.fetch(pid)
+  abort "#{pid}: inconsistent lot headings" unless heading.include?(%(<p class="item-lot">#{english_lot}</p>))
   location = item.fetch("catalogue_location")
   abort "#{pid}: incorrect English format label" unless english_lot.include?(labels.fetch("formats").fetch(format)) &&
     english_lot.start_with?("Appendix · ") == (location["section"] == "appendix") &&
@@ -404,6 +402,18 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   institution = labels.dig("udk", "institution")
   inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
+  original_lot = CGI.escapeHTML(item.fetch("format"))
+  show_lot = (location["lots"] || original_lot.include?("beigebunden")) && original_lot.tr("-", "–") != english_lot
+  [detail, inventories].each do |section|
+    sale_lot = section[%r{<div class="sale-lot">(.*?)</div>}m, 1]
+    if show_lot
+      abort "#{pid}: missing bilingual sale catalogue label" unless
+        sale_lot&.include?(%(<span class="lot-english translation" lang="en">#{english_lot})) &&
+        sale_lot.include?(%(<span class="lot-original original" lang="de">#{original_lot}</span>))
+    elsif sale_lot
+      abort "#{pid}: redundant sale catalogue label"
+    end
+  end
   abort "#{pid}: misplaced sale catalogue entry" if bibliography_section.include?('class="transcription"') ||
     inventories.include?('class="transcription"') != !!item["original_title"]
   abort "#{pid}: missing title assessment" if item["inventory_title_missing"] && !inventories.include?("no separate title")

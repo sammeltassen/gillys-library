@@ -1,3 +1,13 @@
+{% if include.item.catalogue_location.lots or include.item.format contains 'beigebunden' %}
+  {% capture english_lot %}{% include item-lot.html item=include.item %}{% endcapture %}
+  {% assign original_lot = include.item.format | replace: '-', '–' | escape %}
+  {% unless original_lot == english_lot %}
+    <div class="sale-lot">
+      <span class="lot-english translation" lang="en">{{ english_lot }}{% if include.item.format contains '(s. folgenden Titel)' %} (see the following title){% endif %}</span>
+      <span class="lot-original original" lang="de">{{ include.item.format | escape }}</span>
+    </div>
+  {% endunless %}
+{% endif %}
 {% if include.item.original_title %}
   <div class="transcription">{% include metadata-value.html value=include.item.original_title translation=english.original_title %}</div>
 {% endif %}

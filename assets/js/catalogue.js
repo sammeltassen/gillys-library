@@ -245,7 +245,7 @@
         author: withHeadings(record.author, [...record.analysis.contributors, authorship[record.analysis.authorship]].filter(Boolean)),
         transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
-        lot: field(record.element, 'lot'),
+        lot: [field(record.element, 'lot'), field(record.element, 'lot-original')].join(' '),
         shelfmark: record.element.dataset.shelfmark || '', description: field(record.element, 'description'),
         copyNotes: field(record.element, 'copy-field')
       })));

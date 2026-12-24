@@ -18,11 +18,4 @@
     {{- ' · ' -}}{% if numbers %}also {% endif %}bound with {{ bound_host.format }}
   {%- endif -%}
 {%- endcapture -%}
-{%- assign normalized = original | replace: '-', '–' -%}
-{%- if label == normalized -%}
-  {{- original | escape -}}
-{%- elsif include.summary -%}
-  {{- label | escape -}}
-{%- else -%}
-  <span class="lot-english" lang="en">{{ label | escape }}</span> <span class="lot-original" lang="de">{{ original | escape }}{% unless numbers %} · keine eigene Nummer im Verzeichnis von 1801{% endunless %}</span>
-{%- endif -%}
+{{- label | escape -}}

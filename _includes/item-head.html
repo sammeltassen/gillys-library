@@ -1,5 +1,5 @@
 {%- include item-data.html -%}
-{%- capture byline -%}{% include item-byline.html item=include.item summary=true %}{%- endcapture -%}
+{%- capture byline -%}{% include item-byline.html item=include.item %}{%- endcapture -%}
 {%- capture summary -%}
   {{- byline | strip_html -}}
   {%- if include.item.publisher and include.item.publisher != '-' %}
