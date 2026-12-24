@@ -71,7 +71,7 @@ abort "Source tooltips must not be indexed in the listing" if listing.include?('
 
 def check_ai_tags(label, html)
   ids = html.scan(%r{<a class="ai-tag" href="[^"]*/about/#(?:translations|use-of-ai)" aria-label="AI[^"]+" aria-describedby="(ai-tip-\d+)">AI</a><span id="\1" role="tooltip">[^<]+</span>}).flatten
-  abort "#{label}: missing AI tooltip or duplicate ID" unless ids.uniq == ids && ids.size == html.scan('class="ai-tag"').size
+  abort "#{label}: missing AI tooltip or duplicate ID" unless ids.uniq == ids && ids.size == html.scan('<a class="ai-tag"').size
 end
 
 check_ai_tags("sources", bibliography)
@@ -141,19 +141,18 @@ def passages(value)
   end
 end
 
-# Treat the inline comments as the live queue, so resolving an issue does not
-# require rewriting the historical CSV. Shared introductions appear only on items.
+# Inline notes drive the filters. Shared introductions appear only on items.
 def check_reviews(label, html, drafts, exported)
   raw = passages(drafts)
   pattern = /\{==(.+?)==\}\{>>(high|normal) \| (.+?) \| (.+?)<<\}/
-  expected = raw.flat_map { |text| text.scan(pattern) }.map do |phrase, priority, category, question|
-    [priority, phrase, "#{priority.capitalize} priority · #{category}", question.sub(/\A\[\^[^\]]+\]: /, "")]
+  expected = raw.flat_map { |text| text.scan(pattern) }.map do |phrase, priority, _category, body|
+    [priority, phrase, body]
   end
   clean = raw.map { |text| text.gsub(pattern, '\1') }
   abort "#{label}: review altered translation text" unless clean.tally == passages(exported).tally
   abort "#{label}: raw review markup in HTML" if html.match?(/\{==|==\}|\{&gt;&gt;/)
-  marks = html.scan(%r{<span class="translation-review" data-priority="(\w+)"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\2" role="tooltip"><strong>([^<]+)</strong>([^<]+)</span></span>})
-  actual = marks.map { |priority, _, *fields| [priority, *fields.map { |text| CGI.unescapeHTML(text) }] }
+  marks = html.scan(%r{<span class="translation-review" data-priority="(\w+)"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\2" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> ([^<]+)</span></span>})
+  actual = marks.map { |priority, _, phrase, body| [priority, CGI.unescapeHTML(phrase), CGI.unescapeHTML(body)] }
   abort "#{label}: incorrect review tooltips" unless actual.tally == expected.tally && actual.size == html.scan('class="translation-review"').size
   expected.map(&:first).uniq.sort
 end
@@ -221,7 +220,7 @@ def check_description_preview(pid, section, cell, base_path)
     paragraph = content.match(%r{\A<p(?: data-search-rest="([^"]*)")?>(.*?)</p>(?:\s*</(?:div|td)>)*\s*\z}m)
     abort "#{pid}: incorrect catalogue preview" unless paragraph && paragraph[2] == expected
 
-    plain = tail.gsub(%r{<span id="review-\d+" role="tooltip">.*?</span>}m, "").gsub(/<[^>]+>/, "")
+    plain = tail.gsub(%r{<span id="review-\d+" role="tooltip"><strong>.*?</strong> [^<]+</span>}m, "").gsub(/<[^>]+>/, "")
     unless CGI.unescapeHTML(paragraph[1].to_s).split == CGI.unescapeHTML(plain).split
       abort "#{pid}: incomplete search text for description"
     end

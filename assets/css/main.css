@@ -573,7 +573,7 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   letter-spacing: .04em;
   text-decoration: none;
 }
-.ai-tag:is(:hover, :focus-visible) {
+a.ai-tag:is(:hover, :focus-visible) {
   color: var(--links);
   border-color: currentColor;
   text-decoration: none;

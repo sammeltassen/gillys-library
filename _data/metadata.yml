@@ -1,5 +1,5 @@
 ai_tooltips:
-  translation: AI translated this passage from the German research manuscript. Select German to read the original or Both to compare the texts.
+  translation: AI translated this passage from the German original. Select German to read the original or Both to compare the texts.
   year indexing: AI interpreted dates in the imprint and research notes for the publication year filter. Dates can be uncertain or refer to alternative editions.
   place indexing: AI matched places in the imprint and notes to standard names for the catalogue filters.
   language indexing: AI identified the language of the historical work from the edition, title and research notes. This can be uncertain for unidentified works.

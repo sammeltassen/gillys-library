@@ -141,7 +141,7 @@
 .item-page .inventory-records h2, .related-works h4 { display: inline; }
 .item-page:not(:has(.translation-options [value=de]:checked))
   .inventory-records:not([open]):has(.translation-review) > summary::after {
-  content: "Translation review";
+  content: "Translator’s notes";
   display: inline-block;
   margin-left: .75rem;
   font-size: .88rem;

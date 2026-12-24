@@ -52,18 +52,19 @@ module GillysLibrary
       # A shared introduction is reviewed once but appears on every member page.
       pids = type == "collections" ? @members.fetch(key) : [key]
       marked = text.gsub(REVIEW) do
-        phrase, priority, category, question = Regexp.last_match.captures
-        if [phrase, category, question].any? { |part| part.strip.empty? || part.match?(DELIMITER) }
-          raise Jekyll::Errors::FatalException, "Invalid translation review at #{path}"
+        phrase, priority, category, body = Regexp.last_match.captures
+        if [phrase, category, body].any? { |part| part.strip.empty? || part.match?(DELIMITER) }
+          raise Jekyll::Errors::FatalException, "Invalid translator’s note at #{path}"
         end
         pids.each { |pid| @priorities[pid] = Array(@priorities[pid]) | [priority] }
         id = "review-#{@notes.size + 1}"
-        @notes[id] = { priority: priority, category: category, question: question.sub(/\A\[\^[^\]]+\]: /, "") }
+        @notes[id] = { priority: priority, body: body }
         "{==#{id}:#{phrase}==}"
       end
       clean = text.gsub(REVIEW, '\1')
-      if clean.match?(DELIMITER) || entry["review_status"] == "reviewed"
-        raise Jekyll::Errors::FatalException, "Invalid or unresolved translation review at #{path}"
+      # A note may still explain a translation choice after human review.
+      if clean.match?(DELIMITER)
+        raise Jekyll::Errors::FatalException, "Malformed translator’s note at #{path}"
       end
 
       entry.merge("text" => clean, "marked_text" => marked)
@@ -165,11 +166,11 @@ module GillysLibrary
         id, phrase = Regexp.last_match.captures
         note = notes.fetch(id)
         priority = note.fetch(:priority)
-        category = CGI.escapeHTML(note.fetch(:category))
-        question = CGI.escapeHTML(note.fetch(:question))
+        body = CGI.escapeHTML(note.fetch(:body))
+        # A tooltip cannot contain a second interactive tooltip or link.
         %(<span class="translation-review" data-priority="#{priority}">) \
           + %(<mark tabindex="0" aria-describedby="#{id}">#{phrase}</mark>) \
-          + %(<span id="#{id}" role="tooltip"><strong>#{priority.capitalize} priority · #{category}</strong>#{question}</span></span>)
+          + %(<span id="#{id}" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> #{body}</span></span>)
       end
       if result.match?(Translations::DELIMITER)
         raise Jekyll::Errors::FatalException, "Unrendered translation review in #{html[0, 100]}"
