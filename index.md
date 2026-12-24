@@ -62,16 +62,11 @@ facets:
       replacement: Replacements or copies from other collections
       annotations: With inscriptions or annotations
       illustrations: With illustration details
+      translator-notes: Translator’s notes
       unverified: Unverified work
       missing: Missing 1801 title
       partial: Partial 1801 title
       incorrect: Erroneous 1801 title
       source-error: Documented error in the 1801 description
       source-doubt: 1801 description questioned in the research
-  # Temporary filter for the English translation review.
-  translation-reviews:
-    label: Translation reviews
-    options:
-      high: High priority
-      normal: Normal priority
 ---

@@ -21,7 +21,7 @@ module GillysLibrary
       items = data.fetch("index").to_h { |item| [item.fetch("pid"), item] }
       texts = data.fetch("collections").to_h { |entry| [entry.fetch("id"), entry.fetch("text")] }
       @notes = data["translation_notes"] = {}
-      @priorities = data["review_priorities"] = {}
+      @items_with_notes = data["items_with_translation_notes"] = {}
       @members = data.fetch("collections").to_h { |entry| [entry.fetch("id"), entry.fetch("pids")] }
       data["display_english"] = {
         "items" => current(english.fetch("items"), items, "items") || {},
@@ -52,13 +52,12 @@ module GillysLibrary
       # A shared introduction is reviewed once but appears on every member page.
       pids = type == "collections" ? @members.fetch(key) : [key]
       marked = text.gsub(REVIEW) do
-        phrase, priority, category, body = Regexp.last_match.captures
+        phrase, _priority, category, body = Regexp.last_match.captures
         if [phrase, category, body].any? { |part| part.strip.empty? || part.match?(DELIMITER) }
           raise Jekyll::Errors::FatalException, "Invalid translator’s note at #{path}"
         end
-        pids.each { |pid| @priorities[pid] = Array(@priorities[pid]) | [priority] }
         id = "review-#{@notes.size + 1}"
-        @notes[id] = { priority: priority, body: body }
+        @notes[id] = body
         "{==#{id}:#{phrase}==}"
       end
       clean = text.gsub(REVIEW, '\1')
@@ -67,6 +66,7 @@ module GillysLibrary
         raise Jekyll::Errors::FatalException, "Malformed translator’s note at #{path}"
       end
 
+      pids.each { |pid| @items_with_notes[pid] = true }
       entry.merge("text" => clean, "marked_text" => marked)
     end
 
@@ -164,11 +164,9 @@ module GillysLibrary
       notes = @context.registers[:site].data.fetch("translation_notes")
       result = html.gsub(/\{==(review-\d+):([^\n]+?)==\}/) do
         id, phrase = Regexp.last_match.captures
-        note = notes.fetch(id)
-        priority = note.fetch(:priority)
-        body = CGI.escapeHTML(note.fetch(:body))
+        body = CGI.escapeHTML(notes.fetch(id))
         # A tooltip cannot contain a second interactive tooltip or link.
-        %(<span class="translation-review" data-priority="#{priority}">) \
+        %(<span class="translation-review">) \
           + %(<mark tabindex="0" aria-describedby="#{id}">#{phrase}</mark>) \
           + %(<span id="#{id}" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> #{body}</span></span>)
       end

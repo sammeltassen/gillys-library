@@ -266,12 +266,17 @@
   const formerGroups = {
     'listed-in': 'inventories', holdings: 'inventories',
     iiif: 'digital-editions',
-    identification: 'research', '1801-titles': 'research', '1801-description': 'research'
+    identification: 'research', '1801-titles': 'research', '1801-description': 'research',
+    'translation-reviews': 'research'
   };
   function restore() {
     const params = new URLSearchParams(location.search);
     for (const [oldName, name] of Object.entries(formerGroups)) {
       if (!params.has(oldName)) continue;
+      if (oldName === 'translation-reviews') {
+        if (!params.getAll(oldName).some(value => value === 'high' || value === 'normal')) continue;
+        params.set(oldName, 'translator-notes');
+      }
       if (params.has(name)) params.set(name + '-match', 'all');
       for (const value of params.getAll(oldName)) {
         params.append(name, value === 'manifest' || value === 'image-only' ? 'iiif' : value);
@@ -300,8 +305,12 @@
   }
   function saveState(term) {
     const url = new URL(location.href);
-    for (const name of ['q', 'sort', 'direction', 'digital-access-evidence', 'digital-access-evidence-match', ...Object.keys(formerGroups)]) {
+    for (const name of ['q', 'sort', 'direction', 'digital-access-evidence', 'digital-access-evidence-match']) {
       url.searchParams.delete(name);
+    }
+    for (const name of Object.keys(formerGroups)) {
+      url.searchParams.delete(name);
+      url.searchParams.delete(name + '-match');
     }
     if (term) url.searchParams.set('q', term);
     years.save(url.searchParams);

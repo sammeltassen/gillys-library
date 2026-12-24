@@ -306,7 +306,7 @@ Select **English**, **German** or **Both** at the top of an item page. An **AI**
 
 Hover over, tap or focus an underlined passage in English to read a **Translator’s note**. These AI-generated notes explain translation choices, uncertain readings and discrepancies in the German original. For example, the note on [Goethe’s parody]({{ '/items/klein-format-anhang-30/' | relative_url }}?lang=both#description) explains the play on the word *Quark*. The authors’ own footnotes appear separately below the text.
 
-The **Translation reviews** filter includes notes on individual works and shared collection introductions. A solid amber underline marks high priority and a dotted blue underline marks normal priority.
+Under **Research**, select [Translator’s notes]({{ '/' | relative_url }}?research=translator-notes) to find records with notes on individual works or shared collection introductions.
 
 The English translations cover the descriptions and notes throughout the catalogue, including the shared introductions to [Palladio]({{ '/items/folio-53/' | relative_url }}#collection), [Piranesi]({{ '/items/folio-32/' | relative_url }}#collection), [Vitruvius]({{ '/items/folio-36/' | relative_url }}#collection) and [Winckelmann]({{ '/items/quarto-23/' | relative_url }}#collection). Some records have notes but no separate description in the German original.
 

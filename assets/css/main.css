@@ -497,7 +497,6 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   --review-color: #297c9d;
   padding-block: .2em;
 }
-.translation-review[data-priority="high"] { --review-color: #bd6510; }
 .translation-review mark {
   color: inherit;
   background: color-mix(in srgb, var(--review-color) 13%, transparent);
@@ -506,7 +505,6 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
   text-underline-offset: .15em;
   cursor: help;
 }
-.translation-review[data-priority="high"] mark { text-decoration-style: solid; }
 .translation-review:is(:hover, :focus-within) mark {
   background: color-mix(in srgb, var(--review-color) 24%, transparent);
 }
@@ -518,7 +516,6 @@ html:has(#manifest-viewer[open]) { overflow: hidden; scrollbar-gutter: auto; }
 }
 @media (prefers-color-scheme: dark) {
   .translation-review { --review-color: #86cfe6; }
-  .translation-review[data-priority="high"] { --review-color: #ffba68; }
 }
 :is(.source-reference, .ai-reference, .translation-review) [role="tooltip"] {
   display: none;

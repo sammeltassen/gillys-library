@@ -19,8 +19,9 @@ manifests = Hash.new { |hash, id| hash[id] = [] }
 listing = File.read(File.join(output, "index.html"))
 facets = listing.scan(/<details class="facet" data-name="([^"]+)"/).flatten
 abort "Incorrect catalogue facet order" unless facets.first(7) == %w[format author year place language subject collection]
-abort "Missing final translation review facet" unless facets.last == "translation-reviews" &&
-  listing.scan(/name="translation-reviews" value="([^"]+)"/).flatten.sort == %w[high normal]
+research = listing[%r{<details class="facet" data-name="research".*?</details>}m].to_s
+abort "Missing Translator’s notes under Research" unless research.scan('name="research" value="translator-notes"').one?
+abort "Unexpected public review priorities" if facets.include?("translation-reviews") || listing.include?('data-priority=')
 tokens = listing.scan(/<li id="([^"]+)" data-facets="([^"]*)"/).to_h
 place_facet = listing[%r{<details class="facet" data-name="place".*?</details>}m]
 abort "Missing place finder" unless place_facet.include?('class="facet-search"') &&
@@ -145,16 +146,16 @@ end
 def check_reviews(label, html, drafts, exported)
   raw = passages(drafts)
   pattern = /\{==(.+?)==\}\{>>(high|normal) \| (.+?) \| (.+?)<<\}/
-  expected = raw.flat_map { |text| text.scan(pattern) }.map do |phrase, priority, _category, body|
-    [priority, phrase, body]
+  expected = raw.flat_map { |text| text.scan(pattern) }.map do |phrase, _priority, _category, body|
+    [phrase, body]
   end
   clean = raw.map { |text| text.gsub(pattern, '\1') }
   abort "#{label}: review altered translation text" unless clean.tally == passages(exported).tally
   abort "#{label}: raw review markup in HTML" if html.match?(/\{==|==\}|\{&gt;&gt;/)
-  marks = html.scan(%r{<span class="translation-review" data-priority="(\w+)"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\2" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> ([^<]+)</span></span>})
-  actual = marks.map { |priority, _, phrase, body| [priority, CGI.unescapeHTML(phrase), CGI.unescapeHTML(body)] }
+  marks = html.scan(%r{<span class="translation-review"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\1" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> ([^<]+)</span></span>})
+  actual = marks.map { |_, phrase, body| [CGI.unescapeHTML(phrase), CGI.unescapeHTML(body)] }
   abort "#{label}: incorrect review tooltips" unless actual.tally == expected.tally && actual.size == html.scan('class="translation-review"').size
-  expected.map(&:first).uniq.sort
+  expected.any?
 end
 
 review_ids = listing.scan(/id="(review-\d+)"/).flatten
@@ -270,8 +271,9 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   introductions = groups.map { |group| english.dig("collections", group.fetch("id")) }
   draft = drafts.fetch(pid, {})
   draft_groups = groups.map { |group| draft_intros[group.fetch("id")] }
-  priorities = check_reviews(pid, html, [draft, draft_groups], [translated, introductions])
-  abort "#{pid}: incorrect translation review facets" unless tokens.fetch(pid).split.grep(/\A(high|normal)\z/).sort == priorities
+  has_notes = check_reviews(pid, html, [draft, draft_groups], [translated, introductions])
+  note_filters = tokens.fetch(pid).split.grep(/\A(high|normal|translator-notes)\z/)
+  abort "#{pid}: incorrect translator’s notes filter" unless note_filters == (has_notes ? ["translator-notes"] : [])
   check_translations(pid, html, passages([translated, introductions]), base_path)
   unless translated.empty? && introductions.compact.empty?
     abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>Catalogue entry</a>\s*<div class="translation-options"})

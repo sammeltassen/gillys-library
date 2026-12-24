@@ -127,7 +127,7 @@ layout: default
         {% assign sale = site.data.catalogue_targets.gilly_1801[item.pid] | first %}
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
         {% capture facets %}{{ item.catalogue_location.format }}
-          {% for priority in site.data.review_priorities[item.pid] %}{{ priority }} {% endfor %}
+          {% if site.data.items_with_translation_notes[item.pid] %}translator-notes{% endif %}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
           {% if item.udk %}udk{% endif %}
           {% if item.replacement_or_other_collection %}replacement{% elsif item.udk %}surviving{% endif %}
