@@ -1,0 +1,20 @@
+{%- assign available = site.data.digital | where: 'status', 'verified' -%}
+{%- assign covered = available | map: 'pid' | uniq -%}
+{%- assign counts = site.data.edition_history | map: 'count' | push: available.size -%}
+{%- assign maximum = counts | sort | last | at_least: 1 -%}
+<figure class="edition-history">
+  <figcaption>Growth of linked digital editions</figcaption>
+  <ol role="list">
+    {% for count in counts %}
+      <li>
+        {% if forloop.last %}<span>Current</span>{% else %}
+          {% assign date = site.data.edition_history[forloop.index0].date %}
+          <time datetime="{{ date }}">{{ date | date: "%-d %b %Y" }}</time>
+        {% endif %}
+        <span class="edition-count">{{ count }}</span>
+        <span class="edition-bar" aria-hidden="true" style="width: {{ count | times: 100.0 | divided_by: maximum | round: 2 }}%"></span>
+      </li>
+    {% endfor %}
+  </ol>
+  <p>The chart includes all listed editions before 2026 and only those with confirmed access since then. Verified links now cover {{ covered.size }} of {{ site.data.index.size }} catalogue records.</p>
+</figure>

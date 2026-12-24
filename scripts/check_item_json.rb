@@ -539,6 +539,14 @@ abort "Incorrect IIIF collection type" unless collection["type"] == "Collection"
 id = URI(collection.fetch("id"))
 abort "Incorrect collection URL" unless id.absolute? && id.path.end_with?("/iiif/collection.json")
 about = File.read(File.join(output, "about/index.html"))
+chart = about[%r{<figure class="edition-history">.*?</figure>}m].to_s
+snapshots = YAML.safe_load_file(File.join(root, "_data/edition_history.yml"))
+available = digital.select { |edition| edition["status"] == "verified" }
+coverage = available.map { |edition| edition.fetch("pid") }.uniq.size
+abort "Incorrect digital edition history in Credits" unless
+  chart.scan(/<time datetime="([^"]+)"/).flatten == snapshots.map { |entry| entry.fetch("date") } &&
+  chart.scan(%r{<span class="edition-count">(\d+)</span>}).flatten.map(&:to_i) == snapshots.map { |entry| entry.fetch("count") } + [available.size] &&
+  chart.include?("#{coverage} of #{items.size} catalogue records")
 abort "Missing collection link" unless about.include?(%(href="#{id.path}"))
 entries = collection.fetch("items")
 abort "Collection differs from record manifests" unless entries.map { |ref| ref["id"] } == manifests.keys

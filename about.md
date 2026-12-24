@@ -19,7 +19,7 @@ permalink: /about/
 
 This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world.
 
-Michael Bollé and María Ocón Fernández generously shared the research behind their [2019 bibliography](#secondary-literature). Their work supplies the titles, bibliographic details and descriptions in this catalogue. Open **Catalogues and holdings** on an item page to compare the bibliographic title with the wording of the 1801 sale catalogue.
+María Ocón Fernández generously shared the research behind her [2019 bibliography](#secondary-literature) with Michael Bollé †. Their work supplies the titles, bibliographic details and descriptions in this catalogue.
 
 ## Introduction
 
@@ -96,9 +96,15 @@ The [bibliography and abbreviations]({{ '/sources/' | relative_url }}) give the 
 
 ## Credits
 
+{{ site.author.name }} began *Gilly’s Library* in 2021 by manually transcribing 114 folio entries from the 1801 sale catalogue. In 2022, María Ocón Fernández generously shared source data from her bibliography with Michael Bollé. The website expanded to 543 records across all four formats and 101 linked digital editions. In the same year, The site was presented during the [Lange Nacht der Wissenschaften](https://www.udk-berlin.de/veranstaltung/lange-nacht-der-wissenschaften/) at the university library of the Universität der Künste Berlin.
+
+An AI-assisted revision started in 2026 with a check of the catalogue against Ocón Fernández’s original file. The site gained hundreds of new links to digital editions, more search filters and English translations of the German descriptions and notes.
+
+<!-- {% include edition-history.html %} -->
+
 <dl>
   <dt>Research by</dt>
-  <dd><a href="https://www.udk-berlin.de/studium/architektur/fachgebiete/architekturgeschichte-und-architekturtheorie/team/publikationen-prof-dr-michael-bolle/">Michael Bollé</a><br>
+  <dd><a href="https://www.udk-berlin.de/studium/architektur/fachgebiete/architekturgeschichte-und-architekturtheorie/michael-bolle/">Michael Bollé (†&nbsp;2025)</a><br>
     <a href="https://uni-heidelberg.academia.edu/Mar%C3%ADaOcónFernández">María Ocón Fernández</a></dd>
   <dt>Website by</dt>
   <dd><a href="{{ site.author.url | escape }}">{{ site.author.name | escape }}</a></dd>
@@ -304,19 +310,7 @@ AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | 
 
 For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
 
-#### English translations
+AI translated Michael Bollé and María Ocón Fernández’s German descriptions, notes and collection introductions into English. The translations await human review. Select **Both** on an item page to compare the English with the German original before citing a passage. Hover over, tap or focus an underlined phrase to read an AI-generated [translator’s note]({{ '/' | relative_url }}?research=translator-notes) explaining a translation choice or an uncertain reading.
 {: #translations}
-
-Select **English**, **German** or **Both** at the top of an item page. An **AI** tag beside a heading or field label identifies an AI translation of Michael Bollé and María Ocón Fernández’s German text. In the comparison view the tag appears beside **English**. The translations await human review. Where a translation is missing, the German original remains visible.
-
-Hover over, tap or focus an underlined passage in English to read a **Translator’s note**. These AI-generated notes explain translation choices, uncertain readings and discrepancies in the German original. For example, the note on [Goethe’s parody]({{ '/items/klein-format-anhang-30/' | relative_url }}?lang=both#description) explains the play on the word *Quark*. The authors’ own footnotes appear separately below the text.
-
-Under **Research**, select [Translator’s notes]({{ '/' | relative_url }}?research=translator-notes) to find records with notes on individual works or shared collection introductions.
-
-The English translations cover the descriptions and notes throughout the catalogue, including the shared introductions to [Palladio]({{ '/items/folio-53/' | relative_url }}#collection), [Piranesi]({{ '/items/folio-32/' | relative_url }}#collection), [Vitruvius]({{ '/items/folio-36/' | relative_url }}#collection) and [Winckelmann]({{ '/items/quarto-23/' | relative_url }}#collection). Some records have notes but no separate description in the German original.
-
-The English text expands abbreviations in prose and uses short forms such as *vol.*, *no.*, *p.* and *pp.* in references. Longer quotations, including letters and handwritten notes, appear as indented passages. Select **Both** to compare a translation with the wording in the bibliography. Titles, signatures, catalogue entries and archival identifiers generally retain their original wording. Check the original before citing a passage, especially where a date, attribution or reading is uncertain.
-
-The [translation downloads](#open-data) identify records by `pid` and introductions by collection ID. Each passage records its origin, review status, translation batch and a checksum of the source text. In the JSON-LD of translated records, English and German descriptions carry language tags. The book’s own language is recorded separately.
 </section>
 </article>

@@ -1,0 +1,12 @@
+# Selected Git snapshots. The last bar is calculated separately from digital.yaml.
+# Until 27 March 2021 the links were stored inside the folio entries.
+- date: "2021-02-26"
+  count: 10   # 4206e10, _data/folios.yaml
+- date: "2021-03-21"
+  count: 101  # c4c9a75, _data/folios.yaml
+- date: "2022-06-03"
+  count: 101  # 8a8f7b3, _data/digital.yaml
+- date: "2023-04-14"
+  count: 123  # 7cd2408, _data/digital.yaml
+- date: "2026-12-22"
+  count: 788  # 3e2bbb2, _data/digital.yaml, verified only

@@ -75,6 +75,27 @@ sup[role="doc-noteref"] { line-height: 0; }
 .portrait img { border-radius: 50%; }
 .reading-text .catalogue-title-page { max-width: 29rem; margin-inline: auto; }
 .reading-text .footnotes { font-size: .9rem; }
+.reading-text .edition-history figcaption { font-size: 1rem; font-weight: 600; }
+.edition-history ol {
+  margin: .6rem 0;
+  padding: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+  font-size: .92rem;
+}
+.edition-history li {
+  display: grid;
+  grid-template-columns: 6.5em 2.75em 1fr;
+  align-items: center;
+  gap: .75rem;
+}
+.reading-text .edition-history li + li { margin-top: .2rem; }
+.edition-history time { padding: 0; color: inherit; background: none; }
+.edition-count { text-align: right; }
+.edition-history li:last-child { font-weight: 600; }
+.edition-history .edition-bar { border-top: .35rem solid var(--text-muted); }
+.edition-history li:last-child .edition-bar { border-color: var(--text-bright); }
+.edition-history p { margin: 0; font-size: .9rem; line-height: 1.5; }
 .reading-text dt { margin-top: .85rem; font-weight: 600; }
 .reading-text dd { margin: .15rem 0 0; }
 .reading-text details, .reading-text summary {
