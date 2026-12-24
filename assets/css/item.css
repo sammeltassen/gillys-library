@@ -26,6 +26,12 @@
   @media (max-width: 33rem) {
     html:has(.item-toolbar .translation-options) { scroll-padding-top: 6rem; }
   }
+  /* The sticky controls are already visible. Avoid scrolling them into view
+     or anchoring to a passage that disappears when the language changes. */
+  html:has(.item-toolbar .translation-options:focus-within) {
+    scroll-padding-top: 0;
+    overflow-anchor: none;
+  }
 }
 @media (max-width: 33rem) {
   .item-toolbar .translation-options { order: 1; width: 100%; }
