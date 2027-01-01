@@ -81,8 +81,7 @@ module GillysLibrary
       return first + closing if rest.empty?
 
       # Retain just the missing text for full-text search, including notes.
-      # Review comments have already been separated from the highlighted words.
-      plain = rest.gsub(/\{==review-\d+:([^\n]+?)==\}/, '\1').gsub(/<[^>]+>/, "").split.join(" ")
+      plain = rest.gsub(/<[^>]+>/, "").split.join(" ")
       first = first.sub("<p>") { %(<p data-search-rest="#{CGI.escapeHTML(CGI.unescapeHTML(plain))}">) }
       unless rest.start_with?('<div class="footnotes"')
         first << %( <a class="read-more" lang="en" href="#{url}#description">Read more</a>)

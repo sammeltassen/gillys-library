@@ -4,7 +4,7 @@
   const form = document.querySelector('#catalogue-controls');
   const list = document.querySelector('#catalogue-list');
   const query = document.querySelector('#catalogue-query');
-  const fullPlaceholder = query.placeholder;
+  const initialSort = 'lot';
   const sort = document.querySelector('#catalogue-sort');
   const relevance = sort.querySelector('option[value="relevance"]');
   const direction = document.querySelector('#sort-direction');
@@ -16,20 +16,23 @@
   const authorship = JSON.parse(panel.querySelector('[data-authorship]').dataset.authorship);
   const providerAliases = JSON.parse(panel.querySelector('[data-name="provider"] .facet-options').dataset.aliases || '{}');
   const providerKey = value => providerAliases[value] ?? value;
-  const compact = window.matchMedia('(max-width: 48rem)');
 
   const collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ſ/g, 's').toLowerCase();
-  // Both versions are searchable regardless of the reading preference.
-  // Keep the highlighted words searchable, but exclude editorial comments.
-  const field = (element, name) => [...element.querySelectorAll('.' + name)].map(cell => {
-    if (!cell.querySelector('.translation, [data-search-rest]')) return cell.textContent;
-    const copy = cell.cloneNode(true);
-    for (const label of copy.querySelectorAll('.version-label, .read-more')) label.replaceWith(' ');
-    for (const tip of copy.querySelectorAll('[role="tooltip"]')) tip.remove();
-    for (const paragraph of copy.querySelectorAll('[data-search-rest]')) paragraph.append(' ', paragraph.dataset.searchRest);
-    return copy.textContent;
-  }).join(' ').trim();
+  // Keep the full bilingual text searchable without laying out 548 disclosure tables.
+  const field = (element, name) => {
+    const index = element.querySelector('.record-index')?.content;
+    const source = index && !['listing-title', 'credit', 'lot'].includes(name) ? index : element;
+    return [...source.querySelectorAll('.' + name)].map(cell => {
+      if (name === 'credit') return cell.dataset.author || cell.textContent;
+      if (!cell.querySelector('.translation, [data-search-rest]')) return cell.textContent;
+      const copy = cell.cloneNode(true);
+      for (const label of copy.querySelectorAll('.version-label, .read-more')) label.replaceWith(' ');
+      for (const tip of copy.querySelectorAll('[role="tooltip"]')) tip.remove();
+      for (const paragraph of copy.querySelectorAll('[data-search-rest]')) paragraph.append(' ', paragraph.dataset.searchRest);
+      return copy.textContent;
+    }).join(' ').trim();
+  };
   const records = [...list.children].map(element => ({
     id: element.id, element, facets: new Set(element.dataset.facets.trim().split(/\s+/).map(providerKey)),
     analysis: JSON.parse(element.dataset.analysis),
@@ -241,7 +244,9 @@
       });
       const withHeadings = (text, headings) => [text, ...headings.filter(value => !text.includes(value))].join(' ');
       engine.addAll(records.map(record => ({
-        id: record.id, title: record.title, subjects: record.analysis.subjects.join(' '),
+        id: record.id, subjects: record.analysis.subjects.join(' '),
+        // Sort by the displayed heading, but match both the short and full titles.
+        title: withHeadings(field(record.element, 'title'), [record.title]),
         author: withHeadings(record.author, [...record.analysis.contributors, authorship[record.analysis.authorship]].filter(Boolean)),
         transcription: field(record.element, 'transcription'),
         imprint: withHeadings(field(record.element, 'publisher'), record.analysis.publication_places),
@@ -255,7 +260,7 @@
 
   let descending = false;
   let sortBeforeSearch = null;
-  const defaultSort = term => term ? 'relevance' : 'index';
+  const defaultSort = term => term ? 'relevance' : initialSort;
 
   // Switch only when entering or leaving a search, so manual choices survive edits.
   function updateSearchSort(term) {
@@ -310,7 +315,7 @@
     const valid = [...sort.options].some(option => option.value === order && (term || option !== relevance));
     sort.value = valid ? order : defaultSort(term);
     descending = params.get('direction') === 'desc';
-    sortBeforeSearch = term ? (history.state?.sortBeforeSearch ?? { order: 'index', descending: false }) : null;
+    sortBeforeSearch = term ? (history.state?.sortBeforeSearch ?? { order: initialSort, descending: false }) : null;
   }
   function saveState(term) {
     const url = new URL(location.href);
@@ -395,7 +400,7 @@
       selectedCount += selected.length;
       selection.textContent = selected.length ? '(' + selected.length + ')' : '';
     }
-    panel.querySelector(':scope > summary .selection-count').textContent = selectedCount ? '(' + selectedCount + ')' : '';
+    catalogue.querySelector('.selection-count').textContent = selectedCount ? '(' + selectedCount + ')' : '';
 
     const totals = new Map();
     let visible = 0;
@@ -427,8 +432,10 @@
     direction.textContent = sort.value === 'relevance' ? (descending ? 'Least relevant first' : 'Most relevant first') :
       (descending ? 'Descending ↓' : 'Ascending ↑');
     direction.setAttribute('aria-label', 'Sort direction: ' + direction.textContent);
-    count.textContent = (term || selectedCount ? visible + ' of ' : '') + records.length + ' items';
-    reset.hidden = !term && !selectedCount && sort.value === 'index' && !descending;
+    direction.title = direction.textContent;
+    direction.textContent = descending ? '↓' : '↑';
+    count.textContent = (term || selectedCount ? visible + ' of ' : '') + records.length + ' books';
+    reset.hidden = !term && !selectedCount && sort.value === initialSort && !descending;
     if (save) {
       saveState(term);
       // Start a new result set below the sticky controls. Preserve history navigation.
@@ -468,7 +475,7 @@
   });
 
   // Return to the fresh catalogue without reloading the full list.
-  document.querySelector('.site-name').addEventListener('click', event => {
+  document.querySelector('.site-name, .mast .home-link').addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const home = event.currentTarget.href;
@@ -476,7 +483,6 @@
     // Restore the empty URL without a second scroll to the results toolbar.
     restoreFromHistory();
     for (const section of sections) section.open = initiallyOpen.includes(section);
-    panel.open = !compact.matches;
     facetGroups.scrollTop = 0;
     for (const details of list.querySelectorAll('details[open]')) details.open = false;
     window.scrollTo(0, 0);
@@ -493,30 +499,7 @@
     if (event.persisted) restoreFromHistory();
   });
 
-  // The title and introduction take up space until the search bar sticks.
-  // Measure their combined height only when the header or intro reflows.
-  let controlsStart = 0;
-  let controlsTop;
-  function fitFilters() {
-    const top = Math.max(0, Math.ceil(controlsStart - window.scrollY));
-    if (top === controlsTop) return;
-    controlsTop = top;
-    facetGroups.style.setProperty('--controls-top', top + 'px');
-  }
-  const headerSize = new ResizeObserver(() => {
-    controlsStart = layout.getBoundingClientRect().top + window.scrollY;
-    fitFilters();
-  });
-  headerSize.observe(document.querySelector('.site-header'));
-  headerSize.observe(catalogue.querySelector('.catalogue-intro'));
-  window.addEventListener('scroll', fitFilters, { passive: true });
-
-  function adaptControls() {
-    panel.open = !compact.matches;
-    query.placeholder = compact.matches ? 'Search by title or author…' : fullPlaceholder;
-  }
-  compact.addEventListener('change', adaptControls);
-  adaptControls();
+  form.querySelector('.se-bar').hidden = false;
   restore();
   update(false);
   list.setAttribute('aria-busy', 'false');

@@ -29,7 +29,7 @@
     <meta name="twitter:title" content="{{ heading }}">
     <meta name="twitter:description" content="{{ summary }}">
     {%- if thumbnail %}
-    {%- capture image_alt -%}{{ preview_page.label | escape }} · {{ preview_credit | escape }}{%- endcapture %}
+    {%- capture image_alt -%}{{ cover.page.label | escape }} · {{ cover.credit | escape }}{%- endcapture %}
     <meta name="thumbnail" content="{{ thumbnail | escape }}">
     <meta property="og:image" content="{{ thumbnail | escape }}">
     <meta property="og:image:alt" content="{{ image_alt }}">

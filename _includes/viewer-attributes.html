@@ -1,0 +1,9 @@
+{%- comment -%}The catalogue uses zero-based canvas indexes. TIFY starts at one and takes image pixels.{%- endcomment -%}
+{%- assign saved_preview = include.target.thumbnail -%}
+{%- if include.target.xywh or include.target.page -%}
+  {%- assign saved_preview = include.target.image -%}
+{%- endif -%}
+data-se-viewer="{{ include.label | default: 'Facsimile' | escape }}" data-manifest="{{ include.manifest | escape }}"
+{%- if include.target.canvas_index %} data-scan="{{ include.target.canvas_index | plus: 1 }}"{% endif -%}
+{%- if include.target.xywh %} data-region="{{ include.target.viewer_xywh | default: include.target.xywh | join: ',' }}"{% endif -%}
+{%- if saved_preview %} data-preview="{{ saved_preview | relative_url | escape }}"{% endif -%}

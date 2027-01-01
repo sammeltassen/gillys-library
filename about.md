@@ -1,25 +1,29 @@
 ---
 layout: article
-title: About the catalogue
+title: About
 permalink: /about/
+footnote_style: plain
 ---
-<nav class="reading-sidebar" aria-labelledby="contents" markdown="1">
-<h2 id="contents">Contents</h2>
+{% capture outline %}
 
 * Table of contents
 {:toc}
 
-</nav>
+{% endcapture %}
 
-<article class="reading-text" markdown="1">
+  {% include sammeltassen/contents.html outline=outline markdown=true %}
+
+<article class="reading-text se-body" markdown="1">
+<h1 id="{{ page.title | slugify }}">{{ page.title | escape }}</h1>
+
 <figure class="portrait">
   <img src="{{ site.portrait | relative_url | escape }}" alt="Portrait of Friedrich Gilly">
   <figcaption><em>Portrait of Friedrich Gilly</em> by Friedrich Georg Weitsch (1758–1828). <a href="https://smb.museum-digital.de/index.php?t=objekt&amp;oges=143969">Alte Nationalgalerie, Berlin</a>.</figcaption>
 </figure>
 
-This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world.
+This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world. The [2019 bibliography](#secondary-literature) of Michael Bollé † and María Ocón Fernández supplied the titles, bibliographic details and descriptions used in this catalogue.
 
-María Ocón Fernández generously shared the research behind her [2019 bibliography](#secondary-literature) with Michael Bollé †. Their work supplies the titles, bibliographic details and descriptions in this catalogue.
+*This website is part of Sammeltassen Editions, a series of projects by [Jules Schoonman](https://sammeltassen.nl) exploring the visual culture of early nineteenth-century Berlin, with a particular interest in the work of the architect Karl Friedrich Schinkel (1781–1841). Drawing on the collections of libraries and archives around the world, the projects combine digital reconstruction with the close study of texts and images.*
 
 ## Introduction
 
@@ -64,11 +68,11 @@ Michael Bollé, who has almost singlehandedly deepened understanding of Berlin�
 ## Catalogues and holdings
 {: #library-catalogues}
 
-- <a class="manifest" href="https://haab-digital.klassik-stiftung.de/viewer/image/3519073331/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.gilly_1801.manifest }}"><em>Verzeichnis der von dem verstorbenen Professor und Hof-Bau-Inspektor Gilly hinterlassenen auserlesenen
+- <a class="manifest" href="https://haab-digital.klassik-stiftung.de/viewer/image/3519073331/" {% include viewer-attributes.html manifest=site.data.catalogues.gilly_1801.manifest label=site.data.catalogues.gilly_1801.label %}><em>Verzeichnis der von dem verstorbenen Professor und Hof-Bau-Inspektor Gilly hinterlassenen auserlesenen
 Sammlung von Büchern und Kupferstichen, meist architektonischen, antiquarischen und artistischen Inhaltes.</em> Berlin 1801.</a> From Goethes Privatbibliothek in der Klassik Stiftung Weimar.
-- <a class="manifest" href="https://www.e-rara.ch/content/titleinfo/22802993" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.obd_1848.manifest }}"><em>Verzeichniss der in der Bibliothek der königl. Ober-Baudeputation vorhandenen Werke</em> (1848)</a>
-- <a class="manifest" href="https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1854.manifest }}"><em>Verzeichniss der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin</em> (1854)</a>
-- <a class="manifest" href="https://digital.zlb.de/viewer/image/34431674/" data-viewer="{{ '/assets/uv/uv.html' | relative_url }}#?manifest={{ site.data.catalogues.akademie_1893.manifest }}"><em>Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin</em> (1893)</a>
+- <a class="manifest" href="https://www.e-rara.ch/content/titleinfo/22802993" {% include viewer-attributes.html manifest=site.data.catalogues.obd_1848.manifest label=site.data.catalogues.obd_1848.label %}><em>Verzeichniss der in der Bibliothek der königl. Ober-Baudeputation vorhandenen Werke</em> (1848)</a>
+- <a class="manifest" href="https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1" {% include viewer-attributes.html manifest=site.data.catalogues.akademie_1854.manifest label=site.data.catalogues.akademie_1854.label %}><em>Verzeichniss der Bücher und Kupferwerke in der Bibliothek der Königl. Akademie der Künste zu Berlin</em> (1854)</a>
+- <a class="manifest" href="https://digital.zlb.de/viewer/image/34431674/" {% include viewer-attributes.html manifest=site.data.catalogues.akademie_1893.manifest label=site.data.catalogues.akademie_1893.label %}><em>Katalog der Bibliothek der Königlichen Akademie der Künste zu Berlin</em> (1893)</a>
 - [*Sammlung Friedrich Gilly* at the Universität der Künste Berlin](https://udk-berlin.hosted.exlibrisgroup.com/primo-explore/search?query=lsr32%2Cexact%2CSammlung%20Friedrich%20Gilly%2CAND&search_scope=default_scope&vid=UDK&mode=advanced)
 
 {% assign udk_holdings = site.data.index | where_exp: 'item', 'item.udk' %}
@@ -78,18 +82,18 @@ The bibliography identifies [surviving copies for {{ udk_holdings.size | minus: 
 ### Historical price sources
 {: #historical-prices}
 
-These booksellers’ and art dealers’ catalogues give asking prices. They do not establish what Gilly paid. A quotation can refer to a different edition, a single instalment or a particular paper stock. Some prices were published after his death. The [price annotations](#price-annotations) link catalogue records to individual passages.
+These booksellers’ and art dealers’ catalogues give asking prices; they do not establish what Gilly paid. A quotation can refer to a different edition, a single instalment or a particular paper stock. Some prices were published after his death.
 
 <ul>
   {% for entry in site.data.price_sources %}
     {% assign source = entry[1] %}
-    <li><a class="manifest" href="{{ source.url | escape }}" data-viewer="{% include viewer-url.html manifest=source.manifest %}">{{ source.label | escape }} · <em>{{ source.title | escape }}</em></a> · {{ source.provider | escape }}</li>
+    <li><a class="manifest" href="{{ source.url | escape }}" {% include viewer-attributes.html manifest=source.manifest label=source.label %}>{{ source.label | escape }} · <em>{{ source.title | escape }}</em></a> · {{ source.provider | escape }}</li>
   {% endfor %}
 </ul>
 
 ## Secondary literature
 
-The [bibliography and abbreviations]({{ '/sources/' | relative_url }}) give the full references for the short citations in the catalogue, including the archival sources used by Bollé and Ocón Fernández.
+The [sources section]({{ '/sources/' | relative_url }}) provides the full references for the short citations in the catalogue, including the archival sources used by Bollé and Ocón Fernández.
 
 - {% include gilly-bibliography-source.html %}
 - [Friedrich Gilly (1994) *Essays on Architecture, 1796-1799,* Santa Monica, CA: Getty Center for the History of Art and the Humanities.](http://www.getty.edu/publications/virtuallibrary/0892362812.html) With an introduction by Fritz Neumeyer and a facsimile of the 1801 sale catalogue.
@@ -98,7 +102,7 @@ The [bibliography and abbreviations]({{ '/sources/' | relative_url }}) give the 
 
 {{ site.author.name }} began *Gilly’s Library* in 2021 by manually transcribing 114 folio entries from the 1801 sale catalogue. In 2022, María Ocón Fernández generously shared source data from her bibliography with Michael Bollé. The website expanded to 543 records across all four formats and 101 linked digital editions. In the same year, The site was presented during the [Lange Nacht der Wissenschaften](https://www.udk-berlin.de/veranstaltung/lange-nacht-der-wissenschaften/) at the university library of the Universität der Künste Berlin.
 
-An AI-assisted revision started in 2026 with a check of the catalogue against Ocón Fernández’s original file. The site gained hundreds of new links to digital editions, more search filters and English translations of the German descriptions and notes.
+An AI-assisted revision started in 2026 with a check of the catalogue against Ocón Fernández’s original file. The site gained hundreds of new links to digital editions, more search filters, English translations of the German commentary and notes, and an updated design.
 
 <!-- {% include edition-history.html %} -->
 
@@ -112,9 +116,8 @@ An AI-assisted revision started in 2026 with a check of the catalogue against Oc
   <dd><a href="{{ site.repository_url | escape }}">GitHub</a></dd>
   <dt>Web technologies</dt>
   <dd><a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://shopify.github.io/liquid/">Liquid</a> for generating the site<br>
-    <a href="https://watercss.kognise.dev/">Water.css</a> for styling and <a href="https://fonts.google.com/specimen/Bodoni+Moda">Bodoni Moda</a> for typography<br>
     <a href="https://lucaong.github.io/minisearch/">MiniSearch</a> for full-text search in the browser<br>
-    <a href="https://universalviewer.io/">Universal Viewer</a> for viewing digitized books via <a href="https://iiif.io/">IIIF</a><br>
+    <a href="https://github.com/tify-iiif-viewer/tify">TIFY</a> for viewing digitized books via <a href="https://iiif.io/">IIIF</a><br>
     <a href="https://schema.org/">Schema.org</a> and <a href="https://json-ld.org/">JSON-LD</a> for structured data<br>
     <a href="https://github.com/features/actions">GitHub Actions</a> and <a href="https://pages.github.com/">GitHub Pages</a> for publishing</dd>
 </dl>
@@ -132,16 +135,14 @@ Browse the [source data on GitHub]({{ site.repository_url }}/tree/main/_data), i
 
 The [collection introductions]({{ site.repository_url }}/blob/main/_data/collections.yml) preserve the texts that introduce groups of works in the research manuscript. Each entry contains the original heading, the German text with Markdown footnotes and a list of record identifiers (`pids`) in manuscript order.
 
-The [International Image Interoperability Framework (IIIF)](https://iiif.io/) is a set of open standards that let you view and compare digitized books from different libraries in a single viewer.
-
 {% assign collection_path = '/iiif/collection.json' | relative_url -%}
 {% assign collection_url = collection_path | prepend: site.public_url -%}
-The [IIIF collection of digital editions]({{ collection_path }}) contains {{ site.data.iiif_manifests.size }} manifests in bibliography order.<br>
+The [International Image Interoperability Framework (IIIF)](https://iiif.io/) is a set of open standards that let you view and compare digitized books from different libraries in a single viewer. The <a href="{{ collection_path }}" data-se-viewer="Digital editions" data-manifest="{{ collection_path }}" data-collection data-public-manifest="{{ collection_url | escape }}">IIIF collection of digital editions</a> contains {{ site.data.iiif_manifests.size }} manifests in bibliography order.<br>
 Open in {% include external-viewers.html resource=collection_url label="the digital editions collection" %}
 
 Every item page links to a Schema.org JSON-LD record under **Share this record**. For example, [Folio 43]({{ '/items/folio-43/record.json' | relative_url }}) includes the two digitized volumes and their IIIF manifests.
 
-<details markdown="1">
+<details class="se-disclosure" markdown="1">
 <summary>How catalogue identifiers work</summary>
 
 The `pid` in each item’s URL usually combines the book format (`folio`, `quarto`, `octavo` or `klein-format`) with the lot number or range in the 1801 sale catalogue. For example, [`octavo-104-105`]({{ '/items/octavo-104-105/' | relative_url }}) covers lots 104 and 105. The appendix (*Anhang*) has its own numbering, so its identifiers include `anhang`, as in [`octavo-anhang-85`]({{ '/items/octavo-anhang-85/' | relative_url }}).
@@ -157,7 +158,7 @@ The `pid` in each item’s URL usually combines the book format (`folio`, `quart
 For the printed lot numbers, use the `lots` list in `catalogue_location`. It expands abbreviated ranges such as [`octavo-anhang-133-35`]({{ '/items/octavo-anhang-133-35/' | relative_url }}) to 133, 134 and 135. Records without a separate lot omit `lots`.
 </details>
 
-<details markdown="1">
+<details class="se-disclosure" markdown="1">
 <summary>Catalogue fields</summary>
 
 The catalogue preserves emphasis from the research manuscript within the text of `title`, `description`, `ownership` and `annotations`. In the data downloads, Markdown underscores mark italics (`_Portu Iccio_`) and inline HTML marks underlining (`<u>herauf</u>gezogen`).
@@ -236,7 +237,7 @@ The Research filters for [inscriptions or annotations]({{ '/' | relative_url }}?
 In both reference fields, `null` represents an explicit dash in the manuscript. An absent key means the manuscript gives no information for that source.
 </details>
 
-<details markdown="1">
+<details class="se-disclosure" markdown="1">
 <summary>Catalogue annotations</summary>
 
 Download the annotations as IIIF JSON or open the scanned catalogues in a viewer.
@@ -248,6 +249,7 @@ Download the annotations as IIIF JSON or open the scanned catalogues in a viewer
       <li>
         <strong>{{ catalogue.label | escape }}</strong> ·
         <a href="{{ '/annotations/' | append: source[0] | append: '.json' | relative_url }}" aria-label="Annotations for {{ catalogue.label | escape }}">Annotations</a> ·
+        <a href="{{ catalogue.manifest | escape }}" {% include viewer-attributes.html manifest=catalogue.manifest label=catalogue.label %}>Manifest</a> ·
         {% include external-viewers.html resource=catalogue.manifest label=catalogue.label %}
       </li>
     {% endif %}
@@ -266,7 +268,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
       <li>
         <strong>{{ source.label | escape }}</strong> ·
         <a href="{{ '/annotations/' | append: entry[0] | append: '.json' | relative_url }}" aria-label="Annotations for {{ source.label | escape }}">Annotations</a> ·
-        <a href="{{ source.manifest | escape }}">Manifest</a> ·
+        <a href="{{ source.manifest | escape }}" {% include viewer-attributes.html manifest=source.manifest label=source.label %}>Manifest</a> ·
         {% include external-viewers.html resource=source.manifest label=source.label %}
       </li>
     {% endif %}
@@ -274,7 +276,7 @@ The [source descriptions]({{ site.repository_url }}/blob/main/_data/price_source
 </ul>
 </details>
 
-<details markdown="1">
+<details class="se-disclosure" markdown="1">
 <summary>Digital edition fields</summary>
 
 `pid`
@@ -310,7 +312,7 @@ AI also helped transcribe the [bibliography and abbreviations]({{ '/sources/' | 
 
 For digital editions, AI helped match works to library records, select pages for previews and describe differences between editions. Libraries and museums supply the scans and much of the descriptive metadata. Matches and readings can be uncertain. Follow the links to the scans and repository records to check them.
 
-AI translated Michael Bollé and María Ocón Fernández’s German descriptions, notes and collection introductions into English. The translations await human review. Select **Both** on an item page to compare the English with the German original before citing a passage. Hover over, tap or focus an underlined phrase to read an AI-generated [translator’s note]({{ '/' | relative_url }}?research=translator-notes) explaining a translation choice or an uncertain reading.
+AI translated Michael Bollé and María Ocón Fernández’s German commentary, notes and collection introductions into English. The translations await human review. Select **Both** on an item page to compare the English with the German original before citing a passage. The researchers’ notes appear as numbered footnotes. Follow a reference marked *trans.* to read an AI-generated [translator’s note]({{ '/' | relative_url }}?research=translator-notes) explaining a translation choice or an uncertain reading.
 {: #translations}
 </section>
 </article>

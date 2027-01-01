@@ -5,3 +5,7 @@ _site/
 .DS_Store
 source_data/
 _cache/
+
+_site-editions/
+/vendor/
+.bundle/

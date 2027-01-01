@@ -1,3 +1,11 @@
+GIT
+  remote: https://github.com/sammeltassen/sammeltassen-editions.git
+  revision: a73afd20e943f113f73c63c2667a23f06bb9acc1
+  branch: main
+  specs:
+    sammeltassen-editions (0.1.0)
+      jekyll (~> 4.4)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -71,6 +79,7 @@ PLATFORMS
 
 DEPENDENCIES
   jekyll (= 4.4.1)
+  sammeltassen-editions!
   webrick (~> 1.7)
 
 BUNDLED WITH

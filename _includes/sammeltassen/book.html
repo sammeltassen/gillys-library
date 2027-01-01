@@ -1,0 +1,31 @@
+{% assign cover = site.data.item_covers[include.item.pid] %}
+<a class="se-images" href="{{ include.url }}" tabindex="-1" aria-hidden="true">
+  {% if cover %}
+    {% include edition-thumbnail.html page=cover.page %}
+    {% if cover.plate %}
+      {% include edition-thumbnail.html page=cover.plate rotation=cover.plate.rotation title=cover.plate.credit %}
+    {% endif %}
+  {% else %}
+    <span class="no-scan">No image</span>
+  {% endif %}
+</a>
+{% assign caption = include.caption %}
+<div class="se-caption">
+  <span class="lot">{% include item-lot.html item=include.item %}</span>
+  {{ include.title_link }}
+  {% if include.item.author and include.item.author != '-' %}
+    <span class="credit" data-author="{{ include.item.author | escape }}">{{ caption.credit | default: include.item.author | replace: '/', ' / ' | escape }}</span>
+  {% endif %}
+</div>
+{% assign places = include.item.analysis.publication_places | join: ', ' %}
+{% assign years = include.item.analysis.year_ranges | sort %}
+{% capture imprint %}
+  {%- if caption.imprint -%}{{ caption.imprint }}
+  {%- elsif places != '' or years.size > 0 -%}
+    {{- places -}}
+    {%- if places != '' and years.size > 0 %}, {% endif -%}
+    {%- for range in years -%}{{ range.first }}{% if range.last != range.first %}–{{ range.last }}{% endif %}{% unless forloop.last %}, {% endunless %}{%- endfor -%}
+  {%- elsif include.item.publisher != '-' -%}{{ include.item.publisher | catalogue_plain_text | normalize_whitespace }}
+  {%- endif -%}
+{% endcapture %}
+{% if imprint != '' %}<span class="imprint">{{ imprint | escape }}</span>{% endif %}

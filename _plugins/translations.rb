@@ -51,6 +51,7 @@ module GillysLibrary
       type, key = path.split(".", 3)
       # A shared introduction is reviewed once but appears on every member page.
       pids = type == "collections" ? @members.fetch(key) : [key]
+      definitions = []
       marked = text.gsub(REVIEW) do
         phrase, _priority, category, body = Regexp.last_match.captures
         if [phrase, category, body].any? { |part| part.strip.empty? || part.match?(DELIMITER) }
@@ -58,7 +59,10 @@ module GillysLibrary
         end
         id = "review-#{@notes.size + 1}"
         @notes[id] = body
-        "{==#{id}:#{phrase}==}"
+        # Give Kramdown a real note so it can number references in reading
+        # order, even when the passage is itself in an earlier footnote.
+        definitions << "[^#{id}]: **Translator’s note.** GILLYNOTE-#{id}"
+        "#{phrase}[^#{id}]"
       end
       clean = text.gsub(REVIEW, '\1')
       # A note may still explain a translation choice after human review.
@@ -67,7 +71,7 @@ module GillysLibrary
       end
 
       pids.each { |pid| @items_with_notes[pid] = true }
-      entry.merge("text" => clean, "marked_text" => marked)
+      entry.merge("text" => clean, "marked_text" => [marked, *definitions].join("\n\n"))
     end
 
     def current(entries, source, path)
@@ -159,21 +163,14 @@ module GillysLibrary
       end
     end
 
-    # Apply the wrapper after escaping and formatting the translated Markdown.
+    # Insert the escaped comment after Markdown has resolved the footnote.
+    # A quotation in a comment must never become a second reference or link.
     def translation_reviews(html)
       notes = @context.registers[:site].data.fetch("translation_notes")
-      result = html.gsub(/\{==(review-\d+):([^\n]+?)==\}/) do
-        id, phrase = Regexp.last_match.captures
-        body = CGI.escapeHTML(notes.fetch(id))
-        # A tooltip cannot contain a second interactive tooltip or link.
-        %(<span class="translation-review">) \
-          + %(<mark tabindex="0" aria-describedby="#{id}">#{phrase}</mark>) \
-          + %(<span id="#{id}" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> #{body}</span></span>)
+      html.gsub(/GILLYNOTE-(review-\d+)/) do
+        body = CGI.escapeHTML(notes.fetch(Regexp.last_match(1)))
+        %(<span class="ai-tag">AI</span> #{body})
       end
-      if result.match?(Translations::DELIMITER)
-        raise Jekyll::Errors::FatalException, "Unrendered translation review in #{html[0, 100]}"
-      end
-      result
     end
   end
 end

@@ -2,8 +2,6 @@
 
 source "https://rubygems.org"
 
-git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
-
 gem "jekyll", "4.4.1"
-
 gem "webrick", "~> 1.7"
+gem "sammeltassen-editions", git: "https://github.com/sammeltassen/sammeltassen-editions.git", branch: "main"

@@ -1,4 +1,4 @@
-{% assign scan = include.target.region_image | default: include.target.page_image | default: include.manifest %}
+{% assign scan = include.target.region_image | default: include.target.page_image | default: include.catalogue.url %}
 {% if include.target.image %}{% assign scan = include.target.image | relative_url %}{% endif %}
 {% if include.target.role %}
   <div>
@@ -11,13 +11,20 @@
     {% include ai-tag.html context="catalogue review" %}
   </div>
 {% endif %}
-<a class="manifest source-link{% if include.target.xywh %} inventory-clipping{% endif %}" href="{{ scan | escape }}" data-viewer="{% include viewer-url.html manifest=include.manifest target=include.target %}">
-  {% if include.target.locator %}
-    View passage · {% if include.target.citation %}{{ include.label | escape }}, {% endif %}{{ include.target.locator | escape }}
-  {% else %}
-    {% if include.target.xywh %}View passage on page{% else %}View page{% endif %} {{ include.target.page }}
-  {% endif %}
-  {% if include.target.image or include.target.region_image %}
-    <img loading="lazy" decoding="async" src="{{ scan | escape }}" alt="{{ include.label | escape }}, {% if include.target.locator %}{{ include.target.locator | escape }}{% else %}entry on page {{ include.target.page }}{% endif %}">
-  {% endif %}
-</a>
+{% capture locator %}{% if include.target.locator %}{{ include.target.locator | escape }}{% else %}p. {{ include.target.page }}{% endif %}{% endcapture %}
+{% capture credit %}<a href="{{ include.catalogue.url | escape }}">{{ include.catalogue.provider | escape }}</a>{% endcapture %}
+{% capture viewer %}{% include viewer-attributes.html manifest=include.catalogue.manifest target=include.target label=include.catalogue.label %}{% endcapture %}
+{% if include.target.image or include.target.region_image %}
+  <figure class="reference-scan">
+    <a class="manifest inventory-clipping" href="{{ scan | escape }}" {{ viewer }}>
+      <img loading="lazy" decoding="async" src="{{ scan | escape }}" onerror="this.hidden = true"
+           alt="View passage in {{ include.catalogue.label | escape }}, {{ locator }}">
+      <span>View passage</span>
+    </a>
+    <figcaption>{% if include.target.citation %}{{ include.catalogue.label | escape }}, {% endif %}<span>{{ locator }}</span> · {{ credit }}</figcaption>
+  </figure>
+{% else %}
+  <div class="reference-page">
+    <a class="manifest" href="{{ scan | escape }}" {{ viewer }}>View page {{ include.target.page }}</a> · {{ credit }}
+  </div>
+{% endif %}

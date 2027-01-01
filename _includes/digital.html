@@ -1,56 +1,39 @@
 {% if include.editions.size > 0 %}
+  {% assign groups = include.editions | edition_groups %}
   <ul class="edition-list">
-    {% for edition in include.editions %}
-      {% assign provider = site.data.content_providers[edition.provider] %}
-      <li data-provider="{{ edition.provider | escape }}"{% if edition.contributor %} data-contributor="{{ edition.contributor | escape }}"{% endif %}>
-        {% include edition-readers.html edition=edition credit=provider.name %}
-        <div class="edition-provider">
-          <strong>{% if provider.url %}<a href="{{ provider.url | escape }}">{{ provider.name | escape }}</a>{% else %}{{ provider.name | escape }}{% endif %}</strong>
-          {% if edition.contributor %} · {% if edition.provider == 'google' %}Source copy from {% endif %}{{ site.data.content_providers[edition.contributor].name | escape }}{% endif %}
-        </div>
-        {% if edition.title or edition.date or edition.volume %}
-          <p>
-            {{ edition.title | escape }}
-            {% if edition.date %}
-              {% assign edition_year = edition.date | append: '' %}
-              {% unless edition.imprint contains edition_year %}({{ edition_year | escape }}){% endunless %}
-            {% endif %}
-            {% if edition.volume %}
-              {% assign designation = edition.volume | append: '' %}
-              · <span title="Repository volume, part or copy designation">{% if designation.size == 1 and '0123456789' contains designation %}Volume {% endif %}{{ designation | escape }}</span>
-            {% endif %}
-          </p>
+    {% for group in groups %}
+      {% assign provider = site.data.content_providers[group.host] %}
+      <li class="edition-provider" data-provider="{{ group.host | escape }}">
+        <h3>{{ provider.name | escape }}</h3>
+        {% if group.contributor %}
+          <div class="edition-credit">Source copy from {{ site.data.content_providers[group.contributor].name | escape }}</div>
         {% endif %}
-        {% if edition.imprint %}<p class="edition-imprint">{{ edition.imprint | escape }}</p>{% endif %}
-        <a class="edition-homepage" href="{{ edition.url | escape }}">Edition homepage<span class="sr-only"> at {{ provider.name | escape }}</span></a>
-        {% capture assessment %}
-          {% if edition.match == 'related_edition' %}<em>Related edition.</em>{% endif %}
-          {% if edition.match == 'preparatory_drawing' and edition.note == nil %}<em>Preparatory drawing.</em>{% endif %}
-          {% if edition.note %}{{ edition.note | escape }}{% endif %}
-          {% if edition.status == 'unconfirmed' %}<em>Previously listed. Access could not be confirmed.</em>{% endif %}
-          {% if edition.status == 'catalogue_attested' %}<em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em>{% endif %}
-        {% endcapture %}
-        {% assign assessment = assessment | strip %}
-        {% unless assessment == empty %}<p>{{ assessment }} {% include ai-tag.html context="edition review" %}</p>{% endunless %}
-        {% if edition.also_at %}
-          {% assign counterpart = include.editions | where: 'url', edition.also_at | first %}
-          {% assign counterpart_name = site.data.content_providers[counterpart.provider].name %}
-          <p>Corresponding scan at <a href="{{ edition.also_at | escape }}">{{ counterpart_name | default: 'another repository' | escape }}</a></p>
-        {% endif %}
-        {% if edition.links.size > 0 or edition.thumb %}
-          <details class="edition-sources">
-            <summary>Source links</summary>
-            {% if edition.status == 'verified' %}<p>Access confirmed at the time of review.</p>{% endif %}
-            <ul>
-              {% for link in edition.links %}
-                <li><a href="{{ link.url | escape }}">{{ link.title | escape }}</a>{% if link.status == 'unconfirmed' %} <em>(access unconfirmed)</em>{% endif %}</li>
-              {% endfor %}
-              {% if edition.thumb %}<li><a href="{{ edition.thumb | escape }}">Source thumbnail</a></li>{% endif %}
-            </ul>
-          </details>
-        {% elsif edition.status == 'verified' %}
-          <small>Access confirmed at the time of review.</small>
-        {% endif %}
+        <ul class="edition-copies">
+          {% for copy in group.copies %}
+            {% assign edition = copy.edition %}
+            <li class="edition-entry{% if copy.readings.size > 1 %} edition-set{% endif %}"{% if edition.contributor %} data-contributor="{{ edition.contributor | escape }}"{% endif %}>
+              {% assign contributor = nil %}
+              {% if edition.contributor and group.contributor == nil %}
+                {% assign contributor = site.data.content_providers[edition.contributor].name %}
+              {% endif %}
+              {% include edition-readers.html copy=copy provider=provider.name contributor=contributor %}
+              {% capture assessment %}
+                {% if edition.match == 'related_edition' %}<em>Related edition.</em>{% endif %}
+                {% if edition.match == 'preparatory_drawing' and edition.note == nil %}<em>Preparatory drawing.</em>{% endif %}
+                {% if edition.note %}{{ edition.note | escape }}{% endif %}
+                {% if edition.status == 'unconfirmed' %}<em>Previously listed. Access could not be confirmed.</em>{% endif %}
+                {% if edition.status == 'catalogue_attested' %}<em>The library catalogue identifies this digitization. Access to the reader could not be confirmed.</em>{% endif %}
+              {% endcapture %}
+              {% assign assessment = assessment | strip %}
+              {% unless assessment == empty %}<p class="edition-note">{{ assessment }} {% include ai-tag.html context="edition review" %}</p>{% endunless %}
+              {% if edition.also_at %}
+                {% assign counterpart = include.editions | where: 'url', edition.also_at | first %}
+                {% assign counterpart_name = site.data.content_providers[counterpart.provider].name %}
+                <p class="edition-note">Same scan at <a href="{{ edition.also_at | escape }}">{{ counterpart_name | default: 'another repository' | escape }}</a></p>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
       </li>
     {% endfor %}
   </ul>

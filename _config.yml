@@ -1,4 +1,14 @@
-title: "Gilly's Library"
+title: Gilly’s Library
+theme: sammeltassen-editions
+paper: porcelain
+stylesheet: /assets/edition.css
+back_to_top: Back to top
+navigation:
+  - { title: Catalogue, path: /, layout: item }
+  - { title: Sources, path: /sources/ }
+  - { title: About, path: /about/ }
+kramdown:
+  input: EditionsGFM
 url: &public_url https://www.gillys-library.org
 # Hosted IIIF viewers need the published URL even when Jekyll serves on localhost.
 public_url: *public_url
@@ -13,15 +23,17 @@ description: >-
   A digital reconstruction of the library of Berlin architect Friedrich Gilly (1772–1800),
   with links to digitized copies and related editions.
 keywords: [architecture, library, folio, Gilly, Berlin, Schinkel, "1800"]
-catalogue_intro: >-
-  A digital reconstruction of the library of Berlin architect Friedrich Gilly (1772–1800),
-  based on the 1801 sale catalogue and the research of Michael Bollé and María Ocón Fernández.
 iiif_summary: >-
   Digitized books and related editions linked to Friedrich Gilly’s library, in bibliography order.
 
+# Keep simultaneous Jekyll previews from watching each other's output.
 exclude:
+  - _site
+  - _site-editions
   - README.md
   - scripts
   - source_data
+  - assets/uv
+  - vendor
   - Gemfile
   - Gemfile.lock

@@ -1,7 +1,10 @@
 {% assign analysis = include.item.analysis %}
 {% assign format_key = include.item.catalogue_location.format %}
-<table class="metadata">
-  <tr><th scope="row">Title</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
+<table class="se-metadata">
+  {% if page.layout == 'item' %}
+    <tr><th scope="row">Catalogue lot</th><td>{% include item-lot.html item=include.item %}</td></tr>
+  {% endif %}
+  <tr><th scope="row">{% if page.layout == 'item' %}Full title{% else %}Title{% endif %}</th><td class="title">{% include metadata-value.html value=include.item.title %}</td></tr>
   <tr><th scope="row">Authors and <span class="label-with-tag">contributors {% include ai-tag.html context="contributor indexing" %}</span></th><td class="author">
     {% for name in analysis.contributors %}
       <div><a href="{{ '/' | relative_url }}?author={{ name | url_encode }}">{{ name | escape }}</a></div>
@@ -58,7 +61,7 @@
     <tr><th scope="row">{{ site.data.catalogues.gilly_1801.label | escape }}{% if english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th>
       <td>{% include sale-entry.html item=include.item %}</td></tr>
     {% if include.item.description %}
-      <tr><th scope="row">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th>
+      <tr><th scope="row">Commentary{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th>
         <td class="description" lang="de">{% include metadata-value.html value=include.item.description translation=english.description paragraphs=true preview_url=include.item_url %}</td></tr>
     {% endif %}
     {% include copy-fields.html item=include.item %}

@@ -5,8 +5,7 @@
     {% unless price.text %}{% continue %}{% endunless %}
     {% assign price_label = site.data.metadata.prices[citation] %}
     {% assign translated_price = english.price_references[citation] %}
-    <dt>{% include source-label.html group="prices" key=citation label=price_label %}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}{% if translated_price %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</dt>
-    <dd data-citation="{{ citation | escape }}">
+    <tr><th scope="row">{% include source-label.html group="prices" key=citation label=price_label %}{% if price.source_page %}, p. {{ price.source_page }}{% endif %}{% if translated_price %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</th><td data-citation="{{ citation | escape }}">
       <div lang="de">{% include metadata-value.html value=price.text translation=translated_price %}</div>
       {% assign review_note = site.data.price_sources[citation].unlocated[include.item.pid] %}
       {% if review_note %}<div>{{ review_note | escape }} {% include ai-tag.html context="price review" %}</div>{% endif %}
@@ -18,17 +17,17 @@
           {% assign cited_as = target.citation | default: key %}
           {% if cited_as == citation %}
             {% if target.note %}<div>{{ target.note | escape }} {% include ai-tag.html context="price review" %}</div>{% endif %}
-            {% include passage-preview.html manifest=catalogue.manifest target=target label=catalogue.label %}
+            {% include passage-preview.html catalogue=catalogue target=target %}
           {% endif %}
         {% endfor %}
       {% endfor %}
-    </dd>
+    </td></tr>
   {% endfor %}
 {% endcapture %}
 {% assign price_rows = price_rows | strip %}
 {% unless price_rows == empty %}
-  <details class="inventory-records price-references">
-    <summary><h2>Historical price references</h2></summary>
-    <div id="prices"><dl id="price-sources">{{ price_rows }}</dl></div>
-  </details>
+  <section class="inventory-records price-references" id="prices">
+    <h2 id="prices-heading">Historical price references</h2>
+    <table class="se-metadata reference-table" id="price-sources" aria-labelledby="prices-heading">{{ price_rows }}</table>
+  </section>
 {% endunless %}

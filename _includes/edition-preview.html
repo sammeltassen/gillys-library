@@ -1,9 +1,38 @@
 {%- assign destination = include.page.external_url | default: include.fallback -%}
+{%- assign service = include.image -%}
 {%- if include.manifest and include.page.thumbnail -%}
   {%- assign destination = include.page.thumbnail | relative_url -%}
+{%- elsif service -%}
+  {%- unless service contains '/info.json' -%}
+    {%- assign destination = service -%}
+  {%- endunless -%}
+{%- elsif destination contains '/iiif/' and destination contains '/full/' -%}
+  {%- assign service = destination -%}
 {%- endif -%}
-<a class="{% if include.page.thumbnail %}book-preview{% else %}reader-link{% endif %}{% if include.manifest %} manifest{% endif %}" href="{{ destination | escape }}"{% if include.manifest %} data-viewer="{% include viewer-url.html manifest=include.manifest target=include.page %}" data-source="{{ include.fallback | escape }}"{% endif %} title="{{ include.credit | escape }}">
-  {% if include.page.thumbnail %}<img loading="lazy" decoding="async" src="{{ include.page.thumbnail | relative_url }}" alt="{{ include.page.label | escape }} · {{ include.credit | escape }}">{% endif %}
-  {% if include.designation %}<span class="edition-designation">{{ include.designation | escape }}</span>{% endif %}
-  {% if include.action %}<span class="viewer-action">{% if include.manifest %}{% if include.page.thumbnail %}View image{% else %}View edition{% endif %}{% else %}{{ include.action }}{% endif %}</span>{% endif %}
+{% if include.action and include.manifest == nil and service == nil %}
+  {% if include.page.thumbnail %}
+    {% include edition-thumbnail.html page=include.page alt=include.page.label standalone=true %}
+  {% endif %}
+{% else %}
+<a class="{% if include.page.thumbnail %}book-preview{% else %}reader-link{% endif %}{% if include.manifest %} manifest{% endif %}"
+   href="{{ destination | escape }}"
+   {% if include.manifest %}
+     {% include viewer-attributes.html manifest=include.manifest target=include.page label=include.credit %}
+     data-source="{{ include.fallback | escape }}"
+   {% elsif service %}
+     data-se-viewer="{{ include.credit | escape }}" data-iiif-image="{{ service | escape }}" data-source="{{ include.fallback | escape }}"
+     {% if include.page.thumbnail %}data-preview="{{ include.page.thumbnail | relative_url | escape }}"{% endif %}
+   {% endif %}
+   title="{{ include.credit | escape }}">
+  {% if include.page.thumbnail %}
+    {% capture preview_alt %}{% unless include.action %}{{ include.page.label }} · {{ include.credit }}{% endunless %}{% endcapture %}
+    {% include edition-thumbnail.html page=include.page alt=preview_alt %}
+  {% endif %}
+  {% if include.action %}
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 7c-2-2-5-3-10-2v14c5-1 8 0 10 2 2-2 5-3 10-2V5c-5-1-8 0-10 2Zm0 0v14"/>
+    </svg>
+    <span>{% if include.manifest %}View here{% else %}View image here{% endif %}<span class="sr-only"> · {{ include.credit | escape }}</span></span>
+  {% endif %}
 </a>
+{% endif %}

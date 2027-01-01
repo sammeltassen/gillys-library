@@ -1,13 +1,13 @@
 ---
 layout: article
-title: Bibliography and abbreviations
+title: Sources
 permalink: /sources/
 ---
 {% assign sources = site.data.sources %}
 {% assign access = site.data.source_access %}
-<nav class="reading-sidebar" aria-labelledby="contents">
-  <h2 id="contents">Contents</h2>
+{% capture outline %}
   <ul>
+    <li hidden><a href="#search-sources">Search sources</a></li>
     <li><a href="#literature">Literature</a></li>
     <li><a href="#archives">Archival sources</a>
       <ul>
@@ -18,83 +18,54 @@ permalink: /sources/
     </li>
     <li><a href="#abbreviations">Abbreviations</a></li>
   </ul>
-</nav>
-<article class="reading-text source-list">
-  <p>Page numbers beside entries refer to the printed lists on pp. 563–573 of the following book.</p>
-  <p>{% include gilly-bibliography-source.html %}</p>
+{% endcapture %}
 
-  <h2 id="literature">Literature</h2>
-  <p>The {% include ai-tag.html context="bibliographic additions" %} tag marks references added to the online bibliography after publication. Each addition links to supporting evidence.</p>
-  <p>Links lead to Gilly’s catalogue, digital editions or German National Library (DNB) records. Some publishers and libraries require a subscription or sign-in.</p>
-  <dl lang="de">
+  {% include sammeltassen/contents.html outline=outline %}
+
+<article class="reading-text source-list se-body" data-se-sources
+         data-source-fields="summary > [lang=de], summary small, .source-citation, .source-note, .source-links, :scope > dt, :scope > dd">
+  <h1 id="bibliography-and-abbreviations">{{ page.title | escape }}</h1>
+  {% capture bibliography %}{% include gilly-bibliography-source.html %}{% endcapture %}
+  <p>Michael Bollé and María Ocón Fernández list the sources and abbreviations on pp. 563–573 of <span class="source-reference"><a href="https://doi.org/10.5771/9783786175018" aria-describedby="printed-bibliography"><cite lang="de">Die Büchersammlung Friedrich Gillys</cite></a><span role="tooltip" id="printed-bibliography" lang="de">{{ bibliography | strip_html | strip }}</span></span> (2019). The {% include ai-tag.html context="bibliographic additions" %} tag marks later additions.</p>
+  {% include sammeltassen/source-search.html placeholder="Search sources and abbreviations…" %}
+
+  <section class="source-group" id="literature">
+    <h2>Literature</h2>
+    <p class="source-note">Open a reference for digital editions, German National Library (DNB) records and catalogue citations. Some editions require a subscription or sign-in.</p>
     {% for pair in sources.literature %}
-      {% assign entry = pair[1] %}
       {% assign key = pair[0] %}
+      {% assign entry = pair[1] %}
       {% assign links = access.literature[key] %}
-      <div id="{{ key }}">
-        <dt>{{ entry.label | escape }}
-          {% if entry.origin == "editorial" %}
-            <span lang="en">{% include ai-tag.html context="addition to the online bibliography" %}</span>
-          {% else %}
-            <small lang="en">{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small>
-          {% endif %}
-        </dt>
-        <dd>{{ entry.citation | escape }}</dd>
-        {% if links or entry.evidence %}
-          <dd class="source-links" lang="en">
-            {% if links.pid %}
-              {% assign work = site.data.index | where: "pid", links.pid | first %}
-              <a href="{{ '/items/' | append: links.pid | append: '/' | relative_url }}">Gilly’s Library · {{ work.format | escape }}{% if links.coverage %} ({{ links.coverage | escape }}){% endif %}</a>
-            {% endif %}
-            {% assign evidence = entry.evidence %}
-            {% for edition in links.editions %}
-              <a href="{{ edition[1] | escape }}" aria-label="{{ edition[0] | escape }} for {{ entry.label | escape }}">{{ edition[0] | escape }}</a>
-              {% if edition[1] == evidence %}{% assign evidence = nil %}{% endif %}
-            {% endfor %}
-            {% for record in links.dnb %}
-              <a href="https://d-nb.info/{{ record[1] }}" aria-label="{{ record[0] | escape }} for {{ entry.label | escape }}">{{ record[0] | escape }}</a>
-            {% endfor %}
-            {% if evidence %}
-              <a href="{{ evidence | escape }}" aria-label="Evidence for {{ entry.label | escape }}">Evidence</a>
-            {% endif %}
-          </dd>
-        {% endif %}
-        {% if entry.note %}<dd lang="en"><small>{{ entry.note | escape }}</small></dd>{% endif %}
-      </div>
+      {% include source-entry.html kind="literature" %}
     {% endfor %}
-  </dl>
+  </section>
 
-  <h2 id="archives">Archival sources</h2>
-  <p lang="de">{{ sources.archive_note | escape }}</p>
-  {% for repository in sources.repositories %}
-    {% assign repository_key = repository[0] %}
-    {% assign inventory = access.repositories[repository_key] %}
-    <h3 lang="de" id="{{ repository_key }}">{{ repository[1].name | escape }}</h3>
-    {% if inventory %}<p><a href="{{ inventory.url | escape }}">{{ inventory.label | escape }}</a></p>{% endif %}
-    <dl lang="de">
-      {% for pair in sources.archives %}
-        {% assign entry = pair[1] %}
-        {% unless entry.repository == repository_key %}{% continue %}{% endunless %}
-        {% assign key = pair[0] %}
-        {% assign finding_aid = access.archives[key] %}
-        <div id="{{ key }}">
-          <dt>{{ entry.shelfmark | default: entry.title | escape }} <small lang="en">p. {{ entry.pages.first }}</small></dt>
-          <dd>{% if entry.shelfmark %}{{ entry.title | escape }}{% else %}{{ repository[1].name | escape }}{% endif %}</dd>
-          {% if entry.abbreviated %}<dd>Abgekürzt: {{ entry.abbreviated | escape }}</dd>{% endif %}
-          {% if finding_aid %}
-            <dd class="source-links" lang="en">
-              <a href="{{ finding_aid | escape }}" aria-label="View inventory entry for {{ entry.shelfmark | escape }}">View inventory entry</a>
-            </dd>
-          {% endif %}
-        </div>
+  <section id="archives" data-source-branch>
+    <h2>Archival sources</h2>
+    <p class="source-note" lang="de">{{ sources.archive_note | escape }}</p>
+    {% for repository in sources.repositories %}
+      {% assign repository_key = repository[0] %}
+      {% assign inventory = access.repositories[repository_key] %}
+      <section class="source-group" id="{{ repository_key }}">
+        <h3 lang="de">{{ repository[1].name | escape }}</h3>
+        {% if inventory %}<p class="source-inventory"><a href="{{ inventory.url | escape }}">{{ inventory.label | escape }}</a></p>{% endif %}
+        {% for pair in sources.archives %}
+          {% assign entry = pair[1] %}
+          {% unless entry.repository == repository_key %}{% continue %}{% endunless %}
+          {% assign key = pair[0] %}
+          {% assign links = access.archives[key] %}
+          {% include source-entry.html kind="archive" %}
+        {% endfor %}
+      </section>
+    {% endfor %}
+  </section>
+
+  <section class="source-group" id="abbreviations">
+    <h2>Abbreviations <small>p. 573</small></h2>
+    <dl lang="de" class="abbreviations">
+      {% for pair in sources.abbreviations %}
+        <div id="{{ pair[0] }}" data-source-entry><dt>{{ pair[1].label | escape }}</dt><dd>{{ pair[1].expansion | escape }}</dd></div>
       {% endfor %}
     </dl>
-  {% endfor %}
-
-  <h2 id="abbreviations">Abbreviations <small>p. 573</small></h2>
-  <dl lang="de" class="abbreviations">
-    {% for pair in sources.abbreviations %}
-      <div id="{{ pair[0] }}"><dt>{{ pair[1].label | escape }}</dt><dd>{{ pair[1].expansion | escape }}</dd></div>
-    {% endfor %}
-  </dl>
+  </section>
 </article>

@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<h1 id="{{ page.title | slugify }}">{{ page.title | escape }}</h1>
-<div class="reading-columns">
-  {{ content }}
+{% assign footnote_style = page.footnote_style | default: 'original' %}
+{% assign article = content | edition_footnotes: footnote_style, page.lang %}
+<div class="se-reader">
+  {{ article }}
 </div>

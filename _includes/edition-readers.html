@@ -1,24 +1,34 @@
-{% assign native_page = site.data.edition_pages[include.edition.url].start_page %}
-{% assign readers = include.edition.links | where_exp: 'link', "link.type == 'iiif' or link.type == 'digitized_volume'" | where_exp: 'link', "link.status != 'unconfirmed' and link.role != 'alternate'" %}
-{% if native_page.external_url or native_page.thumbnail or readers.size > 0 %}
-  <div class="edition-readers">
-    {% if native_page.external_url or native_page.thumbnail %}
-      {% include edition-preview.html page=native_page fallback=include.edition.url credit=include.credit action="Open in viewer" %}
+{% assign edition = include.copy.edition %}
+{% assign single = include.copy.readings | first %}
+{% if include.copy.readings.size > 1 %}{% assign single = nil %}{% endif %}
+{% capture copy_caption %}{{ include.provider }}{% if include.copy.label != empty %} · {{ include.copy.label }}{% endif %}{% endcapture %}
+<div class="edition-reading{% if single.page.thumbnail %} has-preview{% endif %}">
+  {% if include.copy.label != empty %}<div class="edition-designation">{{ include.copy.label | escape }}</div>{% endif %}
+  {% if include.contributor %}<div class="edition-credit">Source copy from {{ include.contributor | escape }}</div>{% endif %}
+  {% if edition.imprint %}<p class="edition-imprint">{{ edition.imprint | escape }}</p>{% endif %}
+  {% if single.label %}<div class="edition-designation">{{ single.label | escape }}</div>{% endif %}
+  <div class="edition-actions">
+    {% if single %}
+      {% include edition-preview.html manifest=single.manifest image=single.image page=single.page fallback=edition.url credit=copy_caption action=true %}
     {% endif %}
-    {% for reader in readers %}
-      {% assign opening = site.data.edition_pages[reader.url].start_page %}
-      {% assign manifest = nil %}
-      {% assign fallback = reader.url %}
-      {% if reader.type == 'iiif' %}
-        {% assign manifest = reader.url %}
-        {% assign fallback = include.edition.url %}
-      {% endif %}
-      {% assign designation = nil %}
-      {% if readers.size > 1 %}
-        {% assign designation = reader.title | remove_first: 'IIIF manifest · ' %}
-        {% if designation == 'IIIF manifest' %}{% capture designation %}Scan {{ forloop.index }}{% endcapture %}{% endif %}
-      {% endif %}
-      {% include edition-preview.html manifest=manifest page=opening fallback=fallback credit=include.credit designation=designation action="Open in viewer" %}
-    {% endfor %}
+    {% include edition-portal.html url=edition.url label=copy_caption %}
+    {% if include.copy.collection %}
+      <a class="edition-collection" href="{{ include.copy.collection.url | escape }}" {% include viewer-attributes.html manifest=include.copy.collection.url label=copy_caption %} data-collection>Browse collection</a>
+    {% endif %}
   </div>
+</div>
+{% if include.copy.readings.size > 1 %}
+  <ul class="edition-volumes">
+    {% for scan in include.copy.readings %}
+      {% capture scan_caption %}{{ copy_caption }} · {{ scan.label }}{% endcapture %}
+      <li class="edition-reading{% if scan.page.thumbnail %} has-preview{% endif %}">
+        <div class="edition-designation">{{ scan.label | escape }}</div>
+        <div class="edition-actions">
+          {% assign portal = scan.portal | default: edition.url %}
+          {% include edition-preview.html manifest=scan.manifest image=scan.image page=scan.page fallback=portal credit=scan_caption action=true %}
+          {% if scan.portal %}{% include edition-portal.html url=scan.portal label=scan_caption %}{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
 {% endif %}

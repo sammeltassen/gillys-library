@@ -11,71 +11,51 @@ layout: default
 {% assign inventories = inventories | strip %}
 {% assign permalink = page.url | absolute_url %}
 <article class="item-page">
-  <nav class="item-toolbar" aria-label="Catalogue navigation">
-    <a href="{{ '/' | relative_url }}#{{ item.pid }}">Catalogue entry</a>
-    {% if english or translated_collections.size > 0 %}{% include translation-options.html pid=item.pid %}{% endif %}
-    <span class="item-position">{{ page.position }} of {{ site.data.index.size }}</span>
-  </nav>
-
-  <header class="item-heading">
-    <div class="item-cover">{% include item-cover.html editions=page.editions %}</div>
-    <div>
-      <p class="item-lot">{% include item-lot.html item=item %}</p>
-      <h1{% if item.title.size > 450 %} class="very-long-title"{% elsif item.title.size > 180 %} class="long-title"{% endif %}>{% include item-title.html item=item %}</h1>
-      {% if item.author and item.author != '-' %}
-        <p class="item-author">{{ item.author | escape }}</p>
-      {% endif %}
-      <nav class="item-jumps" aria-label="Record sections">
-        <a href="#copy-details">Copy and research notes</a>
-        {% if collections.size > 0 %}<a href="#collection">Collection{% if collections.size > 1 %}s{% endif %}</a>{% endif %}
-        {% unless prices == empty %}<a href="#prices">Historical price references</a>{% endunless %}
-        {% unless inventories == empty %}<a href="#inventories">Catalogues and holdings</a>{% endunless %}
-        <a href="#digital-editions">Digital editions</a>
-        <a href="#share">Share</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="item-columns">
-    <div class="item-main">
-      <section aria-labelledby="bibliography">
-        <h2 id="bibliography">Bibliographic details</h2>
-        {% include bibliography.html item=item %}
-      </section>
-      {% if item.description %}
-        <section aria-labelledby="description">
-          <h2 id="description">Description{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</h2>
-          <div class="item-description" lang="de">{% include metadata-value.html value=item.description translation=english.description paragraphs=true %}</div>
-        </section>
-      {% endif %}
-      {% include item-metadata.html item=item %}
-      {% if collections.size > 0 %}{% include item-collections.html collections=collections item=item %}{% endif %}
-      {{ prices }}
-      {{ inventories }}
-    </div>
-
-    <aside class="item-sidebar" aria-label="Editions and sharing">
-      <section aria-labelledby="digital-editions">
-        <h2 id="digital-editions" aria-label="Digital editions">Digital editions{% if page.editions.size > 0 %} {% include ai-tag.html context="edition matching" %}{% endif %}</h2>
-        {% include digital.html editions=page.editions %}
-      </section>
-      <section aria-labelledby="share">
-        <h2 id="share">Share this record</h2>
-        <div class="share-link">
-          <input type="url" aria-label="Permanent link to this record" id="record-url" readonly value="{{ permalink | escape }}">
-          <button type="button" id="copy-record-link" hidden>Copy link</button>
+  <div class="se-reader">
+    {% include sammeltassen/item-contents.html %}
+    <div class="se-body se-record" id="record">
+      <header class="item-heading">
+        <div class="item-cover">{% include item-cover.html pid=item.pid %}</div>
+        <div>
+          {% assign caption = site.data.catalogue_captions[item.pid] %}
+          {% assign display_title = caption.title | default: item.title | catalogue_plain_text | normalize_whitespace %}
+          <h1{% if caption.lang %} lang="{{ caption.lang | escape }}"{% endif %}{% if display_title.size > 450 %} class="very-long-title"{% elsif display_title.size > 180 %} class="long-title"{% endif %}>{{ display_title | escape }}</h1>
+          {% if item.author and item.author != '-' %}
+            <p class="item-author">{{ item.author | replace: '/', ' / ' | escape }}</p>
+          {% endif %}
         </div>
-        <div id="copy-status" role="status"></div>
-        <a href="{{ page.json_path | relative_url }}" type="application/json">View record as JSON-LD</a>
-      </section>
-    </aside>
-  </div>
+      </header>
 
-  {% if page.previous_item or page.next_item %}
-    <nav class="adjacent-records" aria-label="Adjacent records in bibliography order">
-      {% if page.previous_item %}<a rel="prev" href="{{ '/items/' | append: page.previous_item.pid | append: '/' | relative_url }}"><span>← Previous record</span><strong>{% include item-title.html item=page.previous_item %}</strong></a>{% endif %}
-      {% if page.next_item %}<a rel="next" href="{{ '/items/' | append: page.next_item.pid | append: '/' | relative_url }}"><span>Next record →</span><strong>{% include item-title.html item=page.next_item %}</strong></a>{% endif %}
-    </nav>
-  {% endif %}
+      <div class="item-main">
+        <section aria-labelledby="bibliography">
+          <h2 id="bibliography">Bibliographic details</h2>
+          {% include bibliography.html item=item %}
+        </section>
+        {% if item.description %}
+          <section aria-labelledby="description">
+            <h2 id="description">Commentary{% if english.description %} {% include ai-tag.html context="translation" heading=true %}{% endif %}</h2>
+            <div class="item-description" lang="de">{% include metadata-value.html value=item.description translation=english.description paragraphs=true %}</div>
+          </section>
+        {% endif %}
+        {% include item-metadata.html item=item %}
+        {% if collections.size > 0 %}{% include item-collections.html collections=collections item=item %}{% endif %}
+        {{ prices }}
+        {{ inventories }}
+        <section aria-labelledby="digital-editions">
+          <h2 id="digital-editions" aria-label="Digital editions">Digital editions{% if page.editions.size > 0 %} {% include ai-tag.html context="edition matching" %}{% endif %}</h2>
+          {% include digital.html editions=page.editions %}
+        </section>
+        <section aria-labelledby="share">
+          <h2 id="share">Share this record</h2>
+          <div class="share-link">
+            <input type="url" aria-label="Permanent link to this record" id="record-url" readonly value="{{ permalink | escape }}">
+            <button type="button" id="copy-record-link" aria-live="polite" hidden>Copy link</button>
+          </div>
+          <div id="copy-status" role="status"></div>
+          <a href="{{ page.json_path | relative_url }}" type="application/json">View record as JSON-LD</a>
+        </section>
+      </div>
+    </div>
+  </div>
 </article>
 <script defer src="{{ '/assets/js/share-record.js' | relative_url }}"></script>

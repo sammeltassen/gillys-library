@@ -2,8 +2,7 @@
   {% if include.item.udk %}
     {% assign shelfmark = include.item.udk | split: '-' | first | url_encode | replace: '+', '%20' %}
     {% capture lookup %}{{ site.data.metadata.udk.search_url }}?query=any,contains,%22{{ shelfmark }}%22,AND&tab=default_tab&search_scope=default_scope&vid=UDK&mode=advanced{% endcapture %}
-    <dt>{{ site.data.metadata.udk.institution }}</dt>
-    <dd>
+    <tr><th scope="row">{{ site.data.metadata.udk.institution }}</th><td>
       <div>Shelfmark <a class="udk" href="{{ include.item.udk_url | default: lookup | escape }}">{{ include.item.udk | escape }}</a></div>
       {% if include.item.udk_as_written %}
         <div>Shelfmark in manuscript {{ include.item.udk_as_written | escape }}</div>
@@ -11,7 +10,7 @@
       {% if include.item.analysis.udk_note %}
         <div>{{ include.item.analysis.udk_note | escape }} {% include ai-tag.html context="shelfmark review" %}</div>
       {% endif %}
-    </dd>
+    </td></tr>
   {% endif %}
   {% for source in site.data.catalogues %}
     {% assign key = source[0] %}
@@ -19,10 +18,11 @@
     {% assign refs = include.item.catalogue_references[key] %}
     {% assign targets = site.data.catalogue_targets[key][include.item.pid] %}
     {% if key == 'gilly_1801' or refs or targets %}
-      <dt>{% include source-label.html group="catalogues" key=key label=catalogue.label %}{% if english.catalogue_references[key] or key == 'gilly_1801' and english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</dt>
-      <dd>
+      <tr><th scope="row">{% include source-label.html group="catalogues" key=key label=catalogue.label %}{% if english.catalogue_references[key] or key == 'gilly_1801' and english.original_title %} {% include ai-tag.html context="translation" heading=true %}{% endif %}{% if key == 'gilly_1801' and include.item.catalogue_as_transcribed %} {% include ai-tag.html context="reading of the 1801 scan" %}{% endif %}</th><td>
         {% if key == 'gilly_1801' %}{% include sale-entry.html item=include.item %}{% endif %}
+        {% assign scan_pages = targets | map: "page" %}
         {% for ref in refs %}
+          {% if ref.text == nil and ref.pages == scan_pages and ref.source == nil and ref.see_pid == nil %}{% continue %}{% endif %}
           {% assign translated_ref = english.catalogue_references[key][forloop.index0] %}
           <div>
             {% if ref.text %}{% include metadata-value.html value=ref.text translation=translated_ref %}{% else %}p. {{ ref.pages | join: ', ' }}{% endif %}
@@ -34,16 +34,16 @@
           </div>
         {% endfor %}
         {% for target in targets %}
-          {% include passage-preview.html manifest=catalogue.manifest target=target label=catalogue.label %}
+          {% include passage-preview.html catalogue=catalogue target=target %}
         {% endfor %}
-      </dd>
+      </td></tr>
     {% endif %}
   {% endfor %}
 {% endcapture %}
 {% assign inventory_rows = inventory_rows | strip %}
 {% unless inventory_rows == empty %}
-  <details class="inventory-records">
-    <summary><h2>Catalogues and holdings</h2></summary>
-    <dl id="inventories">{{ inventory_rows }}</dl>
-  </details>
+  <section class="inventory-records" id="inventories">
+    <h2 id="inventories-heading">Catalogues and holdings</h2>
+    <table class="se-metadata reference-table" aria-labelledby="inventories-heading">{{ inventory_rows }}</table>
+  </section>
 {% endunless %}

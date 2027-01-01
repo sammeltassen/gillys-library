@@ -69,13 +69,6 @@
   font-weight: 600;
   letter-spacing: .06em;
 }
-.item-heading h1 {
-  margin: 0;
-  font-size: clamp(1.65rem, 3.4vw, 2.85rem);
-  font-weight: 500;
-  letter-spacing: -.032em;
-  line-height: 1.13;
-}
 /* Some bibliographic titles run to a full paragraph. Keep the whole title visible. */
 .item-heading .long-title { font-size: clamp(1.35rem, 2.6vw, 2.15rem); line-height: 1.2; }
 .item-heading .very-long-title { font-size: clamp(1.2rem, 2vw, 1.55rem); line-height: 1.3; }
@@ -90,13 +83,7 @@
   margin: 2rem 0 3rem;
 }
 .item-sidebar { border-left: 1px solid var(--border); padding-left: clamp(1.3rem, 2.5vw, 2.25rem); }
-.item-page h2 {
-  margin: 0 0 .95rem;
-  font-size: clamp(1.3rem, 2vw, 1.6rem);
-  line-height: 1.2;
-  font-weight: 500;
-  letter-spacing: -.025em;
-}
+.item-page h2 { margin: 0 0 .95rem; }
 .item-main > * + *, .item-sidebar > section + section {
   margin-top: 1.8rem;
   padding-top: 1.4rem;
@@ -120,7 +107,6 @@
 }
 .item-main td > :first-child, .item-description > :first-child { margin-top: 0; }
 .item-main td > :last-child, .item-description > :last-child { margin-bottom: 0; }
-.item-description { font-size: 1.05rem; line-height: 1.65; }
 .item-page .footnotes { margin-top: 1rem; font-size: .9rem; }
 .item-page .footnotes ol { padding-left: 1.6rem; }
 .item-main, .item-sidebar { position: relative; }
@@ -149,7 +135,7 @@
 }
 .item-page .inventory-records h2, .related-works h4 { display: inline; }
 .item-page:not(:has(.translation-options [value=de]:checked))
-  .inventory-records:not([open]):has(.translation-review) > summary::after {
+  .inventory-records:not([open]):has([id^="fn:en-review-"]) > summary::after {
   content: "Translator’s notes";
   display: inline-block;
   margin-left: .75rem;
@@ -165,6 +151,7 @@
   grid-template-columns: clamp(3rem, 12vw, 4rem) minmax(0, 1fr);
   gap: 1rem;
   align-items: center;
+  text-decoration: none;
 }
 .related-works img, .related-works .empty-cover {
   width: 100%;
@@ -172,15 +159,36 @@
   object-fit: contain;
 }
 .related-works .item-lot { display: block; margin-bottom: .15rem; }
-.item-page .inventory-records :is(dl, .metadata) { margin: 1rem 0 0; }
-.item-page .inventory-records dt { margin-top: 1.3rem; }
-.item-page .inventory-clipping img { max-width: 100%; }
+.item-page .inventory-records table { margin: 1rem 0 0; }
+/* Size the columns from the source label and the reading column, even for wide scans. */
+.item-main .reference-table { table-layout: fixed; width: 100%; overflow-wrap: anywhere; }
+@media (width > 36rem) {
+  .item-main .reference-table tr + tr > :is(th,td) { padding-top: 1.15rem; }
+}
+.reference-table tr:has(.reference-scan:first-child) > :is(th,td) { vertical-align: top; }
+.reference-scan, .reference-page { margin: 0; }
+.reference-table td > * + :is(.reference-scan,.reference-page),
+.reference-table td > .reference-scan + div { margin-top: .85rem; }
+.inventory-clipping, .inventory-clipping img { display: block; width: 100%; height: auto; }
+.inventory-clipping img:not([hidden]) + span { display: none; }
+.reference-scan figcaption, .reference-page {
+  color: var(--text-muted);
+  font-size: .9rem;
+  line-height: 1.45;
+  text-align: left;
+}
+.reference-scan figcaption { margin: .45rem 0 0; }
+.reference-scan figcaption span { white-space: nowrap; }
 .share-link { display: flex; gap: .4rem; }
 .share-link input, .share-link button { margin: 0; font-size: .88rem; }
 .share-link input { flex: 1; min-width: 0; width: 100%; padding: .55rem; }
-.share-link button { white-space: nowrap; padding: .55rem .7rem; }
+.share-link button { min-inline-size: 6em; white-space: nowrap; padding: .55rem .7rem; }
 #copy-status:not(:empty) { margin-top: .6rem; font-size: .85rem; }
-#copy-status + a { display: inline-block; margin-top: 1rem; }
+#copy-status + a {
+  display: inline-block;
+  margin-top: 1rem;
+  font: var(--meta, .94rem)/1.45 var(--ui, system-ui, sans-serif);
+}
 .adjacent-records {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -210,5 +218,6 @@
   .item-main .metadata tr { display: block; margin: .75rem 0; }
   .item-main .metadata th, .item-main .metadata td { display: block; width: auto; padding: 0; }
   .item-main .metadata th { margin-bottom: .12rem; }
+  .item-main .reference-table tr + tr { margin-top: 1.5rem; }
   .adjacent-records { gap: 1rem; }
 }

@@ -1,6 +1,6 @@
-{% include select-item-cover.html editions=include.editions %}
-{% if preview_page %}
-  {% include edition-preview.html manifest=preview_manifest page=preview_page credit=preview_credit fallback=preview_source %}
+{% assign cover = site.data.item_covers[include.pid] %}
+{% if cover %}
+  {% include edition-preview.html manifest=cover.manifest image=cover.image page=cover.page credit=cover.credit fallback=cover.source %}
 {% else %}
   <span class="empty-cover" role="img" aria-label="No thumbnail available"></span>
 {% endif %}

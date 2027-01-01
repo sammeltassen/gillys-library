@@ -1,0 +1,75 @@
+{% assign records = site.data.source_records[key] %}
+{% assign name = entry.label | default: entry.shelfmark | default: entry.title %}
+<details class="source-entry" id="{{ key }}">
+  <summary>
+    <span lang="de">{{ name | escape }}</span>
+    {% if entry.origin == "editorial" %}
+      {% include ai-tag.html context="addition to the online bibliography" %}
+    {% else %}
+      <small>{% if entry.pages.size > 1 %}pp.{% else %}p.{% endif %} {{ entry.pages | join: '–' }}</small>
+    {% endif %}
+  </summary>
+  <div class="source-notes">
+    {% if include.kind == 'literature' %}
+      <p class="source-citation" lang="de">{{ entry.citation | escape }}</p>
+      {% if entry.note %}<p class="source-note">{{ entry.note | escape }}</p>{% endif %}
+      {% if links or entry.evidence %}
+        <div class="source-links">
+          {% if links.pid %}
+            {% assign work = site.data.index | where: "pid", links.pid | first %}
+            <a href="{{ '/items/' | append: links.pid | append: '/' | relative_url }}">Gilly’s Library · {{ work.format | escape }}{% if links.coverage %} ({{ links.coverage | escape }}){% endif %}</a>
+          {% endif %}
+          {% assign evidence = entry.evidence %}
+          {% for edition in links.editions %}
+            {% assign url = edition[1] %}
+            {% assign scan = site.data.source_viewers[url] %}
+            <span class="source-edition">
+              <a href="{{ url | escape }}" aria-label="{{ edition[0] | escape }} for {{ name | escape }}">{{ edition[0] | escape }}</a>
+              {% if scan and links.viewer != false %}
+                · <a href="{{ url | escape }}" {% include viewer-attributes.html manifest=scan.manifest label=scan.label %} aria-label="View {{ scan.label | escape }} here">View here</a>
+              {% endif %}
+            </span>
+            {% if url == evidence %}{% assign evidence = nil %}{% endif %}
+          {% endfor %}
+          {% for record in links.dnb %}
+            <a href="https://d-nb.info/{{ record[1] }}" aria-label="{{ record[0] | escape }} for {{ name | escape }}">{{ record[0] | escape }}</a>
+          {% endfor %}
+          {% if evidence %}<a href="{{ evidence | escape }}" aria-label="Evidence for {{ name | escape }}">Evidence</a>{% endif %}
+        </div>
+      {% endif %}
+    {% else %}
+      <p class="source-citation" lang="de">{% if entry.shelfmark %}{{ entry.title | escape }}{% else %}{{ repository[1].name | escape }}{% endif %}</p>
+      {% if entry.abbreviated %}<p class="source-note" lang="de">Abgekürzt: {{ entry.abbreviated | escape }}</p>{% endif %}
+      {% if links %}
+        <div class="source-links">
+          <a href="{{ links | escape }}" aria-label="View inventory entry for {{ name | escape }}">View inventory entry</a>
+        </div>
+      {% endif %}
+    {% endif %}
+    {% if site.data.source_lots[key] %}
+      <details class="source-records">
+        <summary>Cited in {{ records.size }} catalogue records</summary>
+        <dl class="source-lots">
+          {% for group in site.data.source_lots[key] %}
+            <div>
+              <dt>{{ group[0] | escape }}</dt>
+              <dd>
+                {% for work in group[1] %}
+                  {%- capture lot -%}{% include item-lot.html item=work %}{%- endcapture -%}
+                  {%- assign title = work.title | catalogue_plain_text | normalize_whitespace -%}
+                  <a href="{{ '/items/' | append: work.pid | append: '/' | relative_url }}" title="{{ title | escape }}"{% if work.catalogue_location.lots %} aria-label="{{ lot }}"{% endif %}>
+                    {%- if work.catalogue_location.lots -%}{{ lot | remove_first: group[0] | strip }}
+                    {%- else -%}{{ title | truncate: 55 | escape }}{%- endif -%}
+                  </a>
+                {% endfor %}
+              </dd>
+            </div>
+          {% endfor %}
+        </dl>
+      </details>
+    {% elsif records.size > 0 %}
+      <p class="source-records">Cited in {% for work in records %}<a href="{{ '/items/' | append: work.pid | append: '/' | relative_url }}">{% if work.catalogue_location.lots %}{% include item-lot.html item=work %}{% else %}{{ work.title | catalogue_plain_text | truncate: 55 | escape }}{% endif %}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+    {% endif %}
+    <a class="permalink" href="#{{ key }}" aria-label="Permalink for {{ name | escape }}">Permalink</a>
+  </div>
+</details>

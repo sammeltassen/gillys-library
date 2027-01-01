@@ -1,7 +1,9 @@
 {% assign record = include.item %}
-<details class="inventory-records">
-  <summary><h2 id="copy-heading">Copy and research notes</h2></summary>
-  <table class="metadata" id="copy-details" aria-labelledby="copy-heading">
+
+<section class="inventory-records" id="copy-details">
+  <h2 id="copy-heading">Copy and research notes</h2>
+  <table class="se-metadata" aria-labelledby="copy-heading">
+
     <tr><th scope="row">Copy status</th><td>
       {% if record.replacement_or_other_collection %}Replacement acquired after 1802 or a copy from another collection
       {% elsif record.udk %}Recorded as surviving
@@ -23,4 +25,4 @@
     {% endif %}
     {% include copy-fields.html item=record %}
   </table>
-</details>
+</section>

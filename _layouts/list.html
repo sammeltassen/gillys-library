@@ -4,18 +4,16 @@ layout: default
 <script defer src="{{ '/assets/js/minisearch-7.2.0.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/catalogue.js' | relative_url }}"></script>
 <section id="catalogue" aria-label="Library catalogue">
-  <p class="catalogue-intro">{{ site.catalogue_intro | escape }}</p>
-  <div class="catalogue-layout">
+  <div class="se-opening catalogue-intro">
+    <h1>Gilly’s <i>Library</i></h1>
+    <p>A reconstruction of the library of architect Friedrich Gilly, drawn from the 1801 sale catalogue.</p>
+  </div>
+  <div class="catalogue-layout se-layout">
     <div class="catalogue-tools" inert>
-      <form id="catalogue-controls" role="search" aria-label="Catalogue" autocomplete="off">
-        <label class="sr-only" for="catalogue-query">Search the catalogue</label>
-        <div class="search-field">
-          <input id="catalogue-query" type="search" placeholder="Search by title, author, place, subject, shelfmark or lot number…" aria-controls="catalogue-list">
-        </div>
+      <form id="catalogue-controls" autocomplete="off">
+        {% include sammeltassen/catalogue-tools.html books=true label="Catalogue" panel="filter-panel" placeholder="Search books, authors and places" results="catalogue-list" default="grid" items="#catalogue-list > li" %}
       </form>
-      <aside class="catalogue-filters" aria-label="Catalogue filters">
-        <details id="filter-panel">
-          <summary>Filters<span class="selection-count"></span></summary>
+      <aside class="se-panel" id="filter-panel" aria-label="Catalogue filters" hidden>
           <div class="facet-groups">
             {% for facet in page.facets %}
               {% assign name = facet[0] %}
@@ -39,7 +37,9 @@ layout: default
                   <label><input form="catalogue-controls" type="checkbox" name="year" value="undated"><span>{{ group.undated | escape }}</span><small data-count></small></label>
                 {% else %}
                 {% if group.search %}
+                  <se-search>
                   <input type="search" class="facet-search" placeholder="{{ group.search }}" aria-label="{{ group.search }}" form="catalogue-controls">
+                  </se-search>
                 {% endif %}
                 <select class="facet-match" form="catalogue-controls" name="{{ name }}-match" aria-label="Match selections in {{ group.label | escape }}" hidden>
                   <option value="any">Match any</option>
@@ -84,22 +84,8 @@ layout: default
               </details>
             {% endfor %}
           </div>
-        </details>
+        <button type="button" class="se-done">Show results</button>
       </aside>
-      <div class="results-toolbar">
-        <div class="results-summary">
-          <span id="result-count" role="status">{{ site.data.index.size }} items</span>
-          <button type="reset" form="catalogue-controls" id="catalogue-reset" hidden>Reset all</button>
-        </div>
-        <div class="catalogue-sort">
-          <label for="catalogue-sort">Sort by</label>
-          <select form="catalogue-controls" id="catalogue-sort">
-            <option value="index">Bibliography order</option><option value="lot">1801 sale catalogue order</option>
-            <option value="title">Bibliographic title</option><option value="author">Author</option><option value="year">Publication year</option><option value="format">Format</option><option value="relevance">Search relevance</option>
-          </select>
-          <button form="catalogue-controls" type="button" id="sort-direction" aria-label="Sort direction: Ascending">Ascending ↑</button>
-        </div>
-      </div>
     </div>
     <span id="catalogue-loading" role="status" hidden>Updating catalogue…</span>
     <script>
@@ -132,6 +118,10 @@ layout: default
         {% endfor %}
         {% assign sale = site.data.catalogue_targets.gilly_1801[item.pid] | first %}
         {% assign item_url = '/items/' | append: item.pid | append: '/' | relative_url %}
+        {% assign caption = site.data.catalogue_captions[item.pid] %}
+        {% capture title_link -%}
+          <a class="listing-title" href="{{ item_url }}"{% if caption.lang %} lang="{{ caption.lang | escape }}"{% endif %}>{% if caption.title %}{{ caption.title | escape }}{% else %}{% include item-title.html item=item %}{% endif %}</a>
+        {%- endcapture %}
         {% capture facets %}{{ item.catalogue_location.format }}
           {% if site.data.items_with_translation_notes[item.pid] %}translator-notes{% endif %}
           {% for group_text in site.data.collections %}{% if group_text.pids contains item.pid %}{{ group_text.id }} {% endif %}{% endfor %}
@@ -156,30 +146,13 @@ layout: default
             data-analysis="{{ item.analysis | jsonify | escape }}"
             {% if item.udk %}data-shelfmark="{{ item.udk | escape }}{% if item.udk_as_written %} {{ item.udk_as_written | escape }}{% endif %}"{% endif %}
             {% if sale %}data-canvas="{{ sale.canvas_index }}" data-y="{{ sale.xywh[1] }}"{% endif %}>
-          {% include item-cover.html editions=editions %}
-          <div class="listing-heading">
-            <span class="record-byline">{% include item-byline.html item=item %}</span>
-            <a class="listing-title" href="{{ item_url }}">{% include item-title.html item=item %}</a>
-          </div>
-          <details class="record-details">
-            <summary>Details<span class="sr-only"> for {{ item.pid }}</span></summary>
-            <a class="item-link" href="{{ item_url }}">View item page<span class="sr-only"> for {{ item.pid }}</span></a>
-            <div class="record-body">
-              {% if english %}
-                {% for field in english %}
-                  {% assign name = field[0] %}
-                  {% if name == 'description' or name == 'publisher' or name == 'original_title' or site.data.metadata.copy_fields[name] %}
-                    {% include translation-options.html pid=item.pid %}{% break %}
-                  {% endif %}
-                {% endfor %}
-              {% endif %}
+            {% include sammeltassen/book.html item=item url=item_url caption=caption title_link=title_link %}
+            <template class="record-index">
               {% include bibliography.html item=item item_url=item_url %}
-            </div>
-          </details>
+            </template>
         </li>
       {% endfor %}
       </ul>
     </section>
   </div>
 </section>
-

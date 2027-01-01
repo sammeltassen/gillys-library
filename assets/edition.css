@@ -1,0 +1,112 @@
+/* Retain the catalogue's layout and interactions, using the edition palette. */
+:root {
+  --background-body: var(--paper);
+  --background-alt: color-mix(in srgb,var(--ink) 5%,var(--paper));
+  --text-main: var(--ink);
+  --text-bright: var(--ink);
+  --text-muted: var(--secondary);
+  --links: var(--ink);
+  --focus: var(--ink);
+  --border: transparent;
+}
+/* Let the theme opt in to smooth scrolling for linked rows and chapters. */
+html { scroll-behavior: auto }
+body { max-width: none; padding: 0 }
+#main .reading-text > h3 { margin: 1.5rem 0 .6rem }
+#main :is(.reading-text, .item-main, .record-body) p + p { margin-top: .75em }
+#main :is(.reading-text dt, .edition-history figcaption, .edition-history li) { font-weight: 510 }
+#main :is(.reading-sidebar,.edition-history,.item-toolbar,.translation-options,
+  .item-lot,.item-jumps,.version-label,.share-link,.adjacent-records span,
+  .catalogue-tools,.results-toolbar,#catalogue-loading,.record-byline,
+  .record-details > summary,.item-link) { font-family: var(--ui); line-height: 1.45 }
+.se-reader .reading-text > h1 { margin-bottom: .45em }
+.se-reader .reading-text li + li { margin-top: .45rem }
+.se-reader .reading-text .catalogue-title-page { margin-inline: 0 }
+@media (max-width:36rem) { .se-reader .reading-text .portrait { margin-inline: 0 } }
+
+.source-list .abbreviations dd { font-size: 1.15rem }
+.source-list :target { box-shadow: none; padding-inline: 0 }
+.js .source-list :target { background: transparent }
+
+/* The shared bar and sidebar replace the older fixed-height toolbar. */
+#catalogue .catalogue-layout { --sticky-height: var(--tools); grid-template-rows: auto 1fr }
+#catalogue .catalogue-tools, #catalogue-controls { display: contents }
+#catalogue .catalogue-results { grid-column: auto; padding: 0 }
+#catalogue :is(#catalogue-loading,.record-byline) { font: var(--meta)/1.4 var(--ui) }
+.year-track::before { background: color-mix(in srgb,var(--ink) 17%,transparent) }
+#year-help { color: var(--secondary) }
+#catalogue-list { margin: 0; padding: 0 }
+#catalogue-list > li { padding: 0; border: 0; min-width: 0 }
+/* Size the image itself to the paper, leaving any unused space in the grid. */
+#catalogue-list .se-images {
+  display: grid; grid-template: minmax(0,1fr) / repeat(2,minmax(0,1fr));
+  gap: 5%; place-items: center; aspect-ratio: 1.56; text-decoration: none;
+}
+#catalogue-list .se-images img { width: auto; height: auto; max-height: 100%; min-width: 0 }
+#catalogue-list .se-images .turned { width: 100%; aspect-ratio: 1; object-fit: contain }
+#catalogue-list .se-images > :only-child { grid-column: 1/-1; justify-self: start }
+/* Match the proportions of the digitised title pages. */
+.no-scan {
+  display: grid; place-items: center;
+  height: 100%; aspect-ratio: 5 / 8; min-width: 0;
+  background: var(--field); color: var(--secondary);
+  font: .85rem/1.35 var(--ui); text-align: center; overflow-wrap: normal;
+}
+#catalogue-list .imprint { margin-top: .25rem; font-size: 1.12rem; color: var(--secondary); text-wrap: pretty }
+#catalogue-list .credit, #catalogue-list .imprint { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden }
+#catalogue-list .lot { display: block; font-weight: 400 }
+#catalogue #catalogue-list > li :is([id],a,summary) { scroll-margin-top: 0 }
+@media (min-width: 64rem) {
+  #main[data-view=list] #catalogue #catalogue-list > li { grid-template-columns: 22% minmax(0,1fr) 21% }
+  [data-view=list] #catalogue-list .imprint { text-align: right }
+}
+@media (max-width: 63.99rem) {
+  [data-view=list] #catalogue-list .se-images { grid-row: 1/3; align-self: start }
+  [data-view=list] #catalogue-list .se-images .turned { max-width: 7rem }
+  [data-view=list] #catalogue-list .no-scan { font-size: .78rem }
+  [data-view=list] #catalogue-list .imprint { grid-column: 2 }
+}
+@media (max-width: 36rem) {
+  /* Reserve each scan's row before it loads so linked lots stay in place. */
+  [data-view=list] #catalogue-list .se-images { grid: auto-flow 7rem / 1fr; aspect-ratio: auto; gap: .65rem }
+  [data-view=list] #catalogue-list .no-scan { max-width: 100% }
+}
+
+/* Individual records and metadata tables */
+.item-heading {
+  grid-template-columns: minmax(0,1fr) clamp(9rem,15vw,13.5rem);
+  gap: clamp(1.2rem,2.4vw,2.5rem);
+  align-items: start;
+  border: none;
+  padding: 0;
+}
+.item-heading .item-cover { grid-area: 1 / 2; padding: 0; background: none; border: 0 }
+.item-heading .book-preview img { width: auto; height: auto; max-height: 100%; margin-left: auto }
+.related-works img { width: auto; height: auto; max-height: clamp(3.75rem,15vw,5rem); aspect-ratio: auto; justify-self: center }
+.item-heading:has(.empty-cover) { grid-template-columns: minmax(0,1fr) }
+.item-heading .item-cover:has(.empty-cover) { display: none }
+.item-heading .item-lot { font: var(--meta)/1.45 var(--ui); letter-spacing: normal }
+.item-main { margin-top: 2.4rem }
+.item-main > section + section { padding: 0; border: 0; margin-top: 2.65rem }
+.item-main section.inventory-records { padding: 0 }
+.item-main .inventory-records h2 { display: block }
+.item-page .item-collection .related-works { margin-top: 1.5rem }
+#main .edition-provider h3 { margin: 0; font-size: 1.5rem; font-weight: 400 }
+#main .edition-list { margin-top: 1.55rem; gap: 2.4rem; font-size: 1.15rem }
+.item-main .share-link { max-width: 35rem; font-family: var(--ui) }
+.reference-table th { text-wrap: balance }
+.reference-page, .inventory-clipping span { font: .9rem/1.45 var(--ui) }
+/* Keep Oberbaudeputation intact without shifting the other metadata columns. */
+@media (36rem < width < 65rem) {
+  .se-metadata.reference-table th { padding-inline-end: .625rem }
+}
+.item-lot { font-weight: 400 }
+.item-author { font-size: 1em; color: var(--secondary) }
+.item-description, .item-main { font-size: 1.24rem }
+.share-link input, .share-link button { background: var(--background-alt); border-radius: .3rem }
+#main .translation-options { color: var(--ink) }
+#main .translation-options span { border: 0 }
+@media (max-width:36rem) {
+  .item-heading .item-cover { margin-left: .95rem }
+  .item-main { margin-top: 1.7rem }
+}

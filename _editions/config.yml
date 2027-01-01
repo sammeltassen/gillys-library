@@ -1,0 +1,5 @@
+# Preview the same site with the neighbouring theme checkout.
+destination: _site-editions
+disable_disk_cache: true
+host: 127.0.0.1
+port: 4187

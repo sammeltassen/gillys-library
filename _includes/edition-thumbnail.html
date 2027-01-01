@@ -1,0 +1,9 @@
+{%- assign ratio = include.page.thumbnail_ratio -%}
+<img loading="lazy" decoding="async" src="{{ include.page.thumbnail | relative_url }}" alt="{{ include.alt | escape }}"
+  {%- if include.title %} title="{{ include.title | escape }}"{% endif -%}
+  {%- if include.standalone %} class="edition-thumbnail"{% elsif include.rotation %} class="turned"{% endif -%}
+  {%- if ratio %} data-trimmed{% endif -%}
+  {%- if ratio or include.rotation %} style="
+    {%- if ratio %}aspect-ratio: {{ ratio }}; object-fit: cover; object-position: top;{% endif -%}
+    {%- if include.rotation %}rotate: {{ include.rotation }}deg{% endif -%}
+  "{% endif -%}>
