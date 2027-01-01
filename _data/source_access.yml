@@ -5,12 +5,15 @@ literature:
   adb:
     editions:
       Deutsche Biographie: "https://www.deutsche-biographie.de/"
+  # Use the original portals where cross-site viewing is unavailable.
   akademie-kat-1854:
+    viewer: false
     editions:
-      Digital edition: "https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1"
+      Heidelberg University Library: "https://digi.ub.uni-heidelberg.de/diglit/adk_best_1854_1"
   akademie-kat-1893:
+    viewer: false
     editions:
-      Digital edition: "https://digital.zlb.de/viewer/image/34431674/"
+      Zentral- und Landesbibliothek Berlin: "https://digital.zlb.de/viewer/image/34431674/"
   akl:
     editions:
       Online dictionary (licensed): "https://doi.org/10.1515/AKL"

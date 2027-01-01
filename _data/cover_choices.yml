@@ -1,0 +1,43 @@
+---
+# Visually reviewed copies, keyed by inventory ID. Use the exact URL from edition_pages.json.
+
+# Colour scans in place of monochrome reproductions
+folio-10: https://iiif.archive.org/iiif/3/gri_33125008485399/manifest.json
+folio-55: https://openapi.bnf.fr/presentation/iiif/gallica/1.0.0/presentation/v3/ark:/12148/bpt6k854656s/manifest.json
+folio-7: https://iiif.archive.org/iiif/3/BIUSante_00645/manifest.json
+folio-27-30: https://iiif.archive.org/iiif/3/gri_33125009359197/manifest.json
+folio-11: https://bibliotheque-numerique.inha.fr/iiif/15932/manifest
+folio-14: https://iiif.archive.org/iiif/3/b33546113/manifest.json
+octavo-anhang-161: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10100732/manifest
+octavo-anhang-101: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11217627/manifest
+octavo-153: https://digi.ub.uni-heidelberg.de/diglit/iiif/venuti1749/manifest.json
+
+# Clearer lettering, framing or exposure
+octavo-48: https://manifests.sub.uni-goettingen.de/de/iiif/presentation/PPN635347482/manifest
+octavo-59: https://openapi.bnf.fr/presentation/iiif/gallica/1.0.0/presentation/v3/ark:/12148/bpt6k9613427h/manifest.json
+folio-66-67: https://iiif.archive.org/iiif/3/gri_33125010864763/manifest.json
+quarto-28: https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/manifest/
+octavo-anhang-12: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11916044/manifest
+quarto-51: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10222345/manifest
+quarto-26: https://iiif.archive.org/iiif/3/ueberdiegemmenku00gurl/manifest.json
+quarto-anhang-5: https://iiif.archive.org/iiif/3/rcin.org.pl.WA51_200958_PAN24790-2-r1784_Schreiben-des-Ritter_185852/manifest.json
+octavo-80: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11233055/manifest
+octavo-49: https://iiif.archive.org/iiif/3/ueberdiebildende00mori/manifest.json
+octavo-129-130: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10254735/manifest
+octavo-anhang-111: https://iiif.onb.ac.at/presentation/ABO/Z203265701/manifest
+
+# Illustrated titles and plates that read well at catalogue size
+folio-46-47: https://iiif.archive.org/iiif/3/pbc.gda.pl.502313_01_00_01_1786/manifest.json
+octavo-221-222: https://iiif.onb.ac.at/presentation/ABO/Z170141304/manifest
+octavo-anhang-112-120: https://iiif.archive.org/iiif/3/00071672bsb/manifest.json
+folio-26: https://bibliotheque-numerique.inha.fr/iiif/5801/manifest
+octavo-192: https://iiif.archive.org/iiif/3/11711957bsb/manifest.json
+folio-45: https://iiif.archive.org/iiif/3/gri_33125009747607/manifest.json
+folio-123: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11423578/manifest
+folio-125: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11197889/manifest
+klein-format-anhang-19: https://iiif.archive.org/iiif/3/bub_gb_boNnnXLx1G0C/manifest.json
+folio-20-24: https://digi.ub.uni-heidelberg.de/diglit/iiif/saintnon1786bd4_2/manifest.json
+octavo-156: https://iiif.archive.org/iiif/3/lettressurladeco01seig/manifest.json
+octavo-anhang-63: https://iiif.archive.org/iiif/3/ueberdiealtenund01star/manifest.json
+octavo-241: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11916630/manifest
+folio-98: https://digi.ub.uni-heidelberg.de/diglit/iiif/wirsing1775/manifest.json

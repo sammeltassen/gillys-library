@@ -1481,11 +1481,11 @@
     }
   },
   "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10522681/manifest": {
-    "plate": {
+    "plate_index": {
       "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10522681/canvas/177",
       "canvas_index": 176,
       "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10522681_00177/full/384,/0/default.jpg",
-      "label": "Plate",
+      "label": "Index to the plates",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/767adf672b9e2769-plate.webp"
     },
@@ -5344,7 +5344,7 @@
     "plate": {
       "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/pages/17/canvas/",
       "canvas_index": 13,
-      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/files/images/1535490810_0014.tif/full/384,/0/default.jpg",
+      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/files/images/1535490810_0014.tif/363,710,5859,4508/420,/0/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/186d8e8c437764d0-plate.webp"
@@ -5353,7 +5353,7 @@
     "start_page": {
       "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/pages/7/canvas/",
       "canvas_index": 3,
-      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/files/images/1535490810_0004.tif/full/384,/0/default.jpg",
+      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/1605597104/files/images/1535490810_0004.tif/330,727,5859,4492/420,/0/default.jpg",
       "label": "Title page",
       "method": "range label",
       "thumbnail": "/assets/img/editions/186d8e8c437764d0-start.webp"
@@ -5464,7 +5464,7 @@
     "plate": {
       "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/pages/185/canvas/",
       "canvas_index": 183,
-      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/files/images/234429046_0184.tif/full/384,/0/default.jpg",
+      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/files/images/234429046_0184.tif/431,695,3440,4513/318,/270/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/db3da170d27c57a1-plate.webp"
@@ -5473,7 +5473,7 @@
     "start_page": {
       "canvas": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/pages/11/canvas/",
       "canvas_index": 9,
-      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/files/images/234429046_0010.tif/full/384,/0/default.jpg",
+      "image": "https://haab-digital.klassik-stiftung.de/viewer/api/v1/records/764410458/files/images/234429046_0010.tif/406,691,3489,4652/420,/0/default.jpg",
       "label": "Title page",
       "method": "range label",
       "thumbnail": "/assets/img/editions/db3da170d27c57a1-start.webp"
@@ -7014,6 +7014,7 @@
       "image": "https://iiif.archive.org/image/iiif/3/almanachparisien00unse%2Falmanachparisien00unse_jp2.zip%2Falmanachparisien00unse_jp2%2Falmanachparisien00unse_0006.jp2/full/384,/0/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
+      "rotation": 90,
       "thumbnail": "/assets/img/editions/1ff7cdfa1a81d157-plate.webp"
     },
     "start_page": {
@@ -7376,6 +7377,7 @@
       "image": "https://iiif.archive.org/image/iiif/3/bim_eighteenth-century_new-description-of-blenh_mavor-william-fordyce_1797%2Fbim_eighteenth-century_new-description-of-blenh_mavor-william-fordyce_1797_jp2.zip%2Fbim_eighteenth-century_new-description-of-blenh_mavor-william-fordyce_1797_jp2%2Fbim_eighteenth-century_new-description-of-blenh_mavor-william-fordyce_1797_0003.jp2/full/384,/0/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
+      "rotation": 90,
       "thumbnail": "/assets/img/editions/9c0717cc75d571f8-plate.webp"
     },
     "start_page": {
@@ -7980,7 +7982,7 @@
     "start_page": {
       "canvas": "https://iiif.archive.org/iiif/bub_gb_p2OQMHQHI30C$8/canvas",
       "canvas_index": 8,
-      "image": "https://iiif.archive.org/image/iiif/3/bub_gb_p2OQMHQHI30C%2Fbub_gb_p2OQMHQHI30C_jp2.zip%2Fbub_gb_p2OQMHQHI30C_jp2%2Fbub_gb_p2OQMHQHI30C_0008.jp2/full/384,/0/default.jpg",
+      "image": "https://iiif.archive.org/image/iiif/3/bub_gb_p2OQMHQHI30C%2Fbub_gb_p2OQMHQHI30C_jp2.zip%2Fbub_gb_p2OQMHQHI30C_jp2%2Fbub_gb_p2OQMHQHI30C_0008.jp2/0,187,925,1895/,560/0/default.jpg",
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/0d0366b4ca4c91a7-start.webp"
@@ -8726,6 +8728,7 @@
       "image": "https://iiif.archive.org/image/iiif/3/gri_33125009359197%2Fgri_33125009359197_jp2.zip%2Fgri_33125009359197_jp2%2Fgri_33125009359197_0296.jp2/full/384,/0/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
+      "rotation": -90,
       "thumbnail": "/assets/img/editions/3dda7abf396791af-plate.webp"
     },
     "start_page": {
@@ -9358,7 +9361,7 @@
     "start_page": {
       "canvas": "https://iiif.archive.org/iiif/ned-kbn-all-00001485-001$9/canvas",
       "canvas_index": 9,
-      "image": "https://iiif.archive.org/image/iiif/3/ned-kbn-all-00001485-001%2Fned-kbn-all-00001485-001_jp2.zip%2Fned-kbn-all-00001485-001_jp2%2Fned-kbn-all-00001485-001_0009.jp2/full/384,/0/default.jpg",
+      "image": "https://iiif.archive.org/image/iiif/3/ned-kbn-all-00001485-001%2Fned-kbn-all-00001485-001_jp2.zip%2Fned-kbn-all-00001485-001_jp2%2Fned-kbn-all-00001485-001_0009.jp2/340,360,2935,5625/,560/0/default.jpg",
       "label": "Title page",
       "method": "visual inspection",
       "thumbnail": "/assets/img/editions/f1d67dc1ae456b15-start.webp"
@@ -11586,6 +11589,7 @@
       "image": "https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k854533n/f55/full/384,/0/default.jpg",
       "label": "Plate",
       "method": "visual inspection",
+      "rotation": 90,
       "thumbnail": "/assets/img/editions/346a6c5bf724643d-plate.webp"
     },
     "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
@@ -12139,7 +12143,7 @@
     "rights": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "start_page": {
       "external_url": "https://viewer.deutsche-digitale-bibliothek.de/index.php?id=1&tx_dlf[id]=https%3A%2F%2Fapi.deutsche-digitale-bibliothek.de%2Fitems%2FT5OTNW3BQUAODACPVOJ4T6WOWXIVVKJ6%2Fsource%2Frecord&tx_dlf[page]=phys1161056",
-      "image": "https://iiif.deutsche-digitale-bibliothek.de/image/2/9d222b38-8c2b-4c1d-acaf-4e7c40463f22/full/384,/0/default.jpg",
+      "image": "https://iiif.deutsche-digitale-bibliothek.de/image/2/9d222b38-8c2b-4c1d-acaf-4e7c40463f22/64,46,837,1310/,560/0/default.jpg",
       "label": "Title page",
       "method": "visual inspection",
       "page_index": 2,

@@ -4,7 +4,7 @@
 
 The search field, filters and sort controls stay visible while scrolling through the catalogue. The desktop sidebar scrolls independently. On small screens the filters expand above the results. Changing the search, filters or sort order brings the beginning of the new results into view. A status indicator appears while the change is being applied.
 
-The catalogue and item pages use the title page or other selected opening scan as the main thumbnail, favouring IIIF when available. A plate is a fallback only if no edition has an opening preview. A blank cover marks records without either image. CSS displays the main thumbnail in grayscale in the catalogue list. The item page shows the same scan in colour at a larger size.
+The catalogue and item pages display the selected opening scan in its original colour. The [cover choices](../_data/cover_choices.yml) identify copies selected for colour, legibility and illustration. The [selector](../_plugins/item_covers.rb) prefers available IIIF previews over other readers and PDF pages. It takes both images on a two-image card from one digitization. A plate can stand alone if no edition has an opening preview. Records without either image keep their placeholder.
 
 In the catalogue list, **Details** shows the bibliographic metadata, including the **1801 sale catalogue** transcription when available. The only images in the results are the main thumbnails, which use native lazy loading. The full item page contains the catalogue scans, later references and digital editions.
 
@@ -26,7 +26,7 @@ The collapsed **Historical price references** section groups quotations with the
 
 Each item’s canonical URL matches its permanent link. Open Graph and Twitter cards use the displayed title and a short description drawn from the lot, author, imprint and research text. Where the research text is absent, the bibliographic title supplies the excerpt. Markdown footnotes stay in the page body. Dublin Core tags preserve the full bibliographic title, the creator when known, the record URL and the bibliographic source.
 
-The thumbnail and sharing tags use the same image as the item page, with an absolute image URL and the repository credit in the alternative text. All 475 records with previews use opening scans. The remaining 73 omit image tags so the site portrait and blank covers are never identified as scans.
+The thumbnail and sharing tags use the same image as the item page, with an absolute image URL and the repository credit in the alternative text. All 510 records with previews use opening scans. The remaining 38 omit image tags so the site portrait and blank covers are never identified as scans.
 
 The **Digital editions** lists show each volume’s title page or other selected opening scan in colour. Clicking a thumbnail opens the IIIF viewer or the repository’s reader at the page shown. The edition homepage and provider homepage are separate links, and **Source links** contains the supplied manifests and other machine-readable records.
 

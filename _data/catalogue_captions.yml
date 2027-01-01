@@ -1,0 +1,1685 @@
+---
+# Reading titles in sale order. The bibliographic text stays in index.yaml.
+# A missing credit or imprint uses the original catalogue data.
+
+# Folio
+folio-1-3:
+  title: The Antiquities of Athens
+  credit: James Stuart & Nicholas Revett
+  imprint: London, 1762–1794
+  lang: en
+folio-4:
+  title: The Ruins of Paestum
+  credit: Thomas Major
+  imprint: London, 1768
+  lang: en
+folio-5-6:
+  title: Ionian Antiquities
+  credit: Richard Chandler & others
+  imprint: London, 1769 & 1797
+  lang: en
+folio-7:
+  title: Description des écoles de chirurgie
+  lang: fr
+folio-8:
+  title: Les édifices antiques de Rome
+  lang: fr
+folio-9:
+  title: Collection des Prix de la ci-devant Académie d’Architecture
+  lang: fr
+folio-10:
+  title: Ruins of the Palace of the Emperor Diocletian at Spalatro in Dalmatia
+  credit: Robert Adam
+  imprint: London, 1764
+  lang: en
+folio-11:
+  title: Palais, maisons et autres édifices modernes dessinés à Rome
+  lang: fr
+folio-12:
+  title: Galerie antique. Monumens de la Grèce
+  lang: fr
+folio-13:
+  title: Choix des costumes civils et militaires des peuples de l’antiquité
+  lang: fr
+folio-14:
+  title: Arabesques antiques des bains de Livie et de la villa Adrienne
+  lang: fr
+folio-15:
+  title: Les Ruines des plus beaux monuments de la Grèce
+  lang: fr
+folio-15-16:
+  title: Loggie di Rafaele nel Vaticano
+  lang: it
+folio-18:
+  title: Les Ruines de Palmyre
+  lang: fr
+folio-19:
+  title: Les ruines de Balbec
+  lang: fr
+folio-20-24:
+  title: Voyage pittoresque ou description des Royaumes de Naples et de Sicile
+  lang: fr
+folio-25:
+  title: Voyage pittoresque et historique de l’Istrie et de la Dalmatie
+  lang: fr
+folio-26:
+  title: Voyage pittoresque de la Grèce
+  lang: fr
+folio-27-30:
+  title: Voyage pittoresque des isles de Sicile, de Malte et de Lipari
+  lang: fr
+folio-31:
+  title: Fragments et ornements d’architecture dessinés à Rome
+  lang: fr
+folio-32:
+  title: Antichità romane de’ tempi della Repubblica e de’ primi imperatori
+  lang: it
+folio-33:
+  title: "[Vedute di Roma]"
+  credit: Giovanni Battista Piranesi
+  imprint: Rome, [1788?]
+  lang: it
+folio-34:
+  title: Diverse maniere d’adornare i cammini
+  credit: Giovanni Battista Piranesi
+  imprint: Rome, [1769]
+  lang: it
+folio-35:
+  title: Della magnificenza ed architettura de’ Romani
+  lang: it
+folio-36:
+  title: De Architettura Libri dece traducti de Latino in Vulgare
+  lang: it
+folio-37:
+  title: I dieci libri dell’Architettura di Vitruvio commentati da Barbaro
+  lang: it
+folio-38:
+  title: De Architectura libri decem cum notis Philandri, Barbari et Salmasii
+  lang: la
+folio-39:
+  title: Les dix livres d’architecture de Vitruve
+  credit: Vitruve & Claude Perrault
+  imprint: Paris, 1684
+  lang: fr
+folio-40:
+  title: De Architectura libri decem cum Italica versione Berardi Galiani
+  lang: la
+folio-41:
+  title: Commentaires sur Vitruve
+  lang: fr
+folio-42:
+  title: Les plus beaux monuments de Rome ancienne
+  credit: Jean Barbault
+  imprint: Rome, 1761
+  lang: fr
+folio-43:
+  title: Antichità di Ercolano
+  lang: it
+folio-44:
+  title: Les restes de l’ancienne Rome
+  lang: fr
+folio-45:
+  title: Original Designs in Architecture
+  lang: en
+folio-46-47:
+  title: Les bâtimens et les desseins d’André Palladio
+  lang: fr
+folio-48-49:
+  title: The Four Books of Andrea Palladio’s Architecture
+  lang: en
+folio-50:
+  title: Delle fabbriche inedite di Andrea Palladio
+  lang: it
+folio-51:
+  title: Vorstellungen der vornehmsten Gebäude in Wien und seinen Vorstädten
+  lang: de
+folio-52:
+  title: Architecture de Palladio, divisée en quatre livres
+  lang: fr
+folio-53:
+  title: Les quatre livres d’architecture d’André Palladio
+  lang: fr
+folio-54:
+  title: Opere varie di architettura, prospettive, groteschi, antichità
+  lang: it
+folio-55:
+  title: Le premier tome de l’architecture de Philibert de L’Orme
+  lang: fr
+folio-56:
+  title: Nouvelles inventions pour bien bastir et à petits fraiz
+  lang: fr
+folio-57:
+  title: Manière de bien bastir pour toutes sortes de personnes
+  lang: fr
+folio-58:
+  title: Les œuvres d’architecture d’Anthoine Le Pautre
+  lang: fr
+folio-59-62:
+  title: Abbildungen der Gemälde und Alterthümer von Herkulanum und Umgebung
+  lang: de
+folio-63:
+  title: L’Anfiteatro flavio
+  lang: it
+folio-64-65:
+  title: Alte Denkmäler der Kunst
+  lang: de
+folio-66-67:
+  title: Œuvres d’Architecture. Supplément
+  lang: fr
+folio-68:
+  title: Nuovi disegni dell’architetture e piante di palazzi di Roma
+  lang: it
+folio-69:
+  title: Description de la fonte en bronze de la statue équestre de Louis XV
+  lang: fr
+folio-70:
+  title: Antiquités de la France
+  credit: Charles-Louis Clérisseau
+  imprint: Paris, 1778
+  lang: fr
+folio-71:
+  title: Collection (sans titre) de 198 planches de meubles et d’ornements
+  lang: fr
+folio-72:
+  title: Beschreibung aller Kirchen-Gebäude der Stadt Dantzig
+  lang: de
+folio-73:
+  title: Columna cochlis M. Aurelio Antonino dicata
+  lang: la
+folio-74:
+  title: Études d’architecture de différents maîtres italiens
+  lang: fr
+folio-75:
+  title: Les églises des stations de Rome
+  lang: fr
+folio-76:
+  title: Parallèle de plans des plus belles salles de spectacle d’Italie et de France
+  lang: fr
+folio-77:
+  title: Œuvres d’Architecture
+  lang: fr
+folio-78:
+  title: Mascarade à la grecque
+  lang: fr
+folio-79:
+  title: Architettura della Basilica di S. Pietro in Vaticano
+  lang: it
+folio-80:
+  title: Recueil de différents projets d’architecture
+  lang: fr
+folio-81:
+  title: Del palazzo de’ Cesari
+  lang: it
+folio-82:
+  title: Hôtels & maisons de ville en France
+  lang: fr
+folio-83:
+  title: Sammlung italiänischer Ruinen und Prospekte
+  lang: de
+folio-84:
+  title: Stato presente degli antichi monumenti Siciliani
+  lang: it
+folio-85:
+  title: Romanorum antiquitatum libri decem
+  lang: la
+folio-86:
+  title: Splendore dell’antica e moderna Roma
+  lang: it
+folio-87:
+  title: Insignium Romae templorum prospectus exteriores et interiores
+  lang: la
+folio-88:
+  title: Ruinen und Ueberbleibsel von Athen
+  lang: de
+folio-89:
+  title: Denkmäler des alten Roms
+  lang: de
+folio-90:
+  title: A Series of Plans for Cottages
+  lang: en
+folio-91-92:
+  title: Segmenta nobilium signorum et statuarum
+  lang: la
+folio-93:
+  title: Perspectivae pictorum atque architectorum, pars I
+  lang: la
+folio-94:
+  title: Traité de la perspective pratique
+  lang: fr
+folio-95:
+  title: Recueil élémentaire d’architecture
+  lang: fr
+folio-96:
+  title: Traité des manières de dessiner les ordres de l’architecture antique
+  lang: fr
+folio-97:
+  title: Magazin der Alterthuemer
+  lang: de
+folio-98:
+  title: Abbildungen der Marmorarten und einiger verwandten Steine
+  lang: de
+folio-99:
+  title: Raccolta de tempii et sepolcri disegnati dall’antico
+  lang: it
+folio-100:
+  title: Beschreibung der Statüe zu Pferde Friedrichs V. von Dännemark
+  lang: de
+folio-101:
+  title: Larven nach den Modelen des berühmten Schlüters
+  lang: de
+folio-102:
+  title: Disegno del Monte Carolino presso la città di Cassel
+  lang: it
+folio-103:
+  title: Spectacles des vertus, des arts et des sciences
+  lang: fr
+folio-104:
+  title: "[Livre] de divers trophées"
+  lang: fr
+folio-105:
+  title: "[Die katholische Kirche zu Dresden]"
+  lang: de
+folio-106:
+  title: Entwurff einer historischen Architectur
+  lang: de
+folio-107:
+  title: Ansichten der vorzüglichsten Parthien des Gartens zu Machern
+  lang: de
+folio-108:
+  title: Déplacement, transport et élévation des groupes de Coustou
+  lang: fr
+folio-109:
+  title: Prodromus Architecturae Goldmannianae
+  lang: la
+folio-110:
+  title: Description de la grotte de Versailles
+  lang: fr
+folio-111:
+  title: Dilucida repraesentatio magnificae et sumptuosae Bibliothecae Caesareae
+  lang: la
+folio-112:
+  title: Collection de châteaux & maisons de campagne en France
+  lang: fr
+folio-113:
+  title: Nouvelle Iconologie historique
+  lang: fr
+folio-114:
+  title: Salle de Spectacle de Bordeaux
+  lang: fr
+folio-115:
+  title: Prospectuum aedium, viarumque insigniorum urbis Venetiarum, tomus primus
+  lang: la
+folio-116:
+  title: Ordonnance des cinq espèces de colonnes selon la méthode des anciens
+  lang: fr
+folio-117:
+  title: Mahlerische Skizzen von Deutschland
+  lang: de
+folio-118:
+  title: Die unentbährliche Regel der Symmetrie oder des Ebenmaasses
+  lang: de
+folio-119:
+  title: Ausführliche Anleitung zur Civil-Baukunst
+  lang: de
+folio-120:
+  title: Versuch über die Harmonie der Gebäude zu den Landschaften
+  lang: de
+folio-121:
+  title: Theoretisch-praktische Anweisung zu Schlosserarbeiten
+  lang: de
+folio-122:
+  title: Freuden-Bezeugung der Stadt Dantzig zur Krönung Augusts des Andern
+  lang: de
+folio-123:
+  title: Bau-Anschlag, oder Richtige Anweisung in zweyen Beyspielen
+  lang: de
+folio-124:
+  title: Architectonische Reise-Anmerckungen von Teutschland bis nach Pariß
+  lang: de
+folio-125:
+  title: Gnomonica fundamentalis et mechanica
+  lang: de
+folio-126:
+  title: Collection de façades & plans de diverses maisons
+  lang: fr
+folio-127:
+  title: Anderer Versuch seiner Architectur-Wercken
+  lang: de
+folio-128:
+  title: Ragguaglio delle solenni esequie di Federigo Augusto in Roma
+  lang: it
+folio-129:
+  title: Rede über das Verhältniß verschiedener der vornehmsten Städte von Europa
+  lang: de
+folio-130:
+  title: "[Unterricht der fünf Säulenordnungen]"
+  lang: de
+folio-131:
+  title: Beschreibung der sechs Reisen in Türckey, Persien und Indien
+  lang: de
+folio-132:
+  title: Traité de la construction des théâtres et des machines théâtrales
+  lang: fr
+
+# Quarto
+quarto-1-2:
+  title: Traité du beau essentiel dans les [beaux] arts
+  lang: fr
+quarto-3:
+  title: Cours d’architecture qui comprend les Ordres de Vignole
+  lang: fr
+quarto-4-5:
+  title: Des Marcus Vitruvius Pollio Baukunst
+  lang: de
+quarto-6:
+  title: I dieci libri di architettura di Leon Battista Alberti
+  lang: it
+quarto-7:
+  title: De Architectura libri X cum annotationibus Philandri
+  lang: la
+quarto-8:
+  title: Idea di un teatro simile a’ teatri antichi
+  lang: it
+quarto-9:
+  title: Principes de l’ordonnance et de la construction des bâtimens
+  lang: fr
+quarto-10:
+  title: Dissertation sur les dégradations des piliers du dôme du Panthéon français
+  lang: fr
+quarto-11:
+  title: Mémoire historique sur le dôme du Panthéon français
+  lang: fr
+quarto-12:
+  title: Mémoire sur la construction des voûtes et des dômes
+  lang: fr
+quarto-13:
+  title: Études d’Architecture
+  lang: fr
+quarto-14:
+  title: Recueil de principes élémentaires de peinture sur l’expression des passions
+  lang: fr
+quarto-15-16:
+  title: Sammlung von aegyptischen, hetrurischen, griechischen und römischen Alterthümern
+  lang: de
+quarto-17:
+  title: Recueil d’antiquités dans les Gaules
+  lang: fr
+quarto-18:
+  title: Règles des cinq ordres d’architecture de Vignole
+  lang: fr
+quarto-19-20:
+  title: Abhandlungen zur Geschichte und zur Kunst
+  lang: de
+quarto-21:
+  title: Sendschreiben von den Herculanischen Entdeckungen
+  lang: de
+quarto-22:
+  title: Anmerkungen über die Baukunst der Alten
+  lang: de
+quarto-23:
+  title: Abhandlung von der Fähigkeit der Empfindung des Schönen in der Kunst
+  lang: de
+quarto-24:
+  title: L’art de peindre
+  lang: fr
+quarto-25:
+  title: Roma sotterranea
+  lang: it
+quarto-26:
+  title: Ueber die Gemmenkunde
+  lang: de
+quarto-27:
+  title: Ueber Erfindung, Construction und Vortheile der Bohlen-Dächer
+  credit: David Gilly
+  imprint: Berlin, 1797
+  lang: de
+quarto-28:
+  title: Zergliederung der Schönheit
+  lang: de
+quarto-29:
+  title: Praktische Anweisung wie Decken durch neue Spreng- und Hängwerke zu bauen
+  lang: de
+quarto-30:
+  title: Diarium Italicum
+  lang: la
+quarto-31:
+  title: Gedanken über die Nachahmung der griechischen Werke
+  lang: de
+quarto-32:
+  title: Die Gottesdienstlichen Alterthümer der Obotriten
+  lang: de
+quarto-33-35:
+  title: Briefe über Rom
+  lang: de
+quarto-36:
+  title: Pianta esteriore e spaccato del nuovo teatro di Reggio di Lombardia
+  lang: it
+quarto-37:
+  title: Ausführliche Anleitung zu der ganzen Civil-Bau-Kunst
+  lang: de
+quarto-38:
+  title: Veues de Versailles
+  lang: fr
+quarto-39:
+  title: Beschreibung des alten Athens
+  lang: de
+quarto-40:
+  title: Méthode pour apprendre le dessein
+  lang: fr
+quarto-41:
+  title: La théorie et la pratique du jardinage
+  lang: fr
+quarto-42:
+  title: Ueber die Ursachen der Festigkeit alter Römischer und Gothischer Gebäude
+  lang: de
+quarto-43:
+  title: Perspectiva practica, oder vollständige Anleitung zur Perspektiv-Reiß-Kunst
+  lang: de
+quarto-44:
+  title: Das Zeichnen und die damit verwandten Künste
+  lang: de
+quarto-45:
+  title: Grundlegung zur Zeichen-Kunst
+  lang: de
+quarto-46-47:
+  title: Grosses Mahler-Buch
+  lang: de
+quarto-48:
+  title: Raccolta di Vari Ornati antichi e moderni
+  lang: it
+quarto-49:
+  title: Collection de divers plans et façades
+  lang: fr
+quarto-50:
+  title: Das römische Carneval
+  lang: de
+quarto-51:
+  title: Praktische Anweisung zur Pastellmahlerey
+  lang: de
+quarto-52:
+  title: Über den Raub der Cassandra auf einem alten Gefässe von gebrannter Erde
+  lang: de
+quarto-53:
+  title: "[Christoph Pitzlers Reysebeschreibung]"
+  lang: de
+quarto-54:
+  title: Ueber theoretische und praktische Zeichenkunst
+  lang: de
+quarto-55:
+  title: Osservazioni istorico-architettoniche sopra il Pantheon
+  lang: it
+quarto-56:
+  title: Ausführliche Beschreibung der Stadt Rom
+  lang: de
+quarto-57:
+  title: A Treatise on Theatres
+  lang: en
+quarto-58:
+  title: "[Darstellung der schönsten Landsitze und Parks in England]"
+  lang: de
+quarto-59:
+  title: Beschreibung des Gartens zu Machern
+  lang: de
+quarto-60:
+  title: Ueber die Mahlerey der Alten
+  lang: de
+quarto-61:
+  title: Costume der ältesten Völker
+  lang: de
+quarto-62:
+  title: Avis aux ouvriers en fer sur la fabrication de l’acier
+  lang: fr
+quarto-63:
+  title: Pisé, or the art of building strong and durable walls
+  lang: en
+quarto-64:
+  title: Briefe über die Kunst, an eine Freundinn
+  lang: de
+quarto-65:
+  title: Inland navigation, or select plans of the navigable canals of Great Britain
+  lang: en
+quarto-66-68:
+  title: Histoire de l’art de l’antiquité
+  lang: fr
+quarto-69:
+  title: Praktische Anleitung zur Konstruktion der Faschinenwerke
+  lang: de
+quarto-70:
+  title: Versuch einer Numismatik für Künstler
+  lang: de
+quarto-71:
+  title: Il forestiere istruito delle cose più rare della città di Vicenza
+  lang: it
+quarto-72:
+  title: 100 Afbeeldinge der voornaamste Gebouwen van Amsterdam
+  lang: nl
+quarto-73:
+  title: Projet d’un monument consacré à l’histoire naturelle
+  lang: fr
+quarto-74:
+  title: Eigentliche Beschreibung der welt-berühmten Dom-Kirchen zu Magdeburg
+  lang: de
+quarto-75:
+  title: Vollständiger Lehrbegriff der Optik
+  lang: de
+quarto-76-82:
+  title: Sammlung nützlicher Aufsätze und Nachrichten die Baukunst betreffend
+  lang: de
+quarto-83-84:
+  title: Voyage d’Égypte et de Nubie
+  lang: fr
+quarto-85:
+  title: Description de l’Arabie
+  lang: fr
+quarto-86:
+  title: Voyage dans plusieurs provinces de la Barbarie et du Levant
+  lang: fr
+quarto-87:
+  title: Relation d’un voyage fait au Levant
+  lang: fr
+quarto-88-89:
+  title: Neueste Reisen durch Teutschland, Böhmen, Ungarn, die Schweiz, Italien und Lothringen
+  lang: de
+quarto-90-92:
+  title: Beschreibung des Morgenlandes und einiger anderer Länder
+  lang: de
+quarto-93:
+  title: Description du théâtre de la ville de Vicence en Italie
+  lang: fr
+quarto-94-95:
+  title: Handbuch der Land-Bau-Kunst
+  credit: David Gilly
+  imprint: Berlin, 1797–1798
+  lang: de
+quarto-96:
+  title: De piscinis libri V
+  lang: la
+quarto-97:
+  title: Des principes de l’architecture, de la sculpture, de la peinture
+  lang: fr
+quarto-98:
+  title: Beschreibung des Kleistischen Monumentes
+  lang: de
+quarto-99:
+  title: Nachrichten von den neuesten Herculanischen Entdeckungen
+  lang: de
+
+# Quarto Anhang
+quarto-anhang-1-2:
+  title: Homers Ilias, übersetzt von Johann Heinrich Voß
+  lang: de
+quarto-anhang-3-4:
+  title: Homers Odyssee, übersetzt von Johann Heinrich Voß
+  lang: de
+quarto-anhang-5:
+  title: Schreiben über das Erdbeben in Calabrien und Sicilien
+  lang: de
+quarto-anhang-6:
+  title: Recueil de questions proposées à une société de savants en voyage en Arabie
+  lang: fr
+quarto-anhang-7:
+  title: Drie aanmerkelijke en seer rampspoedige reysen
+  lang: nl
+quarto-anhang-8-9:
+  title: Histoire de la milice françoise
+  lang: fr
+quarto-anhang-10:
+  title: Romanorum principum libri IIII et De comitiis imperatoriis
+  lang: la
+quarto-anhang-11:
+  title: Reipublicae Romanae Commentariorum libri tres
+  lang: la
+quarto-anhang-12:
+  title: Anleitung zur Historie der Gelahrtheit
+  lang: de
+quarto-anhang-13:
+  title: Instructiones Adversus Gentium Deos Pro Christiana Disciplina
+  lang: la
+
+# Octavo
+octavo-1:
+  title: An Essay on the Construction and Building of Chimneys
+  lang: en
+octavo-2:
+  title: Traité d’architecture pratique
+  lang: fr
+octavo-3:
+  title: The Builder’s Price-Book
+  lang: en
+octavo-4:
+  title: Versuch einiger Beyträge über die Baukunst
+  lang: de
+octavo-5:
+  title: Geschichte der Baukunst der Alten
+  lang: de
+octavo-6:
+  title: Vitruvii Architectura, in das kurze verfasst durch Perrault
+  lang: de
+octavo-7:
+  title: De Architectura libri decem, additis Frontini de Aqueductibus libris
+  lang: la
+octavo-8:
+  title: Architecture générale de Vitruve réduite en abrégé par Perrault
+  lang: fr
+octavo-9-11:
+  title: Grundsätze der bürgerlichen Baukunst
+  lang: de
+octavo-12:
+  title: Observations sur les ombres colorées
+  lang: fr
+octavo-13:
+  title: Freye Perspective, zweite Auflage
+  lang: de
+octavo-14:
+  title: Kurzgefaßte Regeln zu perspectivischen Zeichnungen
+  lang: de
+octavo-15:
+  title: Die freye Perspektive [1. Teil]
+  lang: de
+octavo-16:
+  title: Grundregeln der Perspektiv
+  lang: de
+octavo-17:
+  title: Der mathematische Maler oder gründliche Anweisung zur Perspektive
+  lang: de
+octavo-18:
+  title: Der Transparent-Spiegel
+  lang: de
+octavo-19-24:
+  title: Die mathematischen Regeln der Perspektive für den Künstler
+  lang: de
+octavo-25:
+  title: Versuch einer Erläuterung der Reliefsperspektive
+  lang: de
+octavo-26:
+  title: Skizzen, Gedanken, Entwürfe, die bildenden Künste betreffend
+  lang: de
+octavo-27:
+  title: Briefe über die mahlerische Perspective
+  lang: de
+octavo-28-29:
+  title: Handbuch der Aesthetik
+  lang: de
+octavo-30:
+  title: Briefe ästhetischen Inhalts. Erste Sammlung
+  lang: de
+octavo-31:
+  title: Über Anmuth und Würde
+  lang: de
+octavo-32:
+  title: System der Aesthetik
+  lang: de
+octavo-33-34:
+  title: Charis oder ueber das Schöne und die Schönheit in den nachbildenden Künsten
+  lang: de
+octavo-35-36:
+  title: Über den Geschmack, dessen Natur und Grundsätze
+  lang: de
+octavo-37-40:
+  title: Allgemeine Theorie der schönen Künste
+  lang: de
+octavo-41:
+  title: Entwurf zur Geschichte und Literatur der Aesthetik
+  lang: de
+octavo-42:
+  title: Lehrbuch der Kritik des Geschmacks
+  lang: de
+octavo-43:
+  title: Phantasien über die Kunst, für Freunde der Kunst
+  lang: de
+octavo-44:
+  title: Ueber den guten Geschmack bei ländlichen Kunst- und Garten-Anlagen
+  lang: de
+octavo-45:
+  title: Untersuchungen über den Ursprung unsrer Begriffe vom Erhabnen und Schönen
+  lang: de
+octavo-46:
+  title: Vorbegriffe zu einer Theorie der Ornamente
+  lang: de
+octavo-47:
+  title: Drey Briefe über das Entstehen und den Verfall des guten Geschmacks
+  lang: de
+octavo-48:
+  title: Einschränkung der schönen Künste auf einem einzigen Grundsatz
+  lang: de
+octavo-49:
+  title: Ueber die bildende Nachahmung des Schönen
+  lang: de
+octavo-50:
+  title: Vergleichung der verschiedenen Bauarten bey Gründung der im Meer erbauten Werke
+  lang: de
+octavo-51:
+  title: Architecture périodique
+  lang: fr
+octavo-52:
+  title: An Act for Regulating of Buildings and Party-Walls in London and Westminster
+  lang: en
+octavo-53a:
+  title: Beschreibung der Feuer-abhaltenden Lehmschindeldächer
+  credit: David Gilly
+  imprint: Berlin, 1796
+  lang: de
+octavo-53b:
+  title: Beschreibung einer vortheilhaften Bauart mit getrockneten Lehmziegeln
+  lang: de
+octavo-54:
+  title: Grundriss zu den Vorlesungen über die Wasserbaukunst
+  lang: de
+octavo-55:
+  title: Abriss der Cameral Bauwissenschaft
+  lang: de
+octavo-56:
+  title: Anweisung holzsparende Oefen anzulegen
+  lang: de
+octavo-57:
+  title: Beschreibung der neu erfundenen Pensilvanischen Camine oder Oefen
+  lang: de
+octavo-58:
+  title: Untersuchungen über den Charakter der Gebäude
+  lang: de
+octavo-59:
+  title: Les loix des bâtiments, suivant la coutume de Paris
+  lang: fr
+octavo-60:
+  title: Abhandlung über die Pyramiden
+  lang: de
+octavo-61:
+  title: Ueber den Gebrauch der Grotesken und Arabesken
+  lang: de
+octavo-62:
+  title: Nachrichten von den vorzüglichsten Krankenhäusern und Pesthäusern in Europa
+  lang: de
+octavo-63:
+  title: Abbildung und Beschreibung eines englischen Milch-Hauses
+  lang: de
+octavo-64:
+  title: Anfangsgründe der mechanischen Wissenschaften
+  lang: de
+octavo-65:
+  title: Gedanken über die Verzierungen in den schönen Künsten
+  lang: de
+octavo-66:
+  title: Considérations sur les arts du dessin en France
+  lang: fr
+octavo-67:
+  title: Procès-verbal de la [première] séance du jury des arts
+  lang: fr
+octavo-68:
+  title: Ueber die chinesischen Gärten
+  lang: de
+octavo-69:
+  title: Description des monumens de sculpture réunis au Musée des Monumens français
+  lang: fr
+octavo-70:
+  title: Abhandlung von den Odeen der Alten
+  lang: de
+octavo-71:
+  title: Beschreibung alter Denkmäler in allen Theilen der Erde
+  lang: de
+octavo-72:
+  title: Ueber den Theatervorhang im Charlottenburger Schauspielhause
+  lang: de
+octavo-73:
+  title: Ueber die Wegführung der Kunstwerke aus den eroberten Ländern nach Rom
+  lang: de
+octavo-74:
+  title: Ueber die Mittel gegen die Verletzung öffentlicher Anlagen und Zierrathen
+  lang: de
+octavo-75:
+  title: Herzensergießungen eines kunstliebenden Klosterbruders
+  lang: de
+octavo-76:
+  title: Recherches sur la préparation que les romains donnoient à la chaux
+  lang: fr
+octavo-77:
+  title: Mémoire pour servir de suite aux Recherches sur la préparation de la chaux
+  lang: fr
+octavo-78:
+  title: Ueber Leichenhäuser als Gegenstände der schönen Baukunst
+  lang: de
+octavo-79:
+  title: Kurze Einleitung in die römischen Antiquitäten
+  lang: de
+octavo-80:
+  title: Ανθούσα oder Roms Alterthümer
+  lang: de
+octavo-81:
+  title: Antiquarische Anmerkungen über ein Gefäß der Stiftskirche zu Quedlinburg
+  lang: de
+octavo-82:
+  title: Essai sur la peinture en mosaïque
+  lang: fr
+octavo-83:
+  title: Verfertigung und Gebrauch des allgemeinen Zeichen-Instruments ohne Gläser
+  lang: de
+octavo-84:
+  title: Neue Manier Kupferstiche von verschiedenen Farben zu verfertigen
+  lang: de
+octavo-85a:
+  title: Vermuthungen von der Barberini-Vase, jetzt Portland-Vase
+  lang: de
+octavo-85b:
+  title: Ueber die Vasa Murrina
+  lang: de
+octavo-86:
+  title: De la composition des paysages
+  lang: fr
+octavo-87:
+  title: Gedanken über die Schönheit und über den Geschmack in der Malerey
+  lang: de
+octavo-88:
+  title: Grundsätze der Mahlerey
+  lang: de
+octavo-89-90:
+  title: Direzioni a’ giovani studenti nel disegno dell’architettura civile
+  lang: it
+octavo-91a:
+  title: Entwurf von des jüngern Plinius Landhause und Garten in der Toscana
+  lang: de
+octavo-91b:
+  title: Sonderbare Erzählungen aus der Naturgeschichte
+  lang: de
+octavo-91c:
+  title: Ueber die orientalische Gartenkunst
+  lang: de
+octavo-91d:
+  title: Catalogus von auserlesenen Garten Obst-Bäumen zu Clasow
+  lang: de
+octavo-92:
+  title: Akademie der bildenden schönen Künste
+  lang: de
+octavo-93:
+  title: Entwurf einer Geschichte der zeichnenden schönen Künste
+  lang: de
+octavo-94:
+  title: Versuche über die Architectur, Mahlerey und musikalische Opera
+  lang: de
+octavo-95:
+  title: Abhandlung von den Farben zum Porcellaen und Email-Malen
+  lang: de
+octavo-96:
+  title: Theorie der Verbreitung des Schalles für Baukünstler
+  lang: de
+octavo-97-98:
+  title: Betrachtungen über die Mahlerey
+  lang: de
+octavo-99:
+  title: Kurzgefaßtes Handwörterbuch über die schönen Künste
+  lang: de
+octavo-100:
+  title: Von der Mahlerey der Alten in drey Büchern
+  lang: de
+octavo-101:
+  title: Versuch über das Alter der Oelmahlerey zur Vertheidigung des Vasari
+  lang: de
+octavo-102:
+  title: Dictionnaire portatif des beaux-arts
+  lang: fr
+octavo-103:
+  title: Dictionnaire portatif de peinture, sculpture et gravure
+  lang: fr
+octavo-104-105:
+  title: Handbuch der römischen Alterthümer
+  lang: de
+octavo-106-107:
+  title: Vies des fameux architectes et sculpteurs depuis la Renaissance des arts
+  lang: fr
+octavo-108:
+  title: Verzeichniß der Hochfürstlich-Heßsischen Gemälde-Sammlung in Kassel
+  lang: de
+octavo-109:
+  title: Erleuterung der egyptischen Altertümer
+  lang: de
+octavo-110:
+  title: Compendium antiquitatum romanarum
+  lang: la
+octavo-111:
+  title: Ursprung, Fortgang und Verbindung der Künste und Wissenschaften
+  lang: de
+octavo-112:
+  title: A Catalogue of the Pictures in the Shakespeare Gallery
+  lang: en
+octavo-113:
+  title: "Laokoon: oder über die Grenzen der Mahlerey und Poesie"
+  lang: de
+octavo-114:
+  title: Recherches sur le briquetage de Marsal
+  lang: fr
+octavo-115:
+  title: Recueil historique de la vie et des ouvrages des plus célèbres architectes
+  lang: fr
+octavo-116:
+  title: Kritische Anmerkungen zur Baukunst in Berlin und Potsdam
+  lang: de
+octavo-117:
+  title: Ueber den grossen Tempel und die Statue des Jupiters zu Olympia
+  lang: de
+octavo-118:
+  title: Von der Puzzolane und deren Gebrauch zu Bau-Anlagen
+  lang: de
+octavo-119:
+  title: Geschichte des Luxus der Athenienser
+  lang: de
+octavo-120:
+  title: Einleitung in das Studium der alten Kunstwerke
+  lang: de
+octavo-121:
+  title: Wohlunterrichteter und kunsterfahrner Schilderer und Maler
+  lang: de
+octavo-122-126:
+  title: Ausführliche Abhandlung der römischen Alterthümer
+  lang: de
+octavo-127:
+  title: Ueber den Nutzen und Gebrauch der alten geschnittenen Steine und ihrer Abdrücke
+  lang: de
+octavo-128:
+  title: Traité de la peinture en mignature
+  lang: fr
+octavo-129-130:
+  title: Beschreibung des Zustandes der Römer
+  lang: de
+octavo-131:
+  title: Scythische Denkmäler in Palästina
+  lang: de
+octavo-132:
+  title: Commentatiuncula de arcubus triumphalibus
+  lang: la
+octavo-133:
+  title: De amphitheatro liber
+  lang: la
+octavo-134:
+  title: De Capitolio Romano Commentarius
+  lang: la
+octavo-135:
+  title: Traité de la construction des chemins
+  lang: fr
+octavo-136:
+  title: Beschreibung des Zustandes der Griechen
+  lang: de
+octavo-137:
+  title: Reise des Grafen von Choiseul-Gouffier durch Griechenland
+  lang: de
+octavo-138-140:
+  title: Reisen eines Deutschen in Italien in den Jahren 1786 bis 1788
+  lang: de
+octavo-141:
+  title: Description du Colisée élevé aux Champs-Élysées
+  lang: fr
+octavo-142:
+  title: Beschreibung der Seltenheiten der Kunst und Alterthümer in Charlottenburg
+  lang: de
+octavo-143a:
+  title: Promenade ou itinéraire des jardins d’Ermenonville
+  lang: fr
+octavo-143b:
+  title: La vera antichità di Pozzuolo
+  lang: it
+octavo-143c:
+  title: Julii Cæsaris Portus Iccius illustratus
+  lang: la
+octavo-144:
+  title: Erklärung des Haupt-Plans derer Palais und Gärten zu Sans-Souci
+  lang: de
+octavo-145:
+  title: Description de l’hôtel de ville d’Amsterdam
+  lang: fr
+octavo-146:
+  title: Description nouvelle de la cathédrale de Strasbourg, et de sa fameuse tour
+  lang: fr
+octavo-147:
+  title: Recherches des antiquités et curiosités de la ville de Lyon
+  lang: fr
+octavo-148:
+  title: Neuester wienerischer Wegweiser für Fremde und Inländer vom Jahre 1797
+  lang: de
+octavo-149:
+  title: Beschreibung der Gegend um Heliopolis und Memphis
+  lang: de
+octavo-150:
+  title: Descrizione di Roma moderna
+  lang: it
+octavo-151:
+  title: Neuster Wegweiser durch ganz Europa
+  lang: de
+octavo-152:
+  title: Paris tel qu’il étoit avant la révolution
+  lang: fr
+octavo-153:
+  title: Descrizione delle prime scoperte dell’antica città d’Ercolano
+  lang: it
+octavo-154:
+  title: Denkmäler von alten phisischen und politischen Revoluzionen in Deutschland
+  lang: de
+octavo-155:
+  title: Villa Borghese fuori di Porta Pinciana
+  lang: it
+octavo-156:
+  title: Lettres sur la découverte de l’ancienne ville d’Herculane
+  lang: fr
+octavo-157:
+  title: Degli anfiteatri e singolarmente del Veronese
+  lang: it
+octavo-158:
+  title: Forestiere illuminato intorno le cose più rare di Venezia
+  lang: it
+octavo-159-167:
+  title: Neapel und Sizilien
+  lang: de
+octavo-168:
+  title: Nymegen, de oude hoofdstad der Batavieren
+  lang: nl
+octavo-169:
+  title: Wegweiser durch Dessau, Heft 3. Landhaus und Englischer Garten zu Wörlitz
+  lang: de
+octavo-170:
+  title: New Description of Blenheim
+  lang: en
+octavo-171:
+  title: A Description of Stonehenge
+  lang: en
+octavo-172:
+  title: Kearsleys’ Stranger’s Guide, or Companion through London and Westminster
+  lang: en
+octavo-173:
+  title: Nachricht von den Pontinischen Sümpfen und deren Austrocknung
+  lang: de
+octavo-174:
+  title: Nachrichten zur Geschichte der Herculanischen Entdeckungen
+  lang: de
+octavo-175:
+  title: Illustration of Bonnor’s Copper-Plate Perspective Itinerary, No. 1
+  lang: en
+octavo-176:
+  title: Das grüne Gewölbe zu Dreßden und die kaiserliche Schatzkammer in Wien
+  lang: de
+octavo-177-178:
+  title: Beschreibung der königlichen Residenzstädte Berlin und Potsdam
+  lang: de
+octavo-179:
+  title: Nachrichten von den Baumeistern und andern Künstlern in und um Berlin
+  lang: de
+octavo-180:
+  title: Le guide ou nouvelle description d’Amsterdam
+  lang: fr
+octavo-181:
+  title: A picturesque Tour through part of Europe, Asia, and Africa
+  lang: en
+octavo-182-183:
+  title: Guide des amateurs et des étrangers voyageurs aux environs de Paris
+  lang: fr
+octavo-184:
+  title: Vorschläge zur Abfuhr der Unreinigkeiten von den Strassen und Gassen
+  lang: de
+octavo-185:
+  title: Einige Vorschläge dem Bauholzmangel durch Lehmbacksteinhäuser abzuhelfen
+  lang: de
+octavo-186-187:
+  title: Le guide de ceux qui veulent bâtir
+  lang: fr
+octavo-188:
+  title: An Essay on the Comparative Advantages of Vertical and Horizontal Wind-Mills
+  lang: en
+octavo-189:
+  title: The manner of securing all sorts of buildings from fire
+  lang: en
+octavo-190:
+  title: Lettres à monsieur Bailly sur l’histoire primitive de la Grèce
+  lang: fr
+octavo-191:
+  title: L’origine dell’Accademia Olimpica di Vicenza
+  lang: it
+octavo-192:
+  title: Historische Erklaerungen der Gemaelde des Herrn Winkler in Leipzig
+  lang: de
+octavo-193-194:
+  title: Lettres familières de M. Winckelmann
+  lang: fr
+octavo-195:
+  title: Neues mythologisches Wörterbuch
+  lang: de
+octavo-196:
+  title: Essai sur les lieux et les dangers des sépultures
+  lang: fr
+octavo-197-198:
+  title: Grundriß einer schönen Stadt
+  lang: de
+octavo-199:
+  title: Sépultures des anciens
+  lang: fr
+octavo-200:
+  title: Versuch über den Geschmack in der Baukunst
+  lang: de
+octavo-201:
+  title: Götterlehre oder mythologische Dichtungen der Alten
+  lang: de
+octavo-202:
+  title: Mémoires de l’Institut National, an IV. Littérature et Beaux-Arts
+  lang: fr
+octavo-203:
+  title: Geschichte der Mathematik, Bd. 2
+  lang: de
+octavo-204:
+  title: Reise nach Italien
+  lang: de
+octavo-205:
+  title: Voyage d’Italie, de Dalmatie, de Grèce et du Levant
+  lang: fr
+octavo-206-209:
+  title: Neueste Reisen durch England
+  lang: de
+octavo-210:
+  title: Neuste Reisen durch Schottland und Ireland
+  lang: de
+octavo-211-212:
+  title: Voyage de Dalmatie, de Grèce et du Levant
+  lang: fr
+octavo-213-215:
+  title: Historisch-kritische Nachrichten von Italien
+  lang: de
+octavo-216:
+  title: Reise durch Sicilien und Malta
+  lang: de
+octavo-217-218:
+  title: Reise nach Syrien und Aegypten in den Jahren 1783, 1784, 1785
+  lang: de
+octavo-219:
+  title: Reise nach Griechenland
+  lang: de
+octavo-220:
+  title: Reise durch Sicilien und Großgriechenland
+  lang: de
+octavo-221-222:
+  title: Briefe über Sicilien und Maltha
+  lang: de
+octavo-223:
+  title: Darstellungen aus Italien
+  lang: de
+octavo-224-225:
+  title: Bemerkungen über malerische Naturschönheit in England und Schottland
+  lang: de
+octavo-226-228:
+  title: Bibliothèque portative d’architecture élémentaire
+  lang: fr
+octavo-229:
+  title: Catalogue des livres de la bibliothèque de feu le citoyen Blondel
+  lang: fr
+octavo-230:
+  title: Ueber den Kasten des Cypselus
+  lang: de
+octavo-231-237:
+  title: Reise des jungen Anacharsis durch Griechenland
+  lang: de
+octavo-238:
+  title: Dionysius Longin vom Erhabenen
+  lang: de
+octavo-239:
+  title: Johann Winkelmanns Briefe an einen seiner vertrautesten Freunde, 1756–1768
+  lang: de
+octavo-240:
+  title: De l’utilité de joindre à l’étude de l’architecture celle des sciences et des arts
+  lang: fr
+octavo-241:
+  title: Die Baukunst der Alten
+  lang: de
+octavo-242:
+  title: Abhandlung über verschiedene alte Denkmäler der Kunst
+  lang: de
+octavo-243:
+  title: Introduction à l’Étude des pierres gravées
+  lang: fr
+octavo-244:
+  title: Ueber Verzierung gymnastischer Uebungsplätze
+  lang: de
+octavo-245:
+  title: Handbuch zur Geschichte der Literatur und der Kunst
+  lang: de
+octavo-246-247:
+  title: Geschichte von Altgriechenland und dessen Pflanzstädten und Eroberungen
+  lang: de
+octavo-248-249:
+  title: Des Pausanias ausführliche Reisebeschreibung von Griechenland
+  lang: de
+octavo-250:
+  title: Observations sur l’architecture
+  lang: fr
+octavo-251:
+  title: Critik der Urtheilskraft
+  lang: de
+octavo-252:
+  title: "[Auszug aus der deutschen Sprachlehre für Schulen]"
+  lang: de
+octavo-253:
+  title: Geographisch-statistische Reise durch Italien
+  lang: de
+octavo-254:
+  title: Meine letzte Reise nach Paris
+  lang: de
+octavo-255:
+  title: Homers Ilias
+  lang: de
+octavo-256:
+  title: Beyträge zur Kenntniß des innern von England und seiner Bewohner
+  lang: de
+octavo-257:
+  title: Beschreibung der Ebene von Troja
+  lang: de
+octavo-258:
+  title: Reisen durch Beide Sicilien
+  lang: de
+
+# Octavo Anhang
+octavo-anhang-1:
+  title: Griechisches Lesebuch für die ersten Anfänger
+  lang: de
+octavo-anhang-2:
+  title: Anfangsgründe der griechischen Sprache
+  lang: de
+octavo-anhang-3:
+  title: Italienisches Lese- und Wörterbuch
+  lang: de
+octavo-anhang-4:
+  title: Gedichte aus dem Griechischen
+  lang: de
+octavo-anhang-5:
+  title: Q. Horatii Flacci Eclogae cum scholiis veteribus
+  lang: la
+octavo-anhang-6:
+  title: Ausführliche lateinische Sprachlehre
+  lang: de
+octavo-anhang-7:
+  title: Rituum, qui olim apud Romanos obtinuerunt, succincta explicatio
+  lang: la
+octavo-anhang-8:
+  title: Anleitung zur [genauern] Kenntniß der allgemeinen Welt- und Völker-Geschichte
+  lang: de
+octavo-anhang-9:
+  title: Veneronis italienischer Sprachmeister
+  lang: de
+octavo-anhang-10:
+  title: Réponse au livre de Monsieur de Meaux, Conférence avec Monsieur Claude
+  lang: fr
+octavo-anhang-12:
+  title: Entwurf eines historischen Gemähldes der Fortschritte des menschlichen Geistes
+  lang: de
+octavo-anhang-13-14:
+  title: Essais sur le Département de la Seine Inférieure
+  lang: fr
+octavo-anhang-15:
+  title: Vues générales sur l’Italie et Malte
+  lang: fr
+octavo-anhang-16:
+  title: Reise durch die südlichen Provinzen von Frankreich
+  lang: de
+octavo-anhang-17:
+  title: Abschilderung der englischen Manufakturen, Handlung, Schiffahrth und Colonien
+  lang: de
+octavo-anhang-18-20:
+  title: Metallurgische Reisen
+  lang: de
+octavo-anhang-21-22:
+  title: Voyage historique d’Italie
+  lang: fr
+octavo-anhang-23:
+  title: Die Bestimmung des Menschen
+  lang: de
+octavo-anhang-24-25:
+  title: Reise durch einige westliche und südliche Provinzen Englands
+  lang: de
+octavo-anhang-26-29:
+  title: Staat, Religion, Gelehrsamkeit und Kunst in Großbritannien
+  lang: de
+octavo-anhang-30-33:
+  title: Géographie historique et littéraire de la France
+  lang: fr
+octavo-anhang-34-38:
+  title: Caius Plinius Secundus Naturgeschichte
+  lang: de
+octavo-anhang-39-41:
+  title: Géographie ancienne
+  lang: fr
+octavo-anhang-42:
+  title: Weltgeschichte nach ihren Haupttheilen im Auszug und Zusammenhange
+  lang: de
+octavo-anhang-43:
+  title: Die symbolische Weisheit der Aegypter
+  lang: de
+octavo-anhang-44:
+  title: Historia mundi libri XXXVII
+  lang: la
+octavo-anhang-45:
+  title: Orbis antiqui monumentis suis illustrati, primae lineae
+  lang: la
+octavo-anhang-46:
+  title: Handbuch für Reisende aus allen Ständen
+  lang: de
+octavo-anhang-47:
+  title: Einzug Friedrich Wilhelms II. in Ansbach und Beschreibung der Ehrenpforte
+  lang: de
+octavo-anhang-48:
+  title: Kurzer Entwurf der alten Geographie
+  lang: de
+octavo-anhang-49-50:
+  title: Paullus Septimius, oder das letzte Geheimniß des Eleusinischen Priesters
+  lang: de
+octavo-anhang-51:
+  title: Ansichten vom Niederrhein, von Brabant, Flandern, Holland, England und Frankreich
+  lang: de
+octavo-anhang-52-54:
+  title: Geschichte des Verfalls und Untergangs des römischen Reiches
+  lang: de
+octavo-anhang-55-62:
+  title: Histoire des empereurs romains depuis Auguste jusqu’à Constantin
+  lang: fr
+octavo-anhang-63:
+  title: Ueber die alten und neuen Mysterien
+  lang: de
+octavo-anhang-64:
+  title: Description du Parc de Berlin
+  lang: fr
+octavo-anhang-65:
+  title: Mémoire sur les eaux minérales et les établissemens thermaux des Pyrénées
+  lang: fr
+octavo-anhang-66:
+  title: Geschichte der Schiffbrüche
+  lang: de
+octavo-anhang-67-68:
+  title: Dictionary English-German and German-English
+  lang: en
+octavo-anhang-69:
+  title: Versuch einer allgemeinen Weltgeschichte bis zur Entdeckung Amerikens
+  lang: de
+octavo-anhang-70:
+  title: Fragmente über Italien aus dem Tagebuch eines jungen Deutschen
+  lang: de
+octavo-anhang-71:
+  title: Chemische Grundsätze der Gewerbekunde
+  lang: de
+octavo-anhang-72:
+  title: Handbuch der klassischen Litteratur
+  lang: de
+octavo-anhang-73:
+  title: Neue Reise durch Italien
+  lang: de
+octavo-anhang-74:
+  title: Litterarische Chronik
+  lang: de
+octavo-anhang-75:
+  title: Anfangsgründe der Naturlehre
+  lang: de
+octavo-anhang-76:
+  title: Sal. Gessners Schriften, III. Theil [Idyllen]
+  lang: de
+octavo-anhang-77:
+  title: The School for Scandal
+  lang: en
+octavo-anhang-78-84:
+  title: Realwörterbuch über die Claßischen Schriftsteller der Griechen und Lateiner
+  lang: de
+octavo-anhang-85:
+  title: Remarks on several parts of Italy, 1701–1703
+  lang: en
+octavo-anhang-86-91:
+  title: Osservazioni letterarie
+  lang: it
+octavo-anhang-92-93:
+  title: Hamburgische Dramaturgie
+  lang: de
+octavo-anhang-94:
+  title: Diodori Siculi Bibliothecae historicae Libri XV, reliqui
+  lang: la
+octavo-anhang-95:
+  title: Leggiadrie dello stile Italiano
+  lang: it
+octavo-anhang-96-99:
+  title: Naturlehre
+  lang: de
+octavo-anhang-100:
+  title: Griechisch-deutsches Wörterbuch für die Jugend
+  lang: de
+octavo-anhang-101:
+  title: C. Sallustii Crispi Opera, quae extant, omnia
+  lang: la
+octavo-anhang-102-104:
+  title: C. Cornelii Taciti quae exstant opera
+  lang: la
+octavo-anhang-105:
+  title: Grundsätze einer weisen und christlichen Erziehungskunst
+  lang: de
+octavo-anhang-106:
+  title: Betrachtungen zur Veredlung des menschlichen Herzens
+  lang: de
+octavo-anhang-107:
+  title: Neuere Geschichte der Polar-Länder
+  lang: de
+octavo-anhang-108:
+  title: Kurze Biographien der berühmtesten Römer, erstes Bändchen
+  lang: de
+octavo-anhang-109:
+  title: Über Wohnungen und Lebensart germanischer Völkerschaften
+  lang: de
+octavo-anhang-110:
+  title: Le nouveau Testament
+  lang: fr
+octavo-anhang-111:
+  title: Gallische Alterthümer
+  lang: de
+octavo-anhang-112-120:
+  title: Kurtze Fragen aus der philosophischen Historie
+  lang: de
+octavo-anhang-121:
+  title: Pharsalia sive De Bello Civili
+  lang: la
+octavo-anhang-122:
+  title: Franklin der Philosoph und Staatsmann
+  lang: de
+octavo-anhang-123:
+  title: Chrestomathia Ciceroniana
+  lang: la
+octavo-anhang-124:
+  title: Explication abrégée des coutumes et cérémonies observées chez les Romains
+  lang: fr
+octavo-anhang-125:
+  title: Ardinghello und die glückseeligen Inseln
+  lang: de
+octavo-anhang-126:
+  title: Méthode nouvelle et très-facile pour apprendre l’Italien
+  lang: fr
+octavo-anhang-127:
+  title: Storia della vita e tragica morte di Bianca Capello
+  lang: it
+octavo-anhang-128:
+  title: Vom Unterschied des Accusativs und Dativs
+  lang: de
+octavo-anhang-129:
+  title: Histoires instructives de la Bible
+  lang: fr
+octavo-anhang-130:
+  title: Les six voyages de Jean Baptiste Tavernier en Turquie, en Perse et aux Indes
+  lang: fr
+octavo-anhang-131:
+  title: Les comédies de Térence par Madame Dacier
+  lang: fr
+octavo-anhang-132:
+  title: Dya-Na-Sore, oder die Wanderer
+  lang: de
+octavo-anhang-133-35:
+  title: Lettres sur les Anglois et les François
+  lang: fr
+octavo-anhang-136:
+  title: Das natürliche Staatsrecht
+  lang: de
+octavo-anhang-137:
+  title: Œuvres dramatiques de M. de Moissy
+  lang: fr
+octavo-anhang-138:
+  title: Lecture amusante pour la jeunesse des deux sexes
+  lang: fr
+octavo-anhang-139:
+  title: Les amours d’Horace
+  lang: fr
+octavo-anhang-140:
+  title: Meine Philosophie
+  lang: de
+octavo-anhang-141:
+  title: Repertorium der Geschichte und Staats-Verfassung von Teutschland
+  lang: de
+octavo-anhang-142-145:
+  title: Neueste Litteratur der Geschichtskunde
+  lang: de
+octavo-anhang-146:
+  title: Versuch einer pragmatischen Geschichte des achtzehnten Jahrhunderts
+  lang: de
+octavo-anhang-147:
+  title: Geschichte des menschlichen Geschlechts
+  lang: de
+octavo-anhang-148-153:
+  title: Lettres sur Dresde
+  lang: fr
+octavo-anhang-154-155:
+  title: L’autre Tartuffe ou la mère coupable
+  lang: fr
+octavo-anhang-156:
+  title: Reales Schul-Lexicon
+  lang: de
+octavo-anhang-157-160:
+  title: Lateinisch-deutsches [und deutsch-lateinisches] Lexicon
+  lang: de
+octavo-anhang-161:
+  title: Le dîner au pré Saint-Gervais
+  lang: fr
+
+# Klein Format
+klein-format-1:
+  title: Les Jardins ou l’art d’embellir les paysages
+  lang: fr
+klein-format-2:
+  title: Abgebildetes altes Romm
+  lang: de
+klein-format-3:
+  title: Abgebildetes neues Romm
+  lang: de
+klein-format-4:
+  title: Abgebildetes Unterirdisches Rom
+  lang: de
+klein-format-5-7:
+  title: Le voyageur à Paris, tableau pittoresque et moral de cette capitale
+  lang: fr
+klein-format-8:
+  title: Dissertation sur un monument antique découvert à Lyon
+  lang: fr
+klein-format-9:
+  title: Mythologischer Almanach für Damen
+  lang: de
+klein-format-10:
+  title: Notice des dessins et miniatures du Musée central des arts
+  lang: fr
+klein-format-11-12:
+  title: Annuaire du Lycée des arts, ans III et IV
+  lang: fr
+klein-format-13:
+  title: Saint-Cloud. Tapisseries des Gobelins, porcelaines de Sèvres et tableaux
+  lang: fr
+klein-format-14:
+  title: Antiquitatum Graecorum [Graecarum], praecipue Atticarum, descriptio brevis
+  lang: la
+
+# Klein Format Anhang
+klein-format-anhang-1:
+  title: Le migliori rime de migliori Poeti Italiani
+  lang: it
+klein-format-anhang-2:
+  title: Eutropii Breviarium historiae romanae
+  lang: la
+klein-format-anhang-3:
+  title: Vitae excellentium Imperatorum
+  lang: la
+klein-format-anhang-4:
+  title: Sammlung gesellschaftlicher Lieder für frohe Menschen
+  lang: de
+klein-format-anhang-5:
+  title: M. T. Ciceronis Epistolae selectae
+  lang: la
+klein-format-anhang-6:
+  title: L. Annaei Flori Rerum Romanorum Libri quatuor
+  lang: la
+klein-format-anhang-7:
+  title: Recueil de Cantiques, Hymnes et Odes pour les fêtes des Théophilantropes
+  lang: fr
+klein-format-anhang-8-10:
+  title: Année religieuse des Théophilantropes
+  lang: fr
+klein-format-anhang-11:
+  title: Le culte des Théophilantropes
+  lang: fr
+klein-format-anhang-12:
+  title: Manuel des théophilantropes
+  lang: fr
+klein-format-anhang-13:
+  title: Instruction élémentaire sur la morale religieuse
+  lang: fr
+klein-format-anhang-14:
+  title: Schlesiens Bardenopfer für das Jahr 1786
+  lang: de
+klein-format-anhang-15-17:
+  title: Historiarum ab urbe condita, tomi I–III
+  lang: la
+klein-format-anhang-18:
+  title: Cl. Claudianus ex optimorum codicum fide
+  lang: la
+klein-format-anhang-19:
+  title: Comoediae viginti
+  lang: la
+klein-format-anhang-20:
+  title: "[C. Cornelius Tacitus] cum optimis exemplaribus collatus"
+  lang: la
+klein-format-anhang-21:
+  title: Praefatio ad Novum Testamentum graecum
+  lang: la
+klein-format-anhang-22:
+  title: Virgilii Maronis opera, cum notis Th. Farnabii
+  lang: la
+klein-format-anhang-23:
+  title: Ovidii Opera, tomus primus
+  lang: la
+klein-format-anhang-24:
+  title: L. Annaei Senecae et aliorum tragoediae
+  lang: la
+klein-format-anhang-25:
+  title: Cornelii Nepotis quae extant
+  lang: la
+klein-format-anhang-26:
+  title: Iustini historiarum libri XLIV
+  lang: la
+klein-format-anhang-27:
+  title: Iustini historiae Philippicae
+  lang: la
+klein-format-anhang-28:
+  title: Musen-Almanach für das Jahr 1799
+  lang: de
+klein-format-anhang-29:
+  title: Gartenkalender auf das Jahr 1782
+  lang: de
+klein-format-anhang-30:
+  title: Kalender der Musen und Grazien
+  lang: de
+klein-format-anhang-31-32:
+  title: Almanach Parisien, en faveur des étrangers et des voyageurs
+  lang: fr
+klein-format-anhang-33:
+  title: Almanach du voyageur à Paris
+  lang: fr
+klein-format-anhang-34:
+  title: Almanac Historique & Généalogique pour l’année 1792
+  lang: fr
+klein-format-anhang-35:
+  title: Almanac Historique & Généalogique pour l’année 1793
+  lang: fr
+klein-format-anhang-36:
+  title: Historisches Taschenbuch für 1798. Macartneys Gesandschaftsreise nach China
+  lang: de
+klein-format-anhang-37:
+  title: Historiae Romanae Epitomae
+  lang: la
+klein-format-anhang-38:
+  title: Historiarum ab urbe condita, tomus I
+  lang: la

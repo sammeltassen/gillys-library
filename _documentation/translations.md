@@ -4,7 +4,7 @@
 
 The 208 comments on individual works and three on collection introductions now appear under **Translator’s note** with an **AI** badge. The notes explain what the German original says, why the translation adopts a particular reading or where the evidence conflicts. The original highlights, priorities, categories, source checksums and review status remain unchanged. The edit adds no independent verification of the facts discussed in the notes.
 
-Under **Research**, the [Translator’s notes](http://localhost:4000/?research=translator-notes) filter counts each record once, including works with a shared introduction. The 211 notes cover 181 records. Every note uses the same dotted underline. Priorities remain in the source YAML for editorial use. Old links with `translation-reviews=high` or `translation-reviews=normal` now select the combined filter. Compare the [coinage note in Octavo 93](http://localhost:4000/items/octavo-93/?lang=both#description), the [dates in Octavo 58](http://localhost:4000/items/octavo-58/?lang=both#description) and [Goethe’s parody](http://localhost:4000/items/klein-format-anhang-30/?lang=both#description). Earlier counts and review instructions below document the original translation batches.
+Under **Research**, the [Translator’s notes](http://localhost:4000/?research=translator-notes) filter counts each record once, including works with a shared introduction. The 211 notes cover 181 records. Each note has a numbered reference marked *trans.* and a return link. The CriticMarkup stays in the source files. Priorities remain in the source YAML for editorial use. Old links with `translation-reviews=high` or `translation-reviews=normal` now select the combined filter. Compare the [coinage note in Octavo 93](http://localhost:4000/items/octavo-93/?lang=both#description), the [dates in Octavo 58](http://localhost:4000/items/octavo-58/?lang=both#description) and [Goethe’s parody](http://localhost:4000/items/klein-format-anhang-30/?lang=both#description). Earlier counts and review instructions below document the original translation batches.
 
 ## Quoted passages · 23 December 2026
 
@@ -73,7 +73,7 @@ All 548 catalogue records have English text. All 534 descriptions and four share
 
 The first pass added all 248 questions to the English YAML in CriticMarkup. The 245 item notes and three collection notes covered 205 fields and introductions. Each highlight marks the words in question or the start of a longer passage. Notes about footnotes appear in the footnotes themselves. The two CSV files preserve the original batch and German excerpts. The inline comments determine which reviews appear on the site.
 
-Open an item in **English** or **Both** and hover over, tap or focus a highlighted phrase. A dotted blue underline marks every note. A closed section containing a note says **Translator’s notes**. The listing shows notes for the fields included in Details. Open the full item for collection introductions, prices and catalogue references.
+Open an item in **English** or **Both** and follow a numbered *trans.* reference to its footnote. Use the return arrow to get back to the passage. The Research filter also finds records with notes in their collection introduction.
 
 The former **Translation reviews** facet counted distinct records for each priority. Each member of a collection shares the introduction’s notes. These are the counts when the comments were added.
 
@@ -95,7 +95,7 @@ text: |-
 
 Use `high` or `normal`, a short category and a plain-text explanation for the reader, separated by ` | `. Highlight plain words outside Markdown links, formatting and footnote labels. To flag a note, mark its wording after the definition label. Keep the two pairs of braces adjacent. The build rejects malformed pairs. A note may remain useful after a human has reviewed a translation.
 
-To remove a note, replace the entire pair with the accepted wording. Only mark a passage `reviewed` after checking the whole passage and its footnotes. Record the decision here. Rebuilding updates the filter and tooltips. Search, JSON-LD and translation downloads use the underlying text without translator’s notes.
+To remove a note, replace the entire pair with the accepted wording. Only mark a passage `reviewed` after checking the whole passage and its footnotes. Record the decision here. Rebuilding updates the filter and footnotes. Search, JSON-LD and translation downloads use the underlying text without translator’s notes.
 
 ### Coverage
 
