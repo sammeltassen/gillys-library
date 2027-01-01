@@ -1,6 +1,7 @@
 ---
 layout: list
 title: Catalogue
+share_edition: gilly
 facets:
   format:
     label: Format

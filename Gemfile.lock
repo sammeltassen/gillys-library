@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/sammeltassen/sammeltassen-editions.git
-  revision: 48fa3ea35851223079971905e925a3067b8e13b3
+  revision: ec8be11b818f708fda0abab47214db52eab91d70
   branch: main
   specs:
     sammeltassen-editions (0.1.0)
