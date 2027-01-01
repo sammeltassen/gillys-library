@@ -11,6 +11,7 @@
   const count = document.querySelector('#result-count');
   const loading = document.querySelector('#catalogue-loading');
   const reset = document.querySelector('#catalogue-reset');
+  const selections = catalogue.querySelector('.selections');
   const panel = document.querySelector('#filter-panel');
   const facetGroups = panel.querySelector('.facet-groups');
   const authorship = JSON.parse(panel.querySelector('[data-authorship]').dataset.authorship);
@@ -212,6 +213,7 @@
       name: undated.name,
       count: section.querySelector('[data-count]'),
       active,
+      label: () => summary.textContent,
       includes: record => undated.checked ? record.year == null :
         record.analysis.year_ranges.some(([a, b]) => a <= end && b >= start),
       restore(params) {
@@ -386,20 +388,41 @@
     if (panel.contains(focused) && document.activeElement !== focused) focused.focus({ preventScroll: true });
   }
 
+  function addSelection(name, label, clear) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'selection';
+    button.textContent = label;
+    button.setAttribute('aria-label', 'Remove ' + name + ' filter ' + label);
+    button.addEventListener('click', () => {
+      clear();
+      scheduleUpdate();
+      catalogue.querySelector('.toggle-filters').focus({ preventScroll: true });
+    });
+    selections.append(button);
+  }
+
   function update(save) {
     const term = query.value.trim();
     updateSearchSort(term);
     const matches = term ? search(term) : null;
     const groups = [];
-    let selectedCount = years.active() ? 1 : 0;
+    selections.replaceChildren();
     for (const { name, mode, selection, options } of facets) {
-      const selected = options.filter(option => option.input.checked).map(option => option.value);
+      const selected = [];
+      for (const { input, text, value } of options) {
+        if (!input.checked) continue;
+        selected.push(value);
+        addSelection(name, text, () => { input.checked = false; });
+      }
       mode.hidden = selected.length < 2;
       if (mode.hidden) mode.value = 'any';
       if (selected.length) groups.push({ name, selected, all: mode.value === 'all' });
-      selectedCount += selected.length;
       selection.textContent = selected.length ? '(' + selected.length + ')' : '';
     }
+    if (years.active()) addSelection('year', years.label(), () => years.restore(new URLSearchParams()));
+    const selectedCount = selections.childElementCount;
+    selections.hidden = !selectedCount;
     catalogue.querySelector('.selection-count').textContent = selectedCount ? '(' + selectedCount + ')' : '';
 
     const totals = new Map();

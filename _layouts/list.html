@@ -98,6 +98,7 @@ layout: default
       }
     </script>
     <section class="catalogue-results" aria-label="Catalogue results">
+      <div class="selections" role="group" aria-label="Remove filters" hidden></div>
       <ul id="catalogue-list" class="list">
       {% for item in site.data.index %}
         {% assign english = site.data.display_english.items[item.pid] %}
