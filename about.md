@@ -23,7 +23,7 @@ footnote_style: plain
 
 This catalogue reconstructs the library of Berlin architect Friedrich Gilly (1772–1800). It draws on the [1801 sale catalogue](#library-catalogues), later library catalogues and records of surviving copies at the Universität der Künste Berlin. Where available, entries link to digitized copies of the same or related editions held by libraries around the world. The [2019 bibliography](#secondary-literature) of Michael Bollé † and María Ocón Fernández supplied the titles, bibliographic details and descriptions used in this catalogue.
 
-*This website is part of Sammeltassen Editions, a series of projects by [Jules Schoonman](https://sammeltassen.nl) exploring the visual culture of early nineteenth-century Berlin, with a particular interest in the work of the architect Karl Friedrich Schinkel (1781–1841). Drawing on the collections of libraries and archives around the world, the projects combine digital reconstruction with the close study of texts and images.*
+{% include sammeltassen/related-editions.html current="gilly" %}
 
 ## Introduction
 
