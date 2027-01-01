@@ -67,8 +67,8 @@ body { max-width: none; padding: 0 }
   [data-view=list] #catalogue-list .imprint { grid-column: 2 }
 }
 @media (max-width: 36rem) {
-  /* Reserve each scan's row before it loads so linked lots stay in place. */
-  [data-view=list] #catalogue-list .se-images { grid: auto-flow 7rem / 1fr; aspect-ratio: auto; gap: .65rem }
+  [data-view=list] #catalogue-list .se-images { grid: 7rem / minmax(0,1fr); aspect-ratio: auto }
+  [data-view=list] #catalogue-list .se-images > :nth-child(n+2) { display: none }
   [data-view=list] #catalogue-list .no-scan { max-width: 100% }
 }
 
