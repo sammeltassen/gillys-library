@@ -10,6 +10,7 @@ require "yaml"
 root = File.expand_path("..", __dir__)
 output = ARGV.fetch(0, File.join(root, "_site"))
 items = YAML.safe_load_file(File.join(root, "_data/index.yaml"))
+captions = YAML.safe_load_file(File.join(root, "_data/catalogue_captions.yml"))
 collections = YAML.safe_load_file(File.join(root, "_data/collections.yml"))
 labels = YAML.safe_load_file(File.join(root, "_data/metadata.yml"))
 digital = YAML.safe_load_file(File.join(root, "_data/digital.yaml"))
@@ -36,7 +37,9 @@ provider_variants = JSON.parse(CGI.unescapeHTML(provider_facet[/data-variants="(
 option_values = provider_options.map { |key, _| "provider-#{key}" }
 abort "Incorrect provider search variants or alias targets" unless provider_variants == labels.fetch("provider_variants") &&
   ((provider_variants.keys | provider_aliases.values) - option_values).empty?
-headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/">([^<]+)</a>}).to_h
+abort "Check reading titles against the inventory" unless captions.keys.sort == items.map { |item| item.fetch("pid") }.sort
+headings = listing.scan(%r{<a class="listing-title" href="[^"]*/items/([^/]+)/" lang="([^"]+)">([^<]+)</a>})
+                  .to_h { |id, lang, label| [id, [lang, CGI.unescapeHTML(label)]] }
 lot_labels = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<span class="lot">([^<]+)</span>}m).to_h
 author_facet = listing[%r{<details class="facet" data-name="author".*?</details>}m].to_s
 abort "Missing authorship filters" unless author_facet.include?('data-field="contributors"') &&
@@ -50,7 +53,14 @@ variants = JSON.parse(CGI.unescapeHTML(place_facet[/data-variants="([^"]+)"/, 1]
 places = items.flat_map { |item| item.dig("analysis", "publication_places") }.uniq
 abort "Invalid place variants" unless variants == labels.fetch("place_variants") && (variants.keys - places).empty?
 listing_analysis = listing.scan(/<li id="([^"]+)"[^>]*data-analysis="([^"]+)"/).to_h
-details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
+if listing.include?('data-catalogue-panel')
+  search_only = true
+  details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<template class="record-index">(.*?)</template>}m).to_h
+  covers = listing.scan(%r{<a class="se-images" href="[^"]*/items/([^/]+)/"}).flatten
+  abort "Catalogue covers must lead to the corresponding records" unless covers == headings.keys
+else
+  details = listing.scan(%r{<li id="([^"]+)" data-facets=.*?<details class="record-details">(.*?)</details>}m).to_h
+end
 shelfmarks = listing.scan(/<li id="([^"]+)" data-facets=[^>]*data-shelfmark="([^"]+)"/).to_h
 copy_fields = labels.fetch("copy_fields")
 sources = YAML.safe_load_file(File.join(root, "_data/sources.yml"))
@@ -71,10 +81,17 @@ literature = sources.fetch("literature")
 ordered_keys = literature.sort_by do |_, entry|
   entry.fetch("label").downcase(:fold).unicode_normalize(:nfd).gsub(/[^a-z0-9]/, "")
 end.map(&:first)
-rendered_keys = bibliography.scan(%r{<div id="([^"]+)">}).flatten.select { |key| literature.key?(key) }
+%w[css js].each do |ext|
+  path = "assets/sammeltassen/sources.#{ext}"
+  abort "Check shared source #{ext}" unless bibliography.scan("/#{path}").one? && File.file?(File.join(output, path))
+end
+source_entries = bibliography.scan(%r{<details class="source-entry" id="([^"]+)">(.*?)</details>}m).to_h
+abort "Missing source entries" unless source_entries.keys.sort == (literature.keys + sources.fetch("archives").keys).sort
+rendered_keys = source_entries.keys.select { |key| literature.key?(key) }
 abort "Literature must form one alphabetical list" unless rendered_keys == ordered_keys
 literature.each do |key, entry|
-  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  row = source_entries.fetch(key)
+  abort "#{key}: missing citation" unless row.include?(CGI.escapeHTML(entry.fetch("citation")))
   added = entry["origin"] == "editorial"
   abort "#{key}: incorrect AI tag" unless row.include?('class="ai-tag"') == added
   if added
@@ -172,19 +189,31 @@ def check_reviews(label, html, drafts, exported)
   clean = raw.map { |text| text.gsub(pattern, '\1') }
   abort "#{label}: review altered translation text" unless clean.tally == passages(exported).tally
   abort "#{label}: raw review markup in HTML" if html.match?(/\{==|==\}|\{&gt;&gt;/)
-  marks = html.scan(%r{<span class="translation-review"><mark tabindex="0" aria-describedby="(review-\d+)">([^<]+)</mark><span id="\1" role="tooltip"><strong>Translator’s note <span class="ai-tag">AI</span></strong> ([^<]+)</span></span>})
-  actual = marks.map { |_, phrase, body| [CGI.unescapeHTML(phrase), CGI.unescapeHTML(body)] }
-  abort "#{label}: incorrect review tooltips" unless actual.tally == expected.tally && actual.size == html.scan('class="translation-review"').size
+  abort "#{label}: unexpected translator tooltip or placeholder" if html.match?(/translation-review|GILLYNOTE-/)
+  notes = html.scan(%r{<li id="fn:(en-review-\d+)" role="doc-endnote">\s*<p><strong class="se-note-label">Translator’s note\.</strong> <span class="ai-tag">AI</span> ([^<]+?)\u00a0<a href="#fnref:\1" class="reversefootnote"})
+  actual = notes.map do |id, body|
+    before, marker, after = html.partition(%(<sup id="fnref:#{id}" role="doc-noteref">))
+    abort "#{label}: broken reference to #{id}" if marker.empty? || !after.start_with?(%(<a href="#fn:#{id}" class="footnote"))
+    text = CGI.unescapeHTML(body)
+    phrase = expected.find { |words, note| note == text && CGI.unescapeHTML(before).end_with?(words) }&.first
+    [phrase, text]
+  end
+  abort "#{label}: incorrect translator’s footnotes" unless actual.tally == expected.tally && actual.size == html.scan(/id="fn:en-review-/).size
+  abort "#{label}: unexpected research note label" unless html.scan('class="se-note-label"').size == notes.size
+  html.scan(%r{<a href="#fn:([^"]+)" class="footnote" rel="footnote"[^>]*>(.*?)</a>}).each do |id, marker|
+    pattern = id.start_with?("en-review-") ? /\A\d+&#8239;trans\.\z/ : /\A\d+\z/
+    abort "#{label}: incorrect footnote marker for #{id}" unless marker.match?(pattern)
+  end
   expected.any?
 end
 
-review_ids = listing.scan(/id="(review-\d+)"/).flatten
-abort "Duplicate review tooltip IDs in listing" unless review_ids.uniq == review_ids
+review_ids = listing.scan(/id="fn:(en-review-\d+)"/).flatten
+abort "Duplicate translator note IDs in listing" unless review_ids.uniq == review_ids
 
-def check_translations(label, html, texts, base_path, preview: false)
+def check_translations(label, html, texts, base_path, preview: false, search_only: false)
   count = texts.size + (preview ? 1 : 0)
   controls = html.scan(/class="translation-options"/).size
-  abort "#{label}: unexpected language controls" unless controls == (count.zero? ? 0 : 1)
+  abort "#{label}: unexpected language controls" unless controls == (count.zero? || search_only ? 0 : 1)
   abort "#{label}: missing translation or original" unless html.scan('class="translation" lang="en"').size == count &&
                                                          html.scan('class="original" lang="de"').size == count &&
                                                          html.scan('class="version-label">English <span class="ai-reference"').size == count &&
@@ -232,7 +261,7 @@ def check_description_preview(pid, section, cell, base_path)
   abort "#{pid}: missing bilingual preview" unless full.size == 2 && previews.size == 2
   full.zip(previews).each do |source, preview|
     first, _, tail = source.partition('<div class="version-text"><p>').last.partition("</p>")
-    # Compare formatted text, including review tooltips and links to the item's notes.
+    # Compare formatted text, including links to the item's notes.
     expected = first.gsub('href="#fn:', %(href="#{url}#fn:))
     if tail.lstrip.start_with?("<p>", "<blockquote>")
       expected << %( <a class="read-more" lang="en" href="#{url}#description">Read more</a>)
@@ -241,14 +270,14 @@ def check_description_preview(pid, section, cell, base_path)
     paragraph = content.match(%r{\A<p(?: data-search-rest="([^"]*)")?>(.*?)</p>(?:\s*</(?:div|td)>)*\s*\z}m)
     abort "#{pid}: incorrect catalogue preview" unless paragraph && paragraph[2] == expected
 
-    plain = tail.gsub(%r{<span id="review-\d+" role="tooltip"><strong>.*?</strong> [^<]+</span>}m, "").gsub(/<[^>]+>/, "")
+    plain = tail.gsub(/<[^>]+>/, "")
     unless CGI.unescapeHTML(paragraph[1].to_s).split == CGI.unescapeHTML(plain).split
       abort "#{pid}: incomplete search text for description"
     end
   end
 end
 
-def check_related_works(pid, groups, section, output)
+def check_related_works(pid, groups, section, output, captions)
   lists = section.scan(%r{<details class="related-works">(.*?)</details>}m).flatten
   expected = groups.map { |group| group.fetch("pids") - [pid] }.reject(&:empty?)
   abort "#{pid}: missing or expanded related works" unless lists.size == expected.size
@@ -256,6 +285,9 @@ def check_related_works(pid, groups, section, output)
     links = list.scan(%r{<a href="[^"]*/items/([^/]+)/">(.*?)</a>}m)
     abort "#{pid}: incorrect related works" unless links.map(&:first) == members
     links.each do |other, link|
+      caption = captions.fetch(other)
+      title = %(<span lang="#{caption.fetch("lang")}">#{CGI.escapeHTML(caption.fetch("title"))}</span>)
+      abort "#{pid}: incorrect short title for #{other}" unless link.include?(title)
       thumbnail = JSON.parse(File.read(File.join(output, "items", other, "record.json")))["thumbnailUrl"]
       if thumbnail
         abort "#{pid}: incorrect cover for #{other}" unless link.include?(%(src="#{URI(thumbnail).path}")) && link.include?('loading="lazy"')
@@ -266,23 +298,72 @@ def check_related_works(pid, groups, section, output)
   end
 end
 
+def check_viewer(name, html)
+  abort "#{name}: old viewer is still wired up" if html.match?(%r{/assets/uv/|manifest-viewer|data-viewer=|universalviewer}i)
+  links = html.scan(/<a\b[^>]*>/).select { |tag| tag.include?("data-se-viewer=") }
+  expected = links.empty? ? 0 : 1
+  %w[/viewer/shell.css /viewer/viewer.js].each do |asset|
+    abort "#{name}: wrong number of #{asset} links" unless html.scan(asset).size == expected
+  end
+  abort "#{name}: incorrect viewer dialog" unless html.scan('<dialog class="se-viewer"').size == expected &&
+    html.scan('class="se-resources"').size == expected
+  abort "#{name}: unhandled viewer link" if html.scan(/<a class="[^"]*\bmanifest\b[^"]*"[^>]*>/).any? { |tag| !links.include?(tag) }
+  links
+end
+
+abort "Unexpected legacy viewer assets" if File.exist?(File.join(output, "assets/uv"))
+%w[shell.css viewer.css viewer.js pages.js tify/tify.js icons/external-link.svg].each do |asset|
+  abort "Missing viewer asset #{asset}" unless File.file?(File.join(output, "assets/sammeltassen/viewer", asset))
+end
+check_viewer("Catalogue", listing)
+check_viewer("Sources", bibliography)
+
+# Compare both catalogue layouts with the item and its sharing metadata.
+cards = listing.scan(%r{<li id="([^"]+)" data-facets=.*?>(.*?)<div class="(?:se-caption|listing-heading)">}m).to_h
+selections = JSON.parse(File.read(File.join(root, "_data/edition_pages.json")))
+choices = YAML.safe_load_file(File.join(root, "_data/cover_choices.yml"))
+abort "Unknown catalogue cover ID" unless (choices.keys - headings.keys).empty?
+by_thumbnail = {}
+banner_fractions = {
+  "digi.ub.uni-heidelberg.de" => [0.073, 0.125],
+  "digital.ub.uni-paderborn.de" => [0.06],
+  "images.iiif.slub-dresden.de" => [0.05],
+  "opendata.uni-halle.de" => [0.05],
+  "opendata2.uni-halle.de" => [0.05]
+}
+selections.each do |url, pages|
+  %w[start_page plate].each do |role|
+    file = pages.dig(role, "thumbnail")
+    by_thumbnail[file] = [url, pages[role]] if file
+  end
+end
+
+citations = Hash.new { |hash, key| hash[key] = [] }
 items.sort_by { |item| item.fetch("index") }.each do |item|
   pid = item.fetch("pid")
   directory = File.join(output, "items", pid)
   html = File.read(File.join(directory, "index.html"))
+  check_viewer(pid, html)
   check_ai_tags(pid, html)
   record = JSON.parse(File.read(File.join(directory, "record.json")))
   embedded = html.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
   abort "#{pid}: expected one matching JSON-LD block" unless embedded.one? && JSON.parse(embedded.first) == record
   base_path = URI(record.fetch("url")).path.delete_suffix("/items/#{pid}/")
+  html.scan(%r{href="#{Regexp.escape(base_path)}/sources/#([^"]+)"}).flatten.uniq.each do |key|
+    citations[key] << pid
+  end
   html = check_source_links(pid, html, base_path, sources)
   abort "#{pid}: source markup in JSON-LD" if embedded.first.include?("/sources/#")
   abort "#{pid}: incorrect identifier" unless record["identifier"] == pid
   title = item.fetch("title").gsub(/\b_([^_\n]+)_\b/, '\1').gsub(%r{</?u>}, "").split.join(" ")
   heading = html[%r{<header class="item-heading">.*?</header>}m]
   abort "#{pid}: incorrect bibliographic title" unless record.dig("mainEntity", "name") == title &&
-    record["name"] == title && CGI.unescapeHTML(headings.fetch(pid)) == title &&
-    CGI.unescapeHTML(heading[%r{<h1[^>]*>(.*?)</h1>}m, 1]) == title
+    record["name"] == title
+  caption = captions.fetch(pid)
+  display_title = caption.fetch("title")
+  lang = caption.fetch("lang")
+  abort "#{pid}: incorrect catalogue heading" unless !display_title.strip.empty? && headings[pid] == [lang, display_title]
+  abort "#{pid}: incorrect item heading" unless heading.include?(%(<h1 lang="#{lang}">#{CGI.escapeHTML(display_title)}</h1>))
   abort "#{pid}: linked author in heading" if heading.include?("?author=")
   groups = collections.select { |group| group.fetch("pids").include?(pid) }
   translated = english.fetch("items").fetch(pid, {})
@@ -299,8 +380,17 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   note_filters = tokens.fetch(pid).split.grep(/\A(high|normal|translator-notes)\z/)
   abort "#{pid}: incorrect translator’s notes filter" unless note_filters == (has_notes ? ["translator-notes"] : [])
   check_translations(pid, html, passages([translated, introductions]), base_path)
-  unless translated.empty? && introductions.compact.empty?
-    abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>Catalogue entry</a>\s*<div class="translation-options"})
+  if search_only
+    tools = html[%r{<div class="se-record-tools">(.*?)</details>\s*</nav>}m, 1]
+    abort "#{pid}: missing record navigation" unless tools&.include?(%(href="#{base_path}/?view=list##{pid}">View in catalogue</a>)) &&
+      html.include?("/assets/sammeltassen/reading.js")
+    abort "#{pid}: missing sidebar switch" if !(translated.empty? && introductions.compact.empty?) && !tools.include?('class="translation-options"')
+    outline = html[%r{<div class="se-outline">(.*?)</div>}m, 1]
+    ids = outline.scan(/href="#([^"]+)"/).flatten
+    sections = %w[record bibliography description copy-details collection prices inventories digital-editions share]
+    abort "#{pid}: incorrect record contents" unless ids == sections.select { |id| html.include?(%(id="#{id}")) }
+  elsif !(translated.empty? && introductions.compact.empty?)
+    abort "#{pid}: missing toolbar switch" unless html.match?(%r{class="item-toolbar"[^>]*>[^<]*<a[^>]*>View in catalogue</a>\s*<div class="translation-options"})
   end
   detail = details.fetch(pid)
   preview = detail[%r{<td class="description".*?</td>}m]
@@ -308,7 +398,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   listed_fields = ["original_title", "publisher", *copy_fields.keys]
   listed = translated.values_at(*listed_fields)
   check_reviews("#{pid} listing", other_fields, draft.values_at(*listed_fields), listed)
-  check_translations("#{pid} listing", detail, passages(listed), base_path, preview: translated["description"])
+  check_translations("#{pid} listing", detail, passages(listed), base_path, preview: translated["description"], search_only: search_only)
   if translated["description"]
     description = html[%r{<section aria-labelledby="description">.*?</section>}m]
     check_german_paragraphs(pid, description)
@@ -320,11 +410,11 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   end
   texts = groups.map { |group| group.fetch("text") }
   check_emphasis(pid, item.values_at("title", "description", "ownership", "annotations") + texts +
-                      passages([translated, introductions]), html.partition("<aside").first)
+                      passages([translated, introductions]), html.partition('<section aria-labelledby="digital-editions">').first)
   section = html[%r{<section class="item-collection".*?</section>}m]
   abort "#{pid}: incorrect collection section" unless groups.empty? == section.nil? && html.include?('href="#collection"') == !groups.empty?
   if section
-    check_related_works(pid, groups, section, output)
+    check_related_works(pid, groups, section, output, captions)
     groups.each do |group|
       link = %(?collection=#{group.fetch("id")}">#{CGI.escapeHTML(group.fetch("title"))}</a>)
       abort "#{pid}: missing collection link" unless section.include?(link)
@@ -341,6 +431,49 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   abort "#{pid}: incorrect canonical URL" unless url.end_with?("/items/#{pid}/") && html.include?(%(<link rel="canonical" href="#{url}">))
   abort "#{pid}: missing JSON link" unless html.include?(%(href="#{url}record.json")) && html.include?(%(/items/#{pid}/record.json" type="application/json"))
   abort "#{pid}: incorrect thumbnail" unless record["thumbnailUrl"] == html[/<meta name="thumbnail" content="([^"]+)"/, 1]
+
+  cover = heading[%r{<div class="item-cover">(.*?)</div>}m, 1]
+  [cards.fetch(pid), html].each do |markup|
+    markup.scan(/<img [^>]+>/).each do |tag|
+      path = tag[/\bsrc="([^"]+)"/, 1]&.delete_prefix(base_path)
+      source = by_thumbnail.dig(path, 1, "image")
+      next unless source
+
+      fractions = banner_fractions[URI(source).host]
+      abort "#{pid}: incorrect thumbnail crop for #{path}" unless tag.include?("data-trimmed") == !fractions.nil?
+      next unless fractions
+
+      width, height = File.binread(File.join(output, path), 30).unpack("@26v2")
+      visible = tag[%r{aspect-ratio: #{width} / (\d+); object-fit: cover; object-position: top;}, 1].to_i
+      strip = height - visible
+      abort "#{pid}: incorrect banner height for #{path}" unless fractions.any? { |fraction| strip == (width * fraction).ceil }
+    end
+  end
+  images = cards.fetch(pid).scan(/<img [^>]*src="([^"]+)"/).flatten
+  thumbnail = URI(record["thumbnailUrl"]).path if record["thumbnailUrl"]
+  abort "#{pid}: cover differs across catalogue, item and metadata" unless
+    images.first == thumbnail && cover[/<img [^>]*src="([^"]+)"/, 1] == thumbnail
+  key, scan = by_thumbnail.fetch(thumbnail.delete_prefix(base_path)) if thumbnail
+  choice = choices[pid]
+  choice = { "start_page" => choice } unless choice.is_a?(Hash)
+  abort "#{pid}: stale cover choice" if choice["start_page"] && choice["start_page"] != key
+  if key
+    expected = %w[start_page plate].filter_map do |role|
+      file = selections.fetch(choice[role] || key).dig(role, "thumbnail")
+      base_path + file if file && File.file?(File.join(output, file))
+    end.uniq
+    abort "#{pid}: incorrect catalogue images" unless images == (search_only ? expected : expected.take(1))
+    if search_only && choice["plate"]
+      copy = editions.fetch(pid).find { |e| Array(e["links"]).any? { |link| link["url"] == choice["plate"] } }
+      credit = providers.fetch(copy.fetch("provider")).fetch("name")
+      abort "#{pid}: missing plate credit" unless cards.fetch(pid).include?(%(title="#{CGI.escapeHTML(credit)}"))
+    end
+    if scan["canvas_index"]
+      manifest = cover[/data-manifest="([^"]+)"/, 1].to_s
+      abort "#{pid}: cover opens the wrong scan" unless CGI.unescapeHTML(manifest) == key &&
+        cover.include?(%(data-scan="#{scan.fetch("canvas_index") + 1}"))
+    end
+  end
 
   analysis = item.fetch("analysis")
   abort "#{pid}: incorrect catalogue analysis" unless JSON.parse(CGI.unescapeHTML(listing_analysis.fetch(pid))) == analysis
@@ -379,7 +512,8 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   expected_authors << [status, labels.fetch("authorship").fetch(status)] if status
   format = item.dig("catalogue_location", "format")
   english_lot = lot_labels.fetch(pid)
-  abort "#{pid}: inconsistent lot headings" unless heading.include?(%(<p class="item-lot">#{english_lot}</p>))
+  abort "#{pid}: incorrect catalogue lot" unless !heading.include?('class="item-lot"') &&
+    html.include?(%(<th scope="row">Catalogue lot</th><td>#{english_lot}</td>))
   location = item.fetch("catalogue_location")
   abort "#{pid}: incorrect English format label" unless english_lot.include?(labels.fetch("formats").fetch(format)) &&
     english_lot.start_with?("Appendix · ") == (location["section"] == "appendix") &&
@@ -391,17 +525,25 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   end
   format_link = %(href="#{base_path}/?format=#{format}">#{labels.fetch("formats").fetch(format)}</a>)
   bibliography_section = html[%r{<section aria-labelledby="bibliography">.*?</section>}m].to_s
+  abort "#{pid}: missing full title label" unless bibliography_section.include?('<th scope="row">Full title</th>')
   [bibliography_section, detail].each do |section|
     credits = section[%r{<td class="author">(.*?)</td>}m, 1].to_s
     authors = credits.scan(%r{href="#{Regexp.escape(base_path)}/\?author=([^"]+)">([^<]+)</a>})
     abort "#{pid}: incorrect contributor links" unless authors == expected_authors
     abort "#{pid}: missing format link" unless section.include?(format_link)
-    abort "#{pid}: missing bibliographic title" unless section.include?('<td class="title">')
+    indexed_title = section[%r{<td class="title">(.*?)</td>}m, 1]
+    abort "#{pid}: missing bibliographic title" unless CGI.unescapeHTML(indexed_title.to_s.gsub(/<[^>]+>/, "")).split.join(" ") == title
   end
   abort "#{pid}: incorrect language codes" unless record["mainEntity"].fetch("inLanguage", []) == analysis["languages"] - %w[und zxx]
   abort "#{pid}: incorrect subjects" unless record.dig("mainEntity", "keywords") == analysis["subjects"]
   institution = labels.dig("udk", "institution")
-  inventories = html[%r{<dl id="inventories">.*?</dl>}m].to_s
+  inventories = if search_only
+                  html[%r{<section class="inventory-records" id="inventories">.*?</section>}m].to_s
+                else
+                  html[%r{<table [^>]*id="inventories".*?</table>}m].to_s
+                end
+  abort "#{pid}: missing catalogue table" unless inventories.include?('aria-labelledby="inventories-heading"') &&
+                                                inventories.include?('<th scope="row">')
   original_lot = CGI.escapeHTML(item.fetch("format"))
   show_lot = (location["lots"] || original_lot.include?("beigebunden")) && original_lot.tr("-", "–") != english_lot
   [detail, inventories].each do |section|
@@ -436,7 +578,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
   if item["udk"]
     base = CGI.escape(item["udk"].split("-").first).gsub("+", "%20")
     lookup = item["udk_url"] || "%22#{base}%22,AND"
-    abort "#{pid}: missing holding" unless inventories.include?("<dt>#{institution}</dt>") &&
+    abort "#{pid}: missing holding" unless inventories.include?(%(<th scope="row">#{institution}</th>)) &&
       inventories.include?(CGI.escapeHTML(lookup)) && inventories.include?(%(>#{item["udk"]}</a>))
     identifier = record.dig("mainEntity", "identifier").find { |id| id["propertyID"] == institution }
     abort "#{pid}: incorrect shelfmark in JSON-LD" unless identifier && identifier["value"] == item["udk"] &&
@@ -456,7 +598,7 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       abort "#{pid}: incorrect holding note" unless note.include?("surviving") == !replacement &&
         note.include?("replacement") == replacement
     end
-  elsif html.match?(holding) || detail.match?(holding) || inventories.include?("<dt>#{institution}</dt>") || shelfmarks.key?(pid)
+  elsif html.match?(holding) || detail.match?(holding) || inventories.include?(%(<th scope="row">#{institution}</th>)) || shelfmarks.key?(pid)
     abort "#{pid}: unexpected holding"
   end
   visible = item.values_at("title", *listed_fields)
@@ -472,14 +614,19 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       values.map { |s| s.gsub(/ai-tip-\d+/, "") }
   end
   prices = item.fetch("price_references", {}).compact
-  price_section = html[%r{<details class="inventory-records price-references">.*?</details>}m]
+  price_section = if search_only
+                    html[%r{<section class="inventory-records price-references" id="prices">.*?</section>}m]
+                  else
+                    html[%r{<details class="inventory-records price-references">.*?</details>}m]
+                  end
   abort "#{pid}: missing or unexpected price section" unless prices.empty? == price_section.nil? &&
                                                             html.include?('href="#prices"') == !prices.empty?
+  abort "#{pid}: missing price table" if price_section && !price_section.include?('aria-labelledby="prices-heading"')
   prices.each_key do |source|
     label = labels.fetch("prices").fetch(source)
     key = sources.dig("structured", "prices", source)
     heading = key ? %(<a href="#{base_path}/sources/##{key}">#{label}</a>) : label
-    abort "#{pid}: missing #{source}" unless price_section.include?("<dt>#{heading}") &&
+    abort "#{pid}: missing #{source}" unless price_section.include?(%(<th scope="row">#{heading})) &&
                                              price_section.scan(%(data-citation="#{source}")).one?
   end
   abort "#{pid}: empty table heading" if html.match?(%r{<th scope="row">\s*</th>})
@@ -502,8 +649,23 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
     abort "#{pid}: missing AI label for edition review" unless html.include?('aria-label="AI-assisted edition review"')
   end
   abort "#{pid}: edition links differ" unless copies.map { |e| e["url"] } == originals.map { |e| e["url"] }
-  imprints = html.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
-  abort "#{pid}: incorrect digital edition imprints" unless imprints == originals.filter_map { |e| e["imprint"] }
+  section = html[%r{<section aria-labelledby="digital-editions">(.*?)</section>}m, 1]
+  groups = originals.group_by { |edition| edition.fetch("provider") }
+  hosts = section.scan(/<li class="edition-provider" data-provider="([^"]+)">/).flatten
+  abort "#{pid}: incorrect or repeated providers" unless hosts == groups.keys
+  expected_names = hosts.map { |key| providers.fetch(key).fetch("name") }
+  abort "#{pid}: missing provider names" unless section.scan(%r{<h3>(.*?)</h3>}m).flatten.map { |s| CGI.unescapeHTML(s) } == expected_names
+  portal_urls = section.scan(/class="edition-portal" href="([^"]+)"/).flatten.map { |s| CGI.unescapeHTML(s) }
+  expected_urls = groups.values.flatten.flat_map do |edition|
+    [edition.fetch("url")] + Array(edition["links"]).filter_map { |link| link["url"] if link["type"] == "digitized_volume" }
+  end
+  abort "#{pid}: missing or misordered provider portals" unless portal_urls == expected_urls
+  imprints = section.scan(%r{<p class="edition-imprint">(.*?)</p>}m).flatten.map { |text| CGI.unescapeHTML(text) }
+  abort "#{pid}: incorrect digital edition imprints" unless imprints == groups.values.flatten.filter_map { |e| e["imprint"] }
+  abort "#{pid}: redundant source links" if section.match?(/>(?:IIIF (?:manifest|image|collection)|Source thumbnail|Edition homepage)/i)
+  abort "#{pid}: unnecessary digital edition actions" if section.match?(/class="edition-sources"|>Source links<|>Preview here</)
+  viewer_links = section.scan(/<a\b[^>]*>/).select { |tag| tag.include?("data-se-viewer=") }
+  abort "#{pid}: thumbnail-only viewer link" if viewer_links.any? { |a| !a.match?(/data-(?:manifest|iiif-image)=/) }
   copies.zip(originals).each do |copy, edition|
     abort "#{pid}: invalid host" unless providers.fetch(edition["provider"]).fetch("roles").include?("host")
     if edition["contributor"]
@@ -520,8 +682,16 @@ items.sort_by { |item| item.fetch("index") }.each do |item|
       host = providers.fetch(counterpart["provider"]).fetch("name")
       abort "#{pid}: incorrect corresponding host" unless html.include?(%(<a href="#{CGI.escapeHTML(edition["also_at"])}">#{CGI.escapeHTML(host)}</a>))
     end
-    if edition["thumb"] && !html.include?(%(href="#{CGI.escapeHTML(edition["thumb"])}"))
-      abort "#{pid}: missing source thumbnail"
+    Array(edition["links"]).each do |link|
+      next unless %w[iiif iiif_image iiif_collection].include?(link["type"])
+
+      target = CGI.escapeHTML(link.fetch("url"))
+      attribute = link["type"] == "iiif_image" ? "data-iiif-image" : "data-manifest"
+      expected_count = link["status"] == "unconfirmed" || link["role"] == "alternate" ? 0 : 1
+      count = viewer_links.count do |tag|
+        tag.include?(%(#{attribute}="#{target}")) && tag.include?("data-collection") == (link["type"] == "iiif_collection")
+      end
+      abort "#{pid}: expected #{expected_count} local viewer links for #{target}, got #{count}" unless count == expected_count
     end
     expected = Array(edition["links"]).filter_map do |link|
       next unless edition["status"] == "verified" && link["type"] == "iiif"
@@ -539,6 +709,14 @@ abort "Incorrect IIIF collection type" unless collection["type"] == "Collection"
 id = URI(collection.fetch("id"))
 abort "Incorrect collection URL" unless id.absolute? && id.path.end_with?("/iiif/collection.json")
 about = File.read(File.join(output, "about/index.html"))
+abort "Missing shared theme" unless listing.include?("/assets/sammeltassen/theme.css")
+[about, File.read(File.join(output, "sources/index.html"))].each do |page|
+  outline = page[%r{<nav class="se-toc".*?</nav>}m]
+  abort "Reading column is missing or nested inside Contents" unless outline && page.include?("/assets/sammeltassen/reading.js") &&
+    page.index('<article class="reading-text').to_i > page.index(outline) + outline.size
+  targets = outline.scan(/href="#([^"]+)"/).flatten
+  abort "Incomplete reading navigation" unless targets.length >= 3 && targets.all? { |id| page.include?(%(id="#{id}")) }
+end
 chart = about[%r{<figure class="edition-history">.*?</figure>}m].to_s
 snapshots = YAML.safe_load_file(File.join(root, "_data/edition_history.yml"))
 available = digital.select { |edition| edition["status"] == "verified" }
@@ -547,7 +725,17 @@ abort "Incorrect digital edition history in Credits" unless
   chart.scan(/<time datetime="([^"]+)"/).flatten == snapshots.map { |entry| entry.fetch("date") } &&
   chart.scan(%r{<span class="edition-count">(\d+)</span>}).flatten.map(&:to_i) == snapshots.map { |entry| entry.fetch("count") } + [available.size] &&
   chart.include?("#{coverage} of #{items.size} catalogue records")
-abort "Missing collection link" unless about.include?(%(href="#{id.path}"))
+about_viewers = check_viewer("About", about)
+YAML.safe_load_file(File.join(root, "_data/catalogues.yml")).each_value do |catalogue|
+  next unless catalogue["manifest"]
+
+  abort "Missing catalogue viewer for #{catalogue["label"]}" unless about_viewers.any? do |tag|
+    tag.include?('class="manifest"') && tag.include?(%(data-manifest="#{catalogue["manifest"]}"))
+  end
+end
+abort "Missing collection link" unless about_viewers.any? do |tag|
+  tag.include?(%(href="#{id.path}")) && tag.include?(%(data-manifest="#{id.path}")) && tag.include?("data-collection")
+end
 entries = collection.fetch("items")
 abort "Collection differs from record manifests" unless entries.map { |ref| ref["id"] } == manifests.keys
 entries.each do |entry|
@@ -560,12 +748,16 @@ end
 
 base_path = id.path.delete_suffix("/iiif/collection.json")
 abort "Missing bibliography link" unless about.include?(%(href="#{base_path}/sources/"))
+source_entries.each do |key, entry|
+  refs = entry.partition('class="source-records"').last.scan(%r{href="#{Regexp.escape(base_path)}/items/([^/]+)/"}).flatten
+  abort "#{key}: catalogue citations differ" unless refs.sort == citations[key].sort
+end
 access = YAML.safe_load_file(File.join(root, "_data/source_access.yml"))
-access.each do |group, entries|
-  entries.each_key { |key| sources.fetch(group).fetch(key) }
+access.each do |group, links|
+  links.each_key { |key| sources.fetch(group).fetch(key) }
 end
 literature.each do |key, entry|
-  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  row = source_entries.fetch(key)
   links = access.fetch("literature").fetch(key, {})
   expected = []
   if (pid = links["pid"])
@@ -582,18 +774,19 @@ literature.each do |key, entry|
     expected << "https://d-nb.info/#{idn}"
   end
   expected << entry["evidence"] if entry["evidence"]
-  rendered = row[%r{<dd class="source-links".*?</dd>}m].to_s.scan(/href="([^"]+)"/).flatten
+  actions = row[%r{<div class="source-links".*?</div>}m].to_s.scan(/<a [^>]+>/)
+  rendered = actions.reject { |link| link.include?("data-se-viewer=") }.map { |link| link[/href="([^"]+)"/, 1] }
   abort "#{key}: incorrect access links" unless rendered.map { |href| CGI.unescapeHTML(href) } == expected.uniq
 end
 access.fetch("archives").each do |key, url|
-  row = bibliography[%r{<div id="#{key}">(.*?)</div>}m, 1]
+  row = source_entries.fetch(key)
   abort "#{key}: missing file link" unless URI(url).fragment && row.include?(%(href="#{CGI.escapeHTML(url)}"))
 end
 access.fetch("repositories").each do |key, inventory|
-  section = bibliography[%r{<h3 [^>]*id="#{key}".*?<dl}m]
+  section = bibliography[%r{<section class="source-group" id="#{key}">.*?</section>}m]
   abort "#{key}: missing inventory" unless section.include?(%(href="#{CGI.escapeHTML(inventory.fetch("url"))}"))
 end
-puts "Verified #{source_ids.size} bibliography anchors and item tooltips."
+puts "Verified #{source_ids.size} bibliography anchors, #{source_entries.keys.sum { |key| citations[key].size }} catalogue citations and item tooltips."
 abort "Missing AI explanation" unless about.include?('id="use-of-ai"')
 catalogue_links([items, collections]).each do |text, path|
   target = URI(path)
@@ -620,6 +813,42 @@ catalogue_links([items, collections]).each do |text, path|
 end
 abort "Incorrect AI link" unless listing.include?(%(class="ai-tag" href="#{base_path}/about/#use-of-ai"))
 price_sources = YAML.safe_load_file(File.join(root, "_data/price_sources.yaml"))
+scans = catalogues.merge(price_sources).values.select { |copy| copy["manifest"] }.to_h { |copy| [copy["url"], copy["manifest"]] }
+access.fetch("literature").each do |key, links|
+  links.fetch("editions", {}).each_value do |url|
+    next unless scans.key?(url)
+
+    viewer = source_entries.fetch(key).include?(%(data-manifest="#{CGI.escapeHTML(scans.fetch(url))}"))
+    abort "#{key}: incorrect viewer link" unless viewer == links.fetch("viewer", true)
+  end
+end
+catalogues.merge(price_sources).each do |key, source|
+  path = File.join(root, "_data/catalogue_targets", "#{key}.json")
+  next unless File.file?(path)
+
+  credit = %(<a href="#{CGI.escapeHTML(source.fetch("url"))}">#{CGI.escapeHTML(source.fetch("provider"))}</a>)
+  manifest = CGI.escapeHTML(source.fetch("manifest"))
+  JSON.parse(File.read(path)).each do |pid, targets|
+    html = File.read(File.join(output, "items", pid, "index.html"))
+    figures = html.scan(%r{<figure class="reference-scan">.*?</figure>}m)
+    pages = html.scan(%r{<div class="reference-page">.*?</div>}m)
+    targets.each do |target|
+      viewer = %(data-manifest="#{manifest}" data-scan="#{target.fetch("canvas_index") + 1}")
+      if target["image"] || target["region_image"]
+        src = target["image"] ? base_path + target["image"] : target.fetch("region_image")
+        locator = target["locator"] || "p. #{target.fetch("page")}"
+        caption = %(<span>#{CGI.escapeHTML(locator)}</span> · #{credit}</figcaption>)
+        ok = figures.any? do |figure|
+          figure.include?(viewer) && figure.include?(%(src="#{CGI.escapeHTML(src)}")) &&
+            figure.partition("</a>").last.include?(caption)
+        end
+      else
+        ok = pages.any? { |page| page.include?(viewer) && page.include?("View page #{target.fetch("page")}</a> · #{credit}") }
+      end
+      abort "#{pid}: check scan and credit for #{key} at #{target["canvas"]}" unless ok
+    end
+  end
+end
 reviews = CSV.read(File.join(root, "_documentation/price-verification.csv"), headers: true)
 by_citation = reviews.group_by { |row| [row["pid"], row["citation"]] }
 %w[surviving replacement annotations illustrations].each do |key|
@@ -657,7 +886,7 @@ passages = Hash.new { |hash, key| hash[key] = [] }
 price_sources.each do |key, source|
   manifest = source.fetch("manifest")
   abort "Missing catalogue link for #{key}" unless about.include?(%(href="#{source.fetch("url")}")) &&
-                                                 about.include?("manifest=#{CGI.escape(manifest)}")
+                                                 about.include?(%(data-manifest="#{CGI.escapeHTML(manifest)}"))
   path = File.join(root, "_data/catalogue_targets", "#{key}.json")
   next unless File.exist?(path)
 
@@ -677,8 +906,8 @@ price_sources.each do |key, source|
       abort "#{pid}: inconsistent verification" unless target.fetch("status") == row["status"]
       image = target.fetch("image")
       region = target.fetch("viewer_xywh", target.fetch("xywh")).join(",")
-      viewer = "manifest=#{CGI.escape(manifest)}&amp;cv=#{target.fetch("canvas_index")}&amp;xywh=#{region}"
-      row_html = html[%r{<dd data-citation="#{citation}">.*?</dd>}m]
+      viewer = %(data-manifest="#{CGI.escapeHTML(manifest)}" data-scan="#{target.fetch("canvas_index") + 1}" data-region="#{region}")
+      row_html = html[%r{<td data-citation="#{citation}">.*?</td>}m]
       abort "#{pid}: missing #{key} clipping" unless File.size?(File.join(output, image)) &&
                                                    row_html&.include?(%(src="#{base_path}#{image}")) && row_html.include?(viewer)
       if target["note"]
@@ -713,7 +942,7 @@ items.each do |item|
     abort "#{pid}: incorrect #{key} locators" unless locations.sort == review.first["passages"].to_s.split(" | ").sort
     if locations.empty?
       note = price_sources.dig(key, "unlocated", pid)
-      row_html = html[%r{<dd data-citation="#{key}">.*?</dd>}m]
+      row_html = html[%r{<td data-citation="#{key}">.*?</td>}m]
       abort "#{pid}: missing review note" unless note && review.first["status"] == "unlocated" &&
                                                row_html.include?('aria-label="AI-assisted price review"') && row_html.include?(CGI.escapeHTML(note))
     end
